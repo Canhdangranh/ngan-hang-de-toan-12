@@ -1,0 +1,469 @@
+% ĐỀ THI TỰ ĐỘNG BỐC THEO MA TRẬN: Ma trận kiểm tra cuối HK1 Toán 12 - KNTT (Phụ lục 7)
+% Seed: 2026
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.}
+	\textit{Học sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi học sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/auto-P1]
+
+\begin{ex}%[2D1N2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	\immini{
+		Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Trên đoạn $[-1;2]$, hàm số đã cho đạt giá trị nhỏ nhất tại
+		\choice
+		{$x=-1$}
+		{$x=1$}
+		{\True $x=0$}
+		{$x=3$}
+	}{
+		\begin{tikzpicture}[scale=0.6, >=stealth, font=\footnotesize]
+			\draw[->] (-1.8,0) -- (3.6,0) node[above]{$x$};
+			\draw[->] (0,-1.8) -- (0,4.2) node[right]{$y$};
+			\node[above right] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-1.12:3.12] plot (\x, {-(\x)^3 + 3*(\x)^2 - 1});
+			\draw[dashed] (-1,0) node[above left]{$-1$} -- (-1,3) -- (0,3) node[above right]{$3$} -- (2,3) -- (2,0) node[above left]{$2$};
+			\node[left] at (0,-1) {$-1$};
+			\fill (0,-1) circle (1.5pt);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Trên đoạn $[-1;2]$, điểm thấp nhất của đồ thị là $(0;-1)$ nên hàm số đạt giá trị nhỏ nhất tại $x=0$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	\immini{
+		Cho hàm số $y=f(x)$ có đồ thị là đường cong như hình bên. Giá trị cực tiểu của hàm số đã cho bằng
+		\choice
+		{$4$}
+		{\True $0$}
+		{$-1$}
+		{$1$}
+	}{
+		\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize]
+			\draw[->] (-2.2,0) -- (3.0,0) node[below]{$x$};
+			\draw[->] (0,-1.5) -- (0,4.8) node[left]{$y$};
+			\node[below right] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-1.85:2.12] plot (\x, {-(\x)^3 + 3*(\x) + 2});
+			\draw[dashed] (1,0) node[below]{$1$} -- (1,4) -- (0,4) node[left]{$4$};
+			\node[below] at (-1,0) {$-1$};
+			\node[below right] at (2,0) {$2$};
+			\node[left] at (0,2) {$2$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, hàm số đạt cực tiểu tại điểm $(-1;0)$ nên giá trị cực tiểu của hàm số bằng $0$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	\immini{
+		Cho hàm số $y = \dfrac{ax+b}{cx+d}$ ($c \neq 0$, $ad - bc \neq 0$) có đồ thị như hình vẽ. Đường tiệm cận đứng của đồ thị hàm số đã cho có phương trình là
+		\choice
+		{\True $x = 1$}
+		{$y = 2$}
+		{$y = 1$}
+		{$x = 2$}
+	}{
+		\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize]
+			\draw[->] (-2.5,0) -- (4.5,0) node[above]{$x$};
+			\draw[->] (0,-1.5) -- (0,5.2) node[right]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[dashed] (1,-1.5) -- (1,5.0);
+			\draw[dashed] (-2.5,2) -- (4.2,2);
+			\node[below right] at (1,0) {$1$};
+			\node[above left] at (0,2) {$2$};
+			\draw[thick, smooth, samples=80, domain=-2.5:0.72] plot (\x, {(2*\x - 1)/(\x - 1)});
+			\draw[thick, smooth, samples=80, domain=1.35:4.2] plot (\x, {(2*\x - 1)/(\x - 1)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, đường tiệm cận đứng của đồ thị hàm số là $x = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Giá trị nhỏ nhất của hàm số $y = x^4 - 2x^2 + 3$ trên đoạn $[0;2]$ bằng
+	\choice
+	{$3$}
+	{$11$}
+	{\True $2$}
+	{$0$}
+	\loigiai{
+		Ta có $y' = 4x^3 - 4x = 4x(x^2 - 1)$. Trên đoạn $[0;2]$, $y' = 0 \Leftrightarrow x = 0$ hoặc $x = 1$.\\
+		Tính các giá trị: $y(0) = 3$, $y(1) = 2$, $y(2) = 11$.\\
+		Vậy $\min\limits_{[0;2]} y = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	\immini{
+		Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?
+		\choice
+		{$(-\infty;-1)$}
+		{\True $(-1;1)$}
+		{$(-2;2)$}
+		{$(1;+\infty)$}
+	}{
+		\begin{tikzpicture}[scale=0.65, >=stealth, font=\footnotesize]
+			\draw[->] (-2.4,0) -- (2.4,0) node[below]{$x$};
+			\draw[->] (0,-2.6) -- (0,2.8) node[right]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-1.98:1.98] plot (\x, {(\x)^3 - 3*(\x)});
+			\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,2) -- (0,2) node[right]{$2$};
+			\draw[dashed] (1,0) node[above]{$1$} -- (1,-2) -- (0,-2) node[left]{$-2$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, trên khoảng $(-1;1)$ đồ thị đi xuống từ trái sang phải nên hàm số nghịch biến trên khoảng $(-1;1)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	\immini{
+		Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?
+		\choice
+		{$y = \dfrac{x^2+x+1}{x+1}$}
+		{$y = \dfrac{x^2-x-1}{x-1}$}
+		{$y = \dfrac{-x^2+x-1}{x-1}$}
+		{\True $y = \dfrac{x^2-x+1}{x-1}$}
+	}{
+		\begin{tikzpicture}[scale=0.5, >=stealth, font=\footnotesize]
+			\draw[->] (-2.2,0) -- (4.2,0) node[below]{$x$};
+			\draw[->] (0,-2.8) -- (0,5.2) node[left]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[dashed] (1,-2.8) -- (1,5.0);
+			\draw[dashed] (-2.2,-2.2) -- (4.0,4.0);
+			\draw[dashed] (2,0) node[below]{$2$} -- (2,3) -- (0,3) node[left]{$3$};
+			\node[below right] at (1,0) {$1$};
+			\draw[thick, smooth, samples=80, domain=-2.2:0.65] plot (\x, {((\x)^2 - \x + 1)/(\x - 1)});
+			\draw[thick, smooth, samples=80, domain=1.25:4.0] plot (\x, {((\x)^2 - \x + 1)/(\x - 1)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, tiệm cận đứng là $x = 1$, tiệm cận xiên là $y = x$, và đồ thị đi qua điểm cực tiểu $(2;3)$.\\
+		Xét $y = \dfrac{x^2-x+1}{x-1} = x + \dfrac{1}{x-1}$ thỏa mãn TCĐ $x=1$, TCX $y=x$ và $y(2) = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N3-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Trong không gian $Oxyz$, cho hai vectơ $\vec{a} = (3;-1;2)$ và $\vec{b} = (1;2;-4)$. Tích vô hướng $\vec{a}\cdot\vec{b}$ bằng
+	\choice
+	{$7$}
+	{$(3;-2;-8)$}
+	{\True $-7$}
+	{$-9$}
+	\loigiai{
+		Ta có $\vec{a}\cdot\vec{b} = 3\cdot 1 + (-1)\cdot 2 + 2\cdot(-4) = 3 - 2 - 8 = -7$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Trong không gian $Oxyz$, cho hai điểm $A(1;2;-3)$ và $B(3;-2;1)$. Trung điểm của đoạn thẳng $AB$ có tọa độ là
+	\choice
+	{\True $(2;0;-1)$}
+	{$(4;0;-2)$}
+	{$(1;-2;2)$}
+	{$(-1;2;-2)$}
+	\loigiai{
+		Tọa độ trung điểm $I$ của đoạn thẳng $AB$ là $I\left(\dfrac{1+3}{2}; \dfrac{2+(-2)}{2}; \dfrac{-3+1}{2}\right) = (2;0;-1)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $2$. Tích vô hướng $\overrightarrow{AB'}\cdot\overrightarrow{AD'}$ bằng
+	\choice
+	{$8$}
+	{$4\sqrt{2}$}
+	{\True $4$}
+	{$0$}
+	\loigiai{
+		Ta có $AB' = AD' = B'D' = 2\sqrt{2}$ nên tam giác $AB'D'$ đều, suy ra $\widehat{B'AD'} = 60^\circ$.\\
+		Do đó $\overrightarrow{AB'}\cdot\overrightarrow{AD'} = AB'\cdot AD'\cdot\cos 60^\circ = 2\sqrt{2}\cdot 2\sqrt{2}\cdot\dfrac{1}{2} = 4$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Cho mẫu số liệu ghép nhóm gồm $k$ nhóm, nhóm thứ $i$ có giá trị đại diện $x_i$ và tần số $m_i$ ($i = 1,2,\dots,k$); cỡ mẫu $n = m_1 + \dots + m_k$ và số trung bình là $\bar{x}$. Phương sai của mẫu số liệu được tính theo công thức nào dưới đây?
+	\choice
+	{$s^2 = \dfrac{1}{n}\left[m_1(x_1-\bar{x}) + \dots + m_k(x_k-\bar{x})\right]$}
+	{$s^2 = \dfrac{1}{n}\left(m_1x_1^2 + \dots + m_kx_k^2\right) - \bar{x}$}
+	{$s^2 = \dfrac{1}{n}\left(m_1x_1^2 + \dots + m_kx_k^2\right) + \bar{x}^2$}
+	{\True $s^2 = \dfrac{1}{n}\left[m_1(x_1-\bar{x})^2 + \dots + m_k(x_k-\bar{x})^2\right]$}
+	\loigiai{
+		Theo định nghĩa, phương sai của mẫu số liệu ghép nhóm là $s^2 = \dfrac{1}{n}\left[m_1(x_1-\bar{x})^2 + \dots + m_k(x_k-\bar{x})^2\right]$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Thời gian ngủ mỗi đêm của $40$ học sinh lớp 12 được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (giờ) & $[4;5)$ & $[5;6)$ & $[6;7)$ & $[7;8)$ & $[8;9)$ \\
+			\hline
+			Số học sinh & $3$ & $8$ & $15$ & $10$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng
+	\choice
+	{$9$}
+	{\True $5$}
+	{$15$}
+	{$4$}
+	\loigiai{
+		Khoảng biến thiên của mẫu số liệu ghép nhóm là $R = 9 - 4 = 5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Cho mẫu số liệu ghép nhóm có các tứ phân vị thứ nhất, thứ hai, thứ ba lần lượt là $Q_1, Q_2, Q_3$. Khoảng tứ phân vị của mẫu số liệu ghép nhóm đã cho bằng
+	\choice
+	{$Q_2 - Q_1$}
+	{$Q_1 - Q_3$}
+	{$Q_3 + Q_1 - Q_2$}
+	{\True $Q_3 - Q_1$}
+	\loigiai{
+		Khoảng tứ phân vị là $\Delta_Q = Q_3 - Q_1$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.}
+	\textit{Học sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, học sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/auto-P2]
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Cho hàm số $y = f(x) = \dfrac{x+1}{x-5}$.
+	\choiceTF
+	{\True Tập xác định của hàm số $y=f(x)$ là $\mathbb{R}\setminus\{5\}$}
+	{Hàm số $y=f(x)$ có đạo hàm là $y' = \dfrac{6}{(x-5)^2}$}
+	{Hàm số $y=f(x)$ đồng biến trên khoảng $(-\infty;+\infty)$}
+	{\True Đồ thị của hàm số $y=f(x)$ không có điểm cực trị}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Hàm số xác định khi $x - 5 \neq 0 \Leftrightarrow x \neq 5$. Tập xác định $D = \mathbb{R}\setminus\{5\}$.
+			\itemch Sai. Ta có $y' = \dfrac{1\cdot(-5) - 1\cdot 1}{(x-5)^2} = \dfrac{-6}{(x-5)^2}$.
+			\itemch Sai. Vì $y' = \dfrac{-6}{(x-5)^2} < 0$ với mọi $x \neq 5$ nên hàm số nghịch biến trên mỗi khoảng $(-\infty;5)$ và $(5;+\infty)$.
+			\itemch Đúng. Vì $y' < 0$ với mọi $x \neq 5$, $y'$ không đổi dấu nên đồ thị hàm số không có điểm cực trị.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1H5-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Một cơ sở X chuyên lắp ráp một loại sản phẩm và bán ra thị trường với giá $40$ triệu đồng cho mỗi sản phẩm. Chi phí mỗi tháng của cơ sở X là $C(x) = 0{,}0005x^3 + 0{,}015x^2 + 22x + 600$ (triệu đồng), với $x$ là số sản phẩm lắp ráp được trong tháng đó. Biết rằng, mỗi tháng cơ sở X lắp ráp được không quá $150$ sản phẩm và số sản phẩm lắp ráp đều được bán hết trong tháng đó. Gọi $P(x)$ là lợi nhuận trong một tháng của cơ sở X (đơn vị: triệu đồng).
+	\choiceTF
+	{\True Doanh thu trong một tháng của cơ sở X là $40x$ (triệu đồng)}
+	{\True $P(x) = -0{,}0005x^3 - 0{,}015x^2 + 18x - 600$}
+	{\True $P'(x) = -0{,}0015x^2 - 0{,}03x + 18$}
+	{Lợi nhuận trong một tháng mà cơ sở X đạt được có thể lớn hơn $550$ triệu đồng}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Mỗi sản phẩm bán với giá $40$ triệu đồng nên doanh thu trong một tháng là $40x$ (triệu đồng).
+			\itemch Đúng. Lợi nhuận trong một tháng là
+			$$P(x) = 40x - C(x) = 40x - (0{,}0005x^3 + 0{,}015x^2 + 22x + 600) = -0{,}0005x^3 - 0{,}015x^2 + 18x - 600.$$
+			\itemch Đúng. Ta có $P'(x) = -0{,}0015x^2 - 0{,}03x + 18$.
+			\itemch Sai. Xét $P(x)$ trên đoạn $[0;150]$.\\
+			$P'(x) = 0 \Leftrightarrow -0{,}0015x^2 - 0{,}03x + 18 = 0 \Leftrightarrow x^2 + 20x - 12000 = 0 \Leftrightarrow \hoac{&x = 100 \text{ (nhận)}\\ &x = -120 \text{ (loại).}}$\\
+			Ta có $P(0) = -600$, $P(100) = -500 - 150 + 1800 - 600 = 550$, $P(150) = -1687{,}5 - 337{,}5 + 2700 - 600 = 75$.\\
+			Suy ra $\max\limits_{[0;150]} P(x) = P(100) = 550$. Lợi nhuận lớn nhất trong một tháng là $550$ triệu đồng, không thể lớn hơn $550$ triệu đồng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	\immini{
+		Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $A$. Biết $AB = 6$, $AC = 3$ và $AA' = 3$. Xét hệ tọa độ $Oxyz$ với gốc tọa độ $O$ trùng với điểm $A$ và các tia $Ox, Oy, Oz$ lần lượt trùng với các tia $AB, AC, AA'$ (tham khảo hình vẽ). Gọi $G$ là trọng tâm của tam giác $A'BC$.
+	}{
+		\begin{tikzpicture}[scale=0.65, >=stealth, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (C) at (3,0);
+			\coordinate (B) at (-1.8,-1.5);
+			\coordinate (A') at (0,2.5);
+			\coordinate (C') at (3,2.5);
+			\coordinate (B') at (-1.8,1.0);
+			\draw[thick, ->] (B) -- (-2.5,-2.1) node[above]{$x$};
+			\draw[thick, ->] (C) -- (4.2,0) node[above]{$y$};
+			\draw[thick, ->] (A') -- (0,3.6) node[left]{$z$};
+			\draw[dashed] (A)--(B) node[midway, above left]{$6$};
+			\draw[dashed] (A)--(C) node[midway, above]{$3$};
+			\draw[dashed] (A)--(A') node[midway, right]{$3$};
+			\draw[thick] (B)--(C)--(C')--(B')--cycle;
+			\draw[thick] (A')--(B') (A')--(C');
+			\node[left] at (A) {$A$};
+			\node[left] at (B) {$B$};
+			\node[below right] at (C) {$C$};
+			\node[above right] at (A') {$A'$};
+			\node[left] at (B') {$B'$};
+			\node[above right] at (C') {$C'$};
+		\end{tikzpicture}
+	}
+	\choiceTF
+	{\True Tọa độ của điểm $B$ là $(6;0;0)$}
+	{Tọa độ của điểm $G$ là $(6;3;3)$}
+	{\True $\overrightarrow{AB'} = (6;0;3)$}
+	{\True Gọi $\alpha$ là số đo của góc giữa hai vectơ $\overrightarrow{AG}$ và $\overrightarrow{AB'}$. Khi đó $\cos\alpha = \dfrac{\sqrt{30}}{6}$}
+	\loigiai{
+		Ta có $A(0;0;0)$, $B(6;0;0)$, $C(0;3;0)$, $A'(0;0;3)$, $B'(6;0;3)$.
+		\begin{itemchoice}
+			\itemch Đúng. $B(6;0;0)$.
+			\itemch Sai. $G$ là trọng tâm tam giác $A'BC$ nên $G\left(\dfrac{0+6+0}{3}; \dfrac{0+0+3}{3}; \dfrac{3+0+0}{3}\right)$, tức là $G(2;1;1)$.
+			\itemch Đúng. $\overrightarrow{AB'} = (6;0;3)$.
+			\itemch Đúng. Ta có $\overrightarrow{AG} = (2;1;1)$, $\overrightarrow{AB'} = (6;0;3)$. Khi đó
+			$$\cos\alpha = \dfrac{\overrightarrow{AG}\cdot\overrightarrow{AB'}}{\left|\overrightarrow{AG}\right|\cdot\left|\overrightarrow{AB'}\right|} = \dfrac{2\cdot 6 + 1\cdot 0 + 1\cdot 3}{\sqrt{6}\cdot\sqrt{45}} = \dfrac{15}{3\sqrt{30}} = \dfrac{5}{\sqrt{30}} = \dfrac{\sqrt{30}}{6}.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Kiểm tra khối lượng $50$ gói cà phê của một dây chuyền đóng gói, người ta thu được mẫu số liệu ghép nhóm như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			Khối lượng (gam) & $[496;498)$ & $[498;500)$ & $[500;502)$ & $[502;504)$ & $[504;506)$ & $[506;508)$ \\
+			\hline
+			Số gói & $2$ & $5$ & $17$ & $15$ & $8$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Số gói cà phê có khối lượng nhỏ hơn $500$ gam là $7$ gói}
+	{Giá trị đại diện của nhóm $[500;502)$ là $500$}
+	{\True Trong mẫu số liệu ghép nhóm trên, khối lượng trung bình của các gói cà phê là $502{,}24$ gam}
+	{Phương sai của mẫu số liệu ghép nhóm trên lớn hơn $5{,}5$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Số gói có khối lượng nhỏ hơn $500$ gam là $2 + 5 = 7$ (gói).
+			\itemch Sai. Giá trị đại diện của nhóm $[500;502)$ là $\dfrac{500 + 502}{2} = 501$.
+			\itemch Đúng. Giá trị đại diện của các nhóm lần lượt là $497; 499; 501; 503; 505; 507$.\\
+			Khối lượng trung bình là
+			$$\bar{x} = \dfrac{2 \cdot 497 + 5 \cdot 499 + 17 \cdot 501 + 15 \cdot 503 + 8 \cdot 505 + 3 \cdot 507}{50} = \dfrac{25112}{50} = 502{,}24 \text{ (gam)}.$$
+			\itemch Sai. Phương sai của mẫu số liệu ghép nhóm là
+			$$s^2 = \dfrac{1}{50}\left(2 \cdot 497^2 + 5 \cdot 499^2 + 17 \cdot 501^2 + 15 \cdot 503^2 + 8 \cdot 505^2 + 3 \cdot 507^2\right) - 502{,}24^2 = 5{,}4224.$$
+			Vì $5{,}4224 < 5{,}5$ nên mệnh đề sai.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.}
+	\textit{Học sinh trả lời từ câu 1 đến câu 6.}
+\end{center}
+\Opensolutionfile{ans}[ans/auto-P3]
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x(x^2 - 25)$, $\forall x \in \mathbb{R}$. Hàm số $y = f(x)$ có tất cả bao nhiêu điểm cực trị?
+	\shortans{3}
+	\loigiai{
+		Ta có $f'(x) = x(x^2 - 25) = x(x-5)(x+5)$.\\
+		$f'(x) = 0$ khi $x = -5$, $x = 0$ hoặc $x = 5$.\\
+		Xét dấu $f'(x)$, ta thấy $f'(x)$ đổi dấu khi đi qua mỗi điểm $x = -5$, $x = 0$, $x = 5$.\\
+		Vậy hàm số $y = f(x)$ có $3$ điểm cực trị.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	\immini{
+		Từ đoạn dây thép thẳng dài $280\text{ cm}$, bạn Khuê dự định làm khung của một mô hình có dạng khối chóp cụt tứ giác đều với độ dài cạnh của đáy lớn gấp ba lần độ dài cạnh của đáy nhỏ. Đoạn dây thép này được sử dụng vừa đủ để làm tất cả $12$ cạnh của khung gồm: $4$ cạnh đáy lớn, $4$ cạnh đáy nhỏ và $4$ cạnh bên (tham khảo hình vẽ). Bạn Khuê cần chọn độ dài cạnh của đáy nhỏ bằng bao nhiêu xăng-ti-mét để thể tích mô hình khối chóp cụt đều lớn nhất (phần hao hụt ở các mối cắt và mối nối coi là không đáng kể)?
+		\shortans{10}
+	}{
+		\begin{tikzpicture}[scale=0.65]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (4,0);
+			\coordinate (C) at (3.2,-1.1);
+			\coordinate (D) at (-0.8,-1.1);
+			\coordinate (A') at (1.1,2.2);
+			\coordinate (B') at (2.7,2.2);
+			\coordinate (C') at (2.4,1.75);
+			\coordinate (D') at (0.8,1.75);
+			\draw[thick] (D)--(C)--(B);
+			\draw[thick] (A')--(B')--(C')--(D')--cycle;
+			\draw[thick] (D)--(D') (C)--(C') (B)--(B');
+			\draw[dashed] (D)--(A)--(B) (A)--(A');
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi khung là chóp cụt tứ giác đều $ABCD.A'B'C'D'$ với đáy lớn $ABCD$, đáy nhỏ $A'B'C'D'$; $O, O'$ lần lượt là tâm hai đáy.\\
+		Gọi độ dài cạnh đáy nhỏ là $x$ (cm), suy ra cạnh đáy lớn là $3x$ (cm).\\
+		Tổng độ dài $12$ cạnh là $280\text{ cm}$ nên $4\cdot 3x + 4x + 4AA' = 280$, suy ra $AA' = 70 - 4x$.\\
+		Ta có $OA = \dfrac{3x\sqrt{2}}{2}$, $O'A' = \dfrac{x\sqrt{2}}{2}$. Tứ giác $OAA'O'$ là hình thang vuông nên chiều cao $h = OO'$ thỏa mãn
+		$$h^2 = AA'^2 - (OA - O'A')^2 = (70 - 4x)^2 - 2x^2 = 14\left(x^2 - 40x + 350\right).$$
+		Điều kiện: $x > 0$ và $70 - 4x > x\sqrt{2}$, tức là $0 < x < 20 - 5\sqrt{2}$.\\
+		Diện tích hai đáy là $S = 9x^2$, $S' = x^2$. Thể tích khối chóp cụt đều là
+		$$V = \dfrac{h}{3}\left(S + S' + \sqrt{SS'}\right) = \dfrac{h}{3}\left(9x^2 + x^2 + 3x^2\right) = \dfrac{13}{3}x^2 h.$$
+		Suy ra $V^2 = \dfrac{169}{9}x^4 h^2 = \dfrac{2366}{9}x^4\left(x^2 - 40x + 350\right)$.\\
+		Vì $V > 0$ nên $V$ lớn nhất khi $g(x) = x^4\left(x^2 - 40x + 350\right)$ lớn nhất trên khoảng $\left(0; 20 - 5\sqrt{2}\right)$.\\
+		Ta có $g'(x) = 4x^3\left(x^2 - 40x + 350\right) + x^4(2x - 40) = 2x^3\left(3x^2 - 100x + 700\right) = 2x^3(x - 10)(3x - 70)$.\\
+		Trên khoảng $\left(0; 20 - 5\sqrt{2}\right)$: $g'(x) = 0$ khi $x = 10$ (nhận) hoặc $x = \dfrac{70}{3}$ (loại).\\
+		Vì $g'(x) > 0$ với $0 < x < 10$ và $g'(x) < 0$ với $10 < x < 20 - 5\sqrt{2}$ nên $g(x)$ đạt giá trị lớn nhất tại $x = 10$, khi đó thể tích khối chóp cụt đều lớn nhất.\\
+		Vậy cạnh đáy nhỏ cần chọn là $10\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Một khung kim loại có dạng tứ diện $ABCD$ với $AB = CD = 40\text{ cm}$, $AC = BD = 50\text{ cm}$ và $AD = BC = 60\text{ cm}$. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $MA, MB, MC, MD$ để gia cố khung. Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?
+	\shortans{124}
+	\loigiai{
+		Tứ diện gần đều $ABCD$ nội tiếp trong hình hộp chữ nhật có kích thước $a, b, c$ thỏa mãn
+		$$\heva{&a^2 + b^2 = 40^2 = 1600\\ &b^2 + c^2 = 50^2 = 2500\\ &c^2 + a^2 = 60^2 = 3600} \Rightarrow a^2 + b^2 + c^2 = \dfrac{1600 + 2500 + 3600}{2} = 3850.$$
+		Gọi $O$ là tâm đối xứng của hình hộp chữ nhật (cũng là tâm mặt cầu ngoại tiếp tứ diện $ABCD$). Khi đó bán kính $R = OA = OB = OC = OD = \dfrac{\sqrt{a^2+b^2+c^2}}{2} = \dfrac{\sqrt{3850}}{2}$.\\
+		Do tính đối xứng, bốn vectơ đơn vị $\vec{e}_A = \dfrac{\overrightarrow{OA}}{R}$, $\vec{e}_B = \dfrac{\overrightarrow{OB}}{R}$, $\vec{e}_C = \dfrac{\overrightarrow{OC}}{R}$, $\vec{e}_D = \dfrac{\overrightarrow{OD}}{R}$ thỏa mãn $\vec{e}_A + \vec{e}_B + \vec{e}_C + \vec{e}_D = \vec{0}$.\\
+		Với mọi điểm $M$, ta có $MA \ge \overrightarrow{MA}\cdot\vec{e}_A = \left(\overrightarrow{MO} + \overrightarrow{OA}\right)\cdot\vec{e}_A = \overrightarrow{MO}\cdot\vec{e}_A + R$.\\
+		Cộng bốn bất đẳng thức tương tự, ta được
+		$$MA + MB + MC + MD \ge \overrightarrow{MO}\cdot(\vec{e}_A + \vec{e}_B + \vec{e}_C + \vec{e}_D) + 4R = 4R = 2\sqrt{3850} \approx 124{,}1.$$
+		Dấu bằng xảy ra khi $M \equiv O$. Vậy tổng độ dài nhỏ nhất làm tròn đến hàng đơn vị là $124\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Trong không gian $Oxyz$, cho ba điểm $A(1;-2;3)$, $B(4;2;3)$ và $C(1;2;6)$. Tính chu vi của tam giác $ABC$ (kết quả làm tròn đến hàng phần mười).
+	\shortans{14,2}
+	\loigiai{
+		Ta có $\overrightarrow{AB} = (3;4;0) \Rightarrow AB = \sqrt{9+16} = 5$;\\
+		$\overrightarrow{AC} = (0;4;3) \Rightarrow AC = \sqrt{16+9} = 5$;\\
+		$\overrightarrow{BC} = (-3;0;3) \Rightarrow BC = \sqrt{9+9} = 3\sqrt{2}$.\\
+		Chu vi tam giác $ABC$ là $AB + AC + BC = 10 + 3\sqrt{2} \approx 14{,}2$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Trong không gian với một hệ trục tọa độ $Oxyz$ cho trước có một đơn vị dài trên mỗi trục tương ứng với $1\text{ km}$ trên thực tế. Một chiếc máy bay di chuyển theo hướng và tốc độ không đổi từ điểm $B(240;250;8)$ đến điểm $C(170;225;8)$ trong $5$ phút. Máy bay tiếp tục giữ nguyên hướng và tốc độ bay trong $2$ phút tiếp theo thì đến điểm $D(x;y;z)$. Khi đó, máy bay (ở vị trí $D$) cách đài kiểm soát không lưu đặt tại điểm $A\left(0;0;\dfrac{3}{100}\right)$ bao nhiêu ki-lô-mét (làm tròn kết quả đến hàng đơn vị)?
+	\shortans{258}
+	\loigiai{
+		Ta có $\overrightarrow{BC} = (-70;-25;0)$.\\
+		Máy bay giữ nguyên hướng và tốc độ, trong $5$ phút đi được quãng đường $BC$ nên trong $2$ phút tiếp theo đi được quãng đường $CD = \dfrac{2}{5}BC$ và $\overrightarrow{CD}$ cùng hướng với $\overrightarrow{BC}$.\\
+		Do đó $\overrightarrow{CD} = \dfrac{2}{5}\overrightarrow{BC} = (-28;-10;0)$, suy ra $D(142;215;8)$.\\
+		Khoảng cách từ máy bay đến đài kiểm soát là
+		$$AD = \sqrt{142^2 + 215^2 + \left(8 - \dfrac{3}{100}\right)^2} = \sqrt{66452{,}5209} \approx 257{,}78 \text{ (km)}.$$
+		Làm tròn đến hàng đơn vị ta được kết quả là $258$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Khối lượng của $40$ con cá song (cá mú) nuôi lồng bè trên vịnh Bái Tử Long khi thu hoạch được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Khối lượng (kg) & $[1{,}0;1{,}5)$ & $[1{,}5;2{,}0)$ & $[2{,}0;2{,}5)$ & $[2{,}5;3{,}0)$ & $[3{,}0;3{,}5)$ \\
+			\hline
+			Số con & $5$ & $9$ & $14$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến hàng phần trăm).
+	\shortans{0,57}
+	\loigiai{
+		Giá trị đại diện các nhóm lần lượt là $1{,}25; 1{,}75; 2{,}25; 2{,}75; 3{,}25$.\\
+		Số trung bình $\bar{x} = \dfrac{5\cdot 1{,}25 + 9\cdot 1{,}75 + 14\cdot 2{,}25 + 8\cdot 2{,}75 + 4\cdot 3{,}25}{40} = \dfrac{88{,}5}{40} = 2{,}2125$.\\
+		Phương sai $s^2 = \dfrac{5\cdot 1{,}25^2 + 9\cdot 1{,}75^2 + 14\cdot 2{,}25^2 + 8\cdot 2{,}75^2 + 4\cdot 3{,}25^2}{40} - 2{,}2125^2 = 5{,}225 - 4{,}89515625 = 0{,}32984375$.\\
+		Độ lệch chuẩn $s = \sqrt{s^2} \approx 0{,}57$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

@@ -1,0 +1,240 @@
+%=============================================================================
+% my_extest.sty - Gói LaTeX độc lập tương thích chuẩn ex_test (GDPT 2018)
+% Hỗ trợ pdfLaTeX (font Times tiếng Việt T5), không cần ex_test.sty bên ngoài.
+%
+% Tùy chọn gói:
+%   \usepackage[dethi]{my_extest}   : Chỉ in đề thi (ẩn đáp án & lời giải)
+%   \usepackage[dapan]{my_extest}   : In đề + đánh dấu đáp án + bảng đáp án
+%   \usepackage[loigiai]{my_extest} : In đề + đáp án + lời giải chi tiết + bảng đáp án
+%=============================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{my_extest}[2026/12/19 Personal standalone ex_test package]
+
+\RequirePackage{xcolor}
+\RequirePackage{etoolbox}
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{enumitem}
+\RequirePackage{tikz,tkz-tab}
+\RequirePackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+
+% --- Tùy chọn chế độ hiển thị ---
+\newif\ifmyex@showans
+\newif\ifmyex@showsol
+\myex@showansfalse
+\myex@showsolfalse
+
+\DeclareOption{dethi}{\myex@showansfalse\myex@showsolfalse}
+\DeclareOption{dapan}{\myex@showanstrue\myex@showsolfalse}
+\DeclareOption{loigiai}{\myex@showanstrue\myex@showsoltrue}
+\ProcessOptions\relax
+
+% --- Bảng màu chủ đạo (dễ đổi theo sở thích) ---
+\definecolor{exPrimary}{RGB}{15, 76, 129}     % Xanh navy đậm (nhãn Câu)
+\definecolor{exAccent}{RGB}{192, 38, 38}      % Đỏ đậm (đáp án đúng)
+\definecolor{exTeal}{RGB}{13, 115, 119}       % Xanh ngọc (đáp án trả lời ngắn)
+\definecolor{exSolBg}{RGB}{246, 249, 252}     % Nền nhẹ cho lời giải
+\definecolor{exSolLine}{RGB}{52, 116, 173}    % Viền trái lời giải
+
+% --- Bộ đếm & lưu trữ bảng đáp án tự động ---
+\newcounter{exnum}
+\newcounter{myex@mccount}
+\newcounter{myex@tfcount}
+\newcounter{myex@sacount}
+\newcommand{\myex@mclist}{}
+\newcommand{\myex@tflist}{}
+\newcommand{\myex@salist}{}
+
+\newcommand{\resetex}{\setcounter{exnum}{0}}
+
+% Tương thích lệnh mở/đóng file đáp án của ex_test
+\NewDocumentCommand{\Opensolutionfile}{m o}{\setcounter{exnum}{0}}
+\NewDocumentCommand{\Closesolutionfile}{m}{}
+
+% Macro toán học quen thuộc của ex_test
+\providecommand{\hoac}[1]{\left[\begin{aligned}#1\end{aligned}\right.}
+\providecommand{\heva}[1]{\left\{\begin{aligned}#1\end{aligned}\right.}
+
+% --- Môi trường câu hỏi \begin{ex} ... \end{ex} ---
+\newenvironment{ex}{%
+	\par\medskip\noindent%
+	\refstepcounter{exnum}%
+	\textbf{\color{exPrimary}Câu \theexnum.}~%
+}{\par\smallskip}
+
+% --- Kiểm tra \True an toàn (không lỗi với công thức toán phức tạp) ---
+\newif\ifmyex@istrue
+\newcommand{\myex@settrue}{\global\myex@istruetrue}
+\newcommand{\True}{\relax}
+
+\newcommand{\myex@checktrue}[1]{%
+	\global\myex@istruefalse
+	\setbox0=\hbox{\let\True\myex@settrue #1}%
+}
+
+% --- Căn lề phương án trắc nghiệm 4 lựa chọn (\choice) tự động 1 / 2 / 4 cột ---
+\newlength{\myex@wA}
+\newlength{\myex@wB}
+\newlength{\myex@wC}
+\newlength{\myex@wD}
+\newlength{\myex@wmax}
+
+\newcommand{\myex@fmtopt}[2]{%
+	% #1 = chữ cái (A/B/C/D), #2 = nội dung phương án
+	\myex@checktrue{#2}%
+	\ifmyex@istrue
+		\ifmyex@showans
+			\textbf{\color{exAccent}\underline{#1.}}~{\let\True\relax #2}%
+		\else
+			\textbf{#1.}~{\let\True\relax #2}%
+		\fi
+	\else
+		\textbf{#1.}~{\let\True\relax #2}%
+	\fi
+}
+
+\newcommand{\choice}[4]{%
+	% Ghi nhận đáp án đúng vào bảng đáp án Phần I
+	\def\myex@curans{?}%
+	\myex@checktrue{#1}\ifmyex@istrue\def\myex@curans{A}\fi
+	\myex@checktrue{#2}\ifmyex@istrue\def\myex@curans{B}\fi
+	\myex@checktrue{#3}\ifmyex@istrue\def\myex@curans{C}\fi
+	\myex@checktrue{#4}\ifmyex@istrue\def\myex@curans{D}\fi
+	\stepcounter{myex@mccount}%
+	\protected@xappto\myex@mclist{\textbf{\theexnum.}\,\myex@curans\quad}%%
+	% Đo độ rộng 4 phương án để tự chọn bố cục 4 / 2 / 1 cột
+	\settowidth{\myex@wA}{\textbf{A.}~{\let\True\relax #1}}%
+	\settowidth{\myex@wB}{\textbf{B.}~{\let\True\relax #2}}%
+	\settowidth{\myex@wC}{\textbf{C.}~{\let\True\relax #3}}%
+	\settowidth{\myex@wD}{\textbf{D.}~{\let\True\relax #4}}%
+	\myex@wmax=\myex@wA
+	\ifdim\myex@wB>\myex@wmax \myex@wmax=\myex@wB \fi
+	\ifdim\myex@wC>\myex@wmax \myex@wmax=\myex@wC \fi
+	\ifdim\myex@wD>\myex@wmax \myex@wmax=\myex@wD \fi
+	\par\smallskip\noindent
+	\ifdim\myex@wmax<0.22\linewidth
+		% 4 cột trên 1 hàng
+		\makebox[0.245\linewidth][l]{\myex@fmtopt{A}{#1}}%
+		\makebox[0.245\linewidth][l]{\myex@fmtopt{B}{#2}}%
+		\makebox[0.245\linewidth][l]{\myex@fmtopt{C}{#3}}%
+		\makebox[0.245\linewidth][l]{\myex@fmtopt{D}{#4}}\par
+	\else\ifdim\myex@wmax<0.45\linewidth
+		% 2 cột trên 2 hàng
+		\makebox[0.49\linewidth][l]{\myex@fmtopt{A}{#1}}%
+		\makebox[0.49\linewidth][l]{\myex@fmtopt{B}{#2}}\\[2pt]
+		\makebox[0.49\linewidth][l]{\myex@fmtopt{C}{#3}}%
+		\makebox[0.49\linewidth][l]{\myex@fmtopt{D}{#4}}\par
+	\else
+		% 1 cột trên 4 hàng
+		\begin{enumerate}[label=\textbf{\Alph*.}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item[\myex@checktrue{#1}\ifmyex@istrue\ifmyex@showans\textbf{\color{exAccent}\underline{A.}}\else\textbf{A.}\fi\else\textbf{A.}\fi] {\let\True\relax #1}
+			\item[\myex@checktrue{#2}\ifmyex@istrue\ifmyex@showans\textbf{\color{exAccent}\underline{B.}}\else\textbf{B.}\fi\else\textbf{B.}\fi] {\let\True\relax #2}
+			\item[\myex@checktrue{#3}\ifmyex@istrue\ifmyex@showans\textbf{\color{exAccent}\underline{C.}}\else\textbf{C.}\fi\else\textbf{C.}\fi] {\let\True\relax #3}
+			\item[\myex@checktrue{#4}\ifmyex@istrue\ifmyex@showans\textbf{\color{exAccent}\underline{D.}}\else\textbf{D.}\fi\else\textbf{D.}\fi] {\let\True\relax #4}
+		\end{enumerate}
+	\fi\fi
+}
+
+% --- Câu trắc nghiệm đúng sai (\choiceTF) ---
+\newcommand{\myex@fmttf}[2]{%
+	\myex@checktrue{#2}%
+	\ifmyex@istrue
+		\ifmyex@showans
+			\textbf{\color{exAccent}#1)~[Đ]}~{\let\True\relax #2}%
+		\else
+			\textbf{#1)}~{\let\True\relax #2}%
+		\fi
+	\else
+		\ifmyex@showans
+			\textbf{#1)~[S]}~{\let\True\relax #2}%
+		\else
+			\textbf{#1)}~{\let\True\relax #2}%
+		\fi
+	\fi
+}
+
+\newcommand{\choiceTF}[4]{%
+	\def\myex@tfa{S}\myex@checktrue{#1}\ifmyex@istrue\def\myex@tfa{Đ}\fi
+	\def\myex@tfb{S}\myex@checktrue{#2}\ifmyex@istrue\def\myex@tfb{Đ}\fi
+	\def\myex@tfc{S}\myex@checktrue{#3}\ifmyex@istrue\def\myex@tfc{Đ}\fi
+	\def\myex@tfd{S}\myex@checktrue{#4}\ifmyex@istrue\def\myex@tfd{Đ}\fi
+	\stepcounter{myex@tfcount}%
+	\protected@xappto\myex@tflist{\textbf{Câu \theexnum:} \myex@tfa\myex@tfb\myex@tfc\myex@tfd\quad}%%
+	\begin{list}{}{\leftmargin=1.8em \itemsep=2pt \topsep=3pt \parsep=0pt}
+		\item \myex@fmttf{a}{#1}
+		\item \myex@fmttf{b}{#2}
+		\item \myex@fmttf{c}{#3}
+		\item \myex@fmttf{d}{#4}
+	\end{list}%
+}
+
+% --- Câu trả lời ngắn (\shortans) ---
+\NewDocumentCommand{\shortans}{o m}{%
+	\stepcounter{myex@sacount}%
+	\protected@xappto\myex@salist{\textbf{Câu \theexnum:} \unexpanded{#2}\quad}%%
+	\ifmyex@showans
+		\par\smallskip\noindent%
+		\textbf{\color{exTeal}Đáp án:}~\fbox{\textbf{\color{exTeal}#2}}\par
+	\fi
+}
+
+% --- Lời giải chi tiết (\loigiai) ---
+\newcommand{\loigiai}[1]{%
+	\ifmyex@showsol
+		\begin{tcolorbox}[
+			breakable,
+			enhanced,
+			colback=exSolBg,
+			colframe=exSolBg,
+			borderline west={2pt}{0pt}{exSolLine},
+			left=6pt, right=6pt, top=4pt, bottom=4pt,
+			before skip=4pt, after skip=6pt,
+			boxrule=0pt, arc=2pt
+		]
+			\noindent\textbf{\textit{\color{exPrimary}Lời giải.}}~#1
+		\end{tcolorbox}
+	\fi
+}
+
+% --- Danh sách ý trong lời giải Đúng/Sai ---
+\newenvironment{itemchoice}{%
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=3pt]
+}{\end{enumerate}}
+\newcommand{\itemch}{\item}
+
+% --- Đặt chữ và hình song song (\immini) ---
+\NewDocumentCommand{\immini}{o m m}{%
+	\par\noindent
+	\begin{minipage}[t]{0.64\linewidth}#2\end{minipage}\hfill
+	\begin{minipage}[t]{0.33\linewidth}\centering\vspace{0pt}#3\end{minipage}\par
+}
+
+% --- Tự động in BẢNG ĐÁP ÁN cuối đề (chỉ hiện ở chế độ dapan / loigiai) ---
+\newcommand{\printanswerkey}{%
+	\ifmyex@showans
+		\par\bigskip
+		\begin{tcolorbox}[
+			breakable,
+			enhanced,
+			title={\textbf{BẢNG ĐÁP ÁN TỰ ĐỘNG}},
+			colback=white,
+			colframe=exPrimary,
+			coltitle=white,
+			fonttitle=\bfseries,
+			arc=3pt, boxrule=0.8pt
+		]
+			\ifnum\value{myex@mccount}>0
+				\noindent\textbf{\color{exPrimary}Phần I (Nhiều phương án):}\\[3pt]
+				\myex@mclist\par\medskip
+			\fi
+			\ifnum\value{myex@tfcount}>0
+				\noindent\textbf{\color{exPrimary}Phần II (Đúng / Sai):}\\[3pt]
+				\myex@tflist\par\medskip
+			\fi
+			\ifnum\value{myex@sacount}>0
+				\noindent\textbf{\color{exPrimary}Phần III (Trả lời ngắn):}\\[3pt]
+				\myex@salist\par
+			\fi
+		\end{tcolorbox}
+	\fi
+}

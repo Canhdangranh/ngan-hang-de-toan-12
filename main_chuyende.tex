@@ -1,0 +1,63 @@
+%=============================================================================
+% MẪU 2: PHIẾU BÀI TẬP / CHUYÊN ĐỀ LUYỆN THI (PDFLaTeX - Font Times tiếng Việt)
+% Hướng dẫn nhanh:
+%   1. Đổi chế độ ở dòng \usepackage[...]{templates/my_extest}:
+%        [dethi]   -> Phiếu bài tập cho học sinh (ẩn đáp án & lời giải)
+%        [dapan]   -> Phiếu bài tập + đáp án + bảng đáp án cuối phiếu
+%        [loigiai] -> Tài liệu giáo viên / học sinh tự học (đủ lời giải chi tiết)
+%   2. Sửa Tên giáo viên, Chương, Chủ đề bên dưới.
+%   3. Chọn 1 hoặc nhiều file chuyên đề từ thư mục bank/ ở lệnh \input{...}.
+%=============================================================================
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage{mathptmx} % Font Times sắc nét, tương thích pdfLaTeX & Overleaf
+\usepackage[top=1.5cm,bottom=1.8cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{fancyhdr,lastpage}
+
+% ====== CÔNG TẮC CHẾ ĐỘ: đổi giữa [dethi], [dapan], [loigiai] ======
+\usepackage[loigiai]{templates/my_extest}
+
+% ====== THÔNG TIN PHIẾU CHUYÊN ĐỀ (bạn chỉ cần sửa ở đây) ======
+\newcommand{\TenGiaoVien}{GV: Nguyễn Đức Cảnh}
+\newcommand{\MonLop}{TOÁN 12 -- KẾT NỐI TRI THỨC VỚI CUỘC SỐNG}
+\newcommand{\TenChuong}{CHƯƠNG I. ỨNG DỤNG ĐẠO HÀM ĐỂ KHẢO SÁT VÀ VẼ ĐỒ THỊ HÀM SỐ}
+\newcommand{\TenChuyenDe}{Bài 1. Tính đơn điệu và cực trị của hàm số}
+\newcommand{\GhiChu}{Phiếu luyện tập theo dạng chuẩn cấu trúc mới GDPT 2018}
+
+% ====== ĐẦU / CHÂN TRANG ======
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\lhead{\footnotesize\color{exPrimary}\textbf{\MonLop}}
+\rhead{\footnotesize\textit{\TenChuyenDe}}
+\lfoot{\footnotesize\textbf{\TenGiaoVien}}
+\rfoot{\footnotesize Trang \thepage/\pageref{LastPage}}
+
+\begin{document}
+	% --- KHUNG TIÊU ĐỀ CHUYÊN ĐỀ ---
+	\begin{tcolorbox}[
+		enhanced,
+		colback=exSolBg,
+		colframe=exPrimary,
+		boxrule=1pt,
+		arc=4pt,
+		left=10pt, right=10pt, top=8pt, bottom=8pt
+	]
+		\centering
+		{\small\textbf{\color{exPrimary}\MonLop}}\\[2pt]
+		{\normalsize\textbf{\TenChuong}}\\[4pt]
+		{\Large\textbf{\color{exPrimary}\TenChuyenDe}}\\[4pt]
+		{\small\textit{\GhiChu} \quad|\quad \textbf{\TenGiaoVien}}
+	\end{tcolorbox}
+
+	\vspace{4pt}
+
+	% ====== NỘI DUNG CHUYÊN ĐỀ (gọi 1 hoặc nhiều file từ bank/ hoặc output/) ======
+	\input{bank/C1_UngDungDaoHam/B01_DonDieu_CucTri.tex}
+
+	% --- BẢNG ĐÁP ÁN TỰ ĐỘNG (chỉ hiện ở chế độ [dapan] hoặc [loigiai]) ---
+	\printanswerkey
+\end{document}

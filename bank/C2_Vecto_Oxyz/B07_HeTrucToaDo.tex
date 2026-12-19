@@ -1,0 +1,125 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 7. Hệ trục tọa độ trong không gian
+% Tổng số câu: 4 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (2 câu) ----------
+\begin{ex}%[2H2N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Trong không gian $Oxyz$, cho vectơ $\overrightarrow{OM} = 2\vec{i} + 3\vec{j} - \vec{k}$. Tọa độ của điểm $M$ là
+	\choice
+	{$(2;3;1)$}
+	{$(-2;3;1)$}
+	{$(2;-3;-1)$}
+	{\True $(2;3;-1)$}
+	\loigiai{
+		Vì $\overrightarrow{OM} = 2\vec{i} + 3\vec{j} - \vec{k}$ nên $M(2;3;-1)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(3;-1;2)$ trên mặt phẳng $(Oxz)$ là điểm có tọa độ
+	\choice
+	{$(0;-1;2)$}
+	{$(3;-1;0)$}
+	{$(0;-1;0)$}
+	{\True $(3;0;2)$}
+	\loigiai{
+		Hình chiếu vuông góc của điểm $M(x;y;z)$ trên mặt phẳng $(Oxz)$ là điểm $(x;0;z)$, nên hình chiếu của $M(3;-1;2)$ là $(3;0;2)$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (2 câu) ----------
+\begin{ex}%[2H2H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	\immini{
+		Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $A$. Biết $AB = 6$, $AC = 3$ và $AA' = 3$. Xét hệ tọa độ $Oxyz$ với gốc tọa độ $O$ trùng với điểm $A$ và các tia $Ox, Oy, Oz$ lần lượt trùng với các tia $AB, AC, AA'$ (tham khảo hình vẽ). Gọi $G$ là trọng tâm của tam giác $A'BC$.
+	}{
+		\begin{tikzpicture}[scale=0.65, >=stealth, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (C) at (3,0);
+			\coordinate (B) at (-1.8,-1.5);
+			\coordinate (A') at (0,2.5);
+			\coordinate (C') at (3,2.5);
+			\coordinate (B') at (-1.8,1.0);
+			\draw[thick, ->] (B) -- (-2.5,-2.1) node[above]{$x$};
+			\draw[thick, ->] (C) -- (4.2,0) node[above]{$y$};
+			\draw[thick, ->] (A') -- (0,3.6) node[left]{$z$};
+			\draw[dashed] (A)--(B) node[midway, above left]{$6$};
+			\draw[dashed] (A)--(C) node[midway, above]{$3$};
+			\draw[dashed] (A)--(A') node[midway, right]{$3$};
+			\draw[thick] (B)--(C)--(C')--(B')--cycle;
+			\draw[thick] (A')--(B') (A')--(C');
+			\node[left] at (A) {$A$};
+			\node[left] at (B) {$B$};
+			\node[below right] at (C) {$C$};
+			\node[above right] at (A') {$A'$};
+			\node[left] at (B') {$B'$};
+			\node[above right] at (C') {$C'$};
+		\end{tikzpicture}
+	}
+	\choiceTF
+	{\True Tọa độ của điểm $B$ là $(6;0;0)$}
+	{Tọa độ của điểm $G$ là $(6;3;3)$}
+	{\True $\overrightarrow{AB'} = (6;0;3)$}
+	{\True Gọi $\alpha$ là số đo của góc giữa hai vectơ $\overrightarrow{AG}$ và $\overrightarrow{AB'}$. Khi đó $\cos\alpha = \dfrac{\sqrt{30}}{6}$}
+	\loigiai{
+		Ta có $A(0;0;0)$, $B(6;0;0)$, $C(0;3;0)$, $A'(0;0;3)$, $B'(6;0;3)$.
+		\begin{itemchoice}
+			\itemch Đúng. $B(6;0;0)$.
+			\itemch Sai. $G$ là trọng tâm tam giác $A'BC$ nên $G\left(\dfrac{0+6+0}{3}; \dfrac{0+0+3}{3}; \dfrac{3+0+0}{3}\right)$, tức là $G(2;1;1)$.
+			\itemch Đúng. $\overrightarrow{AB'} = (6;0;3)$.
+			\itemch Đúng. Ta có $\overrightarrow{AG} = (2;1;1)$, $\overrightarrow{AB'} = (6;0;3)$. Khi đó
+			$$\cos\alpha = \dfrac{\overrightarrow{AG}\cdot\overrightarrow{AB'}}{\left|\overrightarrow{AG}\right|\cdot\left|\overrightarrow{AB'}\right|} = \dfrac{2\cdot 6 + 1\cdot 0 + 1\cdot 3}{\sqrt{6}\cdot\sqrt{45}} = \dfrac{15}{3\sqrt{30}} = \dfrac{5}{\sqrt{30}} = \dfrac{\sqrt{30}}{6}.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	\immini{
+		Một phòng học có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với chiều dài $AB = 8\text{ m}$, chiều rộng $AD = 6\text{ m}$ và chiều cao $AA' = 3{,}6\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ như hình bên: gốc $O$ trùng với $A$, các điểm $B, D, A'$ lần lượt thuộc các tia $Ox, Oy, Oz$ (đơn vị trên mỗi trục là mét). Một bóng đèn được treo bằng một sợi dây thẳng đứng dài $0{,}6\text{ m}$, đầu trên của dây gắn tại tâm $H$ của hình chữ nhật $A'B'C'D'$ (trần nhà). Coi bóng đèn là điểm $I$ ở đầu dưới của sợi dây.
+	}{
+		\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.2,0);
+			\coordinate (B) at (-1.6,-1.2);
+			\coordinate (C) at (1.6,-1.2);
+			\coordinate (A') at (0,2.2);
+			\coordinate (D') at (3.2,2.2);
+			\coordinate (B') at (-1.6,1.0);
+			\coordinate (C') at (1.6,1.0);
+			\coordinate (H) at (0.8,1.6);
+			\coordinate (I) at (0.8,1.1);
+			\draw[thick, ->] (B) -- (-2.3,-1.7) node[below]{$x$};
+			\draw[thick, ->] (D) -- (4.3,0) node[below]{$y$};
+			\draw[thick, ->] (A') -- (0,3.2) node[left]{$z$};
+			\draw[dashed] (A)--(B) (A)--(D) (A)--(A');
+			\draw[thick] (B)--(C)--(D) (B)--(B') (C)--(C') (D)--(D');
+			\draw[thick] (A')--(B')--(C')--(D')--cycle;
+			\draw (A')--(C') (B')--(D') (H)--(I);
+			\fill (H) circle (1.3pt) (I) circle (1.8pt);
+			\node[left] at (A) {$O\equiv A$};
+			\node[left] at (B) {$B$};
+			\node[below] at (C) {$C$};
+			\node[below right] at (D) {$D$};
+			\node[above left] at (A') {$A'$};
+			\node[left] at (B') {$B'$};
+			\node[below right] at (C') {$C'$};
+			\node[above right] at (D') {$D'$};
+			\node[above] at (H) {$H$};
+			\node[right] at (I) {$I$};
+		\end{tikzpicture}
+	}
+	\choiceTF
+	{\True Điểm $C'$ có tọa độ là $(8;6;3{,}6)$}
+	{Điểm $C$ có tọa độ là $(6;8;0)$}
+	{\True Bóng đèn ở vị trí điểm có tọa độ $(4;3;3)$}
+	{Khoảng cách từ bóng đèn đến điểm $B$ lớn hơn $6\text{ m}$}
+	\loigiai{
+		Ta có $A(0;0;0)$, $B(8;0;0)$, $D(0;6;0)$, $C(8;6;0)$, $A'(0;0;3{,}6)$, $C'(8;6;3{,}6)$.
+		\begin{itemchoice}
+			\itemch Đúng. $C'(8;6;3{,}6)$.
+			\itemch Sai. $C(8;6;0)$ (không phải $(6;8;0)$).
+			\itemch Đúng. Tâm $H$ của hình chữ nhật $A'B'C'D'$ là trung điểm $A'C'$ nên $H(4;3;3{,}6)$. Dây treo thẳng đứng dài $0{,}6\text{ m}$ nên bóng đèn ở vị trí $I(4;3;3{,}6 - 0{,}6) = (4;3;3)$.
+			\itemch Sai. $IB = \sqrt{(8-4)^2 + (0-3)^2 + (0-3)^2} = \sqrt{16 + 9 + 9} = \sqrt{34} \approx 5{,}83 < 6\text{ m}$.
+		\end{itemchoice}
+	}
+\end{ex}

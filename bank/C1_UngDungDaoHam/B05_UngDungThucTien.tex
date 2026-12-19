@@ -1,0 +1,93 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn
+% Tổng số câu: 4 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (1 câu) ----------
+\begin{ex}%[2D1H5-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Một cơ sở X chuyên lắp ráp một loại sản phẩm và bán ra thị trường với giá $40$ triệu đồng cho mỗi sản phẩm. Chi phí mỗi tháng của cơ sở X là $C(x) = 0{,}0005x^3 + 0{,}015x^2 + 22x + 600$ (triệu đồng), với $x$ là số sản phẩm lắp ráp được trong tháng đó. Biết rằng, mỗi tháng cơ sở X lắp ráp được không quá $150$ sản phẩm và số sản phẩm lắp ráp đều được bán hết trong tháng đó. Gọi $P(x)$ là lợi nhuận trong một tháng của cơ sở X (đơn vị: triệu đồng).
+	\choiceTF
+	{\True Doanh thu trong một tháng của cơ sở X là $40x$ (triệu đồng)}
+	{\True $P(x) = -0{,}0005x^3 - 0{,}015x^2 + 18x - 600$}
+	{\True $P'(x) = -0{,}0015x^2 - 0{,}03x + 18$}
+	{Lợi nhuận trong một tháng mà cơ sở X đạt được có thể lớn hơn $550$ triệu đồng}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Mỗi sản phẩm bán với giá $40$ triệu đồng nên doanh thu trong một tháng là $40x$ (triệu đồng).
+			\itemch Đúng. Lợi nhuận trong một tháng là
+			$$P(x) = 40x - C(x) = 40x - (0{,}0005x^3 + 0{,}015x^2 + 22x + 600) = -0{,}0005x^3 - 0{,}015x^2 + 18x - 600.$$
+			\itemch Đúng. Ta có $P'(x) = -0{,}0015x^2 - 0{,}03x + 18$.
+			\itemch Sai. Xét $P(x)$ trên đoạn $[0;150]$.\\
+			$P'(x) = 0 \Leftrightarrow -0{,}0015x^2 - 0{,}03x + 18 = 0 \Leftrightarrow x^2 + 20x - 12000 = 0 \Leftrightarrow \hoac{&x = 100 \text{ (nhận)}\\ &x = -120 \text{ (loại).}}$\\
+			Ta có $P(0) = -600$, $P(100) = -500 - 150 + 1800 - 600 = 550$, $P(150) = -1687{,}5 - 337{,}5 + 2700 - 600 = 75$.\\
+			Suy ra $\max\limits_{[0;150]} P(x) = P(100) = 550$. Lợi nhuận lớn nhất trong một tháng là $550$ triệu đồng, không thể lớn hơn $550$ triệu đồng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (3 câu) ----------
+\begin{ex}%[2D1V5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	\immini{
+		Từ đoạn dây thép thẳng dài $280\text{ cm}$, bạn Khuê dự định làm khung của một mô hình có dạng khối chóp cụt tứ giác đều với độ dài cạnh của đáy lớn gấp ba lần độ dài cạnh của đáy nhỏ. Đoạn dây thép này được sử dụng vừa đủ để làm tất cả $12$ cạnh của khung gồm: $4$ cạnh đáy lớn, $4$ cạnh đáy nhỏ và $4$ cạnh bên (tham khảo hình vẽ). Bạn Khuê cần chọn độ dài cạnh của đáy nhỏ bằng bao nhiêu xăng-ti-mét để thể tích mô hình khối chóp cụt đều lớn nhất (phần hao hụt ở các mối cắt và mối nối coi là không đáng kể)?
+		\shortans{10}
+	}{
+		\begin{tikzpicture}[scale=0.65]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (4,0);
+			\coordinate (C) at (3.2,-1.1);
+			\coordinate (D) at (-0.8,-1.1);
+			\coordinate (A') at (1.1,2.2);
+			\coordinate (B') at (2.7,2.2);
+			\coordinate (C') at (2.4,1.75);
+			\coordinate (D') at (0.8,1.75);
+			\draw[thick] (D)--(C)--(B);
+			\draw[thick] (A')--(B')--(C')--(D')--cycle;
+			\draw[thick] (D)--(D') (C)--(C') (B)--(B');
+			\draw[dashed] (D)--(A)--(B) (A)--(A');
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi khung là chóp cụt tứ giác đều $ABCD.A'B'C'D'$ với đáy lớn $ABCD$, đáy nhỏ $A'B'C'D'$; $O, O'$ lần lượt là tâm hai đáy.\\
+		Gọi độ dài cạnh đáy nhỏ là $x$ (cm), suy ra cạnh đáy lớn là $3x$ (cm).\\
+		Tổng độ dài $12$ cạnh là $280\text{ cm}$ nên $4\cdot 3x + 4x + 4AA' = 280$, suy ra $AA' = 70 - 4x$.\\
+		Ta có $OA = \dfrac{3x\sqrt{2}}{2}$, $O'A' = \dfrac{x\sqrt{2}}{2}$. Tứ giác $OAA'O'$ là hình thang vuông nên chiều cao $h = OO'$ thỏa mãn
+		$$h^2 = AA'^2 - (OA - O'A')^2 = (70 - 4x)^2 - 2x^2 = 14\left(x^2 - 40x + 350\right).$$
+		Điều kiện: $x > 0$ và $70 - 4x > x\sqrt{2}$, tức là $0 < x < 20 - 5\sqrt{2}$.\\
+		Diện tích hai đáy là $S = 9x^2$, $S' = x^2$. Thể tích khối chóp cụt đều là
+		$$V = \dfrac{h}{3}\left(S + S' + \sqrt{SS'}\right) = \dfrac{h}{3}\left(9x^2 + x^2 + 3x^2\right) = \dfrac{13}{3}x^2 h.$$
+		Suy ra $V^2 = \dfrac{169}{9}x^4 h^2 = \dfrac{2366}{9}x^4\left(x^2 - 40x + 350\right)$.\\
+		Vì $V > 0$ nên $V$ lớn nhất khi $g(x) = x^4\left(x^2 - 40x + 350\right)$ lớn nhất trên khoảng $\left(0; 20 - 5\sqrt{2}\right)$.\\
+		Ta có $g'(x) = 4x^3\left(x^2 - 40x + 350\right) + x^4(2x - 40) = 2x^3\left(3x^2 - 100x + 700\right) = 2x^3(x - 10)(3x - 70)$.\\
+		Trên khoảng $\left(0; 20 - 5\sqrt{2}\right)$: $g'(x) = 0$ khi $x = 10$ (nhận) hoặc $x = \dfrac{70}{3}$ (loại).\\
+		Vì $g'(x) > 0$ với $0 < x < 10$ và $g'(x) < 0$ với $10 < x < 20 - 5\sqrt{2}$ nên $g(x)$ đạt giá trị lớn nhất tại $x = 10$, khi đó thể tích khối chóp cụt đều lớn nhất.\\
+		Vậy cạnh đáy nhỏ cần chọn là $10\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Một khung kim loại có dạng tứ diện $ABCD$ với $AB = CD = 40\text{ cm}$, $AC = BD = 50\text{ cm}$ và $AD = BC = 60\text{ cm}$. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $MA, MB, MC, MD$ để gia cố khung. Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?
+	\shortans{124}
+	\loigiai{
+		Tứ diện gần đều $ABCD$ nội tiếp trong hình hộp chữ nhật có kích thước $a, b, c$ thỏa mãn
+		$$\heva{&a^2 + b^2 = 40^2 = 1600\\ &b^2 + c^2 = 50^2 = 2500\\ &c^2 + a^2 = 60^2 = 3600} \Rightarrow a^2 + b^2 + c^2 = \dfrac{1600 + 2500 + 3600}{2} = 3850.$$
+		Gọi $O$ là tâm đối xứng của hình hộp chữ nhật (cũng là tâm mặt cầu ngoại tiếp tứ diện $ABCD$). Khi đó bán kính $R = OA = OB = OC = OD = \dfrac{\sqrt{a^2+b^2+c^2}}{2} = \dfrac{\sqrt{3850}}{2}$.\\
+		Do tính đối xứng, bốn vectơ đơn vị $\vec{e}_A = \dfrac{\overrightarrow{OA}}{R}$, $\vec{e}_B = \dfrac{\overrightarrow{OB}}{R}$, $\vec{e}_C = \dfrac{\overrightarrow{OC}}{R}$, $\vec{e}_D = \dfrac{\overrightarrow{OD}}{R}$ thỏa mãn $\vec{e}_A + \vec{e}_B + \vec{e}_C + \vec{e}_D = \vec{0}$.\\
+		Với mọi điểm $M$, ta có $MA \ge \overrightarrow{MA}\cdot\vec{e}_A = \left(\overrightarrow{MO} + \overrightarrow{OA}\right)\cdot\vec{e}_A = \overrightarrow{MO}\cdot\vec{e}_A + R$.\\
+		Cộng bốn bất đẳng thức tương tự, ta được
+		$$MA + MB + MC + MD \ge \overrightarrow{MO}\cdot(\vec{e}_A + \vec{e}_B + \vec{e}_C + \vec{e}_D) + 4R = 4R = 2\sqrt{3850} \approx 124{,}1.$$
+		Dấu bằng xảy ra khi $M \equiv O$. Vậy tổng độ dài nhỏ nhất làm tròn đến hàng đơn vị là $124\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Tại một cảng biển, trong khoảng thời gian từ $0$ giờ đến $12$ giờ của một ngày, độ cao mực nước (tính bằng mét) so với mực nước chuẩn được mô hình hóa bởi hàm số
+	$$h(t) = -\dfrac{t^3}{432} + \dfrac{t^2}{24} + \dfrac{1}{2}, \quad 0 \le t \le 12,$$
+	trong đó $t$ là thời gian tính bằng giờ. Đạo hàm $h'(t)$ biểu thị tốc độ dâng của mực nước tại thời điểm $t$ (tính bằng m/giờ). Trong khoảng thời gian trên, tốc độ dâng lớn nhất của mực nước là bao nhiêu cm/giờ?
+	\shortans{25}
+	\loigiai{
+		Tốc độ dâng của mực nước là $v(t) = h'(t) = -\dfrac{t^2}{144} + \dfrac{t}{12}$ (m/giờ) với $t \in [0;12]$.\\
+		Ta có $v'(t) = -\dfrac{t}{72} + \dfrac{1}{12} = 0 \Leftrightarrow t = 6 \in [0;12]$.\\
+		Vì $v(t)$ là hàm bậc hai có hệ số bậc hai âm nên $v(t)$ đạt giá trị lớn nhất tại $t = 6$:
+		$$v_{\max} = v(6) = -\dfrac{36}{144} + \dfrac{6}{12} = 0{,}25\text{ (m/giờ)} = 25\text{ (cm/giờ)}.$$
+	}
+\end{ex}

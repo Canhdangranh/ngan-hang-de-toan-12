@@ -1,0 +1,43 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số
+% Tổng số câu: 2 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (2 câu) ----------
+\begin{ex}%[2D1N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Giá trị nhỏ nhất của hàm số $y = x^4 - 2x^2 + 3$ trên đoạn $[0;2]$ bằng
+	\choice
+	{$3$}
+	{$11$}
+	{\True $2$}
+	{$0$}
+	\loigiai{
+		Ta có $y' = 4x^3 - 4x = 4x(x^2 - 1)$. Trên đoạn $[0;2]$, $y' = 0 \Leftrightarrow x = 0$ hoặc $x = 1$.\\
+		Tính các giá trị: $y(0) = 3$, $y(1) = 2$, $y(2) = 11$.\\
+		Vậy $\min\limits_{[0;2]} y = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	\immini{
+		Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Trên đoạn $[-1;2]$, hàm số đã cho đạt giá trị nhỏ nhất tại
+		\choice
+		{$x=-1$}
+		{$x=1$}
+		{\True $x=0$}
+		{$x=3$}
+	}{
+		\begin{tikzpicture}[scale=0.6, >=stealth, font=\footnotesize]
+			\draw[->] (-1.8,0) -- (3.6,0) node[above]{$x$};
+			\draw[->] (0,-1.8) -- (0,4.2) node[right]{$y$};
+			\node[above right] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-1.12:3.12] plot (\x, {-(\x)^3 + 3*(\x)^2 - 1});
+			\draw[dashed] (-1,0) node[above left]{$-1$} -- (-1,3) -- (0,3) node[above right]{$3$} -- (2,3) -- (2,0) node[above left]{$2$};
+			\node[left] at (0,-1) {$-1$};
+			\fill (0,-1) circle (1.5pt);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Trên đoạn $[-1;2]$, điểm thấp nhất của đồ thị là $(0;-1)$ nên hàm số đạt giá trị nhỏ nhất tại $x=0$.
+	}
+\end{ex}

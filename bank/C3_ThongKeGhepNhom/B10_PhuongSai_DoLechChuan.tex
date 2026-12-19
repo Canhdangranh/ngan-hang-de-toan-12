@@ -1,0 +1,113 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 10. Phương sai và độ lệch chuẩn
+% Tổng số câu: 5 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (2 câu) ----------
+\begin{ex}%[2D3N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Cho một mẫu số liệu ghép nhóm có phương sai bằng $0{,}25$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đã cho bằng
+	\choice
+	{$0{,}125$}
+	{$0{,}0625$}
+	{\True $0{,}5$}
+	{$0{,}05$}
+	\loigiai{
+		Độ lệch chuẩn là $s = \sqrt{0{,}25} = 0{,}5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Cho mẫu số liệu ghép nhóm gồm $k$ nhóm, nhóm thứ $i$ có giá trị đại diện $x_i$ và tần số $m_i$ ($i = 1,2,\dots,k$); cỡ mẫu $n = m_1 + \dots + m_k$ và số trung bình là $\bar{x}$. Phương sai của mẫu số liệu được tính theo công thức nào dưới đây?
+	\choice
+	{$s^2 = \dfrac{1}{n}\left[m_1(x_1-\bar{x}) + \dots + m_k(x_k-\bar{x})\right]$}
+	{$s^2 = \dfrac{1}{n}\left(m_1x_1^2 + \dots + m_kx_k^2\right) - \bar{x}$}
+	{$s^2 = \dfrac{1}{n}\left(m_1x_1^2 + \dots + m_kx_k^2\right) + \bar{x}^2$}
+	{\True $s^2 = \dfrac{1}{n}\left[m_1(x_1-\bar{x})^2 + \dots + m_k(x_k-\bar{x})^2\right]$}
+	\loigiai{
+		Theo định nghĩa, phương sai của mẫu số liệu ghép nhóm là $s^2 = \dfrac{1}{n}\left[m_1(x_1-\bar{x})^2 + \dots + m_k(x_k-\bar{x})^2\right]$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (2 câu) ----------
+\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Kiểm tra khối lượng $50$ gói cà phê của một dây chuyền đóng gói, người ta thu được mẫu số liệu ghép nhóm như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			Khối lượng (gam) & $[496;498)$ & $[498;500)$ & $[500;502)$ & $[502;504)$ & $[504;506)$ & $[506;508)$ \\
+			\hline
+			Số gói & $2$ & $5$ & $17$ & $15$ & $8$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Số gói cà phê có khối lượng nhỏ hơn $500$ gam là $7$ gói}
+	{Giá trị đại diện của nhóm $[500;502)$ là $500$}
+	{\True Trong mẫu số liệu ghép nhóm trên, khối lượng trung bình của các gói cà phê là $502{,}24$ gam}
+	{Phương sai của mẫu số liệu ghép nhóm trên lớn hơn $5{,}5$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Số gói có khối lượng nhỏ hơn $500$ gam là $2 + 5 = 7$ (gói).
+			\itemch Sai. Giá trị đại diện của nhóm $[500;502)$ là $\dfrac{500 + 502}{2} = 501$.
+			\itemch Đúng. Giá trị đại diện của các nhóm lần lượt là $497; 499; 501; 503; 505; 507$.\\
+			Khối lượng trung bình là
+			$$\bar{x} = \dfrac{2 \cdot 497 + 5 \cdot 499 + 17 \cdot 501 + 15 \cdot 503 + 8 \cdot 505 + 3 \cdot 507}{50} = \dfrac{25112}{50} = 502{,}24 \text{ (gam)}.$$
+			\itemch Sai. Phương sai của mẫu số liệu ghép nhóm là
+			$$s^2 = \dfrac{1}{50}\left(2 \cdot 497^2 + 5 \cdot 499^2 + 17 \cdot 501^2 + 15 \cdot 503^2 + 8 \cdot 505^2 + 3 \cdot 507^2\right) - 502{,}24^2 = 5{,}4224.$$
+			Vì $5{,}4224 < 5{,}5$ nên mệnh đề sai.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Lượng điện tiêu thụ trong một tháng của $40$ hộ gia đình tại một khu dân cư được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Lượng điện (kWh) & $[100;150)$ & $[150;200)$ & $[200;250)$ & $[250;300)$ & $[300;350)$ \\
+			\hline
+			Số hộ & $4$ & $10$ & $14$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng $250\text{ kWh}$}
+	{\True Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng $82{,}5\text{ kWh}$}
+	{\True Phương sai của mẫu số liệu ghép nhóm trên bằng $3118{,}75$}
+	{Sau khi lắp hệ thống điện mặt trời áp mái, lượng điện lấy từ lưới điện của mỗi hộ đều giảm $20\%$ so với trước (đầu mút các nhóm cũng giảm $20\%$ tương ứng, tần số giữ nguyên). Khi đó phương sai của mẫu số liệu ghép nhóm mới giảm $20\%$ so với phương sai của mẫu số liệu ban đầu}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Khoảng biến thiên $R = 350 - 100 = 250\text{ (kWh)}$.
+			\itemch Đúng. Cỡ mẫu $n = 40$.\\
+			$\dfrac{n}{4} = 10$ thuộc nhóm $[150;200)$ nên $Q_1 = 150 + \dfrac{10-4}{10}\cdot 50 = 180$.\\
+			$\dfrac{3n}{4} = 30$ thuộc nhóm $[250;300)$ nên $Q_3 = 250 + \dfrac{30-28}{8}\cdot 50 = 262{,}5$.\\
+			Vậy khoảng tứ phân vị $\Delta_Q = 262{,}5 - 180 = 82{,}5\text{ (kWh)}$.
+			\itemch Đúng. Giá trị đại diện các nhóm lần lượt là $125; 175; 225; 275; 325$.\\
+			$\bar{x} = \dfrac{4\cdot 125 + 10\cdot 175 + 14\cdot 225 + 8\cdot 275 + 4\cdot 325}{40} = \dfrac{8900}{40} = 222{,}5$.\\
+			$s^2 = \dfrac{4\cdot 125^2 + 10\cdot 175^2 + 14\cdot 225^2 + 8\cdot 275^2 + 4\cdot 325^2}{40} - 222{,}5^2 = 52625 - 49506{,}25 = 3118{,}75$.
+			\itemch Sai. Khi nhân mỗi giá trị dữ liệu với $0{,}8$ (giảm $20\%$), phương sai mới bằng $0{,}8^2 s^2 = 0{,}64 s^2$, tức giảm $36\%$ chứ không phải $20\%$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (1 câu) ----------
+\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Khối lượng của $40$ con cá song (cá mú) nuôi lồng bè trên vịnh Bái Tử Long khi thu hoạch được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Khối lượng (kg) & $[1{,}0;1{,}5)$ & $[1{,}5;2{,}0)$ & $[2{,}0;2{,}5)$ & $[2{,}5;3{,}0)$ & $[3{,}0;3{,}5)$ \\
+			\hline
+			Số con & $5$ & $9$ & $14$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến hàng phần trăm).
+	\shortans{0,57}
+	\loigiai{
+		Giá trị đại diện các nhóm lần lượt là $1{,}25; 1{,}75; 2{,}25; 2{,}75; 3{,}25$.\\
+		Số trung bình $\bar{x} = \dfrac{5\cdot 1{,}25 + 9\cdot 1{,}75 + 14\cdot 2{,}25 + 8\cdot 2{,}75 + 4\cdot 3{,}25}{40} = \dfrac{88{,}5}{40} = 2{,}2125$.\\
+		Phương sai $s^2 = \dfrac{5\cdot 1{,}25^2 + 9\cdot 1{,}75^2 + 14\cdot 2{,}25^2 + 8\cdot 2{,}75^2 + 4\cdot 3{,}25^2}{40} - 2{,}2125^2 = 5{,}225 - 4{,}89515625 = 0{,}32984375$.\\
+		Độ lệch chuẩn $s = \sqrt{s^2} \approx 0{,}57$.
+	}
+\end{ex}

@@ -1,0 +1,126 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 8. Biểu thức tọa độ của các phép toán vectơ
+% Tổng số câu: 9 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (4 câu) ----------
+\begin{ex}%[2H2N3-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Trong không gian $Oxyz$, cho hai vectơ $\vec{a}(2;3;1)$ và $\vec{b}(1;1;0)$. Tọa độ của vectơ $\vec{a}-\vec{b}$ là
+	\choice
+	{$(3;4;1)$}
+	{$(-3;-4;-1)$}
+	{\True $(1;2;1)$}
+	{$(-1;-2;-1)$}
+	\loigiai{
+		Ta có $\vec{a} - \vec{b} = (2-1; 3-1; 1-0) = (1;2;1)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Trong không gian $Oxyz$, cho hai điểm $M(1;-2;2)$ và $N(1;0;4)$. Gọi $I$ là trung điểm của đoạn thẳng $MN$, tọa độ của điểm $I$ là
+	\choice
+	{$(0;2;2)$}
+	{\True $(1;-1;3)$}
+	{$(2;-2;6)$}
+	{$(1;0;3)$}
+	\loigiai{
+		$I$ là trung điểm của $MN$ nên $I\left(\dfrac{1+1}{2}; \dfrac{-2+0}{2}; \dfrac{2+4}{2}\right)$, tức là $I(1;-1;3)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Trong không gian $Oxyz$, cho hai điểm $A(1;2;-3)$ và $B(3;-2;1)$. Trung điểm của đoạn thẳng $AB$ có tọa độ là
+	\choice
+	{\True $(2;0;-1)$}
+	{$(4;0;-2)$}
+	{$(1;-2;2)$}
+	{$(-1;2;-2)$}
+	\loigiai{
+		Tọa độ trung điểm $I$ của đoạn thẳng $AB$ là $I\left(\dfrac{1+3}{2}; \dfrac{2+(-2)}{2}; \dfrac{-3+1}{2}\right) = (2;0;-1)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N3-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Trong không gian $Oxyz$, cho hai vectơ $\vec{a} = (3;-1;2)$ và $\vec{b} = (1;2;-4)$. Tích vô hướng $\vec{a}\cdot\vec{b}$ bằng
+	\choice
+	{$7$}
+	{$(3;-2;-8)$}
+	{\True $-7$}
+	{$-9$}
+	\loigiai{
+		Ta có $\vec{a}\cdot\vec{b} = 3\cdot 1 + (-1)\cdot 2 + 2\cdot(-4) = 3 - 2 - 8 = -7$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (1 câu) ----------
+\begin{ex}%[2H2H3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Trong không gian $Oxyz$, cho ba điểm $A(2;1;-1)$, $B(0;3;2)$ và $C(4;-1;5)$.
+	\choiceTF
+	{\True $\overrightarrow{AB} = (-2;2;3)$}
+	{Trung điểm của đoạn thẳng $BC$ có tọa độ là $(2;1;3)$}
+	{\True Nếu $ABCD$ là hình bình hành thì điểm $D$ có tọa độ là $(6;-3;2)$}
+	{Khi điểm $M$ thay đổi trên mặt phẳng $(Oxy)$, giá trị nhỏ nhất của $MA^2 + MB^2 + MC^2$ bằng $34$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $\overrightarrow{AB} = (0-2; 3-1; 2-(-1)) = (-2;2;3)$.
+			\itemch Sai. Trung điểm của $BC$ có tọa độ $\left(\dfrac{0+4}{2}; \dfrac{3-1}{2}; \dfrac{2+5}{2}\right) = \left(2;1;\dfrac{7}{2}\right)$.
+			\itemch Đúng. $ABCD$ là hình bình hành $\Leftrightarrow \overrightarrow{AB} = \overrightarrow{DC} \Leftrightarrow D = A + C - B = (6;-3;2)$.
+			\itemch Sai. Gọi $G(2;1;2)$ là trọng tâm tam giác $ABC$. Ta có
+			$$MA^2 + MB^2 + MC^2 = 3MG^2 + GA^2 + GB^2 + GC^2.$$
+			Tính được $GA^2 = 9$, $GB^2 = 8$, $GC^2 = 17 \Rightarrow GA^2 + GB^2 + GC^2 = 34$.\\
+			Vì $M \in (Oxy)$ nên $MG$ nhỏ nhất bằng $d(G,(Oxy)) = 2$.\\
+			Suy ra $\min(MA^2 + MB^2 + MC^2) = 3\cdot 2^2 + 34 = 46 \neq 34$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (4 câu) ----------
+\begin{ex}%[2H2H3-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Trong không gian $Oxyz$, cho hai vectơ $\vec{u}(1;1;2)$ và $\vec{v}(2;y;z)$. Biết rằng, vectơ $\vec{u}$ cùng phương với vectơ $\vec{v}$. Giá trị của $y^2 + z^2$ bằng bao nhiêu?
+	\shortans{20}
+	\loigiai{
+		Vì $\vec{u}(1;1;2)$ cùng phương với $\vec{v}(2;y;z)$ nên tồn tại số $k$ sao cho $\vec{v} = k\vec{u}$, tức là $(2;y;z) = (k;k;2k)$.\\
+		Suy ra $k = 2$, $y = 2$, $z = 4$.\\
+		Vậy $y^2 + z^2 = 4 + 16 = 20$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Trong không gian $Oxyz$, cho ba điểm $A(1;-2;3)$, $B(4;2;3)$ và $C(1;2;6)$. Tính chu vi của tam giác $ABC$ (kết quả làm tròn đến hàng phần mười).
+	\shortans{14,2}
+	\loigiai{
+		Ta có $\overrightarrow{AB} = (3;4;0) \Rightarrow AB = \sqrt{9+16} = 5$;\\
+		$\overrightarrow{AC} = (0;4;3) \Rightarrow AC = \sqrt{16+9} = 5$;\\
+		$\overrightarrow{BC} = (-3;0;3) \Rightarrow BC = \sqrt{9+9} = 3\sqrt{2}$.\\
+		Chu vi tam giác $ABC$ là $AB + AC + BC = 10 + 3\sqrt{2} \approx 14{,}2$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Trong không gian với một hệ trục tọa độ $Oxyz$ cho trước có một đơn vị dài trên mỗi trục tương ứng với $1\text{ km}$ trên thực tế. Một chiếc máy bay di chuyển theo hướng và tốc độ không đổi từ điểm $B(240;250;8)$ đến điểm $C(170;225;8)$ trong $5$ phút. Máy bay tiếp tục giữ nguyên hướng và tốc độ bay trong $2$ phút tiếp theo thì đến điểm $D(x;y;z)$. Khi đó, máy bay (ở vị trí $D$) cách đài kiểm soát không lưu đặt tại điểm $A\left(0;0;\dfrac{3}{100}\right)$ bao nhiêu ki-lô-mét (làm tròn kết quả đến hàng đơn vị)?
+	\shortans{258}
+	\loigiai{
+		Ta có $\overrightarrow{BC} = (-70;-25;0)$.\\
+		Máy bay giữ nguyên hướng và tốc độ, trong $5$ phút đi được quãng đường $BC$ nên trong $2$ phút tiếp theo đi được quãng đường $CD = \dfrac{2}{5}BC$ và $\overrightarrow{CD}$ cùng hướng với $\overrightarrow{BC}$.\\
+		Do đó $\overrightarrow{CD} = \dfrac{2}{5}\overrightarrow{BC} = (-28;-10;0)$, suy ra $D(142;215;8)$.\\
+		Khoảng cách từ máy bay đến đài kiểm soát là
+		$$AD = \sqrt{142^2 + 215^2 + \left(8 - \dfrac{3}{100}\right)^2} = \sqrt{66452{,}5209} \approx 257{,}78 \text{ (km)}.$$
+		Làm tròn đến hàng đơn vị ta được kết quả là $258$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Trong không gian với hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), mặt phẳng $(Oxy)$ là mặt nước biển, trục $Oz$ hướng thẳng đứng lên trên. Một tuyến phao quan trắc môi trường là đường thẳng $\Delta$ nằm trên mặt nước, đi qua gốc tọa độ $O$ và điểm $Q(60;80;0)$. Một thiết bị bay không người lái (drone) xuất phát từ trạm $A(78;4;25)$ trên một hòn đảo, bay thẳng xuống lấy mẫu nước biển tại một điểm $M$ trên tuyến phao $\Delta$, rồi bay thẳng đến điểm $B(58;144;9)$ trên boong một tàu nghiên cứu đang neo đậu để giao mẫu. Coi drone và các vị trí trên như các điểm. Quãng đường bay $AM + MB$ ngắn nhất của drone là bao nhiêu mét (kết quả làm tròn đến hàng đơn vị)?
+	\shortans{146}
+	\loigiai{
+		Đường thẳng $\Delta$ qua $O(0;0;0)$ có vectơ chỉ phương $\vec{u} = (3;4;0)$, nên mọi điểm $M \in \Delta$ có dạng $M(3t;4t;0)$.\\
+		Gọi $H_A, H_B$ lần lượt là hình chiếu vuông góc của $A, B$ lên $\Delta$:
+		\begin{itemize}
+			\item $\overrightarrow{OA}\cdot\vec{u} = 78\cdot 3 + 4\cdot 4 = 250 \Rightarrow t_A = \dfrac{250}{3^2+4^2} = 10 \Rightarrow H_A(30;40;0)$ và $d_A = AH_A = \sqrt{48^2 + (-36)^2 + 25^2} = \sqrt{4225} = 65$.
+			\item $\overrightarrow{OB}\cdot\vec{u} = 58\cdot 3 + 144\cdot 4 = 750 \Rightarrow t_B = \dfrac{750}{25} = 30 \Rightarrow H_B(90;120;0)$ và $d_B = BH_B = \sqrt{(-32)^2 + 24^2 + 9^2} = \sqrt{1681} = 41$.
+		\end{itemize}
+		Khoảng cách dọc theo $\Delta$ là $H_AH_B = \sqrt{(90-30)^2 + (120-40)^2} = 100$.\\
+		Trải phẳng hai nửa mặt phẳng bờ $\Delta$ chứa $A$ và $B$ về hai phía khác nhau của $\Delta$, ta được
+		$$\min(AM + MB) = \sqrt{H_AH_B^2 + (d_A + d_B)^2} = \sqrt{100^2 + (65 + 41)^2} = \sqrt{21236} \approx 145{,}73 \approx 146\text{ (m)}.$$
+	}
+\end{ex}

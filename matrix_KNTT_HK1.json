@@ -1,0 +1,20 @@
+{
+  "name": "Ma trận kiểm tra cuối HK1 Toán 12 - KNTT (Phụ lục 7)",
+  "total_questions": 22,
+  "scoring": {
+    "MC": 0.25,
+    "TF": 1.0,
+    "SA": 0.5
+  },
+  "slots": [
+    { "chapter": "2D1", "type": "MC", "count": 6, "label": "Chương I - Trắc nghiệm 4 phương án" },
+    { "chapter": "2H2", "type": "MC", "count": 3, "label": "Chương II - Trắc nghiệm 4 phương án" },
+    { "chapter": "2D3", "type": "MC", "count": 3, "label": "Chương III - Trắc nghiệm 4 phương án" },
+    { "chapter": "2D1", "type": "TF", "count": 2, "label": "Chương I - Trắc nghiệm đúng sai" },
+    { "chapter": "2H2", "type": "TF", "count": 1, "label": "Chương II - Trắc nghiệm đúng sai" },
+    { "chapter": "2D3", "type": "TF", "count": 1, "label": "Chương III - Trắc nghiệm đúng sai" },
+    { "chapter": "2D1", "type": "SA", "count": 3, "label": "Chương I - Trả lời ngắn" },
+    { "chapter": "2H2", "type": "SA", "count": 2, "label": "Chương II - Trả lời ngắn" },
+    { "chapter": "2D3", "type": "SA", "count": 1, "label": "Chương III - Trả lời ngắn" }
+  ]
+}

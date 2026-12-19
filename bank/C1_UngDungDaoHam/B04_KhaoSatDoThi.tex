@@ -1,0 +1,80 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số
+% Tổng số câu: 3 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (1 câu) ----------
+\begin{ex}%[2D1N4-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	\immini{
+		Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?
+		\choice
+		{$y = \dfrac{x^2+x+1}{x+1}$}
+		{$y = \dfrac{x^2-x-1}{x-1}$}
+		{$y = \dfrac{-x^2+x-1}{x-1}$}
+		{\True $y = \dfrac{x^2-x+1}{x-1}$}
+	}{
+		\begin{tikzpicture}[scale=0.5, >=stealth, font=\footnotesize]
+			\draw[->] (-2.2,0) -- (4.2,0) node[below]{$x$};
+			\draw[->] (0,-2.8) -- (0,5.2) node[left]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[dashed] (1,-2.8) -- (1,5.0);
+			\draw[dashed] (-2.2,-2.2) -- (4.0,4.0);
+			\draw[dashed] (2,0) node[below]{$2$} -- (2,3) -- (0,3) node[left]{$3$};
+			\node[below right] at (1,0) {$1$};
+			\draw[thick, smooth, samples=80, domain=-2.2:0.65] plot (\x, {((\x)^2 - \x + 1)/(\x - 1)});
+			\draw[thick, smooth, samples=80, domain=1.25:4.0] plot (\x, {((\x)^2 - \x + 1)/(\x - 1)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, tiệm cận đứng là $x = 1$, tiệm cận xiên là $y = x$, và đồ thị đi qua điểm cực tiểu $(2;3)$.\\
+		Xét $y = \dfrac{x^2-x+1}{x-1} = x + \dfrac{1}{x-1}$ thỏa mãn TCĐ $x=1$, TCX $y=x$ và $y(2) = 3$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (1 câu) ----------
+\begin{ex}%[2D1H4-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Cho hàm số $y = f(x) = \dfrac{x^2 - x - 1}{x - 2}$.
+	\choiceTF
+	{Hàm số đã cho nghịch biến trên khoảng $(3;+\infty)$}
+	{Hàm số đã cho đạt cực đại tại $x = 3$}
+	{\True Giá trị nhỏ nhất của hàm số đã cho trên đoạn $\left[\dfrac{5}{2};4\right]$ bằng $5$}
+	{\True Hai đường tiệm cận của đồ thị hàm số đã cho cùng với trục hoành tạo thành một tam giác có diện tích bằng $\dfrac{9}{2}$}
+	\loigiai{
+		Ta có $y = x + 1 + \dfrac{1}{x-2}$, suy ra $y' = 1 - \dfrac{1}{(x-2)^2} = \dfrac{x^2 - 4x + 3}{(x-2)^2}$.\\
+		$y' = 0 \Leftrightarrow x = 1$ hoặc $x = 3$.
+		\begin{itemchoice}
+			\itemch Sai. Trên khoảng $(3;+\infty)$, $y' > 0$ nên hàm số đồng biến.
+			\itemch Sai. Khi đi qua $x = 3$, $y'$ đổi dấu từ âm sang dương nên hàm số đạt cực tiểu tại $x = 3$.
+			\itemch Đúng. Trên đoạn $\left[\dfrac{5}{2};4\right]$, hàm số giảm trên $\left(\dfrac{5}{2};3\right)$ và tăng trên $(3;4)$, do đó $\min\limits_{\left[\frac{5}{2};4\right]} f(x) = f(3) = 5$.
+			\itemch Đúng. Đồ thị có tiệm cận đứng $d_1: x = 2$ và tiệm cận xiên $d_2: y = x + 1$.\\
+			Giao điểm $d_1 \cap d_2 = I(2;3)$, $d_1 \cap Ox = M(2;0)$, $d_2 \cap Ox = N(-1;0)$.\\
+			Tam giác $IMN$ vuông tại $M$ có $MN = 3$, $IM = 3$ nên $S_{\triangle IMN} = \dfrac{1}{2}\cdot 3\cdot 3 = \dfrac{9}{2}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (1 câu) ----------
+\begin{ex}%[2D1H4-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	\immini{
+		Cho hàm số $y = f(x) = \dfrac{x^2 - x + m}{x - n}$ (với $m, n$ là hằng số) có đồ thị như hình vẽ. Giá trị của $m+n$ bằng bao nhiêu?
+		\shortans{2}
+	}{
+		\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize]
+			\draw[->] (-2.5,0) -- (4.2,0) node[below]{$x$};
+			\draw[->] (0,-3.2) -- (0,4.8) node[left]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[dashed] (1,-3.2) -- (1,4.6);
+			\draw[dashed] (-2.2,-2.2) -- (4.0,4.0);
+			\node[below right] at (1,0) {$1$};
+			\node[left] at (0,-1) {$-1$};
+			\fill (0,-1) circle (1.5pt);
+			\draw[thick, smooth, samples=80, domain=-2.2:0.65] plot (\x, {((\x)^2 - \x + 1)/(\x - 1)});
+			\draw[thick, smooth, samples=80, domain=1.28:4.0] plot (\x, {((\x)^2 - \x + 1)/(\x - 1)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, đường tiệm cận đứng của đồ thị hàm số là $x = 1$ nên $n = 1$.\\
+		Đồ thị đi qua điểm $(0;-1)$ nên $f(0) = -1$, tức là $\dfrac{m}{0-1} = -1$, suy ra $m = 1$.\\
+		Vậy $m + n = 2$.
+	}
+\end{ex}

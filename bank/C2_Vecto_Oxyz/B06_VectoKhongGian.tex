@@ -1,0 +1,87 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 6. Vectơ trong không gian
+% Tổng số câu: 5 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (4 câu) ----------
+\begin{ex}%[2H2N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	\immini{
+		Cho hình lăng trụ $ABC.A'B'C'$ (tham khảo hình vẽ). Vectơ nào sau đây bằng vectơ $\overrightarrow{BC}$?
+		\choice
+		{$\overrightarrow{B'C}$}
+		{\True $\overrightarrow{B'C'}$}
+		{$\overrightarrow{A'B'}$}
+		{$\overrightarrow{AB'}$}
+	}{
+		\begin{tikzpicture}[scale=0.7, font=\footnotesize]
+			\coordinate (A') at (0,0);
+			\coordinate (C') at (3,0);
+			\coordinate (B') at (1.2,-0.8);
+			\coordinate (A) at (0.4,2.8);
+			\coordinate (C) at (3.4,2.8);
+			\coordinate (B) at (1.6,2.0);
+			\draw[thick] (A)--(B)--(C)--cycle;
+			\draw[thick] (A)--(A')--(B')--(C')--(C);
+			\draw[thick] (B)--(B');
+			\draw[dashed] (A')--(C');
+			\node[above left] at (A) {$A$};
+			\node[below right] at (B) {$B$};
+			\node[above right] at (C) {$C$};
+			\node[below left] at (A') {$A'$};
+			\node[below] at (B') {$B'$};
+			\node[below right] at (C') {$C'$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Vì $ABC.A'B'C'$ là hình lăng trụ nên $BCC'B'$ là hình bình hành, do đó $\overrightarrow{BC} = \overrightarrow{B'C'}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Vectơ nào dưới đây ngược hướng với vectơ $\overrightarrow{AB}$?
+	\choice
+	{$\overrightarrow{DC}$}
+	{\True $\overrightarrow{CD}$}
+	{$\overrightarrow{AD}$}
+	{$\overrightarrow{BC}$}
+	\loigiai{
+		Vì $ABCD$ là hình chữ nhật nên $AB \parallel CD$ và hai vectơ $\overrightarrow{AB}$, $\overrightarrow{CD}$ ngược hướng nhau.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Cho hình lăng trụ tam giác $ABC.A'B'C'$. Vectơ $\overrightarrow{AB} + \overrightarrow{B'C'}$ bằng
+	\choice
+	{\True $\overrightarrow{AC}$}
+	{$\overrightarrow{AC'}$}
+	{$\overrightarrow{A'C}$}
+	{$\overrightarrow{CA}$}
+	\loigiai{
+		Vì $BCC'B'$ là hình bình hành nên $\overrightarrow{B'C'} = \overrightarrow{BC}$. Do đó $\overrightarrow{AB} + \overrightarrow{B'C'} = \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
+	Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $2$. Tích vô hướng $\overrightarrow{AB'}\cdot\overrightarrow{AD'}$ bằng
+	\choice
+	{$8$}
+	{$4\sqrt{2}$}
+	{\True $4$}
+	{$0$}
+	\loigiai{
+		Ta có $AB' = AD' = B'D' = 2\sqrt{2}$ nên tam giác $AB'D'$ đều, suy ra $\widehat{B'AD'} = 60^\circ$.\\
+		Do đó $\overrightarrow{AB'}\cdot\overrightarrow{AD'} = AB'\cdot AD'\cdot\cos 60^\circ = 2\sqrt{2}\cdot 2\sqrt{2}\cdot\dfrac{1}{2} = 4$.
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (1 câu) ----------
+\begin{ex}%[2H2H1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Cho tứ diện $OABC$ có các cạnh $OA, OB, OC$ đôi một vuông góc và $OA = OB = OC = 6$. Gọi $M$ là trung điểm của cạnh $AC$. Tích vô hướng $\overrightarrow{OA}\cdot\overrightarrow{BM}$ bằng bao nhiêu?
+	\shortans{18}
+	\loigiai{
+		Vì $M$ là trung điểm của $AC$ nên $\overrightarrow{OM} = \dfrac{1}{2}\left(\overrightarrow{OA} + \overrightarrow{OC}\right)$.\\
+		Do đó $\overrightarrow{BM} = \overrightarrow{OM} - \overrightarrow{OB} = \dfrac{1}{2}\overrightarrow{OA} + \dfrac{1}{2}\overrightarrow{OC} - \overrightarrow{OB}$.\\
+		Vì $OA, OB, OC$ đôi một vuông góc nên $\overrightarrow{OA}\cdot\overrightarrow{OB} = 0$, $\overrightarrow{OA}\cdot\overrightarrow{OC} = 0$.\\
+		Suy ra $\overrightarrow{OA}\cdot\overrightarrow{BM} = \dfrac{1}{2}\overrightarrow{OA}^2 + \dfrac{1}{2}\overrightarrow{OA}\cdot\overrightarrow{OC} - \overrightarrow{OA}\cdot\overrightarrow{OB} = \dfrac{1}{2}\cdot 6^2 = 18$.
+	}
+\end{ex}
