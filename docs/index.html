@@ -876,10 +876,46 @@ ${body}
       return DATA.questions.filter(q => state.selectedUids.has(q.uid));
     }
 
-    function compileOverleaf(withSolutions) {
+    let HAS_LOCAL_LATEX = false;
+    fetch("/api/health").then(r => r.ok ? r.json() : null).then(d => {
+      if (d && d.localLatex) HAS_LOCAL_LATEX = true;
+    }).catch(() => {});
+
+    async function compileOverleaf(withSolutions) {
       const picked = getTargetQuestionsForExport();
       if (!picked.length) return;
       const fullTex = buildStandaloneTex(picked, withSolutions);
+      const pdfName = withSolutions ? "De_Toan12_HK1_LoiGiai.pdf" : "De_Toan12_HK1_DeThi.pdf";
+
+      // Nếu đang chạy qua scripts/web_server.py trên máy Mac -> biên dịch pdflatex trực tiếp!
+      if (HAS_LOCAL_LATEX) {
+        const btns = document.querySelectorAll(".btn-teal");
+        btns.forEach(b => { b.disabled = true; b.dataset.old = b.textContent; b.textContent = "⏳ Đang biên dịch PDF..."; });
+        try {
+          const resp = await fetch("/api/compile-pdf", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ tex: fullTex, filename: pdfName }),
+          });
+          if (!resp.ok) {
+            const err = await resp.json().catch(() => ({ error: "Lỗi biên dịch LaTeX" }));
+            alert("Lỗi biên dịch PDF:\n" + err.error);
+            return;
+          }
+          const blob = await resp.blob();
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = pdfName;
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 5000);
+        } finally {
+          btns.forEach(b => { b.disabled = false; b.textContent = b.dataset.old || b.textContent; });
+        }
+        return;
+      }
+
+      // Nếu mở trên GitHub Pages / file:// -> gửi sang Overleaf biên dịch 1 bấm
       const form = document.createElement("form");
       form.method = "POST";
       form.action = "https://www.overleaf.com/docs";
