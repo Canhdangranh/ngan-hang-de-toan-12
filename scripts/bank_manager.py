@@ -281,6 +281,20 @@ def parse_all_raw_questions():
     return questions
 
 
+def build_standalone_preamble() -> str:
+    """Chuyển templates/my_extest.sty thành preamble độc lập để nhúng vào file .tex All-in-One."""
+    sty = (ROOT / "templates" / "my_extest.sty").read_text(encoding="utf-8")
+    # Bỏ các lệnh chỉ hợp lệ trong .sty và đổi \RequirePackage -> \usepackage
+    out_lines = []
+    for ln in sty.splitlines():
+        s = ln.strip()
+        if s.startswith(("\\NeedsTeXFormat", "\\ProvidesPackage", "\\DeclareOption", "\\ProcessOptions")):
+            continue
+        ln = ln.replace(r"\RequirePackage", r"\usepackage")
+        out_lines.append(ln)
+    return "\n".join(out_lines)
+
+
 def export_web_data(questions):
     WEB_DIR.mkdir(parents=True, exist_ok=True)
     web_items = [parse_question_for_web(q) for q in questions]
@@ -288,6 +302,7 @@ def export_web_data(questions):
     payload = {
         "total": len(web_items),
         "matrix": matrix,
+        "standaloneStyle": build_standalone_preamble(),
         "lessons": [
             {"chapter": k[0], "lesson": k[1], "chapterName": v[2], "lessonName": v[3]}
             for k, v in LESSON_MAP.items()
