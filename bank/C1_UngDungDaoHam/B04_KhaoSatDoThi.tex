@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số
-% Tổng số câu: 8 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 11 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (4 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (6 câu) ----------
 \begin{ex}%[2D1N4-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	\immini{
 		Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?
@@ -86,6 +86,52 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D1N4-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	\immini{
+		Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?
+		\choice
+		{$y = -x^3 - 3x^2 - 2$}
+		{$y = x^3 - 3x^2 - 2$}
+		{$y = x^3 + 3x^2 + 2$}
+		{\True $y = x^3 + 3x^2 - 2$}
+	}{
+		\begin{tikzpicture}[scale=0.52, >=stealth, font=\footnotesize]
+			\draw[->] (-3.4,0) -- (1.8,0) node[below]{$x$};
+			\draw[->] (0,-2.8) -- (0,3.2) node[right]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-3.12:1.12] plot (\x, {(\x)^3 + 3*(\x)^2 - 2});
+			\draw[dashed] (-2,0) node[below]{$-2$} -- (-2,2) -- (0,2) node[right]{$2$};
+			\node[left] at (0,-2) {$-2$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Đồ thị có $a > 0$, đạt cực đại tại $(-2;2)$ và cực tiểu tại $(0;-2)$ nên là đồ thị hàm số $y = x^3 + 3x^2 - 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	\immini{
+		Đường cong trong hình vẽ bên là đồ thị của hàm số nào trong bốn hàm số sau đây?
+		\choice
+		{$y = x^3 - 3x^2 + 2$}
+		{\True $y = -x^3 + 3x^2 - 2$}
+		{$y = -x^3 - 3x^2 - 2$}
+		{$y = x^3 - 3x - 2$}
+	}{
+		\begin{tikzpicture}[xscale=0.65, yscale=0.52, >=stealth, font=\footnotesize]
+			\draw[->] (-1.6,0) -- (3.6,0) node[below]{$x$};
+			\draw[->] (0,-2.8) -- (0,3.0) node[right]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-1.12:3.12] plot (\x, {-(\x)^3 + 3*(\x)^2 - 2});
+			\draw[dashed] (2,0) node[below]{$2$} -- (2,2) -- (0,2) node[left]{$2$};
+			\node[left] at (0,-2) {$-2$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Đồ thị có hệ số $a < 0$, đạt cực tiểu tại $(0;-2)$ và cực đại tại $(2;2)$ nên là đồ thị hàm số $y = -x^3 + 3x^2 - 2$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1N4-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
 	\immini{
 		Đường cong trong hình vẽ sau là đồ thị của hàm số nào dưới đây?
@@ -110,7 +156,7 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (3 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (4 câu) ----------
 \begin{ex}%[2D1H4-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Cho hàm số $y = f(x) = \dfrac{x^2 - x - 1}{x - 2}$.
 	\choiceTF
@@ -147,6 +193,24 @@
 			\itemch Sai. Khi đi qua $x = -3$, $y'$ đổi dấu từ dương sang âm nên hàm số đạt cực đại tại $x = -3$.
 			\itemch Sai. Trên đoạn $\left[-\dfrac{3}{2};0\right]$, hàm số đạt GTNN tại $x = -1$ với $f(-1) = -1 \neq -\dfrac{1}{2}$.
 			\itemch Đúng. Tiệm cận đứng $x = -2$ và tiệm cận xiên $y = x - 1$ cắt nhau tại $I(-2;-3)$, cắt $Ox$ tại $M(-2;0)$ và $N(1;0)$. Tam giác $IMN$ vuông tại $M$ có $MN = 3$, $IM = 3$ nên $S = \dfrac{1}{2}\cdot 3\cdot 3 = \dfrac{9}{2}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1H4-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Cho hàm số $y = f(x) = \dfrac{x^2 + x + 2}{x - 1}$ có đồ thị $(C)$.
+	\choiceTF
+	{\True Tập xác định của hàm số là $\mathcal{D} = \mathbb{R}\setminus\{1\}$}
+	{\True Đồ thị $(C)$ có đường tiệm cận đứng là $x = 1$ và đường tiệm cận xiên là $y = x + 2$}
+	{Hàm số $y = f(x)$ đạt cực đại tại $x = 3$ và đạt cực tiểu tại $x = -1$}
+	{\True Giá trị nhỏ nhất của hàm số trên đoạn $[2;5]$ bằng $7$}
+	\loigiai{
+		Ta có $y = x + 2 + \dfrac{4}{x-1}$, $y' = 1 - \dfrac{4}{(x-1)^2} = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.
+		\begin{itemchoice}
+			\itemch Đúng. $\mathcal{D} = \mathbb{R}\setminus\{1\}$.
+			\itemch Đúng. TCĐ $x = 1$, TCX $y = x + 2$.
+			\itemch Sai. Hàm số đạt cực đại tại $x = -1$ và đạt cực tiểu tại $x = 3$.
+			\itemch Đúng. Trên $[2;5]$: $f(2) = 8$, $f(3) = 7$, $f(5) = 8 \Rightarrow \min\limits_{[2;5]} f(x) = 7$.
 		\end{itemchoice}
 	}
 \end{ex}

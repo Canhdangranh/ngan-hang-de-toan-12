@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 8. Biểu thức tọa độ của các phép toán vectơ
-% Tổng số câu: 24 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 33 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (10 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (13 câu) ----------
 \begin{ex}%[2H2N3-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Trong không gian $Oxyz$, cho hai vectơ $\vec{a}(2;3;1)$ và $\vec{b}(1;1;0)$. Tọa độ của vectơ $\vec{a}-\vec{b}$ là
 	\choice
@@ -25,6 +25,18 @@
 	{$(2;3;3)$}
 	\loigiai{
 		Ta có $\overrightarrow{AB} = (3-1; -1-2; 0-(-3)) = (2;-3;3)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N3-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Trong không gian $Oxyz$, cho điểm $A(2;-1;3)$ và vectơ $\overrightarrow{AB} = (1;2;-4)$. Tọa độ của điểm $B$ là
+	\choice
+	{$(1;-3;7)$}
+	{$(-1;-2;4)$}
+	{\True $(3;1;-1)$}
+	{$(2;-2;-12)$}
+	\loigiai{
+		Ta có $B = A + \overrightarrow{AB} = (2+1; -1+2; 3-4) = (3;1;-1)$.
 	}
 \end{ex}
 
@@ -124,7 +136,32 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (4 câu) ----------
+\begin{ex}%[2H2H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Trong không gian $Oxyz$, cho ba điểm $A(1;0;1)$, $B(2;1;3)$ và $C(0;2;1)$. Côsin của góc giữa hai vectơ $\overrightarrow{AB}$ và $\overrightarrow{AC}$ bằng
+	\choice
+	{\True $\dfrac{1}{\sqrt{30}}$}
+	{$-\dfrac{1}{\sqrt{30}}$}
+	{$\dfrac{1}{30}$}
+	{$\dfrac{2}{\sqrt{30}}$}
+	\loigiai{
+		Ta có $\overrightarrow{AB} = (1;1;2)$, $\overrightarrow{AC} = (-1;2;0)$.\\
+		Suy ra $\cos\left(\overrightarrow{AB},\overrightarrow{AC}\right) = \dfrac{1\cdot(-1) + 1\cdot 2 + 2\cdot 0}{\sqrt{6}\cdot\sqrt{5}} = \dfrac{1}{\sqrt{30}}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Trong không gian $Oxyz$, cho hai vectơ $\vec{u} = (2;-1;2)$ và $\vec{v} = (1;2;2)$. Giá trị của $\cos(\vec{u},\vec{v})$ bằng
+	\choice
+	{$-\dfrac{4}{9}$}
+	{$\dfrac{2}{9}$}
+	{$\dfrac{2}{3}$}
+	{\True $\dfrac{4}{9}$}
+	\loigiai{
+		Ta có $\cos(\vec{u},\vec{v}) = \dfrac{2\cdot 1 + (-1)\cdot 2 + 2\cdot 2}{\sqrt{4+1+4}\cdot\sqrt{1+4+4}} = \dfrac{4}{9}$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (6 câu) ----------
 \begin{ex}%[2H2H3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Trong không gian $Oxyz$, cho ba điểm $A(2;1;-1)$, $B(0;3;2)$ và $C(4;-1;5)$.
 	\choiceTF
@@ -181,6 +218,23 @@
 	}
 \end{ex}
 
+\begin{ex}%[2H2H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Một cột ăng-ten thẳng đứng cao $12\text{ m}$ được giữ bởi các dây néo căng thẳng. Chọn hệ trục $Oxyz$ (đơn vị: mét) có gốc $O$ là chân cột, mặt đất là mặt phẳng $(Oxy)$, đỉnh cột là $T(0;0;12)$. Hai dây néo nối $T$ với các điểm neo $A(9;0;0)$ và $B(0;-16;0)$ trên mặt đất.
+	\choiceTF
+	{\True $\overrightarrow{TA} = (9;0;-12)$}
+	{Điểm neo $A$ thuộc trục $Oy$}
+	{\True Dây néo $TA$ dài $15\text{ m}$}
+	{\True Góc giữa hai dây néo $TA$ và $TB$ xấp xỉ $61^\circ$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $\overrightarrow{TA} = (9;0;-12)$.
+			\itemch Sai. Điểm $A(9;0;0)$ thuộc trục $Ox$.
+			\itemch Đúng. $TA = \sqrt{9^2 + 0^2 + (-12)^2} = 15\text{ m}$.
+			\itemch Đúng. $\overrightarrow{TB} = (0;-16;-12)$, $TB = 20$. $\cos\widehat{ATB} = \dfrac{144}{15\cdot 20} = 0{,}48 \Rightarrow \widehat{ATB} \approx 61{,}3^\circ \approx 61^\circ$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[2H2H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
 	Trong không gian $Oxyz$, cho các điểm $A(1;0;0)$, $B(0;2;0)$, $C(0;0;3)$ và $D(1;2;3)$.
 	\choiceTF
@@ -198,7 +252,24 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (10 câu) ----------
+\begin{ex}%[2H2H3-4][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Trong không gian chọn hệ trục tọa độ $Oxyz$ (đơn vị: mét, mặt phẳng $(Oxy)$ trùng với mặt đất), một ca-bin cáp treo xuất phát từ ga đi $A(20;10;10)$ chuyển động thẳng đều đến ga đến $B(50;50;130)$ trong thời gian $20$ giây.
+	\choiceTF
+	{\True Vectơ dịch chuyển của ca-bin từ $A$ đến $B$ là $\overrightarrow{AB} = (30;40;120)$}
+	{Hình chiếu vuông góc của điểm $B$ lên mặt đất $(Oxy)$ có tọa độ là $(50;0;130)$}
+	{\True Tốc độ chuyển động của ca-bin bằng $6{,}5\text{ m/s}$ và sau $10$ giây ca-bin ở vị trí $M(35;30;70)$}
+	{\True Góc nâng giữa tuyến cáp $AB$ và mặt đất $(Oxy)$ lớn hơn $67^\circ$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $\overrightarrow{AB} = (30;40;120)$.
+			\itemch Sai. Hình chiếu của $B(50;50;130)$ lên $(Oxy)$ là $(50;50;0)$.
+			\itemch Đúng. $AB = \sqrt{30^2 + 40^2 + 120^2} = 130\text{ m} \Rightarrow v = \dfrac{130}{20} = 6{,}5\text{ m/s}$; sau $10$ giây ca-bin ở trung điểm $M(35;30;70)$.
+			\itemch Đúng. $\sin\alpha = \dfrac{120}{130} = \dfrac{12}{13} \Rightarrow \alpha \approx 67{,}4^\circ > 67^\circ$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (14 câu) ----------
 \begin{ex}%[2H2H3-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Trong không gian $Oxyz$, cho hai vectơ $\vec{u}(1;1;2)$ và $\vec{v}(2;y;z)$. Biết rằng, vectơ $\vec{u}$ cùng phương với vectơ $\vec{v}$. Giá trị của $y^2 + z^2$ bằng bao nhiêu?
 	\shortans{20}
@@ -215,6 +286,15 @@
 	\loigiai{
 		Trọng tâm $G$ của tam giác $ABC$ thuộc trục $Oz$ khi và chỉ khi
 		$$\heva{&x_G = \dfrac{2 - 1 + a}{3} = 0\\ &y_G = \dfrac{3 + 2 + b}{3} = 0} \Leftrightarrow \heva{&a = -1\\ &b = -5.} \Rightarrow a\cdot b = 5.$$
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Trong không gian $Oxyz$, cho ba điểm $A(2;-1;3)$, $B(4;1;0)$ và $C(1;5;2)$. Biết điểm $D(a;b;c)$ là đỉnh thứ tư của hình bình hành $ABCD$. Tính $T = a + b + c$.
+	\shortans{7}
+	\loigiai{
+		$ABCD$ là hình bình hành $\Leftrightarrow D = A + C - B = (2+1-4; -1+5-1; 3+2-0) = (-1;3;5)$.\\
+		Vậy $T = a + b + c = -1 + 3 + 5 = 7$.
 	}
 \end{ex}
 
@@ -235,6 +315,25 @@
 	\loigiai{
 		Ta có $AB = \sqrt{0+16+9} = 5$, $AC = \sqrt{9+0+16} = 5$, $BC = \sqrt{9+16+1} = \sqrt{26}$.\\
 		Chu vi tam giác $ABC$ là $10 + \sqrt{26} \approx 15{,}1$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Trong không gian $Oxyz$, cho hai điểm $A(1;2;3)$ và $B(-1;0;4)$. Điểm $C(0;0;c)$ thuộc trục $Oz$ sao cho tam giác $ABC$ vuông tại $A$. Tìm $c$.
+	\shortans{-3}
+	\loigiai{
+		Ta có $\overrightarrow{AB} = (-2;-2;1)$, $\overrightarrow{AC} = (-1;-2;c-3)$.\\
+		Tam giác $ABC$ vuông tại $A \Leftrightarrow \overrightarrow{AB}\cdot\overrightarrow{AC} = 0 \Leftrightarrow 2 + 4 + c - 3 = 0 \Leftrightarrow c = -3$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Trong không gian $Oxyz$, cho hai điểm $A(1;2;3)$ và $B(2;1;-1)$. Điểm $M$ thay đổi trên mặt phẳng $(Oxy)$. Tìm giá trị lớn nhất của biểu thức $T = MA^2 - 2MB^2$.
+	\shortans{11}
+	\loigiai{
+		Gọi $I$ là điểm thỏa mãn $\overrightarrow{IA} - 2\overrightarrow{IB} = \vec{0} \Rightarrow I = 2B - A = (3;0;-5)$.\\
+		Khi đó $T = -MI^2 + IA^2 - 2IB^2 = -MI^2 + 72 - 2\cdot 18 = 36 - MI^2$.\\
+		Vì $M \in (Oxy)$ nên $MI_{\min} = d(I,(Oxy)) = 5$. Suy ra $T_{\max} = 36 - 25 = 11$.
 	}
 \end{ex}
 
@@ -309,5 +408,15 @@
 		Hình chiếu của $B$ lên $\Delta$ là $H_B(93;124;0)$ (ứng với $t_B = 31$), có $d_B = BH_B = \sqrt{(-28)^2+21^2+12^2} = 37$.\\
 		Khoảng cách $H_AH_B = \sqrt{63^2 + 84^2} = 105$.\\
 		Suy ra $\min(AM+MB) = \sqrt{105^2 + (50+37)^2} = \sqrt{18594} \approx 136{,}36 \approx 136\text{ m}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Trong không gian chọn hệ trục tọa độ $Oxyz$ (đơn vị: mét), mặt phẳng $(Oxy)$ trùng với mặt sàn nhà xưởng. Ba bộ phát tín hiệu đặt tại $A(1;2;5)$, $B(3;-2;3)$ và $C(3;6;3)$. Kỹ sư cần chọn điểm $M(a;b;0)$ trên mặt sàn sao cho độ dài vectơ $P = \left|2\overrightarrow{MA} + \overrightarrow{MB} + \overrightarrow{MC}\right|$ đạt giá trị nhỏ nhất là $P_{\min}$. Tính $T = a + b + P_{\min}$.
+	\shortans{20}
+	\loigiai{
+		Gọi $I$ thỏa mãn $2\overrightarrow{IA} + \overrightarrow{IB} + \overrightarrow{IC} = \vec{0} \Rightarrow I = \dfrac{2A + B + C}{4} = (2;2;4)$.\\
+		Khi đó $P = 4MI$. Để $P$ nhỏ nhất với $M \in (Oxy)$ thì $M$ là hình chiếu của $I$ lên $(Oxy)$, tức $M(2;2;0)$ và $P_{\min} = 4\cdot 4 = 16$.\\
+		Vậy $T = 2 + 2 + 16 = 20$.
 	}
 \end{ex}

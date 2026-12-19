@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 9. Khoảng biến thiên và khoảng tứ phân vị
-% Tổng số câu: 8 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 14 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (7 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (11 câu) ----------
 \begin{ex}%[2D3N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Khảo sát thời gian (đơn vị: phút) truy cập internet trong một ngày của $100$ học sinh lớp 12, người ta thu được mẫu số liệu ghép nhóm như sau:
 	\begin{center}
@@ -92,6 +92,50 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D3N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Thời gian ngủ mỗi đêm (đơn vị: giờ) của $40$ học sinh lớp 12D được khảo sát như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (giờ) & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10)$ & $[10;11)$ \\
+			\hline
+			Số học sinh & $4$ & $8$ & $16$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng
+	\choice
+	{\True $5$}
+	{$11$}
+	{$16$}
+	{$4$}
+	\loigiai{
+		Khoảng biến thiên $R = 11 - 6 = 5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Thống kê thời gian tự học môn Toán mỗi tuần (đơn vị: giờ) của $45$ học sinh lớp 12 được cho trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (giờ) & $[2;4)$ & $[4;6)$ & $[6;8)$ & $[8;10)$ & $[10;12)$ \\
+			\hline
+			Số học sinh & $5$ & $11$ & $15$ & $9$ & $5$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng biến thiên $R$ của mẫu số liệu ghép nhóm trên là
+	\choice
+	{$2$ giờ}
+	{$8$ giờ}
+	{\True $10$ giờ}
+	{$12$ giờ}
+	\loigiai{
+		Khoảng biến thiên $R = 12 - 2 = 10$ giờ.
+	}
+\end{ex}
+
 \begin{ex}%[2D3N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
 	Khoảng biến thiên $R$ của mẫu số liệu ghép nhóm là hiệu số giữa
 	\choice
@@ -139,6 +183,50 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D3N1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Thời gian ngủ mỗi đêm (đơn vị: giờ) của $40$ học sinh lớp 12D được khảo sát như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (giờ) & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10)$ & $[10;11)$ \\
+			\hline
+			Số học sinh & $4$ & $8$ & $16$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ nhất của mẫu số liệu trên là
+	\choice
+	{$[6;7)$}
+	{$[8;9)$}
+	{$[9;10)$}
+	{\True $[7;8)$}
+	\loigiai{
+		Ta có $\dfrac{n}{4} = 10$. Tần số tích lũy lần lượt là $4; 12; 28; 36; 40$, nên $Q_1$ thuộc nhóm $[7;8)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Khảo sát chiều cao (đơn vị: cm) của $52$ cây giống tại một vườn ươm ở TP.HCM cho kết quả như bảng dưới đây:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Chiều cao (cm) & $[50;60)$ & $[60;70)$ & $[70;80)$ & $[80;90)$ & $[90;100)$ \\
+			\hline
+			Số cây & $6$ & $12$ & $18$ & $10$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm trên thuộc nhóm nào?
+	\choice
+	{$[50;60)$}
+	{\True $[60;70)$}
+	{$[70;80)$}
+	{$[80;90)$}
+	\loigiai{
+		Ta có $\dfrac{n}{4} = \dfrac{52}{4} = 13$. Tần số tích lũy lần lượt là $6; 18; 36; 46; 52$, nên $Q_1$ thuộc nhóm $[60;70)$.
+	}
+\end{ex}
+
 %---------- PHẦN II. Câu trắc nghiệm đúng sai. (1 câu) ----------
 \begin{ex}%[2D3H1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
 	Thống kê điểm thi môn Toán của $50$ học sinh lớp 12A được ghi lại trong bảng số liệu ghép nhóm sau:
@@ -163,5 +251,45 @@
 			\itemch Đúng. $\bar{x} = \dfrac{6\cdot 5{,}5 + 14\cdot 6{,}5 + 18\cdot 7{,}5 + 8\cdot 8{,}5 + 4\cdot 9{,}5}{50} = \dfrac{365}{50} = 7{,}3$.
 			\itemch Sai. $Q_1 = 6 + \dfrac{12{,}5 - 6}{14}\cdot 1 \approx 6{,}464$; $Q_3 = 7 + \dfrac{37{,}5 - 20}{18}\cdot 1 \approx 7{,}972 \Rightarrow \Delta_Q \approx 1{,}51 < 1{,}6$.
 		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (2 câu) ----------
+\begin{ex}%[2D3H1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Thời gian sử dụng điện thoại sau $22$ giờ mỗi tối (đơn vị: phút) của $40$ học sinh được ghi lại như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ \\
+			\hline
+			Số học sinh & $10$ & $14$ & $12$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính khoảng tứ phân vị của mẫu số liệu.
+	\shortans{45}
+	\loigiai{
+		Ta có $\dfrac{n}{4} = 10 \Rightarrow Q_1 = 30$; $\dfrac{3n}{4} = 30 \Rightarrow Q_3 = 60 + \dfrac{30 - 24}{12}\cdot 30 = 75$.\\
+		Khoảng tứ phân vị $\Delta_Q = Q_3 - Q_1 = 75 - 30 = 45$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Thống kê thời gian di chuyển đến trường (đơn vị: phút) của $40$ học sinh lớp 12 được cho trong bảng ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[20;30)$ & $[30;40)$ & $[40;50)$ & $[50;60)$ & $[60;70)$ \\
+			\hline
+			Số học sinh & $4$ & $8$ & $14$ & $10$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm trên.
+	\shortans{16,5}
+	\loigiai{
+		Ta có $\dfrac{n}{4} = 10 \Rightarrow Q_1 = 30 + \dfrac{10-4}{8}\cdot 10 = 37{,}5$.\\
+		$\dfrac{3n}{4} = 30 \Rightarrow Q_3 = 50 + \dfrac{30-26}{10}\cdot 10 = 54$.\\
+		Vậy $\Delta_Q = 54 - 37{,}5 = 16{,}5$.
 	}
 \end{ex}

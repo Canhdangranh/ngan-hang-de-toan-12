@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn
-% Tổng số câu: 12 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 18 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (3 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (5 câu) ----------
 \begin{ex}%[2D1H5-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Một cơ sở X chuyên lắp ráp một loại sản phẩm và bán ra thị trường với giá $40$ triệu đồng cho mỗi sản phẩm. Chi phí mỗi tháng của cơ sở X là $C(x) = 0{,}0005x^3 + 0{,}015x^2 + 22x + 600$ (triệu đồng), với $x$ là số sản phẩm lắp ráp được trong tháng đó. Biết rằng, mỗi tháng cơ sở X lắp ráp được không quá $150$ sản phẩm và số sản phẩm lắp ráp đều được bán hết trong tháng đó. Gọi $P(x)$ là lợi nhuận trong một tháng của cơ sở X (đơn vị: triệu đồng).
 	\choiceTF
@@ -21,6 +21,24 @@
 			$P'(x) = 0 \Leftrightarrow -0{,}0015x^2 - 0{,}03x + 18 = 0 \Leftrightarrow x^2 + 20x - 12000 = 0 \Leftrightarrow \hoac{&x = 100 \text{ (nhận)}\\ &x = -120 \text{ (loại).}}$\\
 			Ta có $P(0) = -600$, $P(100) = -500 - 150 + 1800 - 600 = 550$, $P(150) = -1687{,}5 - 337{,}5 + 2700 - 600 = 75$.\\
 			Suy ra $\max\limits_{[0;150]} P(x) = P(100) = 550$. Lợi nhuận lớn nhất trong một tháng là $550$ triệu đồng, không thể lớn hơn $550$ triệu đồng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Một tàu chở hàng chạy ngược dòng trên đoạn sông dài $100\text{ km}$ với vận tốc (so với bờ) không đổi là $v$ (km/h), $v > 0$. Chi phí nhiên liệu mỗi giờ là $0{,}6v^2$ (nghìn đồng), các chi phí khác là $540$ nghìn đồng mỗi giờ. Gọi $C(v)$ (nghìn đồng) là tổng chi phí cho cả quãng đường.
+	\choiceTF
+	{\True Thời gian tàu chạy hết quãng đường là $\dfrac{100}{v}$ giờ}
+	{Khi $v = 20\text{ km/h}$ thì tổng chi phí là $3{,}6$ triệu đồng}
+	{\True Hàm số $C(v)$ nghịch biến trên khoảng $(0;30)$}
+	{\True Tổng chi phí thấp nhất cho cả quãng đường là $3{,}6$ triệu đồng}
+	\loigiai{
+		Ta có $C(v) = \dfrac{100}{v}\left(0{,}6v^2 + 540\right) = 60v + \dfrac{54000}{v}$ (nghìn đồng).
+		\begin{itemchoice}
+			\itemch Đúng. Thời gian chạy hết quãng đường là $\dfrac{100}{v}$ giờ.
+			\itemch Sai. $C(20) = 1200 + 2700 = 3900$ nghìn đồng $= 3{,}9$ triệu đồng.
+			\itemch Đúng. $C'(v) = 60 - \dfrac{54000}{v^2} < 0 \Leftrightarrow 0 < v < 30$.
+			\itemch Đúng. Chi phí nhỏ nhất đạt tại $v = 30$: $C(30) = 1800 + 1800 = 3600$ nghìn đồng $= 3{,}6$ triệu đồng.
 		\end{itemchoice}
 	}
 \end{ex}
@@ -60,7 +78,34 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (9 câu) ----------
+\begin{ex}%[2D1V5-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Lượng nước dự trữ (đơn vị: $\text{m}^3$) trong một hồ điều tiết thông minh trong khoảng thời gian $10$ giờ ($0 \le t \le 10$, $t$ tính bằng giờ kể từ $6\text{h}00$) được mô hình hóa bởi hàm số $L(t) = -0{,}5t^3 + 6t^2 - 18t + 80$.
+	\choiceTF
+	{\True Tại thời điểm $6\text{h}00$ ($t = 0$), lượng nước trong hồ bằng $80\text{ m}^3$}
+	{\True Đạo hàm của hàm số $L(t)$ là $L'(t) = -1{,}5t^2 + 12t - 18$}
+	{\True Từ $8\text{h}00$ đến $12\text{h}00$, lượng nước trong hồ tăng liên tục}
+	{Trong suốt $10$ giờ khảo sát, lượng nước thấp nhất trong hồ bằng $64\text{ m}^3$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $L(0) = 80\text{ m}^3$.
+			\itemch Đúng. $L'(t) = -1{,}5t^2 + 12t - 18$.
+			\itemch Đúng. $L'(t) > 0 \Leftrightarrow 2 < t < 6$ (ứng với từ $8\text{h}00$ đến $12\text{h}00$).
+			\itemch Sai. Ta có $L(10) = -500 + 600 - 180 + 80 = 0\text{ m}^3 < 64\text{ m}^3$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (13 câu) ----------
+\begin{ex}%[2D1V5-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Một xưởng sản xuất $x$ sản phẩm thủ công mỗi ngày ($1 \le x \le 20$). Tổng chi phí sản xuất $x$ sản phẩm được cho bởi hàm $C(x) = x^3 - 9x^2 + 30x + 40$ (đơn vị: nghìn đồng). Biết toàn bộ sản phẩm đều được bán hết với giá $78$ nghìn đồng/sản phẩm. Hỏi lợi nhuận lớn nhất mỗi ngày mà xưởng thu được là bao nhiêu nghìn đồng?
+	\shortans{408}
+	\loigiai{
+		Hàm lợi nhuận $L(x) = 78x - C(x) = -x^3 + 9x^2 + 48x - 40$.\\
+		$L'(x) = -3x^2 + 18x + 48 = 0 \Leftrightarrow x = 8 \in [1;20]$ (loại $x = -2$).\\
+		Lợi nhuận lớn nhất là $L(8) = -512 + 576 + 384 - 40 = 408$ nghìn đồng.
+	}
+\end{ex}
+
 \begin{ex}%[2D1V5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	\immini{
 		Từ đoạn dây thép thẳng dài $280\text{ cm}$, bạn Khuê dự định làm khung của một mô hình có dạng khối chóp cụt tứ giác đều với độ dài cạnh của đáy lớn gấp ba lần độ dài cạnh của đáy nhỏ. Đoạn dây thép này được sử dụng vừa đủ để làm tất cả $12$ cạnh của khung gồm: $4$ cạnh đáy lớn, $4$ cạnh đáy nhỏ và $4$ cạnh bên (tham khảo hình vẽ). Bạn Khuê cần chọn độ dài cạnh của đáy nhỏ bằng bao nhiêu xăng-ti-mét để thể tích mô hình khối chóp cụt đều lớn nhất (phần hao hụt ở các mối cắt và mối nối coi là không đáng kể)?
@@ -106,6 +151,35 @@
 		Gọi $x$ (cm) là độ dài đoạn uốn thành hình vuông ($0 < x < 60$). Cạnh hình vuông là $\dfrac{x}{4}$, bán kính đường tròn là $r = \dfrac{60-x}{2\pi}$.\\
 		Tổng diện tích $S(x) = \dfrac{x^2}{16} + \dfrac{(60-x)^2}{4\pi}$.\\
 		Ta có $S'(x) = \dfrac{x}{8} - \dfrac{60-x}{2\pi} = 0 \Leftrightarrow x = \dfrac{240}{\pi + 4} \approx 33{,}6\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Bác Năm có một mảnh đất hình tam giác vuông với hai cạnh góc vuông dài $30\text{ m}$ và $40\text{ m}$. Bác muốn xây một ngôi nhà có nền hình chữ nhật, hai cạnh của nền nằm trên hai cạnh góc vuông và một đỉnh của nền nằm trên cạnh huyền của mảnh đất. Diện tích lớn nhất của nền nhà là bao nhiêu mét vuông?
+	\shortans{300}
+	\loigiai{
+		Gọi hai kích thước của nền hình chữ nhật là $x, y > 0$. Theo định lí Talet, $\dfrac{x}{30} + \dfrac{y}{40} = 1$.\\
+		Theo bất đẳng thức Cô-si: $1 = \dfrac{x}{30} + \dfrac{y}{40} \ge 2\sqrt{\dfrac{xy}{1200}} \Rightarrow xy \le 300\text{ m}^2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Một chiếc phễu có dạng hình nón với chiều cao $12\text{ cm}$ và bán kính đáy $6\text{ cm}$. Người ta đặt vào trong phễu một khối trụ có trục trùng với trục của phễu, một đáy của khối trụ nằm trên mặt đáy của hình nón và đường tròn đáy kia nằm trên mặt xung quanh của hình nón. Thể tích lớn nhất của khối trụ là bao nhiêu centimét khối (làm tròn đến hàng đơn vị)?
+	\shortans{201}
+	\loigiai{
+		Gọi bán kính đáy khối trụ là $r \in (0;6)$. Chiều cao khối trụ là $h = 12\left(1 - \dfrac{r}{6}\right) = 12 - 2r$.\\
+		Thể tích khối trụ $V(r) = \pi r^2(12 - 2r) = 2\pi(6r^2 - r^3)$.\\
+		$V'(r) = 2\pi(12r - 3r^2) = 0 \Leftrightarrow r = 4$. Khi đó $V_{\max} = 64\pi \approx 201\text{ cm}^3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Một bồn chứa hình trụ được thiết kế đặt nội tiếp bên trong một vòm cầu có bán kính $R = 3\sqrt{3}\text{ m}$ sao cho hai đường tròn đáy của hình trụ nằm trên mặt cầu. Hỏi thể tích lớn nhất của bồn chứa hình trụ đó bằng bao nhiêu $\text{m}^3$ (kết quả làm tròn đến hàng đơn vị)?
+	\shortans{339}
+	\loigiai{
+		Gọi $x \in (0;R)$ là nửa chiều cao hình trụ, bán kính đáy là $r = \sqrt{R^2 - x^2}$.\\
+		Thể tích $V(x) = \pi r^2\cdot 2x = 2\pi(27x - x^3)$. Ta có $V'(x) = 2\pi(27 - 3x^2) = 0 \Leftrightarrow x = 3$.\\
+		Suy ra $V_{\max} = 2\pi(81 - 27) = 108\pi \approx 339\text{ m}^3$.
 	}
 \end{ex}
 

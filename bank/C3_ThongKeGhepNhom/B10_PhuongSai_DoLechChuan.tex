@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 10. Phương sai và độ lệch chuẩn
-% Tổng số câu: 14 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 18 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (6 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (8 câu) ----------
 \begin{ex}%[2D3N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Cho một mẫu số liệu ghép nhóm có phương sai bằng $0{,}25$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đã cho bằng
 	\choice
@@ -52,6 +52,30 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D3N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Khẳng định nào sau đây đúng về độ lệch chuẩn của một mẫu số liệu ghép nhóm?
+	\choice
+	{Độ lệch chuẩn càng lớn thì các số liệu càng tập trung quanh số trung bình}
+	{\True Độ lệch chuẩn càng lớn thì các số liệu càng phân tán}
+	{Độ lệch chuẩn luôn lớn hơn số trung bình}
+	{Độ lệch chuẩn có thể nhận giá trị âm}
+	\loigiai{
+		Độ lệch chuẩn đo mức độ phân tán của dữ liệu quanh số trung bình; độ lệch chuẩn càng lớn thì các số liệu càng phân tán.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Khi so sánh hai mẫu số liệu ghép nhóm $A$ và $B$ có cùng số trung bình cộng, biết độ lệch chuẩn của mẫu $A$ là $s_A = 4{,}2$ và của mẫu $B$ là $s_B = 6{,}5$. Khẳng định nào sau đây là đúng?
+	\choice
+	{\True Mẫu $A$ có mức độ phân tán quanh số trung bình nhỏ hơn mẫu $B$}
+	{Mẫu $B$ có các số liệu phân bố đồng đều hơn mẫu $A$}
+	{Phương sai của mẫu $A$ lớn hơn phương sai của mẫu $B$}
+	{Độ lệch chuẩn không phản ánh mức độ phân tán của số liệu}
+	\loigiai{
+		Vì $s_A = 4{,}2 < s_B = 6{,}5$ nên mẫu $A$ có mức độ phân tán quanh số trung bình nhỏ hơn mẫu $B$.
+	}
+\end{ex}
+
 \begin{ex}%[2D3N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
 	Cho mẫu số liệu ghép nhóm về thời gian tự học (giờ/tuần) của $40$ học sinh có phương sai $s^2 = 4{,}84$. Độ lệch chuẩn $s$ của mẫu số liệu bằng
 	\choice
@@ -76,7 +100,7 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (4 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (6 câu) ----------
 \begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Kiểm tra khối lượng $50$ gói cà phê của một dây chuyền đóng gói, người ta thu được mẫu số liệu ghép nhóm như sau:
 	\begin{center}
@@ -186,6 +210,58 @@
 			\itemch Sai. Khoảng biến thiên $R = 22 - 14 = 8^\circ\text{C}$.
 			\itemch Đúng. $\bar{x} = \dfrac{4\cdot 15 + 16\cdot 17 + 12\cdot 19 + 8\cdot 21}{40} = \dfrac{728}{40} = 18{,}2^\circ\text{C}$.
 			\itemch Sai. $s^2 = \dfrac{4\cdot 15^2 + 16\cdot 17^2 + 12\cdot 19^2 + 8\cdot 21^2}{40} - 18{,}2^2 = 3{,}36 \Rightarrow s \approx 1{,}83 < 2$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
+	Năng suất lúa (đơn vị: tạ/ha) của $40$ thửa ruộng được thống kê như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Năng suất (tạ/ha) & $[30;35)$ & $[35;40)$ & $[40;45)$ & $[45;50)$ & $[50;55)$ \\
+			\hline
+			Số thửa ruộng & $4$ & $12$ & $14$ & $6$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Giá trị đại diện của nhóm $[40;45)$ là $42{,}5$}
+	{\True Tứ phân vị thứ nhất của mẫu số liệu thuộc nhóm $[35;40)$}
+	{Tứ phân vị thứ ba của mẫu số liệu là $Q_3 = 46$}
+	{\True Phương sai của mẫu số liệu xấp xỉ $30{,}69$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $\dfrac{40+45}{2} = 42{,}5$.
+			\itemch Đúng. $\dfrac{n}{4} = 10$, tần số tích lũy $4; 16; 30; 36; 40$ nên $Q_1 \in [35;40)$.
+			\itemch Sai. $\dfrac{3n}{4} = 30$ (đúng bằng tần số tích lũy cuối nhóm $[40;45)$) nên $Q_3 = 45 \neq 46$.
+			\itemch Đúng. $\bar{x} = \dfrac{4\cdot 32{,}5 + 12\cdot 37{,}5 + 14\cdot 42{,}5 + 6\cdot 47{,}5 + 4\cdot 52{,}5}{40} = 41{,}75$; $s^2 = 1773{,}75 - 41{,}75^2 = 30{,}6875 \approx 30{,}69$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
+	Thống kê thời gian hoàn thành bài tập về nhà mỗi ngày (đơn vị: phút) của $40$ học sinh lớp 12A thu được bảng ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[10;20)$ & $[20;30)$ & $[30;40)$ & $[40;50)$ & $[50;60)$ \\
+			\hline
+			Số học sinh & $4$ & $8$ & $16$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Cỡ mẫu của bảng số liệu trên là $n = 40$ và khoảng biến thiên bằng $50$ phút}
+	{\True Tứ phân vị thứ nhất $Q_1$ thuộc nhóm $[20;30)$ và tứ phân vị thứ ba $Q_3$ thuộc nhóm $[40;50)$}
+	{\True Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng $15$ phút}
+	{Độ lệch chuẩn của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm) bằng $12{,}05$ phút}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $n = 40$, $R = 60 - 10 = 50$ phút.
+			\itemch Đúng. $\dfrac{n}{4} = 10 \Rightarrow Q_1 \in [20;30)$; $\dfrac{3n}{4} = 30 \Rightarrow Q_3 \in [40;50)$.
+			\itemch Đúng. $Q_1 = 20 + \dfrac{10-4}{8}\cdot 10 = 27{,}5$; $Q_3 = 40 + \dfrac{30-28}{8}\cdot 10 = 42{,}5 \Rightarrow \Delta_Q = 15$ phút.
+			\itemch Sai. $\bar{x} = 35$, $s^2 = \dfrac{4\cdot 20^2 + 8\cdot 10^2 + 8\cdot 10^2 + 4\cdot 20^2}{40} = 120 \Rightarrow s = \sqrt{120} \approx 10{,}95 \neq 12{,}05$.
 		\end{itemchoice}
 	}
 \end{ex}
