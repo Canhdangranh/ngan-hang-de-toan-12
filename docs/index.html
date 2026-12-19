@@ -390,6 +390,61 @@
       margin: 10px 0;
     }
 
+    /* Print / Export PDF A4 */
+    .print-header { display: none; }
+    @media print {
+      @page { size: A4; margin: 14mm 15mm; }
+      body { background: #fff !important; display: block !important; color: #000 !important; }
+      aside, .topbar, .stats-grid, .q-actions, .tag, .tag-src, .sa-box input, .sa-box button, .modal-bg {
+        display: none !important;
+      }
+      main { padding: 0 !important; max-width: 100% !important; margin: 0 !important; }
+      .print-header {
+        display: block !important;
+        margin-bottom: 12px;
+        border-bottom: 1px solid #000;
+        padding-bottom: 8px;
+      }
+      .print-grid {
+        display: flex;
+        justify-content: space-between;
+        text-align: center;
+        font-size: 13px;
+        line-height: 1.45;
+      }
+      .print-student {
+        margin-top: 8px;
+        font-size: 13px;
+        display: flex;
+        justify-content: space-between;
+      }
+      .q-card {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 4px 0 8px !important;
+        margin-bottom: 6px !important;
+        page-break-inside: avoid;
+      }
+      .q-head {
+        border: none !important;
+        padding: 0 !important;
+        margin-bottom: 3px !important;
+      }
+      .opt-item, .tf-row {
+        border: none !important;
+        padding: 2px 4px !important;
+        background: transparent !important;
+      }
+      .tf-btns { display: none !important; }
+      .q-figures img { border: none !important; max-height: 180px !important; padding: 2px !important; }
+      .sol-box {
+        background: #f8fafc !important;
+        border-left: 2px solid #0f4c81 !important;
+        font-size: 13px !important;
+        padding: 6px 10px !important;
+      }
+    }
+
     @media (max-width: 860px) {
       body { flex-direction: column; }
       aside { width: 100%; height: auto; position: static; border-right: none; border-bottom: 1px solid var(--border); }
@@ -400,6 +455,26 @@
   <aside id="sidebar"></aside>
 
   <main>
+    <div class="print-header" id="printHeader">
+      <div class="print-grid">
+        <div style="width:44%">
+          <strong>SỞ GIÁO DỤC VÀ ĐÀO TẠO</strong><br/>
+          <strong>TRƯỜNG THPT ...........................</strong><br/>
+          <span style="border:1px solid #000;padding:1px 8px;display:inline-block;margin-top:3px;font-weight:700">ĐỀ KIỂM TRA</span>
+        </div>
+        <div style="width:54%">
+          <strong>KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC 2026 – 2027</strong><br/>
+          <strong>Môn: TOÁN – LỚP 12 (KNTT)</strong><br/>
+          <em>Thời gian làm bài: 90 phút</em><br/>
+          <span style="border:1px solid #000;padding:1px 8px;display:inline-block;margin-top:3px;font-weight:700">Mã đề: <span id="printMaDe">101</span></span>
+        </div>
+      </div>
+      <div class="print-student">
+        <span><strong>Họ và tên:</strong> ......................................................................</span>
+        <span><strong>SBD:</strong> ..........................</span>
+      </div>
+    </div>
+
     <div class="stats-grid" id="statsGrid"></div>
 
     <div class="topbar">
@@ -422,7 +497,9 @@
       <div class="row">
         <button id="toggleAnsBtn" class="btn">Hiện tất cả Đáp án & Lời giải</button>
         <button id="matrixBtn" class="btn btn-primary">Bốc đề 22 câu chuẩn Ma trận</button>
-        <button id="cartBtn" class="btn btn-teal">Giỏ đề đã chọn (<span id="cartCount">0</span>)</button>
+        <button id="printExamBtn" class="btn" onclick="printAsPdf(false)">🖨️ Xuất PDF Đề thi</button>
+        <button id="printSolBtn" class="btn" onclick="printAsPdf(true)">🖨️ Xuất PDF có Lời giải</button>
+        <button id="cartBtn" class="btn btn-teal">Giỏ đề (<span id="cartCount">0</span>)</button>
         <button id="resetViewBtn" class="btn" style="display:none">Quay lại toàn kho</button>
       </div>
     </div>
@@ -706,6 +783,21 @@
       document.getElementById("cartCount").textContent = state.selectedUids.size;
       document.getElementById("resetViewBtn").style.display = "inline-block";
       renderQuestions();
+    }
+
+    function printAsPdf(withSolutions) {
+      const prevShow = state.showAllSolutions;
+      const prevOpen = new Set(state.openSolUids);
+      state.showAllSolutions = withSolutions;
+      if (!withSolutions) state.openSolUids.clear();
+      document.getElementById("printMaDe").textContent = String(Math.floor(100 + Math.random() * 899));
+      renderQuestions();
+      setTimeout(() => {
+        window.print();
+        state.showAllSolutions = prevShow;
+        state.openSolUids = prevOpen;
+        renderQuestions();
+      }, 250);
     }
 
     function openExportModal() {

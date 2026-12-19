@@ -406,7 +406,51 @@ def cmd_export(pattern: str, qtypes: str, levels: str, out_file: str):
     print(f"Đã xuất {len(selected)} câu hỏi ra: {out_path}")
 
 
-def cmd_build_exam(out_file: str, seed: int | None):
+def compile_exam_pdf(exam_tex_path: Path, mode: str, ma_de: str) -> Path:
+    """Biên dịch file đề .tex sang PDF bằng main_dethi.tex ở chế độ dethi/dapan/loigiai."""
+    tpl = (ROOT / "main_dethi.tex").read_text(encoding="utf-8")
+    rel_exam = exam_tex_path.relative_to(ROOT).as_posix()
+    src = re.sub(
+        r"\\usepackage\[[^\]]*\]\{templates/my_extest\}",
+        rf"\\usepackage[{mode}]{{templates/my_extest}}",
+        tpl,
+    )
+    src = re.sub(
+        r"\\newcommand\{\\MaDe\}\{[^}]*\}",
+        rf"\\newcommand{{\\MaDe}}{{{ma_de}}}",
+        src,
+    )
+    src = re.sub(
+        r"\\input\{[^}]+\}",
+        rf"\\input{{{rel_exam}}}",
+        src,
+    )
+    suffix = {"dethi": "DeThi", "dapan": "DapAn", "loigiai": "LoiGiai"}.get(mode, mode)
+    job = f"{exam_tex_path.stem}_{suffix}"
+    wrapper = ROOT / f"{job}.tex"
+    wrapper.write_text(src, encoding="utf-8")
+    try:
+        for _ in range(2):
+            res = subprocess.run(
+                ["pdflatex", "-interaction=nonstopmode", wrapper.name],
+                cwd=ROOT,
+                capture_output=True,
+                text=True,
+                errors="replace",
+            )
+            if res.returncode != 0:
+                raise RuntimeError(f"Biên dịch PDF lỗi ({mode}):\n" + res.stdout[-1200:])
+        out_pdf = exam_tex_path.parent / f"{job}.pdf"
+        (ROOT / f"{job}.pdf").replace(out_pdf)
+        return out_pdf
+    finally:
+        for ext in (".tex", ".aux", ".log", ".out"):
+            p = ROOT / f"{job}{ext}"
+            if p.exists():
+                p.unlink()
+
+
+def cmd_build_exam(out_file: str, seed: int | None, make_pdf: bool = False, ma_de: str = "101"):
     if not MATRIX_FILE.exists():
         raise FileNotFoundError(f"Không tìm thấy file ma trận: {MATRIX_FILE}")
     matrix = json.loads(MATRIX_FILE.read_text(encoding="utf-8"))
@@ -464,6 +508,11 @@ def cmd_build_exam(out_file: str, seed: int | None):
     print(f"Đã tạo đề thi theo ma trận ({total} câu) tại: {out_path}")
     for w in warnings:
         print(f"  [Cảnh báo] {w}")
+    if make_pdf:
+        pdf_de = compile_exam_pdf(out_path, "dethi", ma_de)
+        pdf_lg = compile_exam_pdf(out_path, "loigiai", ma_de)
+        print(f"  -> PDF Đề thi (học sinh): {pdf_de}")
+        print(f"  -> PDF Đáp án & Lời giải: {pdf_lg}")
 
 
 def main():
@@ -479,6 +528,8 @@ def main():
     p_bld = sub.add_parser("build-exam", help="Bốc đề tự động theo ma trận Phụ lục 7")
     p_bld.add_argument("--out", required=True, help="Đường dẫn file .tex xuất ra")
     p_bld.add_argument("--seed", type=int, default=None, help="Seed ngẫu nhiên (tùy chọn)")
+    p_bld.add_argument("--pdf", action="store_true", help="Biên dịch luôn 2 bản PDF (Đề thi & Lời giải)")
+    p_bld.add_argument("--code", default="101", help="Mã đề in trên PDF (mặc định: 101)")
 
     args = parser.parse_args()
     if args.cmd == "sync":
@@ -488,7 +539,7 @@ def main():
     elif args.cmd == "export":
         cmd_export(args.pattern, args.type, args.level, args.out)
     elif args.cmd == "build-exam":
-        cmd_build_exam(args.out, args.seed)
+        cmd_build_exam(args.out, args.seed, args.pdf, args.code)
 
 
 if __name__ == "__main__":
