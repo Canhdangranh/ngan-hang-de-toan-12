@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 7. Hệ trục tọa độ trong không gian
-% Tổng số câu: 4 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 7 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (2 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (4 câu) ----------
 \begin{ex}%[2H2N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Trong không gian $Oxyz$, cho vectơ $\overrightarrow{OM} = 2\vec{i} + 3\vec{j} - \vec{k}$. Tọa độ của điểm $M$ là
 	\choice
@@ -28,7 +28,31 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (2 câu) ----------
+\begin{ex}%[2H2N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(-2;4;5)$ trên mặt phẳng $(Oyz)$ là điểm có tọa độ
+	\choice
+	{$(-2;4;0)$}
+	{$(-2;0;5)$}
+	{\True $(0;4;5)$}
+	{$(0;4;0)$}
+	\loigiai{
+		Hình chiếu vuông góc của điểm $M(x;y;z)$ trên mặt phẳng $(Oyz)$ là $(0;y;z) = (0;4;5)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Trong không gian $Oxyz$, cho vectơ $\vec{a} = 2\vec{i} - 3\vec{j} + \vec{k}$. Tọa độ của vectơ $\vec{a}$ là
+	\choice
+	{$(2;3;1)$}
+	{$(-2;3;-1)$}
+	{$(1;-3;2)$}
+	{\True $(2;-3;1)$}
+	\loigiai{
+		Vì $\vec{a} = 2\vec{i} - 3\vec{j} + \vec{k}$ nên $\vec{a} = (2;-3;1)$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (3 câu) ----------
 \begin{ex}%[2H2H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	\immini{
 		Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $A$. Biết $AB = 6$, $AC = 3$ và $AA' = 3$. Xét hệ tọa độ $Oxyz$ với gốc tọa độ $O$ trùng với điểm $A$ và các tia $Ox, Oy, Oz$ lần lượt trùng với các tia $AB, AC, AA'$ (tham khảo hình vẽ). Gọi $G$ là trọng tâm của tam giác $A'BC$.
@@ -120,6 +144,24 @@
 			\itemch Sai. $C(8;6;0)$ (không phải $(6;8;0)$).
 			\itemch Đúng. Tâm $H$ của hình chữ nhật $A'B'C'D'$ là trung điểm $A'C'$ nên $H(4;3;3{,}6)$. Dây treo thẳng đứng dài $0{,}6\text{ m}$ nên bóng đèn ở vị trí $I(4;3;3{,}6 - 0{,}6) = (4;3;3)$.
 			\itemch Sai. $IB = \sqrt{(8-4)^2 + (0-3)^2 + (0-3)^2} = \sqrt{16 + 9 + 9} = \sqrt{34} \approx 5{,}83 < 6\text{ m}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Một phòng học có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với chiều dài $AB = 9\text{ m}$, chiều rộng $AD = 6\text{ m}$ và chiều cao $AA' = 3{,}8\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ có gốc $O$ trùng với $A$, các điểm $B, D, A'$ lần lượt thuộc các tia $Ox, Oy, Oz$ (đơn vị trên mỗi trục là mét). Một bóng đèn được treo bằng một sợi dây thẳng đứng dài $0{,}8\text{ m}$, đầu trên của dây gắn tại tâm $H$ của hình chữ nhật $A'B'C'D'$ (trần nhà). Coi bóng đèn là điểm $I$ ở đầu dưới của sợi dây.
+	\choiceTF
+	{\True Điểm $C'$ có tọa độ là $(9;6;3{,}8)$}
+	{Điểm $D'$ có tọa độ là $(6;0;3{,}8)$}
+	{\True Bóng đèn ở vị trí điểm có tọa độ $(4{,}5;3;3)$}
+	{Khoảng cách từ bóng đèn đến điểm $B$ lớn hơn $6{,}5\text{ m}$}
+	\loigiai{
+		Ta có $B(9;0;0)$, $D(0;6;0)$, $A'(0;0;3{,}8)$, $C'(9;6;3{,}8)$, $D'(0;6;3{,}8)$.
+		\begin{itemchoice}
+			\itemch Đúng. $C'(9;6;3{,}8)$.
+			\itemch Sai. $D'(0;6;3{,}8)$ (không phải $(6;0;3{,}8)$).
+			\itemch Đúng. $H(4{,}5;3;3{,}8)$ nên $I(4{,}5;3;3{,}8 - 0{,}8) = (4{,}5;3;3)$.
+			\itemch Sai. $IB = \sqrt{(9-4{,}5)^2 + (0-3)^2 + (0-3)^2} = \sqrt{38{,}25} \approx 6{,}18 < 6{,}5\text{ m}$.
 		\end{itemchoice}
 	}
 \end{ex}

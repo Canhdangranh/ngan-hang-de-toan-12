@@ -136,6 +136,7 @@ def render_tikz_to_svg(tikz_code: str) -> str | None:
             cwd=tmp_dir,
             capture_output=True,
             text=True,
+            errors="replace",
         )
         if res.returncode != 0 or not pdf_file.exists():
             print(f"  [Cảnh báo TikZ] Không biên dịch được hình {svg_name}")

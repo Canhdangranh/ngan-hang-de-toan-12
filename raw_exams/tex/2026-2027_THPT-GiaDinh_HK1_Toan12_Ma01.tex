@@ -1,0 +1,391 @@
+%=============================================================================
+% NGÂN HÀNG ĐỀ TOÁN 12 - HỌC KÌ I
+% Nguồn: Ôn tập học kì I Toán 12 năm học 2026 - 2027
+% Đơn vị: Trường THPT Gia Định (TP.HCM) - Mã đề SỐ 01
+%=============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.}
+	\textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2026-2027-THPT-GiaDinh-01-P1]
+
+\begin{ex}%[2D1N1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	\immini{
+		Cho hàm số bậc ba $y=f(x)$ có đồ thị là đường cong trong hình bên. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?
+		\choice
+		{$(-\infty;0)$}
+		{$(2;+\infty)$}
+		{$(-4;0)$}
+		{\True $(0;2)$}
+	}{
+		\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize]
+			\draw[->] (-1.4,0) -- (3.6,0) node[below]{$x$};
+			\draw[->] (0,-4.5) -- (0,1.6) node[left]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-1.05:3.12] plot (\x, {(\x)^3 - 3*(\x)^2});
+			\draw[dashed] (2,0) node[above]{$2$} -- (2,-4) -- (0,-4) node[left]{$-4$};
+			\node[below right] at (3,0) {$3$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, trên khoảng $(0;2)$ đồ thị đi xuống từ trái sang phải nên hàm số nghịch biến trên $(0;2)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như hình bên. Hàm số đã cho đạt cực đại tại điểm
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.0, espcl=2.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/1.8}
+			{$-\infty$, $-2$, $3$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$4$, -/$-1$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $x = -2$}
+	{$x = 4$}
+	{$x = 3$}
+	{$x = -1$}
+	\loigiai{
+		Từ bảng biến thiên, $y'$ đổi dấu từ dương sang âm khi đi qua $x = -2$ nên hàm số đạt cực đại tại điểm $x = -2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	\immini{
+		Cho hàm số $y=f(x)$ có đồ thị như hình bên. Giá trị nhỏ nhất của hàm số trên đoạn $[-3;1]$ bằng
+		\choice
+		{$3$}
+		{$-3$}
+		{\True $-1$}
+		{$1$}
+	}{
+		\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize]
+			\draw[->] (-3.5,0) -- (2.0,0) node[below]{$x$};
+			\draw[->] (0,-1.8) -- (0,3.8) node[left]{$y$};
+			\node[above right] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-3.12:1.12] plot (\x, {(\x)^3 + 3*(\x)^2 - 1});
+			\draw[dashed] (-2,0) node[below]{$-2$} -- (-2,3) -- (0,3) node[left]{$3$} -- (1,3) -- (1,0) node[below]{$1$};
+			\node[above left] at (-3,0) {$-3$};
+			\node[below right] at (0,-1) {$-1$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Trên đoạn $[-3;1]$, tung độ thấp nhất của đồ thị là $-1$ (tại $x=0$ và $x=-3$) nên giá trị nhỏ nhất bằng $-1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Tiệm cận đứng của đồ thị hàm số $y = \dfrac{x-5}{2x+4}$ là đường thẳng
+	\choice
+	{$x = 2$}
+	{\True $x = -2$}
+	{$y = \dfrac{1}{2}$}
+	{$x = -4$}
+	\loigiai{
+		Mẫu số $2x + 4 = 0 \Leftrightarrow x = -2$ (không phải nghiệm tử số) nên tiệm cận đứng là $x = -2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	\immini{
+		Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?
+		\choice
+		{$y = \dfrac{x-1}{x-2}$}
+		{$y = \dfrac{x+1}{x+2}$}
+		{\True $y = \dfrac{x+1}{x-2}$}
+		{$y = \dfrac{2x+1}{x-2}$}
+	}{
+		\begin{tikzpicture}[scale=0.5, >=stealth, font=\footnotesize]
+			\draw[->] (-2.5,0) -- (5.2,0) node[below]{$x$};
+			\draw[->] (0,-2.6) -- (0,4.5) node[left]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[dashed] (2,-2.6) -- (2,4.3);
+			\draw[dashed] (-2.5,1) -- (5.0,1);
+			\node[below right] at (2,0) {$2$};
+			\node[above left] at (0,1) {$1$};
+			\node[below left] at (-1,0) {$-1$};
+			\draw[thick, smooth, samples=80, domain=-2.4:1.2] plot (\x, {(\x + 1)/(\x - 2)});
+			\draw[thick, smooth, samples=80, domain=2.85:5.0] plot (\x, {(\x + 1)/(\x - 2)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Đồ thị có tiệm cận đứng $x = 2$, tiệm cận ngang $y = 1$ và cắt trục hoành tại điểm $(-1;0)$ nên là đồ thị hàm số $y = \dfrac{x+1}{x-2}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Cho hình lăng trụ $ABC.A'B'C'$. Vectơ $\overrightarrow{AB} + \overrightarrow{B'C'}$ bằng vectơ nào dưới đây?
+	\choice
+	{$\overrightarrow{A'C'}$}
+	{$\overrightarrow{A'C}$}
+	{$\overrightarrow{B'C}$}
+	{\True $\overrightarrow{AC}$}
+	\loigiai{
+		Vì $\overrightarrow{B'C'} = \overrightarrow{BC}$ nên $\overrightarrow{AB} + \overrightarrow{B'C'} = \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N3-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Trong không gian $Oxyz$, cho hai điểm $A(1;2;-3)$ và $B(3;-1;0)$. Tọa độ của vectơ $\overrightarrow{AB}$ là
+	\choice
+	{$(-2;3;-3)$}
+	{\True $(2;-3;3)$}
+	{$(4;1;-3)$}
+	{$(2;3;3)$}
+	\loigiai{
+		Ta có $\overrightarrow{AB} = (3-1; -1-2; 0-(-3)) = (2;-3;3)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Số tiền (đơn vị: nghìn đồng) mà $50$ học sinh chi cho bữa sáng trong một tuần được thống kê như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Số tiền (nghìn đồng) & $[0;50)$ & $[50;100)$ & $[100;150)$ & $[150;200)$ & $[200;250)$ \\
+			\hline
+			Số học sinh & $3$ & $9$ & $18$ & $12$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+	\choice
+	{\True $250$}
+	{$200$}
+	{$18$}
+	{$50$}
+	\loigiai{
+		Khoảng biến thiên $R = 250 - 0 = 250$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Số tiền (đơn vị: nghìn đồng) mà $50$ học sinh chi cho bữa sáng trong một tuần được thống kê như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Số tiền (nghìn đồng) & $[0;50)$ & $[50;100)$ & $[100;150)$ & $[150;200)$ & $[200;250)$ \\
+			\hline
+			Số học sinh & $3$ & $9$ & $18$ & $12$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ nhất của mẫu số liệu trên thuộc nhóm nào?
+	\choice
+	{$[50;100)$}
+	{$[0;50)$}
+	{\True $[100;150)$}
+	{$[150;200)$}
+	\loigiai{
+		Ta có $\dfrac{n}{4} = \dfrac{50}{4} = 12{,}5$. Tần số tích lũy các nhóm lần lượt là $3; 12; 30; 42; 50$.\\
+		Vì $12 < 12{,}5 \le 30$ nên tứ phân vị thứ nhất thuộc nhóm $[100;150)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Một mẫu số liệu ghép nhóm có cỡ mẫu $n$, số trung bình $\bar{x} = 10$ và $\dfrac{1}{n}\sum\limits_{i=1}^{k} n_i x_i^2 = 109$. Phương sai của mẫu số liệu đó bằng
+	\choice
+	{$99$}
+	{$3$}
+	{$19$}
+	{\True $9$}
+	\loigiai{
+		Phương sai $s^2 = \dfrac{1}{n}\sum\limits_{i=1}^{k} n_i x_i^2 - \bar{x}^2 = 109 - 10^2 = 9$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Gọi $y_{\text{CĐ}}$, $y_{\text{CT}}$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số $y = x^3 - 3x^2 - 9x + 5$. Giá trị của $y_{\text{CĐ}} - y_{\text{CT}}$ bằng
+	\choice
+	{$-32$}
+	{\True $32$}
+	{$12$}
+	{$16$}
+	\loigiai{
+		Ta có $y' = 3x^2 - 6x - 9 = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.\\
+		Khi đó $y_{\text{CĐ}} = y(-1) = 10$ và $y_{\text{CT}} = y(3) = -22$. Suy ra $y_{\text{CĐ}} - y_{\text{CT}} = 10 - (-22) = 32$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Trong không gian $Oxyz$, cho ba điểm $A(1;1;1)$, $B(2;1;1)$ và $C(1;2;2)$. Số đo của góc $\widehat{BAC}$ bằng
+	\choice
+	{\True $90^\circ$}
+	{$60^\circ$}
+	{$45^\circ$}
+	{$30^\circ$}
+	\loigiai{
+		Ta có $\overrightarrow{AB} = (1;0;0)$ và $\overrightarrow{AC} = (0;1;1)$. Vì $\overrightarrow{AB}\cdot\overrightarrow{AC} = 0$ nên $\widehat{BAC} = 90^\circ$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.}
+	\textit{Thí sinh trả lời từ câu 1 đến câu 4. Mỗi ý a), b), c), d) ở mỗi câu hỏi, thí sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2026-2027-THPT-GiaDinh-01-P2]
+
+\begin{ex}%[2D1H1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Cho hàm số $y = f(x) = -x^3 + 3x^2 + 9x - 2$.
+	\choiceTF
+	{\True Hàm số đồng biến trên khoảng $(-1;3)$}
+	{\True Hàm số đạt cực tiểu tại $x = -1$}
+	{Điểm cực đại của đồ thị hàm số là $(3;23)$}
+	{Giá trị nhỏ nhất của hàm số trên đoạn $[-2;4]$ bằng $0$}
+	\loigiai{
+		Ta có $f'(x) = -3x^2 + 6x + 9 = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.
+		\begin{itemchoice}
+			\itemch Đúng. Với $x \in (-1;3)$ thì $f'(x) > 0$ nên hàm số đồng biến trên $(-1;3)$.
+			\itemch Đúng. Qua $x = -1$, $f'(x)$ đổi dấu từ âm sang dương nên hàm số đạt cực tiểu tại $x = -1$.
+			\itemch Sai. $f(3) = -27 + 27 + 27 - 2 = 25$, nên điểm cực đại của đồ thị là $(3;25)$.
+			\itemch Sai. Tính $f(-2) = 0$, $f(-1) = -7$, $f(3) = 25$, $f(4) = 18$. Vậy $\min\limits_{[-2;4]} f(x) = -7 \neq 0$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Một xe robot đồ chơi chuyển động trên một đường ray thẳng với phương trình $s(t) = t^3 - 9t^2 + 24t$, trong đó $s$ (mét) là tọa độ của xe trên đường ray và $t$ (giây) là thời gian, $t \ge 0$.
+	\choiceTF
+	{\True Vận tốc của xe tại thời điểm $t$ là $v(t) = 3t^2 - 18t + 24\text{ (m/s)}$}
+	{Tại thời điểm $t = 1$, vận tốc của xe bằng $12\text{ m/s}$}
+	{\True Trong khoảng thời gian từ giây thứ $2$ đến giây thứ $4$, xe chuyển động ngược chiều dương}
+	{Quãng đường xe đi được trong $5$ giây đầu tiên là $20\text{ m}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $v(t) = s'(t) = 3t^2 - 18t + 24\text{ (m/s)}$.
+			\itemch Sai. Tại $t = 1$, $v(1) = 3 - 18 + 24 = 9\text{ m/s}$.
+			\itemch Đúng. $v(t) < 0 \Leftrightarrow 2 < t < 4$, nên xe chuyển động ngược chiều dương.
+			\itemch Sai. Ta có $s(0) = 0$, $s(2) = 20$, $s(4) = 16$, $s(5) = 20$.\\
+			Quãng đường đi được trong $5$ giây đầu là $|20-0| + |16-20| + |20-16| = 28\text{ m}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Trong một nhà kho, chọn hệ trục $Oxyz$ (đơn vị: mét) có mặt sàn là mặt phẳng $(Oxy)$. Một camera an ninh được lắp tại điểm $C(0;0;5)$ để quan sát hai điểm $P(6;8;0)$ và $Q(8;0;0)$ trên sàn.
+	\choiceTF
+	{\True $\overrightarrow{CP} = (6;8;-5)$}
+	{\True Điểm $Q$ thuộc trục $Ox$}
+	{Khoảng cách từ camera đến điểm $P$ bằng $15\text{ m}$}
+	{\True Góc $\widehat{PCQ}$ lớn hơn $45^\circ$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $\overrightarrow{CP} = (6;8;-5)$.
+			\itemch Đúng. $Q(8;0;0)$ có tung độ và cao độ bằng $0$ nên thuộc trục $Ox$.
+			\itemch Sai. $CP = \sqrt{6^2 + 8^2 + (-5)^2} = \sqrt{125} = 5\sqrt{5} \approx 11{,}18\text{ m}$.
+			\itemch Đúng. $\overrightarrow{CQ} = (8;0;-5)$, $\cos\widehat{PCQ} = \dfrac{6\cdot 8 + 0 + 25}{\sqrt{125}\cdot\sqrt{89}} = \dfrac{73}{\sqrt{11125}} \approx 0{,}6921 < \cos 45^\circ \Rightarrow \widehat{PCQ} \approx 46{,}2^\circ > 45^\circ$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Nhiệt độ trung bình (đơn vị: $^\circ\text{C}$) của $40$ ngày tại một trạm khí tượng được thống kê như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Nhiệt độ ($^\circ\text{C}$) & $[14;16)$ & $[16;18)$ & $[18;20)$ & $[20;22)$ \\
+			\hline
+			Số ngày & $4$ & $16$ & $12$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Tứ phân vị thứ nhất của mẫu số liệu thuộc nhóm $[16;18)$}
+	{Khoảng biến thiên của mẫu số liệu bằng $6^\circ\text{C}$}
+	{\True Số trung bình của mẫu số liệu bằng $18{,}2^\circ\text{C}$}
+	{Độ lệch chuẩn của mẫu số liệu lớn hơn $2$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $\dfrac{n}{4} = 10$, tần số tích lũy $4; 20; 32; 40$ nên $Q_1 \in [16;18)$.
+			\itemch Sai. Khoảng biến thiên $R = 22 - 14 = 8^\circ\text{C}$.
+			\itemch Đúng. $\bar{x} = \dfrac{4\cdot 15 + 16\cdot 17 + 12\cdot 19 + 8\cdot 21}{40} = \dfrac{728}{40} = 18{,}2^\circ\text{C}$.
+			\itemch Sai. $s^2 = \dfrac{4\cdot 15^2 + 16\cdot 17^2 + 12\cdot 19^2 + 8\cdot 21^2}{40} - 18{,}2^2 = 3{,}36 \Rightarrow s \approx 1{,}83 < 2$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.}
+	\textit{Thí sinh trả lời từ câu 1 đến câu 6.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2026-2027-THPT-GiaDinh-01-P3]
+
+\begin{ex}%[2D1H2-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Tìm giá trị của tham số $m$ ($m \neq 1$) để giá trị nhỏ nhất của hàm số $y = \dfrac{x+m}{x+1}$ trên đoạn $[1;2]$ bằng $3$.
+	\shortans{7}
+	\loigiai{
+		Ta có $y' = \dfrac{1-m}{(x+1)^2}$.\\
+		- Nếu $m < 1$ thì hàm số đồng biến trên $[1;2] \Rightarrow \min\limits_{[1;2]} y = y(1) = \dfrac{1+m}{2} = 3 \Leftrightarrow m = 5$ (loại).\\
+		- Nếu $m > 1$ thì hàm số nghịch biến trên $[1;2] \Rightarrow \min\limits_{[1;2]} y = y(2) = \dfrac{2+m}{3} = 3 \Leftrightarrow m = 7$ (nhận).
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Một nghệ nhân cắt một sợi dây đồng dài $60\text{ cm}$ thành hai đoạn: đoạn thứ nhất uốn thành một hình vuông, đoạn thứ hai uốn thành một đường tròn để làm đồ trang trí. Để tổng diện tích của hình vuông và hình tròn nhỏ nhất thì đoạn uốn thành hình vuông dài bao nhiêu centimét (làm tròn đến hàng phần mười)?
+	\shortans{33,6}
+	\loigiai{
+		Gọi $x$ (cm) là độ dài đoạn uốn thành hình vuông ($0 < x < 60$). Cạnh hình vuông là $\dfrac{x}{4}$, bán kính đường tròn là $r = \dfrac{60-x}{2\pi}$.\\
+		Tổng diện tích $S(x) = \dfrac{x^2}{16} + \dfrac{(60-x)^2}{4\pi}$.\\
+		Ta có $S'(x) = \dfrac{x}{8} - \dfrac{60-x}{2\pi} = 0 \Leftrightarrow x = \dfrac{240}{\pi + 4} \approx 33{,}6\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Từ một tấm tôn rộng $30\text{ cm}$, người ta gấp hai mép (mỗi mép rộng $10\text{ cm}$) lên tạo thành một máng thoát nước có tiết diện là hình thang cân với đáy nhỏ $10\text{ cm}$, hai cạnh bên $10\text{ cm}$ hợp với mặt phẳng nằm ngang của đáy một góc $\theta$ ($0 < \theta < 90^\circ$). Diện tích tiết diện lớn nhất của máng là bao nhiêu centimét vuông (làm tròn đến hàng đơn vị)?
+	\shortans{130}
+	\loigiai{
+		Hình thang cân có đáy nhỏ $10$, đáy lớn $10 + 20\cos\theta$, chiều cao $10\sin\theta$.\\
+		Diện tích tiết diện $S(\theta) = 100\sin\theta(1 + \cos\theta)$.\\
+		$S'(\theta) = 100(2\cos^2\theta + \cos\theta - 1) = 0 \Leftrightarrow \cos\theta = \dfrac{1}{2} \Rightarrow \theta = 60^\circ$.\\
+		Diện tích lớn nhất $S_{\max} = 100\cdot\dfrac{\sqrt{3}}{2}\cdot\dfrac{3}{2} = 75\sqrt{3} \approx 130\text{ cm}^2$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Trong không gian $Oxyz$, cho hai điểm $A(2;3;1)$ và $B(-1;2;0)$. Điểm $C(a;b;0)$ thuộc mặt phẳng $(Oxy)$ sao cho trọng tâm của tam giác $ABC$ thuộc trục $Oz$. Tính $a\cdot b$.
+	\shortans{5}
+	\loigiai{
+		Trọng tâm $G$ của tam giác $ABC$ thuộc trục $Oz$ khi và chỉ khi
+		$$\heva{&x_G = \dfrac{2 - 1 + a}{3} = 0\\ &y_G = \dfrac{3 + 2 + b}{3} = 0} \Leftrightarrow \heva{&a = -1\\ &b = -5.} \Rightarrow a\cdot b = 5.$$
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Trong một phòng thí nghiệm quang học, chọn hệ trục $Oxyz$ (đơn vị: dm) có mặt bàn là mặt phẳng $(Oxy)$. Một nguồn sáng đặt tại $A(0;0;6)$; một tấm gương phẳng nằm trên mặt bàn. Tia sáng từ $A$ phản xạ trên gương tại điểm $M$ rồi đi đến cảm biến đặt tại $B(8;6;2)$. Tính độ dài đoạn $OM$ (dm).
+	\shortans{7,5}
+	\loigiai{
+		Lấy $A'(0;0;-6)$ đối xứng với $A$ qua mặt phẳng $(Oxy)$. Theo định luật phản xạ ánh sáng, $M$ là giao điểm của đoạn $A'B$ với $(Oxy)$.\\
+		Ta có $\overrightarrow{A'B} = (8;6;8)$, điểm $M \in A'B$ có tọa độ $(8t; 6t; -6+8t)$.\\
+		Vì $M \in (Oxy)$ nên $-6 + 8t = 0 \Leftrightarrow t = \dfrac{3}{4} \Rightarrow M(6; 4{,}5; 0)$.\\
+		Do đó $OM = \sqrt{6^2 + 4{,}5^2} = 7{,}5\text{ dm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Số cuốn sách mỗi học sinh đọc trong một năm của $40$ học sinh được ghép nhóm như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Số cuốn sách & $[1;3)$ & $[3;5)$ & $[5;7)$ & $[7;9)$ & $[9;11)$ \\
+			\hline
+			Số học sinh & $6$ & $10$ & $14$ & $6$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính phương sai của mẫu số liệu ghép nhóm trên.
+	\shortans{5,44}
+	\loigiai{
+		Giá trị đại diện là $2; 4; 6; 8; 10$. Số trung bình $\bar{x} = \dfrac{6\cdot 2 + 10\cdot 4 + 14\cdot 6 + 6\cdot 8 + 4\cdot 10}{40} = 5{,}6$.\\
+		Phương sai $s^2 = \dfrac{6\cdot 4 + 10\cdot 16 + 14\cdot 36 + 6\cdot 64 + 4\cdot 100}{40} - 5{,}6^2 = 36{,}8 - 31{,}36 = 5{,}44$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

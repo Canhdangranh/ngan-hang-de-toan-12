@@ -1,0 +1,365 @@
+%=============================================================================
+% NGÂN HÀNG ĐỀ TOÁN 12 - HỌC KÌ I
+% Nguồn: Đề kiểm tra cuối học kỳ I năm học 2026 - 2027
+% Đơn vị: Sở Giáo dục và Đào tạo Quảng Ninh - Mã đề 0102
+%=============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.}
+	\textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2026-2027-SoGDDT-QuangNinh-0102-P1]
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	\immini{
+		Cho hàm số $y=f(x)$ có đồ thị là đường cong như hình bên. Giá trị cực tiểu của hàm số đã cho bằng
+		\choice
+		{$3$}
+		{$1$}
+		{\True $-1$}
+		{$-3$}
+	}{
+		\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize]
+			\draw[->] (-2.2,0) -- (2.5,0) node[below]{$x$};
+			\draw[->] (0,-1.8) -- (0,3.8) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-1.95:1.95] plot (\x, {(\x)^3 - 3*(\x) + 1});
+			\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,3) -- (0,3) node[right]{$3$};
+			\draw[dashed] (1,0) node[above]{$1$} -- (1,-1) -- (0,-1) node[left]{$-1$};
+			\node[right] at (0,1) {$1$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, hàm số đạt cực tiểu tại điểm $(1;-1)$ nên giá trị cực tiểu của hàm số bằng $-1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Giá trị nhỏ nhất của hàm số $y = x^4 - 8x^2 + 1$ trên đoạn $[0;3]$ bằng
+	\choice
+	{\True $-15$}
+	{$1$}
+	{$10$}
+	{$2$}
+	\loigiai{
+		Ta có $y' = 4x^3 - 16x = 4x(x^2-4)$. Trên $[0;3]$, $y' = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.\\
+		Tính $y(0) = 1$, $y(2) = -15$, $y(3) = 10$. Vậy $\min\limits_{[0;3]} y = -15$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Tiệm cận ngang của đồ thị hàm số $y = \dfrac{6x-5}{2x+4}$ là đường thẳng có phương trình
+	\choice
+	{$x = -2$}
+	{$y = 6$}
+	{$y = -\dfrac{5}{4}$}
+	{\True $y = 3$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to \pm\infty} \dfrac{6x-5}{2x+4} = \dfrac{6}{2} = 3$ nên tiệm cận ngang là đường thẳng $y = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	\immini{
+		Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?
+		\choice
+		{$y = \dfrac{x^2-x+1}{x-1}$}
+		{\True $y = \dfrac{x^2+x+1}{x+1}$}
+		{$y = \dfrac{-x^2-x-1}{x+1}$}
+		{$y = \dfrac{x^2+x-1}{x+1}$}
+	}{
+		\begin{tikzpicture}[scale=0.5, >=stealth, font=\footnotesize]
+			\draw[->] (-4.2,0) -- (2.2,0) node[below]{$x$};
+			\draw[->] (0,-5.0) -- (0,3.2) node[right]{$y$};
+			\node[below right] at (0,0) {$O$};
+			\draw[dashed] (-1,-5.0) -- (-1,3.0);
+			\draw[dashed] (-4.0,-4.0) -- (2.0,2.0);
+			\draw[dashed] (-2,0) node[above]{$-2$} -- (-2,-3) -- (0,-3) node[right]{$-3$};
+			\node[above left] at (-1,0) {$-1$};
+			\node[left] at (0,1) {$1$};
+			\draw[thick, smooth, samples=80, domain=-4.0:-1.25] plot (\x, {((\x)^2 + \x + 1)/(\x + 1)});
+			\draw[thick, smooth, samples=80, domain=-0.65:2.0] plot (\x, {((\x)^2 + \x + 1)/(\x + 1)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, tiệm cận đứng là $x = -1$, tiệm cận xiên là $y = x$, đồ thị qua $(0;1)$ và cực đại $(-2;-3)$.\\
+		Hàm số $y = \dfrac{x^2+x+1}{x+1} = x + \dfrac{1}{x+1}$ thỏa mãn đầy đủ các điều kiện trên.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Vectơ nào dưới đây ngược hướng với vectơ $\overrightarrow{BC}$?
+	\choice
+	{\True $\overrightarrow{DA}$}
+	{$\overrightarrow{AD}$}
+	{$\overrightarrow{AB}$}
+	{$\overrightarrow{DC}$}
+	\loigiai{
+		Vì $ABCD$ là hình chữ nhật nên $\overrightarrow{BC} = \overrightarrow{AD}$, do đó vectơ ngược hướng với $\overrightarrow{BC}$ là $\overrightarrow{DA}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Cho hình lăng trụ tam giác $ABC.A'B'C'$. Vectơ $\overrightarrow{AC} + \overrightarrow{C'B'}$ bằng
+	\choice
+	{$\overrightarrow{AC'}$}
+	{$\overrightarrow{BA}$}
+	{$\overrightarrow{A'B}$}
+	{\True $\overrightarrow{AB}$}
+	\loigiai{
+		Vì $BCC'B'$ là hình bình hành nên $\overrightarrow{C'B'} = \overrightarrow{CB}$. Suy ra $\overrightarrow{AC} + \overrightarrow{C'B'} = \overrightarrow{AC} + \overrightarrow{CB} = \overrightarrow{AB}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $3$. Tích vô hướng $\overrightarrow{A'B}\cdot\overrightarrow{A'D}$ bằng
+	\choice
+	{$18$}
+	{\True $9$}
+	{$9\sqrt{2}$}
+	{$0$}
+	\loigiai{
+		Ta có $A'B = A'D = BD = 3\sqrt{2}$ nên tam giác $A'BD$ đều, suy ra $\widehat{BA'D} = 60^\circ$.\\
+		Do đó $\overrightarrow{A'B}\cdot\overrightarrow{A'D} = 3\sqrt{2}\cdot 3\sqrt{2}\cdot\cos 60^\circ = 9$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(-2;4;5)$ trên mặt phẳng $(Oyz)$ là điểm có tọa độ
+	\choice
+	{$(-2;4;0)$}
+	{$(-2;0;5)$}
+	{\True $(0;4;5)$}
+	{$(0;4;0)$}
+	\loigiai{
+		Hình chiếu vuông góc của điểm $M(x;y;z)$ trên mặt phẳng $(Oyz)$ là $(0;y;z) = (0;4;5)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Trong không gian $Oxyz$, cho hai điểm $A(-1;3;2)$ và $B(5;1;-4)$. Trung điểm của đoạn thẳng $AB$ có tọa độ là
+	\choice
+	{$(4;4;-2)$}
+	{$(3;-1;-3)$}
+	{$(6;-2;-6)$}
+	{\True $(2;2;-1)$}
+	\loigiai{
+		Trung điểm $I$ của $AB$ có tọa độ $I\left(\dfrac{-1+5}{2}; \dfrac{3+1}{2}; \dfrac{2-4}{2}\right) = (2;2;-1)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N3-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Trong không gian $Oxyz$, cho hai vectơ $\vec{a} = (2;-3;1)$ và $\vec{b} = (4;1;-2)$. Tích vô hướng $\vec{a}\cdot\vec{b}$ bằng
+	\choice
+	{$(8;-3;-2)$}
+	{\True $3$}
+	{$-3$}
+	{$13$}
+	\loigiai{
+		Ta có $\vec{a}\cdot\vec{b} = 2\cdot 4 + (-3)\cdot 1 + 1\cdot(-2) = 8 - 3 - 2 = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Thời gian tự học ở nhà mỗi ngày của $40$ học sinh lớp 12 được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ & $[100;120)$ \\
+			\hline
+			Số học sinh & $4$ & $9$ & $14$ & $9$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng
+	\choice
+	{\True $100$}
+	{$120$}
+	{$14$}
+	{$80$}
+	\loigiai{
+		Khoảng biến thiên của mẫu số liệu ghép nhóm là $R = 120 - 20 = 100$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Cho mẫu số liệu ghép nhóm gồm $k$ nhóm, nhóm thứ $i$ có giá trị đại diện $x_i$ và tần số $m_i$ ($i=1,2,\dots,k$); cỡ mẫu $n = m_1 + \dots + m_k$ và số trung bình là $\bar{x}$. Độ lệch chuẩn của mẫu số liệu được tính theo công thức nào dưới đây?
+	\choice
+	{$s = \dfrac{1}{n}\left[m_1(x_1-\bar{x})^2 + \dots + m_k(x_k-\bar{x})^2\right]$}
+	{$s = \dfrac{1}{n}\left[m_1|x_1-\bar{x}| + \dots + m_k|x_k-\bar{x}|\right]$}
+	{\True $s = \sqrt{\dfrac{1}{n}\left[m_1(x_1-\bar{x})^2 + \dots + m_k(x_k-\bar{x})^2\right]}$}
+	{$s = \sqrt{\dfrac{1}{n}\left[m_1(x_1-\bar{x}) + \dots + m_k(x_k-\bar{x})\right]}$}
+	\loigiai{
+		Độ lệch chuẩn là căn bậc hai của phương sai: $s = \sqrt{\dfrac{1}{n}\left[m_1(x_1-\bar{x})^2 + \dots + m_k(x_k-\bar{x})^2\right]}$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.}
+	\textit{Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2026-2027-SoGDDT-QuangNinh-0102-P2]
+
+\begin{ex}%[2D1H4-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Cho hàm số $y = f(x) = \dfrac{x^2 + x - 1}{x + 2}$.
+	\choiceTF
+	{\True Hàm số đã cho đồng biến trên khoảng $(-1;+\infty)$}
+	{Hàm số đã cho đạt cực tiểu tại $x = -3$}
+	{Giá trị nhỏ nhất của hàm số đã cho trên đoạn $\left[-\dfrac{3}{2};0\right]$ bằng $-\dfrac{1}{2}$}
+	{\True Hai đường tiệm cận của đồ thị hàm số đã cho cùng với trục hoành tạo thành một tam giác có diện tích bằng $\dfrac{9}{2}$}
+	\loigiai{
+		Ta có $y = x - 1 + \dfrac{1}{x+2}$, suy ra $y' = 1 - \dfrac{1}{(x+2)^2} = \dfrac{x^2 + 4x + 3}{(x+2)^2}$.\\
+		$y' = 0 \Leftrightarrow x = -1$ hoặc $x = -3$.
+		\begin{itemchoice}
+			\itemch Đúng. Trên $(-1;+\infty)$, $y' > 0$ nên hàm số đồng biến.
+			\itemch Sai. Khi đi qua $x = -3$, $y'$ đổi dấu từ dương sang âm nên hàm số đạt cực đại tại $x = -3$.
+			\itemch Sai. Trên đoạn $\left[-\dfrac{3}{2};0\right]$, hàm số đạt GTNN tại $x = -1$ với $f(-1) = -1 \neq -\dfrac{1}{2}$.
+			\itemch Đúng. Tiệm cận đứng $x = -2$ và tiệm cận xiên $y = x - 1$ cắt nhau tại $I(-2;-3)$, cắt $Ox$ tại $M(-2;0)$ và $N(1;0)$. Tam giác $IMN$ vuông tại $M$ có $MN = 3$, $IM = 3$ nên $S = \dfrac{1}{2}\cdot 3\cdot 3 = \dfrac{9}{2}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Một phòng học có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với chiều dài $AB = 9\text{ m}$, chiều rộng $AD = 6\text{ m}$ và chiều cao $AA' = 3{,}8\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ có gốc $O$ trùng với $A$, các điểm $B, D, A'$ lần lượt thuộc các tia $Ox, Oy, Oz$ (đơn vị trên mỗi trục là mét). Một bóng đèn được treo bằng một sợi dây thẳng đứng dài $0{,}8\text{ m}$, đầu trên của dây gắn tại tâm $H$ của hình chữ nhật $A'B'C'D'$ (trần nhà). Coi bóng đèn là điểm $I$ ở đầu dưới của sợi dây.
+	\choiceTF
+	{\True Điểm $C'$ có tọa độ là $(9;6;3{,}8)$}
+	{Điểm $D'$ có tọa độ là $(6;0;3{,}8)$}
+	{\True Bóng đèn ở vị trí điểm có tọa độ $(4{,}5;3;3)$}
+	{Khoảng cách từ bóng đèn đến điểm $B$ lớn hơn $6{,}5\text{ m}$}
+	\loigiai{
+		Ta có $B(9;0;0)$, $D(0;6;0)$, $A'(0;0;3{,}8)$, $C'(9;6;3{,}8)$, $D'(0;6;3{,}8)$.
+		\begin{itemchoice}
+			\itemch Đúng. $C'(9;6;3{,}8)$.
+			\itemch Sai. $D'(0;6;3{,}8)$ (không phải $(6;0;3{,}8)$).
+			\itemch Đúng. $H(4{,}5;3;3{,}8)$ nên $I(4{,}5;3;3{,}8 - 0{,}8) = (4{,}5;3;3)$.
+			\itemch Sai. $IB = \sqrt{(9-4{,}5)^2 + (0-3)^2 + (0-3)^2} = \sqrt{38{,}25} \approx 6{,}18 < 6{,}5\text{ m}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Trong không gian $Oxyz$, cho ba điểm $A(3;-1;2)$, $B(1;1;-1)$ và $C(2;3;5)$.
+	\choiceTF
+	{\True $\overrightarrow{AB} = (-2;2;-3)$}
+	{Trung điểm của đoạn thẳng $BC$ có tọa độ là $(3;4;4)$}
+	{\True Nếu $ABCD$ là hình bình hành thì điểm $D$ có tọa độ là $(4;1;8)$}
+	{Khi điểm $M$ thay đổi trên mặt phẳng $(Oxy)$, giá trị nhỏ nhất của $MA^2 + MB^2 + MC^2$ bằng $28$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $\overrightarrow{AB} = (1-3; 1-(-1); -1-2) = (-2;2;-3)$.
+			\itemch Sai. Trung điểm $BC$ có tọa độ $\left(\dfrac{3}{2}; 2; 2\right)$.
+			\itemch Đúng. $D = A + C - B = (3+2-1; -1+3-1; 2+5-(-1)) = (4;1;8)$.
+			\itemch Sai. Trọng tâm tam giác $ABC$ là $G(2;1;2)$, có $GA^2 = 5$, $GB^2 = 10$, $GC^2 = 13 \Rightarrow GA^2+GB^2+GC^2 = 28$.\\
+			Vì $M \in (Oxy)$ nên $MG_{\min} = 2$, suy ra $\min(MA^2+MB^2+MC^2) = 3\cdot 2^2 + 28 = 40 \neq 28$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Thời gian sử dụng điện thoại di động mỗi ngày của $40$ học sinh một lớp được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ \\
+			\hline
+			Số học sinh & $6$ & $8$ & $14$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng $150$ phút}
+	{\True Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng $52{,}5$ phút}
+	{\True Phương sai của mẫu số liệu ghép nhóm trên bằng $1251$}
+	{Sau một tháng thực hiện nội quy hạn chế dùng điện thoại, thời gian sử dụng của mỗi học sinh đều giảm $25\%$ so với trước (đầu mút các nhóm cũng giảm $25\%$ tương ứng, tần số giữ nguyên). Khi đó phương sai của mẫu số liệu ghép nhóm mới giảm $25\%$ so với phương sai của mẫu số liệu ban đầu}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $R = 150 - 0 = 150$ phút.
+			\itemch Đúng. $Q_1 = 30 + \dfrac{10-6}{8}\cdot 30 = 45$, $Q_3 = 90 + \dfrac{30-28}{8}\cdot 30 = 97{,}5 \Rightarrow \Delta_Q = 52{,}5$ phút.
+			\itemch Đúng. Giá trị đại diện là $15; 45; 75; 105; 135$. Ta có $\bar{x} = 72$, $s^2 = 6435 - 72^2 = 1251$.
+			\itemch Sai. Giảm $25\%$ (nhân $0{,}75$) làm phương sai nhân $0{,}75^2 = 0{,}5625$, tức giảm $43{,}75\%$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.}
+	\textit{Thí sinh trả lời từ câu 1 đến câu 6.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2026-2027-SoGDDT-QuangNinh-0102-P3]
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Trong không gian $Oxyz$, cho ba điểm $A(2;1;-1)$, $B(2;5;2)$ và $C(5;1;3)$. Tính chu vi của tam giác $ABC$ (kết quả làm tròn đến hàng phần mười).
+	\shortans{15,1}
+	\loigiai{
+		Ta có $AB = \sqrt{0+16+9} = 5$, $AC = \sqrt{9+0+16} = 5$, $BC = \sqrt{9+16+1} = \sqrt{26}$.\\
+		Chu vi tam giác $ABC$ là $10 + \sqrt{26} \approx 15{,}1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Chiều dài của $40$ con cá chim vây vàng nuôi lồng bè trên vịnh Hạ Long khi thu hoạch được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Chiều dài (cm) & $[20;24)$ & $[24;28)$ & $[28;32)$ & $[32;36)$ & $[36;40)$ \\
+			\hline
+			Số con & $4$ & $10$ & $13$ & $9$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến hàng phần trăm).
+	\shortans{4,52}
+	\loigiai{
+		Giá trị đại diện là $22; 26; 30; 34; 38$. Số trung bình $\bar{x} = \dfrac{4\cdot 22 + 10\cdot 26 + 13\cdot 30 + 9\cdot 34 + 4\cdot 38}{40} = 29{,}9$.\\
+		Phương sai $s^2 = \dfrac{4\cdot 22^2 + 10\cdot 26^2 + 13\cdot 30^2 + 9\cdot 34^2 + 4\cdot 38^2}{40} - 29{,}9^2 = 20{,}39$.\\
+		Độ lệch chuẩn $s = \sqrt{20{,}39} \approx 4{,}52$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Cho hàm số $y = 2x^3 - 6x + 1$ có đồ thị $(C)$. Gọi $A, B$ là hai điểm cực trị của $(C)$. Tính độ dài đoạn thẳng $AB$ (kết quả làm tròn đến hàng phần trăm).
+	\shortans{8,25}
+	\loigiai{
+		Ta có $y' = 6x^2 - 6 = 0 \Leftrightarrow x = \pm 1$. Hai điểm cực trị là $A(-1;5)$ và $B(1;-3)$.\\
+		Độ dài $AB = \sqrt{(1-(-1))^2 + (-3-5)^2} = \sqrt{4 + 64} = 2\sqrt{17} \approx 8{,}25$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Tại một cảng biển, trong khoảng thời gian từ $0$ giờ đến $10$ giờ của một ngày, độ cao mực nước (tính bằng mét) so với mực nước chuẩn được mô hình hóa bởi hàm số
+	$$h(t) = -\dfrac{t^3}{250} + \dfrac{3t^2}{50} + \dfrac{1}{2}, \quad 0 \le t \le 10,$$
+	trong đó $t$ là thời gian tính bằng giờ. Đạo hàm $h'(t)$ biểu thị tốc độ dâng của mực nước tại thời điểm $t$ (tính bằng m/giờ). Trong khoảng thời gian trên, tốc độ dâng lớn nhất của mực nước là bao nhiêu cm/giờ?
+	\shortans{30}
+	\loigiai{
+		Tốc độ dâng $v(t) = h'(t) = -\dfrac{3t^2}{250} + \dfrac{3t}{25}$. Ta có $v'(t) = -\dfrac{3t}{125} + \dfrac{3}{25} = 0 \Leftrightarrow t = 5 \in [0;10]$.\\
+		Tốc độ dâng lớn nhất là $v(5) = -\dfrac{75}{250} + \dfrac{15}{25} = 0{,}3\text{ (m/giờ)} = 30\text{ (cm/giờ)}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Một khung kim loại có dạng tứ diện $ABCD$ với $AB = CD = 50\text{ cm}$, $AC = BD = 60\text{ cm}$ và $AD = BC = 70\text{ cm}$. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $MA, MB, MC, MD$ để gia cố khung. Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?
+	\shortans{148}
+	\loigiai{
+		Tứ diện gần đều $ABCD$ nội tiếp hình hộp chữ nhật kích thước $a,b,c$ có $a^2+b^2+c^2 = \dfrac{50^2+60^2+70^2}{2} = 5500$.\\
+		Tâm $O$ của hình hộp có $R = OA = OB = OC = OD = \dfrac{\sqrt{5500}}{2}$.\\
+		Tương tự, $\min(MA+MB+MC+MD) = 4R = 2\sqrt{5500} \approx 148{,}32 \approx 148\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Trong không gian với hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), mặt phẳng $(Oxy)$ là mặt nước biển, trục $Oz$ hướng thẳng đứng lên trên. Một tuyến phao quan trắc môi trường là đường thẳng $\Delta$ nằm trên mặt nước, đi qua gốc tọa độ $O$ và điểm $Q(45;60;0)$. Một thiết bị bay không người lái (drone) xuất phát từ trạm $A(62;16;30)$ trên một hòn đảo, bay thẳng xuống lấy mẫu nước biển tại một điểm $M$ trên tuyến phao $\Delta$, rồi bay thẳng đến điểm $B(65;145;12)$ trên boong một tàu nghiên cứu đang neo đậu để giao mẫu. Coi drone và các vị trí trên như các điểm. Quãng đường bay $AM + MB$ ngắn nhất của drone là bao nhiêu mét (kết quả làm tròn đến hàng đơn vị)?
+	\shortans{136}
+	\loigiai{
+		Đường thẳng $\Delta$ qua $O$ có vectơ chỉ phương $\vec{u} = (3;4;0)$.\\
+		Hình chiếu của $A$ lên $\Delta$ là $H_A(30;40;0)$ (ứng với $t_A = 10$), có $d_A = AH_A = \sqrt{32^2+(-24)^2+30^2} = 50$.\\
+		Hình chiếu của $B$ lên $\Delta$ là $H_B(93;124;0)$ (ứng với $t_B = 31$), có $d_B = BH_B = \sqrt{(-28)^2+21^2+12^2} = 37$.\\
+		Khoảng cách $H_AH_B = \sqrt{63^2 + 84^2} = 105$.\\
+		Suy ra $\min(AM+MB) = \sqrt{105^2 + (50+37)^2} = \sqrt{18594} \approx 136{,}36 \approx 136\text{ m}$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

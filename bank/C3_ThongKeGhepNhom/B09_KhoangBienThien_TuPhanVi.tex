@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 9. Khoảng biến thiên và khoảng tứ phân vị
-% Tổng số câu: 3 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 8 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (3 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (7 câu) ----------
 \begin{ex}%[2D3N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Khảo sát thời gian (đơn vị: phút) truy cập internet trong một ngày của $100$ học sinh lớp 12, người ta thu được mẫu số liệu ghép nhóm như sau:
 	\begin{center}
@@ -48,6 +48,62 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D3N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Thời gian tự học ở nhà mỗi ngày của $40$ học sinh lớp 12 được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ & $[100;120)$ \\
+			\hline
+			Số học sinh & $4$ & $9$ & $14$ & $9$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng
+	\choice
+	{\True $100$}
+	{$120$}
+	{$14$}
+	{$80$}
+	\loigiai{
+		Khoảng biến thiên của mẫu số liệu ghép nhóm là $R = 120 - 20 = 100$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Số tiền (đơn vị: nghìn đồng) mà $50$ học sinh chi cho bữa sáng trong một tuần được thống kê như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Số tiền (nghìn đồng) & $[0;50)$ & $[50;100)$ & $[100;150)$ & $[150;200)$ & $[200;250)$ \\
+			\hline
+			Số học sinh & $3$ & $9$ & $18$ & $12$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+	\choice
+	{\True $250$}
+	{$200$}
+	{$18$}
+	{$50$}
+	\loigiai{
+		Khoảng biến thiên $R = 250 - 0 = 250$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Khoảng biến thiên $R$ của mẫu số liệu ghép nhóm là hiệu số giữa
+	\choice
+	{giá trị đại diện lớn nhất và giá trị đại diện nhỏ nhất}
+	{tứ phân vị thứ ba $Q_3$ và tứ phân vị thứ nhất $Q_1$}
+	{độ lệch chuẩn và số trung bình}
+	{\True đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên}
+	\loigiai{
+		Theo định nghĩa, khoảng biến thiên của mẫu số liệu ghép nhóm là hiệu giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên.
+	}
+\end{ex}
+
 \begin{ex}%[2D3N1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Cho mẫu số liệu ghép nhóm có các tứ phân vị thứ nhất, thứ hai, thứ ba lần lượt là $Q_1, Q_2, Q_3$. Khoảng tứ phân vị của mẫu số liệu ghép nhóm đã cho bằng
 	\choice
@@ -57,5 +113,55 @@
 	{\True $Q_3 - Q_1$}
 	\loigiai{
 		Khoảng tứ phân vị là $\Delta_Q = Q_3 - Q_1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Số tiền (đơn vị: nghìn đồng) mà $50$ học sinh chi cho bữa sáng trong một tuần được thống kê như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Số tiền (nghìn đồng) & $[0;50)$ & $[50;100)$ & $[100;150)$ & $[150;200)$ & $[200;250)$ \\
+			\hline
+			Số học sinh & $3$ & $9$ & $18$ & $12$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ nhất của mẫu số liệu trên thuộc nhóm nào?
+	\choice
+	{$[50;100)$}
+	{$[0;50)$}
+	{\True $[100;150)$}
+	{$[150;200)$}
+	\loigiai{
+		Ta có $\dfrac{n}{4} = \dfrac{50}{4} = 12{,}5$. Tần số tích lũy các nhóm lần lượt là $3; 12; 30; 42; 50$.\\
+		Vì $12 < 12{,}5 \le 30$ nên tứ phân vị thứ nhất thuộc nhóm $[100;150)$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (1 câu) ----------
+\begin{ex}%[2D3H1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Thống kê điểm thi môn Toán của $50$ học sinh lớp 12A được ghi lại trong bảng số liệu ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Điểm số & $[5;6)$ & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10]$ \\
+			\hline
+			Số học sinh & $6$ & $14$ & $18$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Cỡ mẫu $n = 50$}
+	{\True Nhóm chứa mốt của mẫu số liệu là nhóm $[7;8)$}
+	{\True Số trung bình của mẫu số liệu ghép nhóm là $7{,}3$ điểm}
+	{Khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm lớn hơn $1{,}6$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $n = 6 + 14 + 18 + 8 + 4 = 50$.
+			\itemch Đúng. Nhóm $[7;8)$ có tần số lớn nhất là $18$.
+			\itemch Đúng. $\bar{x} = \dfrac{6\cdot 5{,}5 + 14\cdot 6{,}5 + 18\cdot 7{,}5 + 8\cdot 8{,}5 + 4\cdot 9{,}5}{50} = \dfrac{365}{50} = 7{,}3$.
+			\itemch Sai. $Q_1 = 6 + \dfrac{12{,}5 - 6}{14}\cdot 1 \approx 6{,}464$; $Q_3 = 7 + \dfrac{37{,}5 - 20}{18}\cdot 1 \approx 7{,}972 \Rightarrow \Delta_Q \approx 1{,}51 < 1{,}6$.
+		\end{itemchoice}
 	}
 \end{ex}

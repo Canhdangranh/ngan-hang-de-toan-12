@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 10. Phương sai và độ lệch chuẩn
-% Tổng số câu: 5 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 14 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (2 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (6 câu) ----------
 \begin{ex}%[2D3N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Cho một mẫu số liệu ghép nhóm có phương sai bằng $0{,}25$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đã cho bằng
 	\choice
@@ -28,7 +28,55 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (2 câu) ----------
+\begin{ex}%[2D3N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Cho mẫu số liệu ghép nhóm gồm $k$ nhóm, nhóm thứ $i$ có giá trị đại diện $x_i$ và tần số $m_i$ ($i=1,2,\dots,k$); cỡ mẫu $n = m_1 + \dots + m_k$ và số trung bình là $\bar{x}$. Độ lệch chuẩn của mẫu số liệu được tính theo công thức nào dưới đây?
+	\choice
+	{$s = \dfrac{1}{n}\left[m_1(x_1-\bar{x})^2 + \dots + m_k(x_k-\bar{x})^2\right]$}
+	{$s = \dfrac{1}{n}\left[m_1|x_1-\bar{x}| + \dots + m_k|x_k-\bar{x}|\right]$}
+	{\True $s = \sqrt{\dfrac{1}{n}\left[m_1(x_1-\bar{x})^2 + \dots + m_k(x_k-\bar{x})^2\right]}$}
+	{$s = \sqrt{\dfrac{1}{n}\left[m_1(x_1-\bar{x}) + \dots + m_k(x_k-\bar{x})\right]}$}
+	\loigiai{
+		Độ lệch chuẩn là căn bậc hai của phương sai: $s = \sqrt{\dfrac{1}{n}\left[m_1(x_1-\bar{x})^2 + \dots + m_k(x_k-\bar{x})^2\right]}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Một mẫu số liệu ghép nhóm có cỡ mẫu $n$, số trung bình $\bar{x} = 10$ và $\dfrac{1}{n}\sum\limits_{i=1}^{k} n_i x_i^2 = 109$. Phương sai của mẫu số liệu đó bằng
+	\choice
+	{$99$}
+	{$3$}
+	{$19$}
+	{\True $9$}
+	\loigiai{
+		Phương sai $s^2 = \dfrac{1}{n}\sum\limits_{i=1}^{k} n_i x_i^2 - \bar{x}^2 = 109 - 10^2 = 9$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Cho mẫu số liệu ghép nhóm về thời gian tự học (giờ/tuần) của $40$ học sinh có phương sai $s^2 = 4{,}84$. Độ lệch chuẩn $s$ của mẫu số liệu bằng
+	\choice
+	{$4{,}84$}
+	{\True $2{,}2$}
+	{$2{,}34$}
+	{$1{,}8$}
+	\loigiai{
+		Độ lệch chuẩn $s = \sqrt{4{,}84} = 2{,}2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Khi so sánh mức độ rủi ro của hai danh mục đầu tư $A$ và $B$ có cùng lợi nhuận trung bình, danh mục nào có độ lệch chuẩn nhỏ hơn thì
+	\choice
+	{có mức độ rủi ro cao hơn}
+	{có mức lợi nhuận cao hơn}
+	{\True có mức độ rủi ro thấp hơn (lợi nhuận đồng đều hơn)}
+	{không thể so sánh được}
+	\loigiai{
+		Độ lệch chuẩn càng nhỏ thì số liệu càng ít phân tán quanh số trung bình, nên mức độ rủi ro thấp hơn.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (4 câu) ----------
 \begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Kiểm tra khối lượng $50$ gói cà phê của một dây chuyền đóng gói, người ta thu được mẫu số liệu ghép nhóm như sau:
 	\begin{center}
@@ -90,7 +138,59 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (1 câu) ----------
+\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Thời gian sử dụng điện thoại di động mỗi ngày của $40$ học sinh một lớp được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ \\
+			\hline
+			Số học sinh & $6$ & $8$ & $14$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng $150$ phút}
+	{\True Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng $52{,}5$ phút}
+	{\True Phương sai của mẫu số liệu ghép nhóm trên bằng $1251$}
+	{Sau một tháng thực hiện nội quy hạn chế dùng điện thoại, thời gian sử dụng của mỗi học sinh đều giảm $25\%$ so với trước (đầu mút các nhóm cũng giảm $25\%$ tương ứng, tần số giữ nguyên). Khi đó phương sai của mẫu số liệu ghép nhóm mới giảm $25\%$ so với phương sai của mẫu số liệu ban đầu}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $R = 150 - 0 = 150$ phút.
+			\itemch Đúng. $Q_1 = 30 + \dfrac{10-6}{8}\cdot 30 = 45$, $Q_3 = 90 + \dfrac{30-28}{8}\cdot 30 = 97{,}5 \Rightarrow \Delta_Q = 52{,}5$ phút.
+			\itemch Đúng. Giá trị đại diện là $15; 45; 75; 105; 135$. Ta có $\bar{x} = 72$, $s^2 = 6435 - 72^2 = 1251$.
+			\itemch Sai. Giảm $25\%$ (nhân $0{,}75$) làm phương sai nhân $0{,}75^2 = 0{,}5625$, tức giảm $43{,}75\%$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Nhiệt độ trung bình (đơn vị: $^\circ\text{C}$) của $40$ ngày tại một trạm khí tượng được thống kê như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Nhiệt độ ($^\circ\text{C}$) & $[14;16)$ & $[16;18)$ & $[18;20)$ & $[20;22)$ \\
+			\hline
+			Số ngày & $4$ & $16$ & $12$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Tứ phân vị thứ nhất của mẫu số liệu thuộc nhóm $[16;18)$}
+	{Khoảng biến thiên của mẫu số liệu bằng $6^\circ\text{C}$}
+	{\True Số trung bình của mẫu số liệu bằng $18{,}2^\circ\text{C}$}
+	{Độ lệch chuẩn của mẫu số liệu lớn hơn $2$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $\dfrac{n}{4} = 10$, tần số tích lũy $4; 20; 32; 40$ nên $Q_1 \in [16;18)$.
+			\itemch Sai. Khoảng biến thiên $R = 22 - 14 = 8^\circ\text{C}$.
+			\itemch Đúng. $\bar{x} = \dfrac{4\cdot 15 + 16\cdot 17 + 12\cdot 19 + 8\cdot 21}{40} = \dfrac{728}{40} = 18{,}2^\circ\text{C}$.
+			\itemch Sai. $s^2 = \dfrac{4\cdot 15^2 + 16\cdot 17^2 + 12\cdot 19^2 + 8\cdot 21^2}{40} - 18{,}2^2 = 3{,}36 \Rightarrow s \approx 1{,}83 < 2$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (4 câu) ----------
 \begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Khối lượng của $40$ con cá song (cá mú) nuôi lồng bè trên vịnh Bái Tử Long khi thu hoạch được thống kê trong bảng sau:
 	\begin{center}
@@ -109,5 +209,63 @@
 		Số trung bình $\bar{x} = \dfrac{5\cdot 1{,}25 + 9\cdot 1{,}75 + 14\cdot 2{,}25 + 8\cdot 2{,}75 + 4\cdot 3{,}25}{40} = \dfrac{88{,}5}{40} = 2{,}2125$.\\
 		Phương sai $s^2 = \dfrac{5\cdot 1{,}25^2 + 9\cdot 1{,}75^2 + 14\cdot 2{,}25^2 + 8\cdot 2{,}75^2 + 4\cdot 3{,}25^2}{40} - 2{,}2125^2 = 5{,}225 - 4{,}89515625 = 0{,}32984375$.\\
 		Độ lệch chuẩn $s = \sqrt{s^2} \approx 0{,}57$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Chiều dài của $40$ con cá chim vây vàng nuôi lồng bè trên vịnh Hạ Long khi thu hoạch được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Chiều dài (cm) & $[20;24)$ & $[24;28)$ & $[28;32)$ & $[32;36)$ & $[36;40)$ \\
+			\hline
+			Số con & $4$ & $10$ & $13$ & $9$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến hàng phần trăm).
+	\shortans{4,52}
+	\loigiai{
+		Giá trị đại diện là $22; 26; 30; 34; 38$. Số trung bình $\bar{x} = \dfrac{4\cdot 22 + 10\cdot 26 + 13\cdot 30 + 9\cdot 34 + 4\cdot 38}{40} = 29{,}9$.\\
+		Phương sai $s^2 = \dfrac{4\cdot 22^2 + 10\cdot 26^2 + 13\cdot 30^2 + 9\cdot 34^2 + 4\cdot 38^2}{40} - 29{,}9^2 = 20{,}39$.\\
+		Độ lệch chuẩn $s = \sqrt{20{,}39} \approx 4{,}52$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Số cuốn sách mỗi học sinh đọc trong một năm của $40$ học sinh được ghép nhóm như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Số cuốn sách & $[1;3)$ & $[3;5)$ & $[5;7)$ & $[7;9)$ & $[9;11)$ \\
+			\hline
+			Số học sinh & $6$ & $10$ & $14$ & $6$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính phương sai của mẫu số liệu ghép nhóm trên.
+	\shortans{5,44}
+	\loigiai{
+		Giá trị đại diện là $2; 4; 6; 8; 10$. Số trung bình $\bar{x} = \dfrac{6\cdot 2 + 10\cdot 4 + 14\cdot 6 + 6\cdot 8 + 4\cdot 10}{40} = 5{,}6$.\\
+		Phương sai $s^2 = \dfrac{6\cdot 4 + 10\cdot 16 + 14\cdot 36 + 6\cdot 64 + 4\cdot 100}{40} - 5{,}6^2 = 36{,}8 - 31{,}36 = 5{,}44$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Một nông trường đo chiều cao (đơn vị mét) của $100$ cây bạch đàn và thu được mẫu số liệu ghép nhóm như bảng sau. Tính độ lệch chuẩn của mẫu số liệu (làm tròn đến hàng phần mười).
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Chiều cao (m) & $[8;10)$ & $[10;12)$ & $[12;14)$ & $[14;16)$ & $[16;18)$ \\
+			\hline
+			Số cây & $10$ & $25$ & $35$ & $20$ & $10$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\shortans{2,2}
+	\loigiai{
+		Giá trị đại diện là $9; 11; 13; 15; 17$. Số trung bình $\bar{x} = \dfrac{10\cdot 9 + 25\cdot 11 + 35\cdot 13 + 20\cdot 15 + 10\cdot 17}{100} = 12{,}9$.\\
+		Phương sai $s^2 = \dfrac{10\cdot 81 + 25\cdot 121 + 35\cdot 169 + 20\cdot 225 + 10\cdot 289}{100} - 12{,}9^2 = 171{,}4 - 166{,}41 = 4{,}99$.\\
+		Độ lệch chuẩn $s = \sqrt{4{,}99} \approx 2{,}2$.
 	}
 \end{ex}

@@ -1,9 +1,47 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 1. Tính đơn điệu và cực trị của hàm số
-% Tổng số câu: 6 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 15 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (3 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (9 câu) ----------
+\begin{ex}%[2D1N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Cho hàm số $y = x^3 - 3x + 2$. Hàm số đồng biến trên khoảng nào dưới đây?
+	\choice
+	{$(-1;1)$}
+	{\True $(-\infty;-1)$}
+	{$(-1;+\infty)$}
+	{$(0;2)$}
+	\loigiai{
+		Ta có $y' = 3x^2 - 3 > 0 \Leftrightarrow x < -1$ hoặc $x > 1$. Vậy hàm số đồng biến trên $(-\infty;-1)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Gọi $y_{\text{CĐ}}$, $y_{\text{CT}}$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số $y = x^3 - 3x^2 - 9x + 5$. Giá trị của $y_{\text{CĐ}} - y_{\text{CT}}$ bằng
+	\choice
+	{$-32$}
+	{\True $32$}
+	{$12$}
+	{$16$}
+	\loigiai{
+		Ta có $y' = 3x^2 - 6x - 9 = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.\\
+		Khi đó $y_{\text{CĐ}} = y(-1) = 10$ và $y_{\text{CT}} = y(3) = -22$. Suy ra $y_{\text{CĐ}} - y_{\text{CT}} = 10 - (-22) = 32$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Giá trị cực tiểu của hàm số $y = \dfrac{x^2 - x + 1}{x - 1}$ bằng
+	\choice
+	{$-1$}
+	{$1$}
+	{\True $3$}
+	{$2$}
+	\loigiai{
+		Ta có $y = x + \dfrac{1}{x-1}$, $y' = 1 - \dfrac{1}{(x-1)^2} = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.\\
+		Tại $x = 2$, $y'$ đổi dấu từ âm sang dương nên $y_{\text{CT}} = y(2) = 3$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1N1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	\immini{
 		Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?
@@ -52,6 +90,53 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D1N1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	\immini{
+		Cho hàm số $y=f(x)$ có đồ thị là đường cong như hình bên. Giá trị cực tiểu của hàm số đã cho bằng
+		\choice
+		{$3$}
+		{$1$}
+		{\True $-1$}
+		{$-3$}
+	}{
+		\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize]
+			\draw[->] (-2.2,0) -- (2.5,0) node[below]{$x$};
+			\draw[->] (0,-1.8) -- (0,3.8) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-1.95:1.95] plot (\x, {(\x)^3 - 3*(\x) + 1});
+			\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,3) -- (0,3) node[right]{$3$};
+			\draw[dashed] (1,0) node[above]{$1$} -- (1,-1) -- (0,-1) node[left]{$-1$};
+			\node[right] at (0,1) {$1$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, hàm số đạt cực tiểu tại điểm $(1;-1)$ nên giá trị cực tiểu của hàm số bằng $-1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	\immini{
+		Cho hàm số bậc ba $y=f(x)$ có đồ thị là đường cong trong hình bên. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?
+		\choice
+		{$(-\infty;0)$}
+		{$(2;+\infty)$}
+		{$(-4;0)$}
+		{\True $(0;2)$}
+	}{
+		\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize]
+			\draw[->] (-1.4,0) -- (3.6,0) node[below]{$x$};
+			\draw[->] (0,-4.5) -- (0,1.6) node[left]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-1.05:3.12] plot (\x, {(\x)^3 - 3*(\x)^2});
+			\draw[dashed] (2,0) node[above]{$2$} -- (2,-4) -- (0,-4) node[left]{$-4$};
+			\node[below right] at (3,0) {$3$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, trên khoảng $(0;2)$ đồ thị đi xuống từ trái sang phải nên hàm số nghịch biến trên $(0;2)$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1N1-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Cho hàm số $y=f(x)$ có bảng biến thiên như hình dưới đây:
 	\begin{center}
@@ -74,7 +159,28 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (1 câu) ----------
+\begin{ex}%[2D1N1-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như hình bên. Hàm số đã cho đạt cực đại tại điểm
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.0, espcl=2.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/1.8}
+			{$-\infty$, $-2$, $3$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$4$, -/$-1$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $x = -2$}
+	{$x = 4$}
+	{$x = 3$}
+	{$x = -1$}
+	\loigiai{
+		Từ bảng biến thiên, $y'$ đổi dấu từ dương sang âm khi đi qua $x = -2$ nên hàm số đạt cực đại tại điểm $x = -2$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (2 câu) ----------
 \begin{ex}%[2D1H1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Cho hàm số $y = f(x) = \dfrac{x+1}{x-5}$.
 	\choiceTF
@@ -92,7 +198,25 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (2 câu) ----------
+\begin{ex}%[2D1H1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Cho hàm số $y = f(x) = -x^3 + 3x^2 + 9x - 2$.
+	\choiceTF
+	{\True Hàm số đồng biến trên khoảng $(-1;3)$}
+	{\True Hàm số đạt cực tiểu tại $x = -1$}
+	{Điểm cực đại của đồ thị hàm số là $(3;23)$}
+	{Giá trị nhỏ nhất của hàm số trên đoạn $[-2;4]$ bằng $0$}
+	\loigiai{
+		Ta có $f'(x) = -3x^2 + 6x + 9 = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.
+		\begin{itemchoice}
+			\itemch Đúng. Với $x \in (-1;3)$ thì $f'(x) > 0$ nên hàm số đồng biến trên $(-1;3)$.
+			\itemch Đúng. Qua $x = -1$, $f'(x)$ đổi dấu từ âm sang dương nên hàm số đạt cực tiểu tại $x = -1$.
+			\itemch Sai. $f(3) = -27 + 27 + 27 - 2 = 25$, nên điểm cực đại của đồ thị là $(3;25)$.
+			\itemch Sai. Tính $f(-2) = 0$, $f(-1) = -7$, $f(3) = 25$, $f(4) = 18$. Vậy $\min\limits_{[-2;4]} f(x) = -7 \neq 0$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (4 câu) ----------
 \begin{ex}%[2D1H1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x(x^2 - 25)$, $\forall x \in \mathbb{R}$. Hàm số $y = f(x)$ có tất cả bao nhiêu điểm cực trị?
 	\shortans{3}
@@ -111,5 +235,24 @@
 		Ta có $y' = 3x^2 - 6x = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.\\
 		Hai điểm cực trị của $(C)$ là $A(0;4)$ và $B(2;0)$.\\
 		Độ dài đoạn thẳng $AB = \sqrt{(2-0)^2 + (0-4)^2} = \sqrt{20} = 2\sqrt{5} \approx 4{,}47$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Cho hàm số $y = 2x^3 - 6x + 1$ có đồ thị $(C)$. Gọi $A, B$ là hai điểm cực trị của $(C)$. Tính độ dài đoạn thẳng $AB$ (kết quả làm tròn đến hàng phần trăm).
+	\shortans{8,25}
+	\loigiai{
+		Ta có $y' = 6x^2 - 6 = 0 \Leftrightarrow x = \pm 1$. Hai điểm cực trị là $A(-1;5)$ và $B(1;-3)$.\\
+		Độ dài $AB = \sqrt{(1-(-1))^2 + (-3-5)^2} = \sqrt{4 + 64} = 2\sqrt{17} \approx 8{,}25$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-4][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Tìm giá trị của tham số $m$ để hàm số $y = \dfrac{1}{3}x^3 - mx^2 + (m^2 - 4)x + 1$ đạt cực tiểu tại $x = 3$.
+	\shortans{1}
+	\loigiai{
+		Ta có $y' = x^2 - 2mx + m^2 - 4$ và $y'' = 2x - 2m$.\\
+		Điều kiện cần: $y'(3) = 9 - 6m + m^2 - 4 = 0 \Leftrightarrow m^2 - 6m + 5 = 0 \Leftrightarrow m = 1$ hoặc $m = 5$.\\
+		Điều kiện đủ (cực tiểu): $y''(3) = 6 - 2m > 0 \Leftrightarrow m < 3$. Vậy $m = 1$.
 	}
 \end{ex}

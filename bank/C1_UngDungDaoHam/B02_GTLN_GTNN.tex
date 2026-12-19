@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số
-% Tổng số câu: 2 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 6 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (2 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (5 câu) ----------
 \begin{ex}%[2D1N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Giá trị nhỏ nhất của hàm số $y = x^4 - 2x^2 + 3$ trên đoạn $[0;2]$ bằng
 	\choice
@@ -15,6 +15,32 @@
 		Ta có $y' = 4x^3 - 4x = 4x(x^2 - 1)$. Trên đoạn $[0;2]$, $y' = 0 \Leftrightarrow x = 0$ hoặc $x = 1$.\\
 		Tính các giá trị: $y(0) = 3$, $y(1) = 2$, $y(2) = 11$.\\
 		Vậy $\min\limits_{[0;2]} y = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Giá trị nhỏ nhất của hàm số $y = x^4 - 8x^2 + 1$ trên đoạn $[0;3]$ bằng
+	\choice
+	{\True $-15$}
+	{$1$}
+	{$10$}
+	{$2$}
+	\loigiai{
+		Ta có $y' = 4x^3 - 16x = 4x(x^2-4)$. Trên $[0;3]$, $y' = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.\\
+		Tính $y(0) = 1$, $y(2) = -15$, $y(3) = 10$. Vậy $\min\limits_{[0;3]} y = -15$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Giá trị lớn nhất của hàm số $f(x) = x^4 - 2x^2 + 3$ trên đoạn $[0;2]$ bằng
+	\choice
+	{$2$}
+	{$3$}
+	{$16$}
+	{\True $11$}
+	\loigiai{
+		Ta có $f'(x) = 4x^3 - 4x = 0 \Leftrightarrow x = 0$ hoặc $x = 1$ (trên $[0;2]$).\\
+		Tính $f(0) = 3$, $f(1) = 2$, $f(2) = 11$. Vậy $\max\limits_{[0;2]} f(x) = 11$.
 	}
 \end{ex}
 
@@ -39,5 +65,40 @@
 	}
 	\loigiai{
 		Trên đoạn $[-1;2]$, điểm thấp nhất của đồ thị là $(0;-1)$ nên hàm số đạt giá trị nhỏ nhất tại $x=0$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	\immini{
+		Cho hàm số $y=f(x)$ có đồ thị như hình bên. Giá trị nhỏ nhất của hàm số trên đoạn $[-3;1]$ bằng
+		\choice
+		{$3$}
+		{$-3$}
+		{\True $-1$}
+		{$1$}
+	}{
+		\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize]
+			\draw[->] (-3.5,0) -- (2.0,0) node[below]{$x$};
+			\draw[->] (0,-1.8) -- (0,3.8) node[left]{$y$};
+			\node[above right] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-3.12:1.12] plot (\x, {(\x)^3 + 3*(\x)^2 - 1});
+			\draw[dashed] (-2,0) node[below]{$-2$} -- (-2,3) -- (0,3) node[left]{$3$} -- (1,3) -- (1,0) node[below]{$1$};
+			\node[above left] at (-3,0) {$-3$};
+			\node[below right] at (0,-1) {$-1$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Trên đoạn $[-3;1]$, tung độ thấp nhất của đồ thị là $-1$ (tại $x=0$ và $x=-3$) nên giá trị nhỏ nhất bằng $-1$.
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (1 câu) ----------
+\begin{ex}%[2D1H2-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Tìm giá trị của tham số $m$ ($m \neq 1$) để giá trị nhỏ nhất của hàm số $y = \dfrac{x+m}{x+1}$ trên đoạn $[1;2]$ bằng $3$.
+	\shortans{7}
+	\loigiai{
+		Ta có $y' = \dfrac{1-m}{(x+1)^2}$.\\
+		- Nếu $m < 1$ thì hàm số đồng biến trên $[1;2] \Rightarrow \min\limits_{[1;2]} y = y(1) = \dfrac{1+m}{2} = 3 \Leftrightarrow m = 5$ (loại).\\
+		- Nếu $m > 1$ thì hàm số nghịch biến trên $[1;2] \Rightarrow \min\limits_{[1;2]} y = y(2) = \dfrac{2+m}{3} = 3 \Leftrightarrow m = 7$ (nhận).
 	}
 \end{ex}

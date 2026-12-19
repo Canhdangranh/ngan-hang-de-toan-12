@@ -1,6 +1,6 @@
 // Tự động sinh bởi scripts/bank_manager.py sync
 window.BANK_DATA = {
-  "total": 44,
+  "total": 110,
   "matrix": {
     "name": "Ma trận kiểm tra cuối HK1 Toán 12 - KNTT (Phụ lục 7)",
     "total_questions": 22,
@@ -1614,6 +1614,2216 @@ window.BANK_DATA = {
       "answer": "146",
       "solution": "Đường thẳng $\\Delta$ qua $O(0;0;0)$ có vectơ chỉ phương $\\vec{u} = (3;4;0)$, nên mọi điểm $M \\in \\Delta$ có dạng $M(3t;4t;0)$.\\\\\n\t\tGọi $H_A, H_B$ lần lượt là hình chiếu vuông góc của $A, B$ lên $\\Delta$:\n\t\t\\begin{itemize}\n\t\t\t\\item $\\overrightarrow{OA}\\cdot\\vec{u} = 78\\cdot 3 + 4\\cdot 4 = 250 \\Rightarrow t_A = \\dfrac{250}{3^2+4^2} = 10 \\Rightarrow H_A(30;40;0)$ và $d_A = AH_A = \\sqrt{48^2 + (-36)^2 + 25^2} = \\sqrt{4225} = 65$.\n\t\t\t\\item $\\overrightarrow{OB}\\cdot\\vec{u} = 58\\cdot 3 + 144\\cdot 4 = 750 \\Rightarrow t_B = \\dfrac{750}{25} = 30 \\Rightarrow H_B(90;120;0)$ và $d_B = BH_B = \\sqrt{(-32)^2 + 24^2 + 9^2} = \\sqrt{1681} = 41$.\n\t\t\\end{itemize}\n\t\tKhoảng cách dọc theo $\\Delta$ là $H_AH_B = \\sqrt{(90-30)^2 + (120-40)^2} = 100$.\\\\\n\t\tTrải phẳng hai nửa mặt phẳng bờ $\\Delta$ chứa $A$ và $B$ về hai phía khác nhau của $\\Delta$, ta được\n\t\t$$\\min(AM + MB) = \\sqrt{H_AH_B^2 + (d_A + d_B)^2} = \\sqrt{100^2 + (65 + 41)^2} = \\sqrt{21236} \\approx 145{,}73 \\approx 146\\text{ (m)}.$$",
       "rawLatex": "\\begin{ex}%[2H2C3-4][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]\n\tTrong không gian với hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), mặt phẳng $(Oxy)$ là mặt nước biển, trục $Oz$ hướng thẳng đứng lên trên. Một tuyến phao quan trắc môi trường là đường thẳng $\\Delta$ nằm trên mặt nước, đi qua gốc tọa độ $O$ và điểm $Q(60;80;0)$. Một thiết bị bay không người lái (drone) xuất phát từ trạm $A(78;4;25)$ trên một hòn đảo, bay thẳng xuống lấy mẫu nước biển tại một điểm $M$ trên tuyến phao $\\Delta$, rồi bay thẳng đến điểm $B(58;144;9)$ trên boong một tàu nghiên cứu đang neo đậu để giao mẫu. Coi drone và các vị trí trên như các điểm. Quãng đường bay $AM + MB$ ngắn nhất của drone là bao nhiêu mét (kết quả làm tròn đến hàng đơn vị)?\n\t\\shortans{146}\n\t\\loigiai{\n\t\tĐường thẳng $\\Delta$ qua $O(0;0;0)$ có vectơ chỉ phương $\\vec{u} = (3;4;0)$, nên mọi điểm $M \\in \\Delta$ có dạng $M(3t;4t;0)$.\\\\\n\t\tGọi $H_A, H_B$ lần lượt là hình chiếu vuông góc của $A, B$ lên $\\Delta$:\n\t\t\\begin{itemize}\n\t\t\t\\item $\\overrightarrow{OA}\\cdot\\vec{u} = 78\\cdot 3 + 4\\cdot 4 = 250 \\Rightarrow t_A = \\dfrac{250}{3^2+4^2} = 10 \\Rightarrow H_A(30;40;0)$ và $d_A = AH_A = \\sqrt{48^2 + (-36)^2 + 25^2} = \\sqrt{4225} = 65$.\n\t\t\t\\item $\\overrightarrow{OB}\\cdot\\vec{u} = 58\\cdot 3 + 144\\cdot 4 = 750 \\Rightarrow t_B = \\dfrac{750}{25} = 30 \\Rightarrow H_B(90;120;0)$ và $d_B = BH_B = \\sqrt{(-32)^2 + 24^2 + 9^2} = \\sqrt{1681} = 41$.\n\t\t\\end{itemize}\n\t\tKhoảng cách dọc theo $\\Delta$ là $H_AH_B = \\sqrt{(90-30)^2 + (120-40)^2} = 100$.\\\\\n\t\tTrải phẳng hai nửa mặt phẳng bờ $\\Delta$ chứa $A$ và $B$ về hai phía khác nhau của $\\Delta$, ta được\n\t\t$$\\min(AM + MB) = \\sqrt{H_AH_B^2 + (d_A + d_B)^2} = \\sqrt{100^2 + (65 + 41)^2} = \\sqrt{21236} \\approx 145{,}73 \\approx 146\\text{ (m)}.$$\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "5093cdf301",
+      "id6": "2D1N1-2",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Tính đơn điệu và cực trị của hàm số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [
+        "figures/fig_7288b9efa8f0.svg"
+      ],
+      "stem": "Cho hàm số $y=f(x)$ có đồ thị là đường cong như hình bên. Giá trị cực tiểu của hàm số đã cho bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$-1$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$-3$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Từ đồ thị, hàm số đạt cực tiểu tại điểm $(1;-1)$ nên giá trị cực tiểu của hàm số bằng $-1$.",
+      "rawLatex": "\\begin{ex}%[2D1N1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\t\\immini{\n\t\tCho hàm số $y=f(x)$ có đồ thị là đường cong như hình bên. Giá trị cực tiểu của hàm số đã cho bằng\n\t\t\\choice\n\t\t{$3$}\n\t\t{$1$}\n\t\t{\\True $-1$}\n\t\t{$-3$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.55, >=stealth, font=\\footnotesize]\n\t\t\t\\draw[->] (-2.2,0) -- (2.5,0) node[below]{$x$};\n\t\t\t\\draw[->] (0,-1.8) -- (0,3.8) node[left]{$y$};\n\t\t\t\\node[below left] at (0,0) {$O$};\n\t\t\t\\draw[thick, smooth, samples=100, domain=-1.95:1.95] plot (\\x, {(\\x)^3 - 3*(\\x) + 1});\n\t\t\t\\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,3) -- (0,3) node[right]{$3$};\n\t\t\t\\draw[dashed] (1,0) node[above]{$1$} -- (1,-1) -- (0,-1) node[left]{$-1$};\n\t\t\t\\node[right] at (0,1) {$1$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\tTừ đồ thị, hàm số đạt cực tiểu tại điểm $(1;-1)$ nên giá trị cực tiểu của hàm số bằng $-1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "bbf2e8456c",
+      "id6": "2D1N2-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "2",
+      "lessonName": "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Giá trị nhỏ nhất của hàm số $y = x^4 - 8x^2 + 1$ trên đoạn $[0;3]$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$-15$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$10$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$2$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Ta có $y' = 4x^3 - 16x = 4x(x^2-4)$. Trên $[0;3]$, $y' = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$.\\\\\n\t\tTính $y(0) = 1$, $y(2) = -15$, $y(3) = 10$. Vậy $\\min\\limits_{[0;3]} y = -15$.",
+      "rawLatex": "\\begin{ex}%[2D1N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tGiá trị nhỏ nhất của hàm số $y = x^4 - 8x^2 + 1$ trên đoạn $[0;3]$ bằng\n\t\\choice\n\t{\\True $-15$}\n\t{$1$}\n\t{$10$}\n\t{$2$}\n\t\\loigiai{\n\t\tTa có $y' = 4x^3 - 16x = 4x(x^2-4)$. Trên $[0;3]$, $y' = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$.\\\\\n\t\tTính $y(0) = 1$, $y(2) = -15$, $y(3) = 10$. Vậy $\\min\\limits_{[0;3]} y = -15$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "7abda67785",
+      "id6": "2D1N3-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "3",
+      "lessonName": "Bài 3. Đường tiệm cận của đồ thị hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Tiệm cận ngang của đồ thị hàm số $y = \\dfrac{6x-5}{2x+4}$ là đường thẳng có phương trình",
+      "options": [
+        {
+          "label": "A",
+          "text": "$x = -2$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$y = 6$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$y = -\\dfrac{5}{4}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$y = 3$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Ta có $\\lim\\limits_{x \\to \\pm\\infty} \\dfrac{6x-5}{2x+4} = \\dfrac{6}{2} = 3$ nên tiệm cận ngang là đường thẳng $y = 3$.",
+      "rawLatex": "\\begin{ex}%[2D1N3-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tTiệm cận ngang của đồ thị hàm số $y = \\dfrac{6x-5}{2x+4}$ là đường thẳng có phương trình\n\t\\choice\n\t{$x = -2$}\n\t{$y = 6$}\n\t{$y = -\\dfrac{5}{4}$}\n\t{\\True $y = 3$}\n\t\\loigiai{\n\t\tTa có $\\lim\\limits_{x \\to \\pm\\infty} \\dfrac{6x-5}{2x+4} = \\dfrac{6}{2} = 3$ nên tiệm cận ngang là đường thẳng $y = 3$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "78c0047bd6",
+      "id6": "2D1N4-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [
+        "figures/fig_21a28fab99b2.svg"
+      ],
+      "stem": "Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$y = \\dfrac{x^2-x+1}{x-1}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$y = \\dfrac{x^2+x+1}{x+1}$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$y = \\dfrac{-x^2-x-1}{x+1}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$y = \\dfrac{x^2+x-1}{x+1}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Từ đồ thị, tiệm cận đứng là $x = -1$, tiệm cận xiên là $y = x$, đồ thị qua $(0;1)$ và cực đại $(-2;-3)$.\\\\\n\t\tHàm số $y = \\dfrac{x^2+x+1}{x+1} = x + \\dfrac{1}{x+1}$ thỏa mãn đầy đủ các điều kiện trên.",
+      "rawLatex": "\\begin{ex}%[2D1N4-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\t\\immini{\n\t\tĐường cong trong hình bên là đồ thị của hàm số nào dưới đây?\n\t\t\\choice\n\t\t{$y = \\dfrac{x^2-x+1}{x-1}$}\n\t\t{\\True $y = \\dfrac{x^2+x+1}{x+1}$}\n\t\t{$y = \\dfrac{-x^2-x-1}{x+1}$}\n\t\t{$y = \\dfrac{x^2+x-1}{x+1}$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.5, >=stealth, font=\\footnotesize]\n\t\t\t\\draw[->] (-4.2,0) -- (2.2,0) node[below]{$x$};\n\t\t\t\\draw[->] (0,-5.0) -- (0,3.2) node[right]{$y$};\n\t\t\t\\node[below right] at (0,0) {$O$};\n\t\t\t\\draw[dashed] (-1,-5.0) -- (-1,3.0);\n\t\t\t\\draw[dashed] (-4.0,-4.0) -- (2.0,2.0);\n\t\t\t\\draw[dashed] (-2,0) node[above]{$-2$} -- (-2,-3) -- (0,-3) node[right]{$-3$};\n\t\t\t\\node[above left] at (-1,0) {$-1$};\n\t\t\t\\node[left] at (0,1) {$1$};\n\t\t\t\\draw[thick, smooth, samples=80, domain=-4.0:-1.25] plot (\\x, {((\\x)^2 + \\x + 1)/(\\x + 1)});\n\t\t\t\\draw[thick, smooth, samples=80, domain=-0.65:2.0] plot (\\x, {((\\x)^2 + \\x + 1)/(\\x + 1)});\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\tTừ đồ thị, tiệm cận đứng là $x = -1$, tiệm cận xiên là $y = x$, đồ thị qua $(0;1)$ và cực đại $(-2;-3)$.\\\\\n\t\tHàm số $y = \\dfrac{x^2+x+1}{x+1} = x + \\dfrac{1}{x+1}$ thỏa mãn đầy đủ các điều kiện trên.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "96a5399b1b",
+      "id6": "2H2N1-1",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "1",
+      "lessonName": "Bài 6. Vectơ trong không gian",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Vectơ nào dưới đây ngược hướng với vectơ $\\overrightarrow{BC}$?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\overrightarrow{DA}$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$\\overrightarrow{AD}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\overrightarrow{AB}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\overrightarrow{DC}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Vì $ABCD$ là hình chữ nhật nên $\\overrightarrow{BC} = \\overrightarrow{AD}$, do đó vectơ ngược hướng với $\\overrightarrow{BC}$ là $\\overrightarrow{DA}$.",
+      "rawLatex": "\\begin{ex}%[2H2N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Vectơ nào dưới đây ngược hướng với vectơ $\\overrightarrow{BC}$?\n\t\\choice\n\t{\\True $\\overrightarrow{DA}$}\n\t{$\\overrightarrow{AD}$}\n\t{$\\overrightarrow{AB}$}\n\t{$\\overrightarrow{DC}$}\n\t\\loigiai{\n\t\tVì $ABCD$ là hình chữ nhật nên $\\overrightarrow{BC} = \\overrightarrow{AD}$, do đó vectơ ngược hướng với $\\overrightarrow{BC}$ là $\\overrightarrow{DA}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "de49b116b7",
+      "id6": "2H2N1-1",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "1",
+      "lessonName": "Bài 6. Vectơ trong không gian",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Cho hình lăng trụ tam giác $ABC.A'B'C'$. Vectơ $\\overrightarrow{AC} + \\overrightarrow{C'B'}$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\overrightarrow{AC'}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\overrightarrow{BA}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\overrightarrow{A'B}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\overrightarrow{AB}$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Vì $BCC'B'$ là hình bình hành nên $\\overrightarrow{C'B'} = \\overrightarrow{CB}$. Suy ra $\\overrightarrow{AC} + \\overrightarrow{C'B'} = \\overrightarrow{AC} + \\overrightarrow{CB} = \\overrightarrow{AB}$.",
+      "rawLatex": "\\begin{ex}%[2H2N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tCho hình lăng trụ tam giác $ABC.A'B'C'$. Vectơ $\\overrightarrow{AC} + \\overrightarrow{C'B'}$ bằng\n\t\\choice\n\t{$\\overrightarrow{AC'}$}\n\t{$\\overrightarrow{BA}$}\n\t{$\\overrightarrow{A'B}$}\n\t{\\True $\\overrightarrow{AB}$}\n\t\\loigiai{\n\t\tVì $BCC'B'$ là hình bình hành nên $\\overrightarrow{C'B'} = \\overrightarrow{CB}$. Suy ra $\\overrightarrow{AC} + \\overrightarrow{C'B'} = \\overrightarrow{AC} + \\overrightarrow{CB} = \\overrightarrow{AB}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "142201a914",
+      "id6": "2H2H1-2",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "1",
+      "lessonName": "Bài 6. Vectơ trong không gian",
+      "level": "H",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $3$. Tích vô hướng $\\overrightarrow{A'B}\\cdot\\overrightarrow{A'D}$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$18$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$9$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$9\\sqrt{2}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$0$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Ta có $A'B = A'D = BD = 3\\sqrt{2}$ nên tam giác $A'BD$ đều, suy ra $\\widehat{BA'D} = 60^\\circ$.\\\\\n\t\tDo đó $\\overrightarrow{A'B}\\cdot\\overrightarrow{A'D} = 3\\sqrt{2}\\cdot 3\\sqrt{2}\\cdot\\cos 60^\\circ = 9$.",
+      "rawLatex": "\\begin{ex}%[2H2H1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tCho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $3$. Tích vô hướng $\\overrightarrow{A'B}\\cdot\\overrightarrow{A'D}$ bằng\n\t\\choice\n\t{$18$}\n\t{\\True $9$}\n\t{$9\\sqrt{2}$}\n\t{$0$}\n\t\\loigiai{\n\t\tTa có $A'B = A'D = BD = 3\\sqrt{2}$ nên tam giác $A'BD$ đều, suy ra $\\widehat{BA'D} = 60^\\circ$.\\\\\n\t\tDo đó $\\overrightarrow{A'B}\\cdot\\overrightarrow{A'D} = 3\\sqrt{2}\\cdot 3\\sqrt{2}\\cdot\\cos 60^\\circ = 9$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "9248745cc8",
+      "id6": "2H2N2-1",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 7. Hệ trục tọa độ trong không gian",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(-2;4;5)$ trên mặt phẳng $(Oyz)$ là điểm có tọa độ",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(-2;4;0)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(-2;0;5)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$(0;4;5)$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$(0;4;0)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Hình chiếu vuông góc của điểm $M(x;y;z)$ trên mặt phẳng $(Oyz)$ là $(0;y;z) = (0;4;5)$.",
+      "rawLatex": "\\begin{ex}%[2H2N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tTrong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(-2;4;5)$ trên mặt phẳng $(Oyz)$ là điểm có tọa độ\n\t\\choice\n\t{$(-2;4;0)$}\n\t{$(-2;0;5)$}\n\t{\\True $(0;4;5)$}\n\t{$(0;4;0)$}\n\t\\loigiai{\n\t\tHình chiếu vuông góc của điểm $M(x;y;z)$ trên mặt phẳng $(Oyz)$ là $(0;y;z) = (0;4;5)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e0dfdc99e6",
+      "id6": "2H2N3-2",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho hai điểm $A(-1;3;2)$ và $B(5;1;-4)$. Trung điểm của đoạn thẳng $AB$ có tọa độ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(4;4;-2)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(3;-1;-3)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$(6;-2;-6)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(2;2;-1)$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Trung điểm $I$ của $AB$ có tọa độ $I\\left(\\dfrac{-1+5}{2}; \\dfrac{3+1}{2}; \\dfrac{2-4}{2}\\right) = (2;2;-1)$.",
+      "rawLatex": "\\begin{ex}%[2H2N3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tTrong không gian $Oxyz$, cho hai điểm $A(-1;3;2)$ và $B(5;1;-4)$. Trung điểm của đoạn thẳng $AB$ có tọa độ là\n\t\\choice\n\t{$(4;4;-2)$}\n\t{$(3;-1;-3)$}\n\t{$(6;-2;-6)$}\n\t{\\True $(2;2;-1)$}\n\t\\loigiai{\n\t\tTrung điểm $I$ của $AB$ có tọa độ $I\\left(\\dfrac{-1+5}{2}; \\dfrac{3+1}{2}; \\dfrac{2-4}{2}\\right) = (2;2;-1)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "5296fc29cf",
+      "id6": "2H2N3-3",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "N",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (2;-3;1)$ và $\\vec{b} = (4;1;-2)$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(8;-3;-2)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$3$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$-3$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$13$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Ta có $\\vec{a}\\cdot\\vec{b} = 2\\cdot 4 + (-3)\\cdot 1 + 1\\cdot(-2) = 8 - 3 - 2 = 3$.",
+      "rawLatex": "\\begin{ex}%[2H2N3-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tTrong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (2;-3;1)$ và $\\vec{b} = (4;1;-2)$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng\n\t\\choice\n\t{$(8;-3;-2)$}\n\t{\\True $3$}\n\t{$-3$}\n\t{$13$}\n\t\\loigiai{\n\t\tTa có $\\vec{a}\\cdot\\vec{b} = 2\\cdot 4 + (-3)\\cdot 1 + 1\\cdot(-2) = 8 - 3 - 2 = 3$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1c71e8c135",
+      "id6": "2D3N1-1",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "1",
+      "lessonName": "Bài 9. Khoảng biến thiên và khoảng tứ phân vị",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Thời gian tự học ở nhà mỗi ngày của $40$ học sinh lớp 12 được thống kê trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ & $[100;120)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $9$ & $14$ & $9$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$100$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$120$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$14$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$80$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Khoảng biến thiên của mẫu số liệu ghép nhóm là $R = 120 - 20 = 100$.",
+      "rawLatex": "\\begin{ex}%[2D3N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tThời gian tự học ở nhà mỗi ngày của $40$ học sinh lớp 12 được thống kê trong bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ & $[100;120)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $9$ & $14$ & $9$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tKhoảng biến thiên của mẫu số liệu ghép nhóm trên bằng\n\t\\choice\n\t{\\True $100$}\n\t{$120$}\n\t{$14$}\n\t{$80$}\n\t\\loigiai{\n\t\tKhoảng biến thiên của mẫu số liệu ghép nhóm là $R = 120 - 20 = 100$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "2bc4c19eac",
+      "id6": "2D3N2-1",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 10. Phương sai và độ lệch chuẩn",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Cho mẫu số liệu ghép nhóm gồm $k$ nhóm, nhóm thứ $i$ có giá trị đại diện $x_i$ và tần số $m_i$ ($i=1,2,\\dots,k$); cỡ mẫu $n = m_1 + \\dots + m_k$ và số trung bình là $\\bar{x}$. Độ lệch chuẩn của mẫu số liệu được tính theo công thức nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$s = \\dfrac{1}{n}\\left[m_1(x_1-\\bar{x})^2 + \\dots + m_k(x_k-\\bar{x})^2\\right]$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$s = \\dfrac{1}{n}\\left[m_1|x_1-\\bar{x}| + \\dots + m_k|x_k-\\bar{x}|\\right]$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$s = \\sqrt{\\dfrac{1}{n}\\left[m_1(x_1-\\bar{x})^2 + \\dots + m_k(x_k-\\bar{x})^2\\right]}$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$s = \\sqrt{\\dfrac{1}{n}\\left[m_1(x_1-\\bar{x}) + \\dots + m_k(x_k-\\bar{x})\\right]}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Độ lệch chuẩn là căn bậc hai của phương sai: $s = \\sqrt{\\dfrac{1}{n}\\left[m_1(x_1-\\bar{x})^2 + \\dots + m_k(x_k-\\bar{x})^2\\right]}$.",
+      "rawLatex": "\\begin{ex}%[2D3N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tCho mẫu số liệu ghép nhóm gồm $k$ nhóm, nhóm thứ $i$ có giá trị đại diện $x_i$ và tần số $m_i$ ($i=1,2,\\dots,k$); cỡ mẫu $n = m_1 + \\dots + m_k$ và số trung bình là $\\bar{x}$. Độ lệch chuẩn của mẫu số liệu được tính theo công thức nào dưới đây?\n\t\\choice\n\t{$s = \\dfrac{1}{n}\\left[m_1(x_1-\\bar{x})^2 + \\dots + m_k(x_k-\\bar{x})^2\\right]$}\n\t{$s = \\dfrac{1}{n}\\left[m_1|x_1-\\bar{x}| + \\dots + m_k|x_k-\\bar{x}|\\right]$}\n\t{\\True $s = \\sqrt{\\dfrac{1}{n}\\left[m_1(x_1-\\bar{x})^2 + \\dots + m_k(x_k-\\bar{x})^2\\right]}$}\n\t{$s = \\sqrt{\\dfrac{1}{n}\\left[m_1(x_1-\\bar{x}) + \\dots + m_k(x_k-\\bar{x})\\right]}$}\n\t\\loigiai{\n\t\tĐộ lệch chuẩn là căn bậc hai của phương sai: $s = \\sqrt{\\dfrac{1}{n}\\left[m_1(x_1-\\bar{x})^2 + \\dots + m_k(x_k-\\bar{x})^2\\right]}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b9a4dae3c5",
+      "id6": "2D1H4-2",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Cho hàm số $y = f(x) = \\dfrac{x^2 + x - 1}{x + 2}$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Hàm số đã cho đồng biến trên khoảng $(-1;+\\infty)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Hàm số đã cho đạt cực tiểu tại $x = -3$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Giá trị nhỏ nhất của hàm số đã cho trên đoạn $\\left[-\\dfrac{3}{2};0\\right]$ bằng $-\\dfrac{1}{2}$",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Hai đường tiệm cận của đồ thị hàm số đã cho cùng với trục hoành tạo thành một tam giác có diện tích bằng $\\dfrac{9}{2}$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐSSĐ",
+      "solution": "Ta có $y = x - 1 + \\dfrac{1}{x+2}$, suy ra $y' = 1 - \\dfrac{1}{(x+2)^2} = \\dfrac{x^2 + 4x + 3}{(x+2)^2}$.\\\\\n\t\t$y' = 0 \\Leftrightarrow x = -1$ hoặc $x = -3$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. Trên $(-1;+\\infty)$, $y' > 0$ nên hàm số đồng biến.\n\t\t\t\\itemch Sai. Khi đi qua $x = -3$, $y'$ đổi dấu từ dương sang âm nên hàm số đạt cực đại tại $x = -3$.\n\t\t\t\\itemch Sai. Trên đoạn $\\left[-\\dfrac{3}{2};0\\right]$, hàm số đạt GTNN tại $x = -1$ với $f(-1) = -1 \\neq -\\dfrac{1}{2}$.\n\t\t\t\\itemch Đúng. Tiệm cận đứng $x = -2$ và tiệm cận xiên $y = x - 1$ cắt nhau tại $I(-2;-3)$, cắt $Ox$ tại $M(-2;0)$ và $N(1;0)$. Tam giác $IMN$ vuông tại $M$ có $MN = 3$, $IM = 3$ nên $S = \\dfrac{1}{2}\\cdot 3\\cdot 3 = \\dfrac{9}{2}$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2D1H4-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tCho hàm số $y = f(x) = \\dfrac{x^2 + x - 1}{x + 2}$.\n\t\\choiceTF\n\t{\\True Hàm số đã cho đồng biến trên khoảng $(-1;+\\infty)$}\n\t{Hàm số đã cho đạt cực tiểu tại $x = -3$}\n\t{Giá trị nhỏ nhất của hàm số đã cho trên đoạn $\\left[-\\dfrac{3}{2};0\\right]$ bằng $-\\dfrac{1}{2}$}\n\t{\\True Hai đường tiệm cận của đồ thị hàm số đã cho cùng với trục hoành tạo thành một tam giác có diện tích bằng $\\dfrac{9}{2}$}\n\t\\loigiai{\n\t\tTa có $y = x - 1 + \\dfrac{1}{x+2}$, suy ra $y' = 1 - \\dfrac{1}{(x+2)^2} = \\dfrac{x^2 + 4x + 3}{(x+2)^2}$.\\\\\n\t\t$y' = 0 \\Leftrightarrow x = -1$ hoặc $x = -3$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. Trên $(-1;+\\infty)$, $y' > 0$ nên hàm số đồng biến.\n\t\t\t\\itemch Sai. Khi đi qua $x = -3$, $y'$ đổi dấu từ dương sang âm nên hàm số đạt cực đại tại $x = -3$.\n\t\t\t\\itemch Sai. Trên đoạn $\\left[-\\dfrac{3}{2};0\\right]$, hàm số đạt GTNN tại $x = -1$ với $f(-1) = -1 \\neq -\\dfrac{1}{2}$.\n\t\t\t\\itemch Đúng. Tiệm cận đứng $x = -2$ và tiệm cận xiên $y = x - 1$ cắt nhau tại $I(-2;-3)$, cắt $Ox$ tại $M(-2;0)$ và $N(1;0)$. Tam giác $IMN$ vuông tại $M$ có $MN = 3$, $IM = 3$ nên $S = \\dfrac{1}{2}\\cdot 3\\cdot 3 = \\dfrac{9}{2}$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "5ad181003f",
+      "id6": "2H2H2-2",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 7. Hệ trục tọa độ trong không gian",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Một phòng học có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với chiều dài $AB = 9\\text{ m}$, chiều rộng $AD = 6\\text{ m}$ và chiều cao $AA' = 3{,}8\\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ có gốc $O$ trùng với $A$, các điểm $B, D, A'$ lần lượt thuộc các tia $Ox, Oy, Oz$ (đơn vị trên mỗi trục là mét). Một bóng đèn được treo bằng một sợi dây thẳng đứng dài $0{,}8\\text{ m}$, đầu trên của dây gắn tại tâm $H$ của hình chữ nhật $A'B'C'D'$ (trần nhà). Coi bóng đèn là điểm $I$ ở đầu dưới của sợi dây.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Điểm $C'$ có tọa độ là $(9;6;3{,}8)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Điểm $D'$ có tọa độ là $(6;0;3{,}8)$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Bóng đèn ở vị trí điểm có tọa độ $(4{,}5;3;3)$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Khoảng cách từ bóng đèn đến điểm $B$ lớn hơn $6{,}5\\text{ m}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐSĐS",
+      "solution": "Ta có $B(9;0;0)$, $D(0;6;0)$, $A'(0;0;3{,}8)$, $C'(9;6;3{,}8)$, $D'(0;6;3{,}8)$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $C'(9;6;3{,}8)$.\n\t\t\t\\itemch Sai. $D'(0;6;3{,}8)$ (không phải $(6;0;3{,}8)$).\n\t\t\t\\itemch Đúng. $H(4{,}5;3;3{,}8)$ nên $I(4{,}5;3;3{,}8 - 0{,}8) = (4{,}5;3;3)$.\n\t\t\t\\itemch Sai. $IB = \\sqrt{(9-4{,}5)^2 + (0-3)^2 + (0-3)^2} = \\sqrt{38{,}25} \\approx 6{,}18 < 6{,}5\\text{ m}$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2H2H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tMột phòng học có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với chiều dài $AB = 9\\text{ m}$, chiều rộng $AD = 6\\text{ m}$ và chiều cao $AA' = 3{,}8\\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ có gốc $O$ trùng với $A$, các điểm $B, D, A'$ lần lượt thuộc các tia $Ox, Oy, Oz$ (đơn vị trên mỗi trục là mét). Một bóng đèn được treo bằng một sợi dây thẳng đứng dài $0{,}8\\text{ m}$, đầu trên của dây gắn tại tâm $H$ của hình chữ nhật $A'B'C'D'$ (trần nhà). Coi bóng đèn là điểm $I$ ở đầu dưới của sợi dây.\n\t\\choiceTF\n\t{\\True Điểm $C'$ có tọa độ là $(9;6;3{,}8)$}\n\t{Điểm $D'$ có tọa độ là $(6;0;3{,}8)$}\n\t{\\True Bóng đèn ở vị trí điểm có tọa độ $(4{,}5;3;3)$}\n\t{Khoảng cách từ bóng đèn đến điểm $B$ lớn hơn $6{,}5\\text{ m}$}\n\t\\loigiai{\n\t\tTa có $B(9;0;0)$, $D(0;6;0)$, $A'(0;0;3{,}8)$, $C'(9;6;3{,}8)$, $D'(0;6;3{,}8)$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $C'(9;6;3{,}8)$.\n\t\t\t\\itemch Sai. $D'(0;6;3{,}8)$ (không phải $(6;0;3{,}8)$).\n\t\t\t\\itemch Đúng. $H(4{,}5;3;3{,}8)$ nên $I(4{,}5;3;3{,}8 - 0{,}8) = (4{,}5;3;3)$.\n\t\t\t\\itemch Sai. $IB = \\sqrt{(9-4{,}5)^2 + (0-3)^2 + (0-3)^2} = \\sqrt{38{,}25} \\approx 6{,}18 < 6{,}5\\text{ m}$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "f331ab966e",
+      "id6": "2H2H3-2",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho ba điểm $A(3;-1;2)$, $B(1;1;-1)$ và $C(2;3;5)$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "$\\overrightarrow{AB} = (-2;2;-3)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Trung điểm của đoạn thẳng $BC$ có tọa độ là $(3;4;4)$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Nếu $ABCD$ là hình bình hành thì điểm $D$ có tọa độ là $(4;1;8)$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Khi điểm $M$ thay đổi trên mặt phẳng $(Oxy)$, giá trị nhỏ nhất của $MA^2 + MB^2 + MC^2$ bằng $28$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐSĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $\\overrightarrow{AB} = (1-3; 1-(-1); -1-2) = (-2;2;-3)$.\n\t\t\t\\itemch Sai. Trung điểm $BC$ có tọa độ $\\left(\\dfrac{3}{2}; 2; 2\\right)$.\n\t\t\t\\itemch Đúng. $D = A + C - B = (3+2-1; -1+3-1; 2+5-(-1)) = (4;1;8)$.\n\t\t\t\\itemch Sai. Trọng tâm tam giác $ABC$ là $G(2;1;2)$, có $GA^2 = 5$, $GB^2 = 10$, $GC^2 = 13 \\Rightarrow GA^2+GB^2+GC^2 = 28$.\\\\\n\t\t\tVì $M \\in (Oxy)$ nên $MG_{\\min} = 2$, suy ra $\\min(MA^2+MB^2+MC^2) = 3\\cdot 2^2 + 28 = 40 \\neq 28$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2H2H3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tTrong không gian $Oxyz$, cho ba điểm $A(3;-1;2)$, $B(1;1;-1)$ và $C(2;3;5)$.\n\t\\choiceTF\n\t{\\True $\\overrightarrow{AB} = (-2;2;-3)$}\n\t{Trung điểm của đoạn thẳng $BC$ có tọa độ là $(3;4;4)$}\n\t{\\True Nếu $ABCD$ là hình bình hành thì điểm $D$ có tọa độ là $(4;1;8)$}\n\t{Khi điểm $M$ thay đổi trên mặt phẳng $(Oxy)$, giá trị nhỏ nhất của $MA^2 + MB^2 + MC^2$ bằng $28$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $\\overrightarrow{AB} = (1-3; 1-(-1); -1-2) = (-2;2;-3)$.\n\t\t\t\\itemch Sai. Trung điểm $BC$ có tọa độ $\\left(\\dfrac{3}{2}; 2; 2\\right)$.\n\t\t\t\\itemch Đúng. $D = A + C - B = (3+2-1; -1+3-1; 2+5-(-1)) = (4;1;8)$.\n\t\t\t\\itemch Sai. Trọng tâm tam giác $ABC$ là $G(2;1;2)$, có $GA^2 = 5$, $GB^2 = 10$, $GC^2 = 13 \\Rightarrow GA^2+GB^2+GC^2 = 28$.\\\\\n\t\t\tVì $M \\in (Oxy)$ nên $MG_{\\min} = 2$, suy ra $\\min(MA^2+MB^2+MC^2) = 3\\cdot 2^2 + 28 = 40 \\neq 28$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c9f35ed2da",
+      "id6": "2D3H2-2",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 10. Phương sai và độ lệch chuẩn",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Thời gian sử dụng điện thoại di động mỗi ngày của $40$ học sinh một lớp được thống kê trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $6$ & $8$ & $14$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
+      "options": [
+        {
+          "label": "a",
+          "text": "Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng $150$ phút",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng $52{,}5$ phút",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Phương sai của mẫu số liệu ghép nhóm trên bằng $1251$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Sau một tháng thực hiện nội quy hạn chế dùng điện thoại, thời gian sử dụng của mỗi học sinh đều giảm $25\\%$ so với trước (đầu mút các nhóm cũng giảm $25\\%$ tương ứng, tần số giữ nguyên). Khi đó phương sai của mẫu số liệu ghép nhóm mới giảm $25\\%$ so với phương sai của mẫu số liệu ban đầu",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $R = 150 - 0 = 150$ phút.\n\t\t\t\\itemch Đúng. $Q_1 = 30 + \\dfrac{10-6}{8}\\cdot 30 = 45$, $Q_3 = 90 + \\dfrac{30-28}{8}\\cdot 30 = 97{,}5 \\Rightarrow \\Delta_Q = 52{,}5$ phút.\n\t\t\t\\itemch Đúng. Giá trị đại diện là $15; 45; 75; 105; 135$. Ta có $\\bar{x} = 72$, $s^2 = 6435 - 72^2 = 1251$.\n\t\t\t\\itemch Sai. Giảm $25\\%$ (nhân $0{,}75$) làm phương sai nhân $0{,}75^2 = 0{,}5625$, tức giảm $43{,}75\\%$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tThời gian sử dụng điện thoại di động mỗi ngày của $40$ học sinh một lớp được thống kê trong bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $6$ & $8$ & $14$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\t\\choiceTF\n\t{\\True Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng $150$ phút}\n\t{\\True Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng $52{,}5$ phút}\n\t{\\True Phương sai của mẫu số liệu ghép nhóm trên bằng $1251$}\n\t{Sau một tháng thực hiện nội quy hạn chế dùng điện thoại, thời gian sử dụng của mỗi học sinh đều giảm $25\\%$ so với trước (đầu mút các nhóm cũng giảm $25\\%$ tương ứng, tần số giữ nguyên). Khi đó phương sai của mẫu số liệu ghép nhóm mới giảm $25\\%$ so với phương sai của mẫu số liệu ban đầu}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $R = 150 - 0 = 150$ phút.\n\t\t\t\\itemch Đúng. $Q_1 = 30 + \\dfrac{10-6}{8}\\cdot 30 = 45$, $Q_3 = 90 + \\dfrac{30-28}{8}\\cdot 30 = 97{,}5 \\Rightarrow \\Delta_Q = 52{,}5$ phút.\n\t\t\t\\itemch Đúng. Giá trị đại diện là $15; 45; 75; 105; 135$. Ta có $\\bar{x} = 72$, $s^2 = 6435 - 72^2 = 1251$.\n\t\t\t\\itemch Sai. Giảm $25\\%$ (nhân $0{,}75$) làm phương sai nhân $0{,}75^2 = 0{,}5625$, tức giảm $43{,}75\\%$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "2560bac34c",
+      "id6": "2H2H3-3",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "H",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho ba điểm $A(2;1;-1)$, $B(2;5;2)$ và $C(5;1;3)$. Tính chu vi của tam giác $ABC$ (kết quả làm tròn đến hàng phần mười).",
+      "options": [],
+      "answer": "15,1",
+      "solution": "Ta có $AB = \\sqrt{0+16+9} = 5$, $AC = \\sqrt{9+0+16} = 5$, $BC = \\sqrt{9+16+1} = \\sqrt{26}$.\\\\\n\t\tChu vi tam giác $ABC$ là $10 + \\sqrt{26} \\approx 15{,}1$.",
+      "rawLatex": "\\begin{ex}%[2H2H3-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tTrong không gian $Oxyz$, cho ba điểm $A(2;1;-1)$, $B(2;5;2)$ và $C(5;1;3)$. Tính chu vi của tam giác $ABC$ (kết quả làm tròn đến hàng phần mười).\n\t\\shortans{15,1}\n\t\\loigiai{\n\t\tTa có $AB = \\sqrt{0+16+9} = 5$, $AC = \\sqrt{9+0+16} = 5$, $BC = \\sqrt{9+16+1} = \\sqrt{26}$.\\\\\n\t\tChu vi tam giác $ABC$ là $10 + \\sqrt{26} \\approx 15{,}1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "5d8e2328df",
+      "id6": "2D3H2-2",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 10. Phương sai và độ lệch chuẩn",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Chiều dài của $40$ con cá chim vây vàng nuôi lồng bè trên vịnh Hạ Long khi thu hoạch được thống kê trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều dài (cm) & $[20;24)$ & $[24;28)$ & $[28;32)$ & $[32;36)$ & $[36;40)$ \\\\\n\t\t\t\\hline\n\t\t\tSố con & $4$ & $10$ & $13$ & $9$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến hàng phần trăm).",
+      "options": [],
+      "answer": "4,52",
+      "solution": "Giá trị đại diện là $22; 26; 30; 34; 38$. Số trung bình $\\bar{x} = \\dfrac{4\\cdot 22 + 10\\cdot 26 + 13\\cdot 30 + 9\\cdot 34 + 4\\cdot 38}{40} = 29{,}9$.\\\\\n\t\tPhương sai $s^2 = \\dfrac{4\\cdot 22^2 + 10\\cdot 26^2 + 13\\cdot 30^2 + 9\\cdot 34^2 + 4\\cdot 38^2}{40} - 29{,}9^2 = 20{,}39$.\\\\\n\t\tĐộ lệch chuẩn $s = \\sqrt{20{,}39} \\approx 4{,}52$.",
+      "rawLatex": "\\begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tChiều dài của $40$ con cá chim vây vàng nuôi lồng bè trên vịnh Hạ Long khi thu hoạch được thống kê trong bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều dài (cm) & $[20;24)$ & $[24;28)$ & $[28;32)$ & $[32;36)$ & $[36;40)$ \\\\\n\t\t\t\\hline\n\t\t\tSố con & $4$ & $10$ & $13$ & $9$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến hàng phần trăm).\n\t\\shortans{4,52}\n\t\\loigiai{\n\t\tGiá trị đại diện là $22; 26; 30; 34; 38$. Số trung bình $\\bar{x} = \\dfrac{4\\cdot 22 + 10\\cdot 26 + 13\\cdot 30 + 9\\cdot 34 + 4\\cdot 38}{40} = 29{,}9$.\\\\\n\t\tPhương sai $s^2 = \\dfrac{4\\cdot 22^2 + 10\\cdot 26^2 + 13\\cdot 30^2 + 9\\cdot 34^2 + 4\\cdot 38^2}{40} - 29{,}9^2 = 20{,}39$.\\\\\n\t\tĐộ lệch chuẩn $s = \\sqrt{20{,}39} \\approx 4{,}52$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e3d6c5261a",
+      "id6": "2D1H1-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Tính đơn điệu và cực trị của hàm số",
+      "level": "H",
+      "form": "1",
+      "qtype": "SA",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Cho hàm số $y = 2x^3 - 6x + 1$ có đồ thị $(C)$. Gọi $A, B$ là hai điểm cực trị của $(C)$. Tính độ dài đoạn thẳng $AB$ (kết quả làm tròn đến hàng phần trăm).",
+      "options": [],
+      "answer": "8,25",
+      "solution": "Ta có $y' = 6x^2 - 6 = 0 \\Leftrightarrow x = \\pm 1$. Hai điểm cực trị là $A(-1;5)$ và $B(1;-3)$.\\\\\n\t\tĐộ dài $AB = \\sqrt{(1-(-1))^2 + (-3-5)^2} = \\sqrt{4 + 64} = 2\\sqrt{17} \\approx 8{,}25$.",
+      "rawLatex": "\\begin{ex}%[2D1H1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tCho hàm số $y = 2x^3 - 6x + 1$ có đồ thị $(C)$. Gọi $A, B$ là hai điểm cực trị của $(C)$. Tính độ dài đoạn thẳng $AB$ (kết quả làm tròn đến hàng phần trăm).\n\t\\shortans{8,25}\n\t\\loigiai{\n\t\tTa có $y' = 6x^2 - 6 = 0 \\Leftrightarrow x = \\pm 1$. Hai điểm cực trị là $A(-1;5)$ và $B(1;-3)$.\\\\\n\t\tĐộ dài $AB = \\sqrt{(1-(-1))^2 + (-3-5)^2} = \\sqrt{4 + 64} = 2\\sqrt{17} \\approx 8{,}25$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "15346cf50b",
+      "id6": "2D1V5-3",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "5",
+      "lessonName": "Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Tại một cảng biển, trong khoảng thời gian từ $0$ giờ đến $10$ giờ của một ngày, độ cao mực nước (tính bằng mét) so với mực nước chuẩn được mô hình hóa bởi hàm số\n\t$$h(t) = -\\dfrac{t^3}{250} + \\dfrac{3t^2}{50} + \\dfrac{1}{2}, \\quad 0 \\le t \\le 10,$$\n\ttrong đó $t$ là thời gian tính bằng giờ. Đạo hàm $h'(t)$ biểu thị tốc độ dâng của mực nước tại thời điểm $t$ (tính bằng m/giờ). Trong khoảng thời gian trên, tốc độ dâng lớn nhất của mực nước là bao nhiêu cm/giờ?",
+      "options": [],
+      "answer": "30",
+      "solution": "Tốc độ dâng $v(t) = h'(t) = -\\dfrac{3t^2}{250} + \\dfrac{3t}{25}$. Ta có $v'(t) = -\\dfrac{3t}{125} + \\dfrac{3}{25} = 0 \\Leftrightarrow t = 5 \\in [0;10]$.\\\\\n\t\tTốc độ dâng lớn nhất là $v(5) = -\\dfrac{75}{250} + \\dfrac{15}{25} = 0{,}3\\text{ (m/giờ)} = 30\\text{ (cm/giờ)}$.",
+      "rawLatex": "\\begin{ex}%[2D1V5-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tTại một cảng biển, trong khoảng thời gian từ $0$ giờ đến $10$ giờ của một ngày, độ cao mực nước (tính bằng mét) so với mực nước chuẩn được mô hình hóa bởi hàm số\n\t$$h(t) = -\\dfrac{t^3}{250} + \\dfrac{3t^2}{50} + \\dfrac{1}{2}, \\quad 0 \\le t \\le 10,$$\n\ttrong đó $t$ là thời gian tính bằng giờ. Đạo hàm $h'(t)$ biểu thị tốc độ dâng của mực nước tại thời điểm $t$ (tính bằng m/giờ). Trong khoảng thời gian trên, tốc độ dâng lớn nhất của mực nước là bao nhiêu cm/giờ?\n\t\\shortans{30}\n\t\\loigiai{\n\t\tTốc độ dâng $v(t) = h'(t) = -\\dfrac{3t^2}{250} + \\dfrac{3t}{25}$. Ta có $v'(t) = -\\dfrac{3t}{125} + \\dfrac{3}{25} = 0 \\Leftrightarrow t = 5 \\in [0;10]$.\\\\\n\t\tTốc độ dâng lớn nhất là $v(5) = -\\dfrac{75}{250} + \\dfrac{15}{25} = 0{,}3\\text{ (m/giờ)} = 30\\text{ (cm/giờ)}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "5b527dc5ad",
+      "id6": "2D1C5-2",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "5",
+      "lessonName": "Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn",
+      "level": "C",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Một khung kim loại có dạng tứ diện $ABCD$ với $AB = CD = 50\\text{ cm}$, $AC = BD = 60\\text{ cm}$ và $AD = BC = 70\\text{ cm}$. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $MA, MB, MC, MD$ để gia cố khung. Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?",
+      "options": [],
+      "answer": "148",
+      "solution": "Tứ diện gần đều $ABCD$ nội tiếp hình hộp chữ nhật kích thước $a,b,c$ có $a^2+b^2+c^2 = \\dfrac{50^2+60^2+70^2}{2} = 5500$.\\\\\n\t\tTâm $O$ của hình hộp có $R = OA = OB = OC = OD = \\dfrac{\\sqrt{5500}}{2}$.\\\\\n\t\tTương tự, $\\min(MA+MB+MC+MD) = 4R = 2\\sqrt{5500} \\approx 148{,}32 \\approx 148\\text{ cm}$.",
+      "rawLatex": "\\begin{ex}%[2D1C5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tMột khung kim loại có dạng tứ diện $ABCD$ với $AB = CD = 50\\text{ cm}$, $AC = BD = 60\\text{ cm}$ và $AD = BC = 70\\text{ cm}$. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $MA, MB, MC, MD$ để gia cố khung. Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?\n\t\\shortans{148}\n\t\\loigiai{\n\t\tTứ diện gần đều $ABCD$ nội tiếp hình hộp chữ nhật kích thước $a,b,c$ có $a^2+b^2+c^2 = \\dfrac{50^2+60^2+70^2}{2} = 5500$.\\\\\n\t\tTâm $O$ của hình hộp có $R = OA = OB = OC = OD = \\dfrac{\\sqrt{5500}}{2}$.\\\\\n\t\tTương tự, $\\min(MA+MB+MC+MD) = 4R = 2\\sqrt{5500} \\approx 148{,}32 \\approx 148\\text{ cm}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "6beae70826",
+      "id6": "2H2C3-4",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "C",
+      "form": "4",
+      "qtype": "SA",
+      "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "figures": [],
+      "stem": "Trong không gian với hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), mặt phẳng $(Oxy)$ là mặt nước biển, trục $Oz$ hướng thẳng đứng lên trên. Một tuyến phao quan trắc môi trường là đường thẳng $\\Delta$ nằm trên mặt nước, đi qua gốc tọa độ $O$ và điểm $Q(45;60;0)$. Một thiết bị bay không người lái (drone) xuất phát từ trạm $A(62;16;30)$ trên một hòn đảo, bay thẳng xuống lấy mẫu nước biển tại một điểm $M$ trên tuyến phao $\\Delta$, rồi bay thẳng đến điểm $B(65;145;12)$ trên boong một tàu nghiên cứu đang neo đậu để giao mẫu. Coi drone và các vị trí trên như các điểm. Quãng đường bay $AM + MB$ ngắn nhất của drone là bao nhiêu mét (kết quả làm tròn đến hàng đơn vị)?",
+      "options": [],
+      "answer": "136",
+      "solution": "Đường thẳng $\\Delta$ qua $O$ có vectơ chỉ phương $\\vec{u} = (3;4;0)$.\\\\\n\t\tHình chiếu của $A$ lên $\\Delta$ là $H_A(30;40;0)$ (ứng với $t_A = 10$), có $d_A = AH_A = \\sqrt{32^2+(-24)^2+30^2} = 50$.\\\\\n\t\tHình chiếu của $B$ lên $\\Delta$ là $H_B(93;124;0)$ (ứng với $t_B = 31$), có $d_B = BH_B = \\sqrt{(-28)^2+21^2+12^2} = 37$.\\\\\n\t\tKhoảng cách $H_AH_B = \\sqrt{63^2 + 84^2} = 105$.\\\\\n\t\tSuy ra $\\min(AM+MB) = \\sqrt{105^2 + (50+37)^2} = \\sqrt{18594} \\approx 136{,}36 \\approx 136\\text{ m}$.",
+      "rawLatex": "\\begin{ex}%[2H2C3-4][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]\n\tTrong không gian với hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), mặt phẳng $(Oxy)$ là mặt nước biển, trục $Oz$ hướng thẳng đứng lên trên. Một tuyến phao quan trắc môi trường là đường thẳng $\\Delta$ nằm trên mặt nước, đi qua gốc tọa độ $O$ và điểm $Q(45;60;0)$. Một thiết bị bay không người lái (drone) xuất phát từ trạm $A(62;16;30)$ trên một hòn đảo, bay thẳng xuống lấy mẫu nước biển tại một điểm $M$ trên tuyến phao $\\Delta$, rồi bay thẳng đến điểm $B(65;145;12)$ trên boong một tàu nghiên cứu đang neo đậu để giao mẫu. Coi drone và các vị trí trên như các điểm. Quãng đường bay $AM + MB$ ngắn nhất của drone là bao nhiêu mét (kết quả làm tròn đến hàng đơn vị)?\n\t\\shortans{136}\n\t\\loigiai{\n\t\tĐường thẳng $\\Delta$ qua $O$ có vectơ chỉ phương $\\vec{u} = (3;4;0)$.\\\\\n\t\tHình chiếu của $A$ lên $\\Delta$ là $H_A(30;40;0)$ (ứng với $t_A = 10$), có $d_A = AH_A = \\sqrt{32^2+(-24)^2+30^2} = 50$.\\\\\n\t\tHình chiếu của $B$ lên $\\Delta$ là $H_B(93;124;0)$ (ứng với $t_B = 31$), có $d_B = BH_B = \\sqrt{(-28)^2+21^2+12^2} = 37$.\\\\\n\t\tKhoảng cách $H_AH_B = \\sqrt{63^2 + 84^2} = 105$.\\\\\n\t\tSuy ra $\\min(AM+MB) = \\sqrt{105^2 + (50+37)^2} = \\sqrt{18594} \\approx 136{,}36 \\approx 136\\text{ m}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "8246029668",
+      "id6": "2D1N1-2",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Tính đơn điệu và cực trị của hàm số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [
+        "figures/fig_5e66527506ed.svg"
+      ],
+      "stem": "Cho hàm số bậc ba $y=f(x)$ có đồ thị là đường cong trong hình bên. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(-\\infty;0)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(2;+\\infty)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$(-4;0)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(0;2)$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Từ đồ thị, trên khoảng $(0;2)$ đồ thị đi xuống từ trái sang phải nên hàm số nghịch biến trên $(0;2)$.",
+      "rawLatex": "\\begin{ex}%[2D1N1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\t\\immini{\n\t\tCho hàm số bậc ba $y=f(x)$ có đồ thị là đường cong trong hình bên. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?\n\t\t\\choice\n\t\t{$(-\\infty;0)$}\n\t\t{$(2;+\\infty)$}\n\t\t{$(-4;0)$}\n\t\t{\\True $(0;2)$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.55, >=stealth, font=\\footnotesize]\n\t\t\t\\draw[->] (-1.4,0) -- (3.6,0) node[below]{$x$};\n\t\t\t\\draw[->] (0,-4.5) -- (0,1.6) node[left]{$y$};\n\t\t\t\\node[above left] at (0,0) {$O$};\n\t\t\t\\draw[thick, smooth, samples=100, domain=-1.05:3.12] plot (\\x, {(\\x)^3 - 3*(\\x)^2});\n\t\t\t\\draw[dashed] (2,0) node[above]{$2$} -- (2,-4) -- (0,-4) node[left]{$-4$};\n\t\t\t\\node[below right] at (3,0) {$3$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\tTừ đồ thị, trên khoảng $(0;2)$ đồ thị đi xuống từ trái sang phải nên hàm số nghịch biến trên $(0;2)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e34d497cbb",
+      "id6": "2D1N1-3",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Tính đơn điệu và cực trị của hàm số",
+      "level": "N",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [
+        "figures/fig_2b137a0af216.svg"
+      ],
+      "stem": "Cho hàm số $y=f(x)$ có bảng biến thiên như hình bên. Hàm số đã cho đạt cực đại tại điểm",
+      "options": [
+        {
+          "label": "A",
+          "text": "$x = -2$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$x = 4$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$x = 3$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$x = -1$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Từ bảng biến thiên, $y'$ đổi dấu từ dương sang âm khi đi qua $x = -2$ nên hàm số đạt cực đại tại điểm $x = -2$.",
+      "rawLatex": "\\begin{ex}%[2D1N1-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tCho hàm số $y=f(x)$ có bảng biến thiên như hình bên. Hàm số đã cho đạt cực đại tại điểm\n\t\\begin{center}\n\t\t\\begin{tikzpicture}\n\t\t\t\\tkzTabInit[nocadre=false, lgt=1.0, espcl=2.2, deltacl=0.5]\n\t\t\t{$x$/0.7, $y'$/0.7, $y$/1.8}\n\t\t\t{$-\\infty$, $-2$, $3$, $+\\infty$}\n\t\t\t\\tkzTabLine{,+,0,-,0,+,}\n\t\t\t\\tkzTabVar{-/$-\\infty$, +/$4$, -/$-1$, +/$+\\infty$}\n\t\t\\end{tikzpicture}\n\t\\end{center}\n\t\\choice\n\t{\\True $x = -2$}\n\t{$x = 4$}\n\t{$x = 3$}\n\t{$x = -1$}\n\t\\loigiai{\n\t\tTừ bảng biến thiên, $y'$ đổi dấu từ dương sang âm khi đi qua $x = -2$ nên hàm số đạt cực đại tại điểm $x = -2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a3de217983",
+      "id6": "2D1N2-2",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "2",
+      "lessonName": "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [
+        "figures/fig_1f3ea6177008.svg"
+      ],
+      "stem": "Cho hàm số $y=f(x)$ có đồ thị như hình bên. Giá trị nhỏ nhất của hàm số trên đoạn $[-3;1]$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$-3$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$-1$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$1$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Trên đoạn $[-3;1]$, tung độ thấp nhất của đồ thị là $-1$ (tại $x=0$ và $x=-3$) nên giá trị nhỏ nhất bằng $-1$.",
+      "rawLatex": "\\begin{ex}%[2D1N2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\t\\immini{\n\t\tCho hàm số $y=f(x)$ có đồ thị như hình bên. Giá trị nhỏ nhất của hàm số trên đoạn $[-3;1]$ bằng\n\t\t\\choice\n\t\t{$3$}\n\t\t{$-3$}\n\t\t{\\True $-1$}\n\t\t{$1$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.55, >=stealth, font=\\footnotesize]\n\t\t\t\\draw[->] (-3.5,0) -- (2.0,0) node[below]{$x$};\n\t\t\t\\draw[->] (0,-1.8) -- (0,3.8) node[left]{$y$};\n\t\t\t\\node[above right] at (0,0) {$O$};\n\t\t\t\\draw[thick, smooth, samples=100, domain=-3.12:1.12] plot (\\x, {(\\x)^3 + 3*(\\x)^2 - 1});\n\t\t\t\\draw[dashed] (-2,0) node[below]{$-2$} -- (-2,3) -- (0,3) node[left]{$3$} -- (1,3) -- (1,0) node[below]{$1$};\n\t\t\t\\node[above left] at (-3,0) {$-3$};\n\t\t\t\\node[below right] at (0,-1) {$-1$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\tTrên đoạn $[-3;1]$, tung độ thấp nhất của đồ thị là $-1$ (tại $x=0$ và $x=-3$) nên giá trị nhỏ nhất bằng $-1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1615421492",
+      "id6": "2D1N3-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "3",
+      "lessonName": "Bài 3. Đường tiệm cận của đồ thị hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Tiệm cận đứng của đồ thị hàm số $y = \\dfrac{x-5}{2x+4}$ là đường thẳng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$x = 2$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$x = -2$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$y = \\dfrac{1}{2}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$x = -4$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Mẫu số $2x + 4 = 0 \\Leftrightarrow x = -2$ (không phải nghiệm tử số) nên tiệm cận đứng là $x = -2$.",
+      "rawLatex": "\\begin{ex}%[2D1N3-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tTiệm cận đứng của đồ thị hàm số $y = \\dfrac{x-5}{2x+4}$ là đường thẳng\n\t\\choice\n\t{$x = 2$}\n\t{\\True $x = -2$}\n\t{$y = \\dfrac{1}{2}$}\n\t{$x = -4$}\n\t\\loigiai{\n\t\tMẫu số $2x + 4 = 0 \\Leftrightarrow x = -2$ (không phải nghiệm tử số) nên tiệm cận đứng là $x = -2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1065a5aaa3",
+      "id6": "2D1N4-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [
+        "figures/fig_c48b3ff101b1.svg"
+      ],
+      "stem": "Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$y = \\dfrac{x-1}{x-2}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$y = \\dfrac{x+1}{x+2}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$y = \\dfrac{x+1}{x-2}$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$y = \\dfrac{2x+1}{x-2}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Đồ thị có tiệm cận đứng $x = 2$, tiệm cận ngang $y = 1$ và cắt trục hoành tại điểm $(-1;0)$ nên là đồ thị hàm số $y = \\dfrac{x+1}{x-2}$.",
+      "rawLatex": "\\begin{ex}%[2D1N4-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\t\\immini{\n\t\tĐường cong trong hình bên là đồ thị của hàm số nào dưới đây?\n\t\t\\choice\n\t\t{$y = \\dfrac{x-1}{x-2}$}\n\t\t{$y = \\dfrac{x+1}{x+2}$}\n\t\t{\\True $y = \\dfrac{x+1}{x-2}$}\n\t\t{$y = \\dfrac{2x+1}{x-2}$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.5, >=stealth, font=\\footnotesize]\n\t\t\t\\draw[->] (-2.5,0) -- (5.2,0) node[below]{$x$};\n\t\t\t\\draw[->] (0,-2.6) -- (0,4.5) node[left]{$y$};\n\t\t\t\\node[above left] at (0,0) {$O$};\n\t\t\t\\draw[dashed] (2,-2.6) -- (2,4.3);\n\t\t\t\\draw[dashed] (-2.5,1) -- (5.0,1);\n\t\t\t\\node[below right] at (2,0) {$2$};\n\t\t\t\\node[above left] at (0,1) {$1$};\n\t\t\t\\node[below left] at (-1,0) {$-1$};\n\t\t\t\\draw[thick, smooth, samples=80, domain=-2.4:1.2] plot (\\x, {(\\x + 1)/(\\x - 2)});\n\t\t\t\\draw[thick, smooth, samples=80, domain=2.85:5.0] plot (\\x, {(\\x + 1)/(\\x - 2)});\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\tĐồ thị có tiệm cận đứng $x = 2$, tiệm cận ngang $y = 1$ và cắt trục hoành tại điểm $(-1;0)$ nên là đồ thị hàm số $y = \\dfrac{x+1}{x-2}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "dfe3907d41",
+      "id6": "2H2N1-1",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "1",
+      "lessonName": "Bài 6. Vectơ trong không gian",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Cho hình lăng trụ $ABC.A'B'C'$. Vectơ $\\overrightarrow{AB} + \\overrightarrow{B'C'}$ bằng vectơ nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\overrightarrow{A'C'}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\overrightarrow{A'C}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\overrightarrow{B'C}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\overrightarrow{AC}$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Vì $\\overrightarrow{B'C'} = \\overrightarrow{BC}$ nên $\\overrightarrow{AB} + \\overrightarrow{B'C'} = \\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.",
+      "rawLatex": "\\begin{ex}%[2H2N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tCho hình lăng trụ $ABC.A'B'C'$. Vectơ $\\overrightarrow{AB} + \\overrightarrow{B'C'}$ bằng vectơ nào dưới đây?\n\t\\choice\n\t{$\\overrightarrow{A'C'}$}\n\t{$\\overrightarrow{A'C}$}\n\t{$\\overrightarrow{B'C}$}\n\t{\\True $\\overrightarrow{AC}$}\n\t\\loigiai{\n\t\tVì $\\overrightarrow{B'C'} = \\overrightarrow{BC}$ nên $\\overrightarrow{AB} + \\overrightarrow{B'C'} = \\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "583c3e4999",
+      "id6": "2H2N3-1",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho hai điểm $A(1;2;-3)$ và $B(3;-1;0)$. Tọa độ của vectơ $\\overrightarrow{AB}$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(-2;3;-3)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(2;-3;3)$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$(4;1;-3)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(2;3;3)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Ta có $\\overrightarrow{AB} = (3-1; -1-2; 0-(-3)) = (2;-3;3)$.",
+      "rawLatex": "\\begin{ex}%[2H2N3-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tTrong không gian $Oxyz$, cho hai điểm $A(1;2;-3)$ và $B(3;-1;0)$. Tọa độ của vectơ $\\overrightarrow{AB}$ là\n\t\\choice\n\t{$(-2;3;-3)$}\n\t{\\True $(2;-3;3)$}\n\t{$(4;1;-3)$}\n\t{$(2;3;3)$}\n\t\\loigiai{\n\t\tTa có $\\overrightarrow{AB} = (3-1; -1-2; 0-(-3)) = (2;-3;3)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e0841ee22f",
+      "id6": "2D3N1-1",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "1",
+      "lessonName": "Bài 9. Khoảng biến thiên và khoảng tứ phân vị",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Số tiền (đơn vị: nghìn đồng) mà $50$ học sinh chi cho bữa sáng trong một tuần được thống kê như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[0;50)$ & $[50;100)$ & $[100;150)$ & $[150;200)$ & $[200;250)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $3$ & $9$ & $18$ & $12$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhoảng biến thiên của mẫu số liệu ghép nhóm trên là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$250$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$200$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$18$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$50$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Khoảng biến thiên $R = 250 - 0 = 250$.",
+      "rawLatex": "\\begin{ex}%[2D3N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tSố tiền (đơn vị: nghìn đồng) mà $50$ học sinh chi cho bữa sáng trong một tuần được thống kê như sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[0;50)$ & $[50;100)$ & $[100;150)$ & $[150;200)$ & $[200;250)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $3$ & $9$ & $18$ & $12$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tKhoảng biến thiên của mẫu số liệu ghép nhóm trên là\n\t\\choice\n\t{\\True $250$}\n\t{$200$}\n\t{$18$}\n\t{$50$}\n\t\\loigiai{\n\t\tKhoảng biến thiên $R = 250 - 0 = 250$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "9027a96845",
+      "id6": "2D3N1-2",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "1",
+      "lessonName": "Bài 9. Khoảng biến thiên và khoảng tứ phân vị",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Số tiền (đơn vị: nghìn đồng) mà $50$ học sinh chi cho bữa sáng trong một tuần được thống kê như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[0;50)$ & $[50;100)$ & $[100;150)$ & $[150;200)$ & $[200;250)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $3$ & $9$ & $18$ & $12$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTứ phân vị thứ nhất của mẫu số liệu trên thuộc nhóm nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$[50;100)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$[0;50)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$[100;150)$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$[150;200)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Ta có $\\dfrac{n}{4} = \\dfrac{50}{4} = 12{,}5$. Tần số tích lũy các nhóm lần lượt là $3; 12; 30; 42; 50$.\\\\\n\t\tVì $12 < 12{,}5 \\le 30$ nên tứ phân vị thứ nhất thuộc nhóm $[100;150)$.",
+      "rawLatex": "\\begin{ex}%[2D3N1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tSố tiền (đơn vị: nghìn đồng) mà $50$ học sinh chi cho bữa sáng trong một tuần được thống kê như sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[0;50)$ & $[50;100)$ & $[100;150)$ & $[150;200)$ & $[200;250)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $3$ & $9$ & $18$ & $12$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTứ phân vị thứ nhất của mẫu số liệu trên thuộc nhóm nào?\n\t\\choice\n\t{$[50;100)$}\n\t{$[0;50)$}\n\t{\\True $[100;150)$}\n\t{$[150;200)$}\n\t\\loigiai{\n\t\tTa có $\\dfrac{n}{4} = \\dfrac{50}{4} = 12{,}5$. Tần số tích lũy các nhóm lần lượt là $3; 12; 30; 42; 50$.\\\\\n\t\tVì $12 < 12{,}5 \\le 30$ nên tứ phân vị thứ nhất thuộc nhóm $[100;150)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "980a52813f",
+      "id6": "2D3N2-1",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 10. Phương sai và độ lệch chuẩn",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Một mẫu số liệu ghép nhóm có cỡ mẫu $n$, số trung bình $\\bar{x} = 10$ và $\\dfrac{1}{n}\\sum\\limits_{i=1}^{k} n_i x_i^2 = 109$. Phương sai của mẫu số liệu đó bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$99$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$19$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$9$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Phương sai $s^2 = \\dfrac{1}{n}\\sum\\limits_{i=1}^{k} n_i x_i^2 - \\bar{x}^2 = 109 - 10^2 = 9$.",
+      "rawLatex": "\\begin{ex}%[2D3N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tMột mẫu số liệu ghép nhóm có cỡ mẫu $n$, số trung bình $\\bar{x} = 10$ và $\\dfrac{1}{n}\\sum\\limits_{i=1}^{k} n_i x_i^2 = 109$. Phương sai của mẫu số liệu đó bằng\n\t\\choice\n\t{$99$}\n\t{$3$}\n\t{$19$}\n\t{\\True $9$}\n\t\\loigiai{\n\t\tPhương sai $s^2 = \\dfrac{1}{n}\\sum\\limits_{i=1}^{k} n_i x_i^2 - \\bar{x}^2 = 109 - 10^2 = 9$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "5b5978916f",
+      "id6": "2D1H1-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Tính đơn điệu và cực trị của hàm số",
+      "level": "H",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Gọi $y_{\\text{CĐ}}$, $y_{\\text{CT}}$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số $y = x^3 - 3x^2 - 9x + 5$. Giá trị của $y_{\\text{CĐ}} - y_{\\text{CT}}$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$-32$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$32$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$12$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$16$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Ta có $y' = 3x^2 - 6x - 9 = 0 \\Leftrightarrow x = -1$ hoặc $x = 3$.\\\\\n\t\tKhi đó $y_{\\text{CĐ}} = y(-1) = 10$ và $y_{\\text{CT}} = y(3) = -22$. Suy ra $y_{\\text{CĐ}} - y_{\\text{CT}} = 10 - (-22) = 32$.",
+      "rawLatex": "\\begin{ex}%[2D1H1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tGọi $y_{\\text{CĐ}}$, $y_{\\text{CT}}$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số $y = x^3 - 3x^2 - 9x + 5$. Giá trị của $y_{\\text{CĐ}} - y_{\\text{CT}}$ bằng\n\t\\choice\n\t{$-32$}\n\t{\\True $32$}\n\t{$12$}\n\t{$16$}\n\t\\loigiai{\n\t\tTa có $y' = 3x^2 - 6x - 9 = 0 \\Leftrightarrow x = -1$ hoặc $x = 3$.\\\\\n\t\tKhi đó $y_{\\text{CĐ}} = y(-1) = 10$ và $y_{\\text{CT}} = y(3) = -22$. Suy ra $y_{\\text{CĐ}} - y_{\\text{CT}} = 10 - (-22) = 32$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d92372112b",
+      "id6": "2H2H3-3",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "H",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho ba điểm $A(1;1;1)$, $B(2;1;1)$ và $C(1;2;2)$. Số đo của góc $\\widehat{BAC}$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$90^\\circ$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$60^\\circ$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$45^\\circ$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$30^\\circ$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Ta có $\\overrightarrow{AB} = (1;0;0)$ và $\\overrightarrow{AC} = (0;1;1)$. Vì $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 0$ nên $\\widehat{BAC} = 90^\\circ$.",
+      "rawLatex": "\\begin{ex}%[2H2H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tTrong không gian $Oxyz$, cho ba điểm $A(1;1;1)$, $B(2;1;1)$ và $C(1;2;2)$. Số đo của góc $\\widehat{BAC}$ bằng\n\t\\choice\n\t{\\True $90^\\circ$}\n\t{$60^\\circ$}\n\t{$45^\\circ$}\n\t{$30^\\circ$}\n\t\\loigiai{\n\t\tTa có $\\overrightarrow{AB} = (1;0;0)$ và $\\overrightarrow{AC} = (0;1;1)$. Vì $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 0$ nên $\\widehat{BAC} = 90^\\circ$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "476e4e3b39",
+      "id6": "2D1H1-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Tính đơn điệu và cực trị của hàm số",
+      "level": "H",
+      "form": "1",
+      "qtype": "TF",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Cho hàm số $y = f(x) = -x^3 + 3x^2 + 9x - 2$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Hàm số đồng biến trên khoảng $(-1;3)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Hàm số đạt cực tiểu tại $x = -1$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Điểm cực đại của đồ thị hàm số là $(3;23)$",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Giá trị nhỏ nhất của hàm số trên đoạn $[-2;4]$ bằng $0$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐSS",
+      "solution": "Ta có $f'(x) = -3x^2 + 6x + 9 = 0 \\Leftrightarrow x = -1$ hoặc $x = 3$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. Với $x \\in (-1;3)$ thì $f'(x) > 0$ nên hàm số đồng biến trên $(-1;3)$.\n\t\t\t\\itemch Đúng. Qua $x = -1$, $f'(x)$ đổi dấu từ âm sang dương nên hàm số đạt cực tiểu tại $x = -1$.\n\t\t\t\\itemch Sai. $f(3) = -27 + 27 + 27 - 2 = 25$, nên điểm cực đại của đồ thị là $(3;25)$.\n\t\t\t\\itemch Sai. Tính $f(-2) = 0$, $f(-1) = -7$, $f(3) = 25$, $f(4) = 18$. Vậy $\\min\\limits_{[-2;4]} f(x) = -7 \\neq 0$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2D1H1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tCho hàm số $y = f(x) = -x^3 + 3x^2 + 9x - 2$.\n\t\\choiceTF\n\t{\\True Hàm số đồng biến trên khoảng $(-1;3)$}\n\t{\\True Hàm số đạt cực tiểu tại $x = -1$}\n\t{Điểm cực đại của đồ thị hàm số là $(3;23)$}\n\t{Giá trị nhỏ nhất của hàm số trên đoạn $[-2;4]$ bằng $0$}\n\t\\loigiai{\n\t\tTa có $f'(x) = -3x^2 + 6x + 9 = 0 \\Leftrightarrow x = -1$ hoặc $x = 3$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. Với $x \\in (-1;3)$ thì $f'(x) > 0$ nên hàm số đồng biến trên $(-1;3)$.\n\t\t\t\\itemch Đúng. Qua $x = -1$, $f'(x)$ đổi dấu từ âm sang dương nên hàm số đạt cực tiểu tại $x = -1$.\n\t\t\t\\itemch Sai. $f(3) = -27 + 27 + 27 - 2 = 25$, nên điểm cực đại của đồ thị là $(3;25)$.\n\t\t\t\\itemch Sai. Tính $f(-2) = 0$, $f(-1) = -7$, $f(3) = 25$, $f(4) = 18$. Vậy $\\min\\limits_{[-2;4]} f(x) = -7 \\neq 0$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a4e5e3f59d",
+      "id6": "2D1V5-3",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "5",
+      "lessonName": "Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn",
+      "level": "V",
+      "form": "3",
+      "qtype": "TF",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Một xe robot đồ chơi chuyển động trên một đường ray thẳng với phương trình $s(t) = t^3 - 9t^2 + 24t$, trong đó $s$ (mét) là tọa độ của xe trên đường ray và $t$ (giây) là thời gian, $t \\ge 0$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Vận tốc của xe tại thời điểm $t$ là $v(t) = 3t^2 - 18t + 24\\text{ (m/s)}$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Tại thời điểm $t = 1$, vận tốc của xe bằng $12\\text{ m/s}$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Trong khoảng thời gian từ giây thứ $2$ đến giây thứ $4$, xe chuyển động ngược chiều dương",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Quãng đường xe đi được trong $5$ giây đầu tiên là $20\\text{ m}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐSĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $v(t) = s'(t) = 3t^2 - 18t + 24\\text{ (m/s)}$.\n\t\t\t\\itemch Sai. Tại $t = 1$, $v(1) = 3 - 18 + 24 = 9\\text{ m/s}$.\n\t\t\t\\itemch Đúng. $v(t) < 0 \\Leftrightarrow 2 < t < 4$, nên xe chuyển động ngược chiều dương.\n\t\t\t\\itemch Sai. Ta có $s(0) = 0$, $s(2) = 20$, $s(4) = 16$, $s(5) = 20$.\\\\\n\t\t\tQuãng đường đi được trong $5$ giây đầu là $|20-0| + |16-20| + |20-16| = 28\\text{ m}$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2D1V5-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tMột xe robot đồ chơi chuyển động trên một đường ray thẳng với phương trình $s(t) = t^3 - 9t^2 + 24t$, trong đó $s$ (mét) là tọa độ của xe trên đường ray và $t$ (giây) là thời gian, $t \\ge 0$.\n\t\\choiceTF\n\t{\\True Vận tốc của xe tại thời điểm $t$ là $v(t) = 3t^2 - 18t + 24\\text{ (m/s)}$}\n\t{Tại thời điểm $t = 1$, vận tốc của xe bằng $12\\text{ m/s}$}\n\t{\\True Trong khoảng thời gian từ giây thứ $2$ đến giây thứ $4$, xe chuyển động ngược chiều dương}\n\t{Quãng đường xe đi được trong $5$ giây đầu tiên là $20\\text{ m}$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $v(t) = s'(t) = 3t^2 - 18t + 24\\text{ (m/s)}$.\n\t\t\t\\itemch Sai. Tại $t = 1$, $v(1) = 3 - 18 + 24 = 9\\text{ m/s}$.\n\t\t\t\\itemch Đúng. $v(t) < 0 \\Leftrightarrow 2 < t < 4$, nên xe chuyển động ngược chiều dương.\n\t\t\t\\itemch Sai. Ta có $s(0) = 0$, $s(2) = 20$, $s(4) = 16$, $s(5) = 20$.\\\\\n\t\t\tQuãng đường đi được trong $5$ giây đầu là $|20-0| + |16-20| + |20-16| = 28\\text{ m}$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "94be3f1918",
+      "id6": "2H2H3-3",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "H",
+      "form": "3",
+      "qtype": "TF",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Trong một nhà kho, chọn hệ trục $Oxyz$ (đơn vị: mét) có mặt sàn là mặt phẳng $(Oxy)$. Một camera an ninh được lắp tại điểm $C(0;0;5)$ để quan sát hai điểm $P(6;8;0)$ và $Q(8;0;0)$ trên sàn.",
+      "options": [
+        {
+          "label": "a",
+          "text": "$\\overrightarrow{CP} = (6;8;-5)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Điểm $Q$ thuộc trục $Ox$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Khoảng cách từ camera đến điểm $P$ bằng $15\\text{ m}$",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Góc $\\widehat{PCQ}$ lớn hơn $45^\\circ$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐĐSĐ",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $\\overrightarrow{CP} = (6;8;-5)$.\n\t\t\t\\itemch Đúng. $Q(8;0;0)$ có tung độ và cao độ bằng $0$ nên thuộc trục $Ox$.\n\t\t\t\\itemch Sai. $CP = \\sqrt{6^2 + 8^2 + (-5)^2} = \\sqrt{125} = 5\\sqrt{5} \\approx 11{,}18\\text{ m}$.\n\t\t\t\\itemch Đúng. $\\overrightarrow{CQ} = (8;0;-5)$, $\\cos\\widehat{PCQ} = \\dfrac{6\\cdot 8 + 0 + 25}{\\sqrt{125}\\cdot\\sqrt{89}} = \\dfrac{73}{\\sqrt{11125}} \\approx 0{,}6921 < \\cos 45^\\circ \\Rightarrow \\widehat{PCQ} \\approx 46{,}2^\\circ > 45^\\circ$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2H2H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tTrong một nhà kho, chọn hệ trục $Oxyz$ (đơn vị: mét) có mặt sàn là mặt phẳng $(Oxy)$. Một camera an ninh được lắp tại điểm $C(0;0;5)$ để quan sát hai điểm $P(6;8;0)$ và $Q(8;0;0)$ trên sàn.\n\t\\choiceTF\n\t{\\True $\\overrightarrow{CP} = (6;8;-5)$}\n\t{\\True Điểm $Q$ thuộc trục $Ox$}\n\t{Khoảng cách từ camera đến điểm $P$ bằng $15\\text{ m}$}\n\t{\\True Góc $\\widehat{PCQ}$ lớn hơn $45^\\circ$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $\\overrightarrow{CP} = (6;8;-5)$.\n\t\t\t\\itemch Đúng. $Q(8;0;0)$ có tung độ và cao độ bằng $0$ nên thuộc trục $Ox$.\n\t\t\t\\itemch Sai. $CP = \\sqrt{6^2 + 8^2 + (-5)^2} = \\sqrt{125} = 5\\sqrt{5} \\approx 11{,}18\\text{ m}$.\n\t\t\t\\itemch Đúng. $\\overrightarrow{CQ} = (8;0;-5)$, $\\cos\\widehat{PCQ} = \\dfrac{6\\cdot 8 + 0 + 25}{\\sqrt{125}\\cdot\\sqrt{89}} = \\dfrac{73}{\\sqrt{11125}} \\approx 0{,}6921 < \\cos 45^\\circ \\Rightarrow \\widehat{PCQ} \\approx 46{,}2^\\circ > 45^\\circ$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "cc8393938c",
+      "id6": "2D3H2-2",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 10. Phương sai và độ lệch chuẩn",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Nhiệt độ trung bình (đơn vị: $^\\circ\\text{C}$) của $40$ ngày tại một trạm khí tượng được thống kê như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhiệt độ ($^\\circ\\text{C}$) & $[14;16)$ & $[16;18)$ & $[18;20)$ & $[20;22)$ \\\\\n\t\t\t\\hline\n\t\t\tSố ngày & $4$ & $16$ & $12$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tứ phân vị thứ nhất của mẫu số liệu thuộc nhóm $[16;18)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Khoảng biến thiên của mẫu số liệu bằng $6^\\circ\\text{C}$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Số trung bình của mẫu số liệu bằng $18{,}2^\\circ\\text{C}$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Độ lệch chuẩn của mẫu số liệu lớn hơn $2$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐSĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $\\dfrac{n}{4} = 10$, tần số tích lũy $4; 20; 32; 40$ nên $Q_1 \\in [16;18)$.\n\t\t\t\\itemch Sai. Khoảng biến thiên $R = 22 - 14 = 8^\\circ\\text{C}$.\n\t\t\t\\itemch Đúng. $\\bar{x} = \\dfrac{4\\cdot 15 + 16\\cdot 17 + 12\\cdot 19 + 8\\cdot 21}{40} = \\dfrac{728}{40} = 18{,}2^\\circ\\text{C}$.\n\t\t\t\\itemch Sai. $s^2 = \\dfrac{4\\cdot 15^2 + 16\\cdot 17^2 + 12\\cdot 19^2 + 8\\cdot 21^2}{40} - 18{,}2^2 = 3{,}36 \\Rightarrow s \\approx 1{,}83 < 2$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2D3H2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tNhiệt độ trung bình (đơn vị: $^\\circ\\text{C}$) của $40$ ngày tại một trạm khí tượng được thống kê như sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhiệt độ ($^\\circ\\text{C}$) & $[14;16)$ & $[16;18)$ & $[18;20)$ & $[20;22)$ \\\\\n\t\t\t\\hline\n\t\t\tSố ngày & $4$ & $16$ & $12$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\t\\choiceTF\n\t{\\True Tứ phân vị thứ nhất của mẫu số liệu thuộc nhóm $[16;18)$}\n\t{Khoảng biến thiên của mẫu số liệu bằng $6^\\circ\\text{C}$}\n\t{\\True Số trung bình của mẫu số liệu bằng $18{,}2^\\circ\\text{C}$}\n\t{Độ lệch chuẩn của mẫu số liệu lớn hơn $2$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $\\dfrac{n}{4} = 10$, tần số tích lũy $4; 20; 32; 40$ nên $Q_1 \\in [16;18)$.\n\t\t\t\\itemch Sai. Khoảng biến thiên $R = 22 - 14 = 8^\\circ\\text{C}$.\n\t\t\t\\itemch Đúng. $\\bar{x} = \\dfrac{4\\cdot 15 + 16\\cdot 17 + 12\\cdot 19 + 8\\cdot 21}{40} = \\dfrac{728}{40} = 18{,}2^\\circ\\text{C}$.\n\t\t\t\\itemch Sai. $s^2 = \\dfrac{4\\cdot 15^2 + 16\\cdot 17^2 + 12\\cdot 19^2 + 8\\cdot 21^2}{40} - 18{,}2^2 = 3{,}36 \\Rightarrow s \\approx 1{,}83 < 2$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "148ed6d8cc",
+      "id6": "2D1H2-3",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "2",
+      "lessonName": "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
+      "level": "H",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Tìm giá trị của tham số $m$ ($m \\neq 1$) để giá trị nhỏ nhất của hàm số $y = \\dfrac{x+m}{x+1}$ trên đoạn $[1;2]$ bằng $3$.",
+      "options": [],
+      "answer": "7",
+      "solution": "Ta có $y' = \\dfrac{1-m}{(x+1)^2}$.\\\\\n\t\t- Nếu $m < 1$ thì hàm số đồng biến trên $[1;2] \\Rightarrow \\min\\limits_{[1;2]} y = y(1) = \\dfrac{1+m}{2} = 3 \\Leftrightarrow m = 5$ (loại).\\\\\n\t\t- Nếu $m > 1$ thì hàm số nghịch biến trên $[1;2] \\Rightarrow \\min\\limits_{[1;2]} y = y(2) = \\dfrac{2+m}{3} = 3 \\Leftrightarrow m = 7$ (nhận).",
+      "rawLatex": "\\begin{ex}%[2D1H2-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tTìm giá trị của tham số $m$ ($m \\neq 1$) để giá trị nhỏ nhất của hàm số $y = \\dfrac{x+m}{x+1}$ trên đoạn $[1;2]$ bằng $3$.\n\t\\shortans{7}\n\t\\loigiai{\n\t\tTa có $y' = \\dfrac{1-m}{(x+1)^2}$.\\\\\n\t\t- Nếu $m < 1$ thì hàm số đồng biến trên $[1;2] \\Rightarrow \\min\\limits_{[1;2]} y = y(1) = \\dfrac{1+m}{2} = 3 \\Leftrightarrow m = 5$ (loại).\\\\\n\t\t- Nếu $m > 1$ thì hàm số nghịch biến trên $[1;2] \\Rightarrow \\min\\limits_{[1;2]} y = y(2) = \\dfrac{2+m}{3} = 3 \\Leftrightarrow m = 7$ (nhận).\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "91ec3c06d4",
+      "id6": "2D1V5-2",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "5",
+      "lessonName": "Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn",
+      "level": "V",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Một nghệ nhân cắt một sợi dây đồng dài $60\\text{ cm}$ thành hai đoạn: đoạn thứ nhất uốn thành một hình vuông, đoạn thứ hai uốn thành một đường tròn để làm đồ trang trí. Để tổng diện tích của hình vuông và hình tròn nhỏ nhất thì đoạn uốn thành hình vuông dài bao nhiêu centimét (làm tròn đến hàng phần mười)?",
+      "options": [],
+      "answer": "33,6",
+      "solution": "Gọi $x$ (cm) là độ dài đoạn uốn thành hình vuông ($0 < x < 60$). Cạnh hình vuông là $\\dfrac{x}{4}$, bán kính đường tròn là $r = \\dfrac{60-x}{2\\pi}$.\\\\\n\t\tTổng diện tích $S(x) = \\dfrac{x^2}{16} + \\dfrac{(60-x)^2}{4\\pi}$.\\\\\n\t\tTa có $S'(x) = \\dfrac{x}{8} - \\dfrac{60-x}{2\\pi} = 0 \\Leftrightarrow x = \\dfrac{240}{\\pi + 4} \\approx 33{,}6\\text{ cm}$.",
+      "rawLatex": "\\begin{ex}%[2D1V5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tMột nghệ nhân cắt một sợi dây đồng dài $60\\text{ cm}$ thành hai đoạn: đoạn thứ nhất uốn thành một hình vuông, đoạn thứ hai uốn thành một đường tròn để làm đồ trang trí. Để tổng diện tích của hình vuông và hình tròn nhỏ nhất thì đoạn uốn thành hình vuông dài bao nhiêu centimét (làm tròn đến hàng phần mười)?\n\t\\shortans{33,6}\n\t\\loigiai{\n\t\tGọi $x$ (cm) là độ dài đoạn uốn thành hình vuông ($0 < x < 60$). Cạnh hình vuông là $\\dfrac{x}{4}$, bán kính đường tròn là $r = \\dfrac{60-x}{2\\pi}$.\\\\\n\t\tTổng diện tích $S(x) = \\dfrac{x^2}{16} + \\dfrac{(60-x)^2}{4\\pi}$.\\\\\n\t\tTa có $S'(x) = \\dfrac{x}{8} - \\dfrac{60-x}{2\\pi} = 0 \\Leftrightarrow x = \\dfrac{240}{\\pi + 4} \\approx 33{,}6\\text{ cm}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b126bde90d",
+      "id6": "2D1C5-2",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "5",
+      "lessonName": "Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn",
+      "level": "C",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Từ một tấm tôn rộng $30\\text{ cm}$, người ta gấp hai mép (mỗi mép rộng $10\\text{ cm}$) lên tạo thành một máng thoát nước có tiết diện là hình thang cân với đáy nhỏ $10\\text{ cm}$, hai cạnh bên $10\\text{ cm}$ hợp với mặt phẳng nằm ngang của đáy một góc $\\theta$ ($0 < \\theta < 90^\\circ$). Diện tích tiết diện lớn nhất của máng là bao nhiêu centimét vuông (làm tròn đến hàng đơn vị)?",
+      "options": [],
+      "answer": "130",
+      "solution": "Hình thang cân có đáy nhỏ $10$, đáy lớn $10 + 20\\cos\\theta$, chiều cao $10\\sin\\theta$.\\\\\n\t\tDiện tích tiết diện $S(\\theta) = 100\\sin\\theta(1 + \\cos\\theta)$.\\\\\n\t\t$S'(\\theta) = 100(2\\cos^2\\theta + \\cos\\theta - 1) = 0 \\Leftrightarrow \\cos\\theta = \\dfrac{1}{2} \\Rightarrow \\theta = 60^\\circ$.\\\\\n\t\tDiện tích lớn nhất $S_{\\max} = 100\\cdot\\dfrac{\\sqrt{3}}{2}\\cdot\\dfrac{3}{2} = 75\\sqrt{3} \\approx 130\\text{ cm}^2$.",
+      "rawLatex": "\\begin{ex}%[2D1C5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tTừ một tấm tôn rộng $30\\text{ cm}$, người ta gấp hai mép (mỗi mép rộng $10\\text{ cm}$) lên tạo thành một máng thoát nước có tiết diện là hình thang cân với đáy nhỏ $10\\text{ cm}$, hai cạnh bên $10\\text{ cm}$ hợp với mặt phẳng nằm ngang của đáy một góc $\\theta$ ($0 < \\theta < 90^\\circ$). Diện tích tiết diện lớn nhất của máng là bao nhiêu centimét vuông (làm tròn đến hàng đơn vị)?\n\t\\shortans{130}\n\t\\loigiai{\n\t\tHình thang cân có đáy nhỏ $10$, đáy lớn $10 + 20\\cos\\theta$, chiều cao $10\\sin\\theta$.\\\\\n\t\tDiện tích tiết diện $S(\\theta) = 100\\sin\\theta(1 + \\cos\\theta)$.\\\\\n\t\t$S'(\\theta) = 100(2\\cos^2\\theta + \\cos\\theta - 1) = 0 \\Leftrightarrow \\cos\\theta = \\dfrac{1}{2} \\Rightarrow \\theta = 60^\\circ$.\\\\\n\t\tDiện tích lớn nhất $S_{\\max} = 100\\cdot\\dfrac{\\sqrt{3}}{2}\\cdot\\dfrac{3}{2} = 75\\sqrt{3} \\approx 130\\text{ cm}^2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "71e997a423",
+      "id6": "2H2H3-2",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho hai điểm $A(2;3;1)$ và $B(-1;2;0)$. Điểm $C(a;b;0)$ thuộc mặt phẳng $(Oxy)$ sao cho trọng tâm của tam giác $ABC$ thuộc trục $Oz$. Tính $a\\cdot b$.",
+      "options": [],
+      "answer": "5",
+      "solution": "Trọng tâm $G$ của tam giác $ABC$ thuộc trục $Oz$ khi và chỉ khi\n\t\t$$\\heva{&x_G = \\dfrac{2 - 1 + a}{3} = 0\\\\ &y_G = \\dfrac{3 + 2 + b}{3} = 0} \\Leftrightarrow \\heva{&a = -1\\\\ &b = -5.} \\Rightarrow a\\cdot b = 5.$$",
+      "rawLatex": "\\begin{ex}%[2H2H3-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tTrong không gian $Oxyz$, cho hai điểm $A(2;3;1)$ và $B(-1;2;0)$. Điểm $C(a;b;0)$ thuộc mặt phẳng $(Oxy)$ sao cho trọng tâm của tam giác $ABC$ thuộc trục $Oz$. Tính $a\\cdot b$.\n\t\\shortans{5}\n\t\\loigiai{\n\t\tTrọng tâm $G$ của tam giác $ABC$ thuộc trục $Oz$ khi và chỉ khi\n\t\t$$\\heva{&x_G = \\dfrac{2 - 1 + a}{3} = 0\\\\ &y_G = \\dfrac{3 + 2 + b}{3} = 0} \\Leftrightarrow \\heva{&a = -1\\\\ &b = -5.} \\Rightarrow a\\cdot b = 5.$$\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "0ad3d06bab",
+      "id6": "2H2V3-4",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "V",
+      "form": "4",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Trong một phòng thí nghiệm quang học, chọn hệ trục $Oxyz$ (đơn vị: dm) có mặt bàn là mặt phẳng $(Oxy)$. Một nguồn sáng đặt tại $A(0;0;6)$; một tấm gương phẳng nằm trên mặt bàn. Tia sáng từ $A$ phản xạ trên gương tại điểm $M$ rồi đi đến cảm biến đặt tại $B(8;6;2)$. Tính độ dài đoạn $OM$ (dm).",
+      "options": [],
+      "answer": "7,5",
+      "solution": "Lấy $A'(0;0;-6)$ đối xứng với $A$ qua mặt phẳng $(Oxy)$. Theo định luật phản xạ ánh sáng, $M$ là giao điểm của đoạn $A'B$ với $(Oxy)$.\\\\\n\t\tTa có $\\overrightarrow{A'B} = (8;6;8)$, điểm $M \\in A'B$ có tọa độ $(8t; 6t; -6+8t)$.\\\\\n\t\tVì $M \\in (Oxy)$ nên $-6 + 8t = 0 \\Leftrightarrow t = \\dfrac{3}{4} \\Rightarrow M(6; 4{,}5; 0)$.\\\\\n\t\tDo đó $OM = \\sqrt{6^2 + 4{,}5^2} = 7{,}5\\text{ dm}$.",
+      "rawLatex": "\\begin{ex}%[2H2V3-4][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tTrong một phòng thí nghiệm quang học, chọn hệ trục $Oxyz$ (đơn vị: dm) có mặt bàn là mặt phẳng $(Oxy)$. Một nguồn sáng đặt tại $A(0;0;6)$; một tấm gương phẳng nằm trên mặt bàn. Tia sáng từ $A$ phản xạ trên gương tại điểm $M$ rồi đi đến cảm biến đặt tại $B(8;6;2)$. Tính độ dài đoạn $OM$ (dm).\n\t\\shortans{7,5}\n\t\\loigiai{\n\t\tLấy $A'(0;0;-6)$ đối xứng với $A$ qua mặt phẳng $(Oxy)$. Theo định luật phản xạ ánh sáng, $M$ là giao điểm của đoạn $A'B$ với $(Oxy)$.\\\\\n\t\tTa có $\\overrightarrow{A'B} = (8;6;8)$, điểm $M \\in A'B$ có tọa độ $(8t; 6t; -6+8t)$.\\\\\n\t\tVì $M \\in (Oxy)$ nên $-6 + 8t = 0 \\Leftrightarrow t = \\dfrac{3}{4} \\Rightarrow M(6; 4{,}5; 0)$.\\\\\n\t\tDo đó $OM = \\sqrt{6^2 + 4{,}5^2} = 7{,}5\\text{ dm}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a5caa5f06d",
+      "id6": "2D3H2-2",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 10. Phương sai và độ lệch chuẩn",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "figures": [],
+      "stem": "Số cuốn sách mỗi học sinh đọc trong một năm của $40$ học sinh được ghép nhóm như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố cuốn sách & $[1;3)$ & $[3;5)$ & $[5;7)$ & $[7;9)$ & $[9;11)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $6$ & $10$ & $14$ & $6$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính phương sai của mẫu số liệu ghép nhóm trên.",
+      "options": [],
+      "answer": "5,44",
+      "solution": "Giá trị đại diện là $2; 4; 6; 8; 10$. Số trung bình $\\bar{x} = \\dfrac{6\\cdot 2 + 10\\cdot 4 + 14\\cdot 6 + 6\\cdot 8 + 4\\cdot 10}{40} = 5{,}6$.\\\\\n\t\tPhương sai $s^2 = \\dfrac{6\\cdot 4 + 10\\cdot 16 + 14\\cdot 36 + 6\\cdot 64 + 4\\cdot 100}{40} - 5{,}6^2 = 36{,}8 - 31{,}36 = 5{,}44$.",
+      "rawLatex": "\\begin{ex}%[2D3H2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]\n\tSố cuốn sách mỗi học sinh đọc trong một năm của $40$ học sinh được ghép nhóm như sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố cuốn sách & $[1;3)$ & $[3;5)$ & $[5;7)$ & $[7;9)$ & $[9;11)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $6$ & $10$ & $14$ & $6$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTính phương sai của mẫu số liệu ghép nhóm trên.\n\t\\shortans{5,44}\n\t\\loigiai{\n\t\tGiá trị đại diện là $2; 4; 6; 8; 10$. Số trung bình $\\bar{x} = \\dfrac{6\\cdot 2 + 10\\cdot 4 + 14\\cdot 6 + 6\\cdot 8 + 4\\cdot 10}{40} = 5{,}6$.\\\\\n\t\tPhương sai $s^2 = \\dfrac{6\\cdot 4 + 10\\cdot 16 + 14\\cdot 36 + 6\\cdot 64 + 4\\cdot 100}{40} - 5{,}6^2 = 36{,}8 - 31{,}36 = 5{,}44$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "097d1e6df6",
+      "id6": "2D1N1-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Tính đơn điệu và cực trị của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Cho hàm số $y = x^3 - 3x + 2$. Hàm số đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(-1;1)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(-\\infty;-1)$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$(-1;+\\infty)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(0;2)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Ta có $y' = 3x^2 - 3 > 0 \\Leftrightarrow x < -1$ hoặc $x > 1$. Vậy hàm số đồng biến trên $(-\\infty;-1)$.",
+      "rawLatex": "\\begin{ex}%[2D1N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tCho hàm số $y = x^3 - 3x + 2$. Hàm số đồng biến trên khoảng nào dưới đây?\n\t\\choice\n\t{$(-1;1)$}\n\t{\\True $(-\\infty;-1)$}\n\t{$(-1;+\\infty)$}\n\t{$(0;2)$}\n\t\\loigiai{\n\t\tTa có $y' = 3x^2 - 3 > 0 \\Leftrightarrow x < -1$ hoặc $x > 1$. Vậy hàm số đồng biến trên $(-\\infty;-1)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b2b7a7b4f1",
+      "id6": "2D1H1-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Tính đơn điệu và cực trị của hàm số",
+      "level": "H",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Giá trị cực tiểu của hàm số $y = \\dfrac{x^2 - x + 1}{x - 1}$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$-1$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$3$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$2$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Ta có $y = x + \\dfrac{1}{x-1}$, $y' = 1 - \\dfrac{1}{(x-1)^2} = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$.\\\\\n\t\tTại $x = 2$, $y'$ đổi dấu từ âm sang dương nên $y_{\\text{CT}} = y(2) = 3$.",
+      "rawLatex": "\\begin{ex}%[2D1H1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tGiá trị cực tiểu của hàm số $y = \\dfrac{x^2 - x + 1}{x - 1}$ bằng\n\t\\choice\n\t{$-1$}\n\t{$1$}\n\t{\\True $3$}\n\t{$2$}\n\t\\loigiai{\n\t\tTa có $y = x + \\dfrac{1}{x-1}$, $y' = 1 - \\dfrac{1}{(x-1)^2} = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$.\\\\\n\t\tTại $x = 2$, $y'$ đổi dấu từ âm sang dương nên $y_{\\text{CT}} = y(2) = 3$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "6f81f66895",
+      "id6": "2D1N2-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "2",
+      "lessonName": "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Giá trị lớn nhất của hàm số $f(x) = x^4 - 2x^2 + 3$ trên đoạn $[0;2]$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$2$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$16$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$11$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Ta có $f'(x) = 4x^3 - 4x = 0 \\Leftrightarrow x = 0$ hoặc $x = 1$ (trên $[0;2]$).\\\\\n\t\tTính $f(0) = 3$, $f(1) = 2$, $f(2) = 11$. Vậy $\\max\\limits_{[0;2]} f(x) = 11$.",
+      "rawLatex": "\\begin{ex}%[2D1N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tGiá trị lớn nhất của hàm số $f(x) = x^4 - 2x^2 + 3$ trên đoạn $[0;2]$ bằng\n\t\\choice\n\t{$2$}\n\t{$3$}\n\t{$16$}\n\t{\\True $11$}\n\t\\loigiai{\n\t\tTa có $f'(x) = 4x^3 - 4x = 0 \\Leftrightarrow x = 0$ hoặc $x = 1$ (trên $[0;2]$).\\\\\n\t\tTính $f(0) = 3$, $f(1) = 2$, $f(2) = 11$. Vậy $\\max\\limits_{[0;2]} f(x) = 11$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d16d0538ea",
+      "id6": "2D1N3-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "3",
+      "lessonName": "Bài 3. Đường tiệm cận của đồ thị hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Tiệm cận đứng của đồ thị hàm số $y = \\dfrac{2x-1}{x+1}$ là đường thẳng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$x = -1$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$x = 2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$y = 2$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$y = -1$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Nghiệm của mẫu số là $x = -1$ (không là nghiệm tử số) nên đường tiệm cận đứng là $x = -1$.",
+      "rawLatex": "\\begin{ex}%[2D1N3-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tTiệm cận đứng của đồ thị hàm số $y = \\dfrac{2x-1}{x+1}$ là đường thẳng\n\t\\choice\n\t{\\True $x = -1$}\n\t{$x = 2$}\n\t{$y = 2$}\n\t{$y = -1$}\n\t\\loigiai{\n\t\tNghiệm của mẫu số là $x = -1$ (không là nghiệm tử số) nên đường tiệm cận đứng là $x = -1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "88a6f07e90",
+      "id6": "2D1N4-1",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [
+        "figures/fig_aedd283870c4.svg"
+      ],
+      "stem": "Đường cong trong hình vẽ sau là đồ thị của hàm số nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$y = x^3 + 3x - 1$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$y = x^3 - 3x^2 - 1$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$y = x^3 - 3x - 1$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$y = -x^3 + 3x - 1$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Đồ thị có hệ số $a > 0$, đạt cực đại tại $(-1;1)$, cực tiểu tại $(1;-3)$ và cắt $Oy$ tại $(0;-1)$ nên là đồ thị hàm số $y = x^3 - 3x - 1$.",
+      "rawLatex": "\\begin{ex}%[2D1N4-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\t\\immini{\n\t\tĐường cong trong hình vẽ sau là đồ thị của hàm số nào dưới đây?\n\t\t\\choice\n\t\t{$y = x^3 + 3x - 1$}\n\t\t{$y = x^3 - 3x^2 - 1$}\n\t\t{\\True $y = x^3 - 3x - 1$}\n\t\t{$y = -x^3 + 3x - 1$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.5, >=stealth, font=\\footnotesize]\n\t\t\t\\draw[->] (-2.4,0) -- (2.5,0) node[below]{$x$};\n\t\t\t\\draw[->] (0,-3.6) -- (0,2.2) node[left]{$y$};\n\t\t\t\\node[below left] at (0,0) {$O$};\n\t\t\t\\draw[thick, smooth, samples=100, domain=-2.05:2.08] plot (\\x, {(\\x)^3 - 3*(\\x) - 1});\n\t\t\t\\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,1) -- (0,1) node[right]{$1$};\n\t\t\t\\draw[dashed] (1,0) node[above]{$1$} -- (1,-3) -- (0,-3) node[left]{$-3$};\n\t\t\t\\node[left] at (0,-1) {$-1$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\tĐồ thị có hệ số $a > 0$, đạt cực đại tại $(-1;1)$, cực tiểu tại $(1;-3)$ và cắt $Oy$ tại $(0;-1)$ nên là đồ thị hàm số $y = x^3 - 3x - 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ba2bcfcad3",
+      "id6": "2H2N1-1",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "1",
+      "lessonName": "Bài 6. Vectơ trong không gian",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Cho hình hộp $ABCD.A'B'C'D'$. Tổng $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'}$ bằng vectơ nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\overrightarrow{AC'}$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$\\overrightarrow{AC}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\overrightarrow{BD'}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\overrightarrow{A'C}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Theo quy tắc hình hộp, $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'} = \\overrightarrow{AC'}$.",
+      "rawLatex": "\\begin{ex}%[2H2N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tCho hình hộp $ABCD.A'B'C'D'$. Tổng $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'}$ bằng vectơ nào sau đây?\n\t\\choice\n\t{\\True $\\overrightarrow{AC'}$}\n\t{$\\overrightarrow{AC}$}\n\t{$\\overrightarrow{BD'}$}\n\t{$\\overrightarrow{A'C}$}\n\t\\loigiai{\n\t\tTheo quy tắc hình hộp, $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'} = \\overrightarrow{AC'}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1eef67a408",
+      "id6": "2H2N2-1",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 7. Hệ trục tọa độ trong không gian",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho vectơ $\\vec{a} = 2\\vec{i} - 3\\vec{j} + \\vec{k}$. Tọa độ của vectơ $\\vec{a}$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(2;3;1)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(-2;3;-1)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$(1;-3;2)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(2;-3;1)$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Vì $\\vec{a} = 2\\vec{i} - 3\\vec{j} + \\vec{k}$ nên $\\vec{a} = (2;-3;1)$.",
+      "rawLatex": "\\begin{ex}%[2H2N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tTrong không gian $Oxyz$, cho vectơ $\\vec{a} = 2\\vec{i} - 3\\vec{j} + \\vec{k}$. Tọa độ của vectơ $\\vec{a}$ là\n\t\\choice\n\t{$(2;3;1)$}\n\t{$(-2;3;-1)$}\n\t{$(1;-3;2)$}\n\t{\\True $(2;-3;1)$}\n\t\\loigiai{\n\t\tVì $\\vec{a} = 2\\vec{i} - 3\\vec{j} + \\vec{k}$ nên $\\vec{a} = (2;-3;1)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c7025aa94a",
+      "id6": "2H2N3-1",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (1;2;-1)$ và $\\vec{b} = (2;0;3)$. Tọa độ của vectơ $\\vec{u} = \\vec{a} + 2\\vec{b}$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(3;2;2)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(5;2;5)$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$(5;2;2)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(4;2;5)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Ta có $\\vec{u} = \\vec{a} + 2\\vec{b} = (1+4; 2+0; -1+6) = (5;2;5)$.",
+      "rawLatex": "\\begin{ex}%[2H2N3-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tTrong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (1;2;-1)$ và $\\vec{b} = (2;0;3)$. Tọa độ của vectơ $\\vec{u} = \\vec{a} + 2\\vec{b}$ là\n\t\\choice\n\t{$(3;2;2)$}\n\t{\\True $(5;2;5)$}\n\t{$(5;2;2)$}\n\t{$(4;2;5)$}\n\t\\loigiai{\n\t\tTa có $\\vec{u} = \\vec{a} + 2\\vec{b} = (1+4; 2+0; -1+6) = (5;2;5)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "3032becc07",
+      "id6": "2H2N3-3",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "N",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (1;0;2)$ và $\\vec{b} = (0;1;-1)$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$-2$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$-1$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$0$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Ta có $\\vec{a}\\cdot\\vec{b} = 1\\cdot 0 + 0\\cdot 1 + 2\\cdot(-1) = -2$.",
+      "rawLatex": "\\begin{ex}%[2H2N3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tTrong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (1;0;2)$ và $\\vec{b} = (0;1;-1)$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng\n\t\\choice\n\t{\\True $-2$}\n\t{$2$}\n\t{$-1$}\n\t{$0$}\n\t\\loigiai{\n\t\tTa có $\\vec{a}\\cdot\\vec{b} = 1\\cdot 0 + 0\\cdot 1 + 2\\cdot(-1) = -2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a294033513",
+      "id6": "2D3N1-1",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "1",
+      "lessonName": "Bài 9. Khoảng biến thiên và khoảng tứ phân vị",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Khoảng biến thiên $R$ của mẫu số liệu ghép nhóm là hiệu số giữa",
+      "options": [
+        {
+          "label": "A",
+          "text": "giá trị đại diện lớn nhất và giá trị đại diện nhỏ nhất",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "tứ phân vị thứ ba $Q_3$ và tứ phân vị thứ nhất $Q_1$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "độ lệch chuẩn và số trung bình",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Theo định nghĩa, khoảng biến thiên của mẫu số liệu ghép nhóm là hiệu giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên.",
+      "rawLatex": "\\begin{ex}%[2D3N1-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tKhoảng biến thiên $R$ của mẫu số liệu ghép nhóm là hiệu số giữa\n\t\\choice\n\t{giá trị đại diện lớn nhất và giá trị đại diện nhỏ nhất}\n\t{tứ phân vị thứ ba $Q_3$ và tứ phân vị thứ nhất $Q_1$}\n\t{độ lệch chuẩn và số trung bình}\n\t{\\True đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên}\n\t\\loigiai{\n\t\tTheo định nghĩa, khoảng biến thiên của mẫu số liệu ghép nhóm là hiệu giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "8c21aa077c",
+      "id6": "2D3N2-1",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 10. Phương sai và độ lệch chuẩn",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Cho mẫu số liệu ghép nhóm về thời gian tự học (giờ/tuần) của $40$ học sinh có phương sai $s^2 = 4{,}84$. Độ lệch chuẩn $s$ của mẫu số liệu bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$4{,}84$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$2{,}2$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$2{,}34$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$1{,}8$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Độ lệch chuẩn $s = \\sqrt{4{,}84} = 2{,}2$.",
+      "rawLatex": "\\begin{ex}%[2D3N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tCho mẫu số liệu ghép nhóm về thời gian tự học (giờ/tuần) của $40$ học sinh có phương sai $s^2 = 4{,}84$. Độ lệch chuẩn $s$ của mẫu số liệu bằng\n\t\\choice\n\t{$4{,}84$}\n\t{\\True $2{,}2$}\n\t{$2{,}34$}\n\t{$1{,}8$}\n\t\\loigiai{\n\t\tĐộ lệch chuẩn $s = \\sqrt{4{,}84} = 2{,}2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "495b314006",
+      "id6": "2D3N2-1",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 10. Phương sai và độ lệch chuẩn",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Khi so sánh mức độ rủi ro của hai danh mục đầu tư $A$ và $B$ có cùng lợi nhuận trung bình, danh mục nào có độ lệch chuẩn nhỏ hơn thì",
+      "options": [
+        {
+          "label": "A",
+          "text": "có mức độ rủi ro cao hơn",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "có mức lợi nhuận cao hơn",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "có mức độ rủi ro thấp hơn (lợi nhuận đồng đều hơn)",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "không thể so sánh được",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Độ lệch chuẩn càng nhỏ thì số liệu càng ít phân tán quanh số trung bình, nên mức độ rủi ro thấp hơn.",
+      "rawLatex": "\\begin{ex}%[2D3N2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tKhi so sánh mức độ rủi ro của hai danh mục đầu tư $A$ và $B$ có cùng lợi nhuận trung bình, danh mục nào có độ lệch chuẩn nhỏ hơn thì\n\t\\choice\n\t{có mức độ rủi ro cao hơn}\n\t{có mức lợi nhuận cao hơn}\n\t{\\True có mức độ rủi ro thấp hơn (lợi nhuận đồng đều hơn)}\n\t{không thể so sánh được}\n\t\\loigiai{\n\t\tĐộ lệch chuẩn càng nhỏ thì số liệu càng ít phân tán quanh số trung bình, nên mức độ rủi ro thấp hơn.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "dbdca577f6",
+      "id6": "2D1H4-2",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Cho hàm số $y = f(x) = \\dfrac{x^2 + 2x - 2}{x - 1}$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tập xác định của hàm số là $D = \\mathbb{R}\\setminus\\{1\\}$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Đồ thị hàm số có tiệm cận xiên là đường thẳng $y = x + 3$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Hàm số đạt cực đại tại $x = 0$ với giá trị cực đại $y_{\\text{CĐ}} = 2$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Đồ thị hàm số có tâm đối xứng là điểm $I(1;3)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐĐS",
+      "solution": "Ta có $y = x + 3 + \\dfrac{1}{x-1}$, $y' = 1 - \\dfrac{1}{(x-1)^2} = \\dfrac{x^2 - 2x}{(x-1)^2}$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $D = \\mathbb{R}\\setminus\\{1\\}$.\n\t\t\t\\itemch Đúng. Đường tiệm cận xiên là $y = x + 3$.\n\t\t\t\\itemch Đúng. $y' = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$. Qua $x = 0$, $y'$ đổi từ dương sang âm nên $y_{\\text{CĐ}} = f(0) = 2$.\n\t\t\t\\itemch Sai. Tâm đối xứng là giao của TCĐ $x = 1$ và TCX $y = x + 3$, tức là $I(1;4) \\neq (1;3)$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2D1H4-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tCho hàm số $y = f(x) = \\dfrac{x^2 + 2x - 2}{x - 1}$.\n\t\\choiceTF\n\t{\\True Tập xác định của hàm số là $D = \\mathbb{R}\\setminus\\{1\\}$}\n\t{\\True Đồ thị hàm số có tiệm cận xiên là đường thẳng $y = x + 3$}\n\t{\\True Hàm số đạt cực đại tại $x = 0$ với giá trị cực đại $y_{\\text{CĐ}} = 2$}\n\t{Đồ thị hàm số có tâm đối xứng là điểm $I(1;3)$}\n\t\\loigiai{\n\t\tTa có $y = x + 3 + \\dfrac{1}{x-1}$, $y' = 1 - \\dfrac{1}{(x-1)^2} = \\dfrac{x^2 - 2x}{(x-1)^2}$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $D = \\mathbb{R}\\setminus\\{1\\}$.\n\t\t\t\\itemch Đúng. Đường tiệm cận xiên là $y = x + 3$.\n\t\t\t\\itemch Đúng. $y' = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$. Qua $x = 0$, $y'$ đổi từ dương sang âm nên $y_{\\text{CĐ}} = f(0) = 2$.\n\t\t\t\\itemch Sai. Tâm đối xứng là giao của TCĐ $x = 1$ và TCX $y = x + 3$, tức là $I(1;4) \\neq (1;3)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a8933dbfc6",
+      "id6": "2H2H3-3",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "H",
+      "form": "3",
+      "qtype": "TF",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Trong không gian $Oxyz$, cho các điểm $A(1;0;0)$, $B(0;2;0)$, $C(0;0;3)$ và $D(1;2;3)$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "$\\overrightarrow{AB} = (-1;2;0)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Trọng tâm $G$ của tam giác $ABC$ có tọa độ là $\\left(\\dfrac{1}{3};\\dfrac{2}{3};1\\right)$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{CD}$ bằng $1$",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Độ dài đoạn thẳng $AD$ bằng $\\sqrt{13}$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐĐSĐ",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $\\overrightarrow{AB} = (-1;2;0)$.\n\t\t\t\\itemch Đúng. $G\\left(\\dfrac{1+0+0}{3}; \\dfrac{0+2+0}{3}; \\dfrac{0+0+3}{3}\\right) = \\left(\\dfrac{1}{3};\\dfrac{2}{3};1\\right)$.\n\t\t\t\\itemch Sai. $\\overrightarrow{CD} = (1;2;0) \\Rightarrow \\overrightarrow{AB}\\cdot\\overrightarrow{CD} = (-1)\\cdot 1 + 2\\cdot 2 + 0 = 3 \\neq 1$.\n\t\t\t\\itemch Đúng. $\\overrightarrow{AD} = (0;2;3) \\Rightarrow AD = \\sqrt{0 + 4 + 9} = \\sqrt{13}$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2H2H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tTrong không gian $Oxyz$, cho các điểm $A(1;0;0)$, $B(0;2;0)$, $C(0;0;3)$ và $D(1;2;3)$.\n\t\\choiceTF\n\t{\\True $\\overrightarrow{AB} = (-1;2;0)$}\n\t{\\True Trọng tâm $G$ của tam giác $ABC$ có tọa độ là $\\left(\\dfrac{1}{3};\\dfrac{2}{3};1\\right)$}\n\t{Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{CD}$ bằng $1$}\n\t{\\True Độ dài đoạn thẳng $AD$ bằng $\\sqrt{13}$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $\\overrightarrow{AB} = (-1;2;0)$.\n\t\t\t\\itemch Đúng. $G\\left(\\dfrac{1+0+0}{3}; \\dfrac{0+2+0}{3}; \\dfrac{0+0+3}{3}\\right) = \\left(\\dfrac{1}{3};\\dfrac{2}{3};1\\right)$.\n\t\t\t\\itemch Sai. $\\overrightarrow{CD} = (1;2;0) \\Rightarrow \\overrightarrow{AB}\\cdot\\overrightarrow{CD} = (-1)\\cdot 1 + 2\\cdot 2 + 0 = 3 \\neq 1$.\n\t\t\t\\itemch Đúng. $\\overrightarrow{AD} = (0;2;3) \\Rightarrow AD = \\sqrt{0 + 4 + 9} = \\sqrt{13}$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "9a301790f5",
+      "id6": "2D3H1-2",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "1",
+      "lessonName": "Bài 9. Khoảng biến thiên và khoảng tứ phân vị",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Thống kê điểm thi môn Toán của $50$ học sinh lớp 12A được ghi lại trong bảng số liệu ghép nhóm sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐiểm số & $[5;6)$ & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10]$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $6$ & $14$ & $18$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
+      "options": [
+        {
+          "label": "a",
+          "text": "Cỡ mẫu $n = 50$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Nhóm chứa mốt của mẫu số liệu là nhóm $[7;8)$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Số trung bình của mẫu số liệu ghép nhóm là $7{,}3$ điểm",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu ghép nhóm lớn hơn $1{,}6$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $n = 6 + 14 + 18 + 8 + 4 = 50$.\n\t\t\t\\itemch Đúng. Nhóm $[7;8)$ có tần số lớn nhất là $18$.\n\t\t\t\\itemch Đúng. $\\bar{x} = \\dfrac{6\\cdot 5{,}5 + 14\\cdot 6{,}5 + 18\\cdot 7{,}5 + 8\\cdot 8{,}5 + 4\\cdot 9{,}5}{50} = \\dfrac{365}{50} = 7{,}3$.\n\t\t\t\\itemch Sai. $Q_1 = 6 + \\dfrac{12{,}5 - 6}{14}\\cdot 1 \\approx 6{,}464$; $Q_3 = 7 + \\dfrac{37{,}5 - 20}{18}\\cdot 1 \\approx 7{,}972 \\Rightarrow \\Delta_Q \\approx 1{,}51 < 1{,}6$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2D3H1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tThống kê điểm thi môn Toán của $50$ học sinh lớp 12A được ghi lại trong bảng số liệu ghép nhóm sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐiểm số & $[5;6)$ & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10]$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $6$ & $14$ & $18$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\t\\choiceTF\n\t{\\True Cỡ mẫu $n = 50$}\n\t{\\True Nhóm chứa mốt của mẫu số liệu là nhóm $[7;8)$}\n\t{\\True Số trung bình của mẫu số liệu ghép nhóm là $7{,}3$ điểm}\n\t{Khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu ghép nhóm lớn hơn $1{,}6$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. $n = 6 + 14 + 18 + 8 + 4 = 50$.\n\t\t\t\\itemch Đúng. Nhóm $[7;8)$ có tần số lớn nhất là $18$.\n\t\t\t\\itemch Đúng. $\\bar{x} = \\dfrac{6\\cdot 5{,}5 + 14\\cdot 6{,}5 + 18\\cdot 7{,}5 + 8\\cdot 8{,}5 + 4\\cdot 9{,}5}{50} = \\dfrac{365}{50} = 7{,}3$.\n\t\t\t\\itemch Sai. $Q_1 = 6 + \\dfrac{12{,}5 - 6}{14}\\cdot 1 \\approx 6{,}464$; $Q_3 = 7 + \\dfrac{37{,}5 - 20}{18}\\cdot 1 \\approx 7{,}972 \\Rightarrow \\Delta_Q \\approx 1{,}51 < 1{,}6$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "023df461d5",
+      "id6": "2D1H5-2",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "5",
+      "lessonName": "Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Một người nông dân muốn rào một khu đất hình chữ nhật giáp một bờ sông thẳng để trồng rau. Bờ sông không cần rào. Người đó có sẵn $40\\text{ m}$ lưới thép để rào ba cạnh còn lại. Gọi $x$ (m) là độ dài mỗi cạnh vuông góc với bờ sông.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Chiều dài của khu đất (cạnh song song với bờ sông) là $40 - 2x\\text{ (m)}$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Diện tích khu đất là $S(x) = 40x - 2x^2\\text{ (m}^2)$ với $0 < x < 20$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "$S'(x) = 40 - 4x$ và $S'(x) = 0$ khi $x = 10$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Diện tích lớn nhất của khu đất là $400\\text{ m}^2$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng. Chiều dài cạnh song song bờ sông là $40 - 2x$ (m).\n\t\t\t\\itemch Đúng. $S(x) = x(40 - 2x) = 40x - 2x^2$ với $0 < x < 20$.\n\t\t\t\\itemch Đúng. $S'(x) = 40 - 4x = 0 \\Leftrightarrow x = 10$.\n\t\t\t\\itemch Sai. Diện tích lớn nhất là $S(10) = 40\\cdot 10 - 2\\cdot 10^2 = 200\\text{ m}^2$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[2D1H5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tMột người nông dân muốn rào một khu đất hình chữ nhật giáp một bờ sông thẳng để trồng rau. Bờ sông không cần rào. Người đó có sẵn $40\\text{ m}$ lưới thép để rào ba cạnh còn lại. Gọi $x$ (m) là độ dài mỗi cạnh vuông góc với bờ sông.\n\t\\choiceTF\n\t{\\True Chiều dài của khu đất (cạnh song song với bờ sông) là $40 - 2x\\text{ (m)}$}\n\t{\\True Diện tích khu đất là $S(x) = 40x - 2x^2\\text{ (m}^2)$ với $0 < x < 20$}\n\t{\\True $S'(x) = 40 - 4x$ và $S'(x) = 0$ khi $x = 10$}\n\t{Diện tích lớn nhất của khu đất là $400\\text{ m}^2$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng. Chiều dài cạnh song song bờ sông là $40 - 2x$ (m).\n\t\t\t\\itemch Đúng. $S(x) = x(40 - 2x) = 40x - 2x^2$ với $0 < x < 20$.\n\t\t\t\\itemch Đúng. $S'(x) = 40 - 4x = 0 \\Leftrightarrow x = 10$.\n\t\t\t\\itemch Sai. Diện tích lớn nhất là $S(10) = 40\\cdot 10 - 2\\cdot 10^2 = 200\\text{ m}^2$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "da4d789aec",
+      "id6": "2D1H1-4",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Tính đơn điệu và cực trị của hàm số",
+      "level": "H",
+      "form": "4",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Tìm giá trị của tham số $m$ để hàm số $y = \\dfrac{1}{3}x^3 - mx^2 + (m^2 - 4)x + 1$ đạt cực tiểu tại $x = 3$.",
+      "options": [],
+      "answer": "1",
+      "solution": "Ta có $y' = x^2 - 2mx + m^2 - 4$ và $y'' = 2x - 2m$.\\\\\n\t\tĐiều kiện cần: $y'(3) = 9 - 6m + m^2 - 4 = 0 \\Leftrightarrow m^2 - 6m + 5 = 0 \\Leftrightarrow m = 1$ hoặc $m = 5$.\\\\\n\t\tĐiều kiện đủ (cực tiểu): $y''(3) = 6 - 2m > 0 \\Leftrightarrow m < 3$. Vậy $m = 1$.",
+      "rawLatex": "\\begin{ex}%[2D1H1-4][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tTìm giá trị của tham số $m$ để hàm số $y = \\dfrac{1}{3}x^3 - mx^2 + (m^2 - 4)x + 1$ đạt cực tiểu tại $x = 3$.\n\t\\shortans{1}\n\t\\loigiai{\n\t\tTa có $y' = x^2 - 2mx + m^2 - 4$ và $y'' = 2x - 2m$.\\\\\n\t\tĐiều kiện cần: $y'(3) = 9 - 6m + m^2 - 4 = 0 \\Leftrightarrow m^2 - 6m + 5 = 0 \\Leftrightarrow m = 1$ hoặc $m = 5$.\\\\\n\t\tĐiều kiện đủ (cực tiểu): $y''(3) = 6 - 2m > 0 \\Leftrightarrow m < 3$. Vậy $m = 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "24e13548a5",
+      "id6": "2D1V5-3",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "5",
+      "lessonName": "Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Một vật chuyển động thẳng theo quy luật $s(t) = -t^3 + 9t^2 + 12t$, trong đó $t$ (giây) là thời gian và $s(t)$ (mét) là quãng đường vật đi được sau thời gian $t$. Trong $6$ giây đầu tiên ($0 \\le t \\le 6$), vận tốc lớn nhất của vật bằng bao nhiêu m/s?",
+      "options": [],
+      "answer": "39",
+      "solution": "Vận tốc của vật là $v(t) = s'(t) = -3t^2 + 18t + 12$.\\\\\n\t\tTa có $v'(t) = -6t + 18 = 0 \\Leftrightarrow t = 3 \\in [0;6]$.\\\\\n\t\tVận tốc lớn nhất là $v(3) = -27 + 54 + 12 = 39\\text{ m/s}$.",
+      "rawLatex": "\\begin{ex}%[2D1V5-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tMột vật chuyển động thẳng theo quy luật $s(t) = -t^3 + 9t^2 + 12t$, trong đó $t$ (giây) là thời gian và $s(t)$ (mét) là quãng đường vật đi được sau thời gian $t$. Trong $6$ giây đầu tiên ($0 \\le t \\le 6$), vận tốc lớn nhất của vật bằng bao nhiêu m/s?\n\t\\shortans{39}\n\t\\loigiai{\n\t\tVận tốc của vật là $v(t) = s'(t) = -3t^2 + 18t + 12$.\\\\\n\t\tTa có $v'(t) = -6t + 18 = 0 \\Leftrightarrow t = 3 \\in [0;6]$.\\\\\n\t\tVận tốc lớn nhất là $v(3) = -27 + 54 + 12 = 39\\text{ m/s}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "272e6d2dfc",
+      "id6": "2D1V5-2",
+      "chapter": "2D1",
+      "chapterName": "Chương I",
+      "lesson": "5",
+      "lessonName": "Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn",
+      "level": "V",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Một công ty muốn sản xuất thùng hình hộp chữ nhật không nắp, đáy là hình vuông, thể tích bằng $108\\text{ dm}^3$. Tìm diện tích toàn phần nhỏ nhất của chiếc thùng (đơn vị $\\text{dm}^2$).",
+      "options": [],
+      "answer": "108",
+      "solution": "Gọi cạnh đáy là $x > 0$ (dm), chiều cao $h = \\dfrac{108}{x^2}$.\\\\\n\t\tDiện tích toàn phần $S(x) = x^2 + 4xh = x^2 + \\dfrac{432}{x}$.\\\\\n\t\tTa có $S'(x) = 2x - \\dfrac{432}{x^2} = 0 \\Leftrightarrow x^3 = 216 \\Leftrightarrow x = 6$.\\\\\n\t\tSuy ra $S_{\\min} = S(6) = 36 + 72 = 108\\text{ dm}^2$.",
+      "rawLatex": "\\begin{ex}%[2D1V5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tMột công ty muốn sản xuất thùng hình hộp chữ nhật không nắp, đáy là hình vuông, thể tích bằng $108\\text{ dm}^3$. Tìm diện tích toàn phần nhỏ nhất của chiếc thùng (đơn vị $\\text{dm}^2$).\n\t\\shortans{108}\n\t\\loigiai{\n\t\tGọi cạnh đáy là $x > 0$ (dm), chiều cao $h = \\dfrac{108}{x^2}$.\\\\\n\t\tDiện tích toàn phần $S(x) = x^2 + 4xh = x^2 + \\dfrac{432}{x}$.\\\\\n\t\tTa có $S'(x) = 2x - \\dfrac{432}{x^2} = 0 \\Leftrightarrow x^3 = 216 \\Leftrightarrow x = 6$.\\\\\n\t\tSuy ra $S_{\\min} = S(6) = 36 + 72 = 108\\text{ dm}^2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "3023e6a17a",
+      "id6": "2H2H3-4",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "H",
+      "form": "4",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Trong hệ tọa độ $Oxyz$ (đơn vị km), ra đa phát hiện một chiếc máy bay di chuyển với vận tốc và hướng không đổi từ điểm $A(800;500;7)$ đến điểm $B(940;550;9)$ trong $10$ phút. Nếu máy bay tiếp tục giữ nguyên vận tốc và hướng bay thì tọa độ của máy bay sau $5$ phút tiếp theo là $C(x;y;z)$. Tính $x + y\\cdot z$.",
+      "options": [],
+      "answer": "6760",
+      "solution": "Ta có $\\overrightarrow{AB} = (140;50;2)$. Trong $5$ phút tiếp theo, $\\overrightarrow{BC} = \\dfrac{1}{2}\\overrightarrow{AB} = (70;25;1)$.\\\\\n\t\tSuy ra $C(940+70; 550+25; 9+1) = (1010; 575; 10)$.\\\\\n\t\tVậy $x + y\\cdot z = 1010 + 575\\cdot 10 = 6760$.",
+      "rawLatex": "\\begin{ex}%[2H2H3-4][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tTrong hệ tọa độ $Oxyz$ (đơn vị km), ra đa phát hiện một chiếc máy bay di chuyển với vận tốc và hướng không đổi từ điểm $A(800;500;7)$ đến điểm $B(940;550;9)$ trong $10$ phút. Nếu máy bay tiếp tục giữ nguyên vận tốc và hướng bay thì tọa độ của máy bay sau $5$ phút tiếp theo là $C(x;y;z)$. Tính $x + y\\cdot z$.\n\t\\shortans{6760}\n\t\\loigiai{\n\t\tTa có $\\overrightarrow{AB} = (140;50;2)$. Trong $5$ phút tiếp theo, $\\overrightarrow{BC} = \\dfrac{1}{2}\\overrightarrow{AB} = (70;25;1)$.\\\\\n\t\tSuy ra $C(940+70; 550+25; 9+1) = (1010; 575; 10)$.\\\\\n\t\tVậy $x + y\\cdot z = 1010 + 575\\cdot 10 = 6760$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "7b5344b073",
+      "id6": "2H2C3-3",
+      "chapter": "2H2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+      "level": "C",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Trong không gian với hệ trục tọa độ $Oxyz$, cho tứ diện $ABCD$ có $A(1;3;-2)$, $B(-1;-1;0)$, $C(3;1;-1)$, $D(0;2;-2)$. Xét điểm $M$ thay đổi trên mặt phẳng $(Oxy)$. Khi $f = \\left|\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}\\right| + 3\\left|\\overrightarrow{MD}\\right|$ đạt giá trị nhỏ nhất thì điểm $M$ có tọa độ là $(a;b;c)$. Giá trị của biểu thức $T = a^2 + b^2 + c^2$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?",
+      "options": [],
+      "answer": "2,22",
+      "solution": "Gọi $G(1;1;-1)$ là trọng tâm tam giác $ABC$. Khi đó $f = 3(MG + MD)$.\\\\\n\t\tVì $G$ và $D$ cùng phía với $(Oxy)$, lấy $D'(0;2;2)$ đối xứng với $D$ qua $(Oxy)$.\\\\\n\t\t$MG + MD = MG + MD' \\ge GD'$, dấu bằng xảy ra khi $M = GD' \\cap (Oxy)$.\\\\\n\t\tTa có $\\overrightarrow{GD'} = (-1;1;3)$, nên $M(1-t; 1+t; -1+3t)$. Cho $z_M = 0 \\Rightarrow t = \\dfrac{1}{3} \\Rightarrow M\\left(\\dfrac{2}{3}; \\dfrac{4}{3}; 0\\right)$.\\\\\n\t\tVậy $T = a^2 + b^2 + c^2 = \\dfrac{4}{9} + \\dfrac{16}{9} + 0 = \\dfrac{20}{9} \\approx 2{,}22$.",
+      "rawLatex": "\\begin{ex}%[2H2C3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tTrong không gian với hệ trục tọa độ $Oxyz$, cho tứ diện $ABCD$ có $A(1;3;-2)$, $B(-1;-1;0)$, $C(3;1;-1)$, $D(0;2;-2)$. Xét điểm $M$ thay đổi trên mặt phẳng $(Oxy)$. Khi $f = \\left|\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}\\right| + 3\\left|\\overrightarrow{MD}\\right|$ đạt giá trị nhỏ nhất thì điểm $M$ có tọa độ là $(a;b;c)$. Giá trị của biểu thức $T = a^2 + b^2 + c^2$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?\n\t\\shortans{2,22}\n\t\\loigiai{\n\t\tGọi $G(1;1;-1)$ là trọng tâm tam giác $ABC$. Khi đó $f = 3(MG + MD)$.\\\\\n\t\tVì $G$ và $D$ cùng phía với $(Oxy)$, lấy $D'(0;2;2)$ đối xứng với $D$ qua $(Oxy)$.\\\\\n\t\t$MG + MD = MG + MD' \\ge GD'$, dấu bằng xảy ra khi $M = GD' \\cap (Oxy)$.\\\\\n\t\tTa có $\\overrightarrow{GD'} = (-1;1;3)$, nên $M(1-t; 1+t; -1+3t)$. Cho $z_M = 0 \\Rightarrow t = \\dfrac{1}{3} \\Rightarrow M\\left(\\dfrac{2}{3}; \\dfrac{4}{3}; 0\\right)$.\\\\\n\t\tVậy $T = a^2 + b^2 + c^2 = \\dfrac{4}{9} + \\dfrac{16}{9} + 0 = \\dfrac{20}{9} \\approx 2{,}22$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "8f578a7fa8",
+      "id6": "2D3H2-2",
+      "chapter": "2D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 10. Phương sai và độ lệch chuẩn",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "figures": [],
+      "stem": "Một nông trường đo chiều cao (đơn vị mét) của $100$ cây bạch đàn và thu được mẫu số liệu ghép nhóm như bảng sau. Tính độ lệch chuẩn của mẫu số liệu (làm tròn đến hàng phần mười).\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (m) & $[8;10)$ & $[10;12)$ & $[12;14)$ & $[14;16)$ & $[16;18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố cây & $10$ & $25$ & $35$ & $20$ & $10$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
+      "options": [],
+      "answer": "2,2",
+      "solution": "Giá trị đại diện là $9; 11; 13; 15; 17$. Số trung bình $\\bar{x} = \\dfrac{10\\cdot 9 + 25\\cdot 11 + 35\\cdot 13 + 20\\cdot 15 + 10\\cdot 17}{100} = 12{,}9$.\\\\\n\t\tPhương sai $s^2 = \\dfrac{10\\cdot 81 + 25\\cdot 121 + 35\\cdot 169 + 20\\cdot 225 + 10\\cdot 289}{100} - 12{,}9^2 = 171{,}4 - 166{,}41 = 4{,}99$.\\\\\n\t\tĐộ lệch chuẩn $s = \\sqrt{4{,}99} \\approx 2{,}2$.",
+      "rawLatex": "\\begin{ex}%[2D3H2-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]\n\tMột nông trường đo chiều cao (đơn vị mét) của $100$ cây bạch đàn và thu được mẫu số liệu ghép nhóm như bảng sau. Tính độ lệch chuẩn của mẫu số liệu (làm tròn đến hàng phần mười).\n\t\\begin{center}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (m) & $[8;10)$ & $[10;12)$ & $[12;14)$ & $[14;16)$ & $[16;18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố cây & $10$ & $25$ & $35$ & $20$ & $10$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\t\\shortans{2,2}\n\t\\loigiai{\n\t\tGiá trị đại diện là $9; 11; 13; 15; 17$. Số trung bình $\\bar{x} = \\dfrac{10\\cdot 9 + 25\\cdot 11 + 35\\cdot 13 + 20\\cdot 15 + 10\\cdot 17}{100} = 12{,}9$.\\\\\n\t\tPhương sai $s^2 = \\dfrac{10\\cdot 81 + 25\\cdot 121 + 35\\cdot 169 + 20\\cdot 225 + 10\\cdot 289}{100} - 12{,}9^2 = 171{,}4 - 166{,}41 = 4{,}99$.\\\\\n\t\tĐộ lệch chuẩn $s = \\sqrt{4{,}99} \\approx 2{,}2$.\n\t}\n\\end{ex}"
     }
   ]
 };

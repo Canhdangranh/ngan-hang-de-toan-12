@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn
-% Tổng số câu: 4 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 12 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (1 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (3 câu) ----------
 \begin{ex}%[2D1H5-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Một cơ sở X chuyên lắp ráp một loại sản phẩm và bán ra thị trường với giá $40$ triệu đồng cho mỗi sản phẩm. Chi phí mỗi tháng của cơ sở X là $C(x) = 0{,}0005x^3 + 0{,}015x^2 + 22x + 600$ (triệu đồng), với $x$ là số sản phẩm lắp ráp được trong tháng đó. Biết rằng, mỗi tháng cơ sở X lắp ráp được không quá $150$ sản phẩm và số sản phẩm lắp ráp đều được bán hết trong tháng đó. Gọi $P(x)$ là lợi nhuận trong một tháng của cơ sở X (đơn vị: triệu đồng).
 	\choiceTF
@@ -25,7 +25,42 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (3 câu) ----------
+\begin{ex}%[2D1H5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Một người nông dân muốn rào một khu đất hình chữ nhật giáp một bờ sông thẳng để trồng rau. Bờ sông không cần rào. Người đó có sẵn $40\text{ m}$ lưới thép để rào ba cạnh còn lại. Gọi $x$ (m) là độ dài mỗi cạnh vuông góc với bờ sông.
+	\choiceTF
+	{\True Chiều dài của khu đất (cạnh song song với bờ sông) là $40 - 2x\text{ (m)}$}
+	{\True Diện tích khu đất là $S(x) = 40x - 2x^2\text{ (m}^2)$ với $0 < x < 20$}
+	{\True $S'(x) = 40 - 4x$ và $S'(x) = 0$ khi $x = 10$}
+	{Diện tích lớn nhất của khu đất là $400\text{ m}^2$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Chiều dài cạnh song song bờ sông là $40 - 2x$ (m).
+			\itemch Đúng. $S(x) = x(40 - 2x) = 40x - 2x^2$ với $0 < x < 20$.
+			\itemch Đúng. $S'(x) = 40 - 4x = 0 \Leftrightarrow x = 10$.
+			\itemch Sai. Diện tích lớn nhất là $S(10) = 40\cdot 10 - 2\cdot 10^2 = 200\text{ m}^2$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Một xe robot đồ chơi chuyển động trên một đường ray thẳng với phương trình $s(t) = t^3 - 9t^2 + 24t$, trong đó $s$ (mét) là tọa độ của xe trên đường ray và $t$ (giây) là thời gian, $t \ge 0$.
+	\choiceTF
+	{\True Vận tốc của xe tại thời điểm $t$ là $v(t) = 3t^2 - 18t + 24\text{ (m/s)}$}
+	{Tại thời điểm $t = 1$, vận tốc của xe bằng $12\text{ m/s}$}
+	{\True Trong khoảng thời gian từ giây thứ $2$ đến giây thứ $4$, xe chuyển động ngược chiều dương}
+	{Quãng đường xe đi được trong $5$ giây đầu tiên là $20\text{ m}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. $v(t) = s'(t) = 3t^2 - 18t + 24\text{ (m/s)}$.
+			\itemch Sai. Tại $t = 1$, $v(1) = 3 - 18 + 24 = 9\text{ m/s}$.
+			\itemch Đúng. $v(t) < 0 \Leftrightarrow 2 < t < 4$, nên xe chuyển động ngược chiều dương.
+			\itemch Sai. Ta có $s(0) = 0$, $s(2) = 20$, $s(4) = 16$, $s(5) = 20$.\\
+			Quãng đường đi được trong $5$ giây đầu là $|20-0| + |16-20| + |20-16| = 28\text{ m}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (9 câu) ----------
 \begin{ex}%[2D1V5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	\immini{
 		Từ đoạn dây thép thẳng dài $280\text{ cm}$, bạn Khuê dự định làm khung của một mô hình có dạng khối chóp cụt tứ giác đều với độ dài cạnh của đáy lớn gấp ba lần độ dài cạnh của đáy nhỏ. Đoạn dây thép này được sử dụng vừa đủ để làm tất cả $12$ cạnh của khung gồm: $4$ cạnh đáy lớn, $4$ cạnh đáy nhỏ và $4$ cạnh bên (tham khảo hình vẽ). Bạn Khuê cần chọn độ dài cạnh của đáy nhỏ bằng bao nhiêu xăng-ti-mét để thể tích mô hình khối chóp cụt đều lớn nhất (phần hao hụt ở các mối cắt và mối nối coi là không đáng kể)?
@@ -64,6 +99,27 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D1V5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Một nghệ nhân cắt một sợi dây đồng dài $60\text{ cm}$ thành hai đoạn: đoạn thứ nhất uốn thành một hình vuông, đoạn thứ hai uốn thành một đường tròn để làm đồ trang trí. Để tổng diện tích của hình vuông và hình tròn nhỏ nhất thì đoạn uốn thành hình vuông dài bao nhiêu centimét (làm tròn đến hàng phần mười)?
+	\shortans{33,6}
+	\loigiai{
+		Gọi $x$ (cm) là độ dài đoạn uốn thành hình vuông ($0 < x < 60$). Cạnh hình vuông là $\dfrac{x}{4}$, bán kính đường tròn là $r = \dfrac{60-x}{2\pi}$.\\
+		Tổng diện tích $S(x) = \dfrac{x^2}{16} + \dfrac{(60-x)^2}{4\pi}$.\\
+		Ta có $S'(x) = \dfrac{x}{8} - \dfrac{60-x}{2\pi} = 0 \Leftrightarrow x = \dfrac{240}{\pi + 4} \approx 33{,}6\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Một công ty muốn sản xuất thùng hình hộp chữ nhật không nắp, đáy là hình vuông, thể tích bằng $108\text{ dm}^3$. Tìm diện tích toàn phần nhỏ nhất của chiếc thùng (đơn vị $\text{dm}^2$).
+	\shortans{108}
+	\loigiai{
+		Gọi cạnh đáy là $x > 0$ (dm), chiều cao $h = \dfrac{108}{x^2}$.\\
+		Diện tích toàn phần $S(x) = x^2 + 4xh = x^2 + \dfrac{432}{x}$.\\
+		Ta có $S'(x) = 2x - \dfrac{432}{x^2} = 0 \Leftrightarrow x^3 = 216 \Leftrightarrow x = 6$.\\
+		Suy ra $S_{\min} = S(6) = 36 + 72 = 108\text{ dm}^2$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1C5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Một khung kim loại có dạng tứ diện $ABCD$ với $AB = CD = 40\text{ cm}$, $AC = BD = 50\text{ cm}$ và $AD = BC = 60\text{ cm}$. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $MA, MB, MC, MD$ để gia cố khung. Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?
 	\shortans{124}
@@ -79,6 +135,27 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D1C5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Một khung kim loại có dạng tứ diện $ABCD$ với $AB = CD = 50\text{ cm}$, $AC = BD = 60\text{ cm}$ và $AD = BC = 70\text{ cm}$. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $MA, MB, MC, MD$ để gia cố khung. Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?
+	\shortans{148}
+	\loigiai{
+		Tứ diện gần đều $ABCD$ nội tiếp hình hộp chữ nhật kích thước $a,b,c$ có $a^2+b^2+c^2 = \dfrac{50^2+60^2+70^2}{2} = 5500$.\\
+		Tâm $O$ của hình hộp có $R = OA = OB = OC = OD = \dfrac{\sqrt{5500}}{2}$.\\
+		Tương tự, $\min(MA+MB+MC+MD) = 4R = 2\sqrt{5500} \approx 148{,}32 \approx 148\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Từ một tấm tôn rộng $30\text{ cm}$, người ta gấp hai mép (mỗi mép rộng $10\text{ cm}$) lên tạo thành một máng thoát nước có tiết diện là hình thang cân với đáy nhỏ $10\text{ cm}$, hai cạnh bên $10\text{ cm}$ hợp với mặt phẳng nằm ngang của đáy một góc $\theta$ ($0 < \theta < 90^\circ$). Diện tích tiết diện lớn nhất của máng là bao nhiêu centimét vuông (làm tròn đến hàng đơn vị)?
+	\shortans{130}
+	\loigiai{
+		Hình thang cân có đáy nhỏ $10$, đáy lớn $10 + 20\cos\theta$, chiều cao $10\sin\theta$.\\
+		Diện tích tiết diện $S(\theta) = 100\sin\theta(1 + \cos\theta)$.\\
+		$S'(\theta) = 100(2\cos^2\theta + \cos\theta - 1) = 0 \Leftrightarrow \cos\theta = \dfrac{1}{2} \Rightarrow \theta = 60^\circ$.\\
+		Diện tích lớn nhất $S_{\max} = 100\cdot\dfrac{\sqrt{3}}{2}\cdot\dfrac{3}{2} = 75\sqrt{3} \approx 130\text{ cm}^2$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1V5-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Tại một cảng biển, trong khoảng thời gian từ $0$ giờ đến $12$ giờ của một ngày, độ cao mực nước (tính bằng mét) so với mực nước chuẩn được mô hình hóa bởi hàm số
 	$$h(t) = -\dfrac{t^3}{432} + \dfrac{t^2}{24} + \dfrac{1}{2}, \quad 0 \le t \le 12,$$
@@ -89,5 +166,26 @@
 		Ta có $v'(t) = -\dfrac{t}{72} + \dfrac{1}{12} = 0 \Leftrightarrow t = 6 \in [0;12]$.\\
 		Vì $v(t)$ là hàm bậc hai có hệ số bậc hai âm nên $v(t)$ đạt giá trị lớn nhất tại $t = 6$:
 		$$v_{\max} = v(6) = -\dfrac{36}{144} + \dfrac{6}{12} = 0{,}25\text{ (m/giờ)} = 25\text{ (cm/giờ)}.$$
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102]
+	Tại một cảng biển, trong khoảng thời gian từ $0$ giờ đến $10$ giờ của một ngày, độ cao mực nước (tính bằng mét) so với mực nước chuẩn được mô hình hóa bởi hàm số
+	$$h(t) = -\dfrac{t^3}{250} + \dfrac{3t^2}{50} + \dfrac{1}{2}, \quad 0 \le t \le 10,$$
+	trong đó $t$ là thời gian tính bằng giờ. Đạo hàm $h'(t)$ biểu thị tốc độ dâng của mực nước tại thời điểm $t$ (tính bằng m/giờ). Trong khoảng thời gian trên, tốc độ dâng lớn nhất của mực nước là bao nhiêu cm/giờ?
+	\shortans{30}
+	\loigiai{
+		Tốc độ dâng $v(t) = h'(t) = -\dfrac{3t^2}{250} + \dfrac{3t}{25}$. Ta có $v'(t) = -\dfrac{3t}{125} + \dfrac{3}{25} = 0 \Leftrightarrow t = 5 \in [0;10]$.\\
+		Tốc độ dâng lớn nhất là $v(5) = -\dfrac{75}{250} + \dfrac{15}{25} = 0{,}3\text{ (m/giờ)} = 30\text{ (cm/giờ)}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
+	Một vật chuyển động thẳng theo quy luật $s(t) = -t^3 + 9t^2 + 12t$, trong đó $t$ (giây) là thời gian và $s(t)$ (mét) là quãng đường vật đi được sau thời gian $t$. Trong $6$ giây đầu tiên ($0 \le t \le 6$), vận tốc lớn nhất của vật bằng bao nhiêu m/s?
+	\shortans{39}
+	\loigiai{
+		Vận tốc của vật là $v(t) = s'(t) = -3t^2 + 18t + 12$.\\
+		Ta có $v'(t) = -6t + 18 = 0 \Leftrightarrow t = 3 \in [0;6]$.\\
+		Vận tốc lớn nhất là $v(3) = -27 + 54 + 12 = 39\text{ m/s}$.
 	}
 \end{ex}
