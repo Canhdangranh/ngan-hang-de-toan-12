@@ -1375,8 +1375,19 @@
         return `@@MATHBLOCK_${idx}@@`;
       };
 
-      s = s.replace(/\\hoac\{([\s\S]*?)\}/g, "\\left[\\begin{aligned}$1\\end{aligned}\\right.");
-      s = s.replace(/\\heva\{([\s\S]*?)\}/g, "\\left\\{\\begin{aligned}$1\\end{aligned}\\right.");
+      // Expand \hoac{...} and \heva{...} using balanced brace matching (supports nested \dfrac{}{}, etc.)
+      const expandBalancedMacro = (str, macro, openTpl, closeTpl) => {
+        let out = str, guard = 0;
+        while (out.includes(macro) && guard++ < 50) {
+          const idx = out.indexOf(macro);
+          const arg = extractBraceArg(out, idx + macro.length);
+          if (!arg) break;
+          out = out.slice(0, idx) + openTpl + arg.content + closeTpl + out.slice(arg.next);
+        }
+        return out;
+      };
+      s = expandBalancedMacro(s, "\\hoac", "\\left[\\begin{aligned}", "\\end{aligned}\\right.");
+      s = expandBalancedMacro(s, "\\heva", "\\left\\{\\begin{aligned}", "\\end{aligned}\\right.");
 
       // Stash $$...$$, \[...\], and \begin{aligned|cases|matrix|pmatrix|bmatrix|array}...
       s = s.replace(/\$\$[\s\S]*?\$\$/g, stash);
