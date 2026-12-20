@@ -1,9 +1,154 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 6. Vectơ trong không gian
-% Tổng số câu: 13 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 34 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (12 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (27 câu) ----------
+\begin{ex}%[2H2N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho hình hộp $ABCD.A'B'C'D'$. Phát biểu nào sau đây là đúng?
+	\choice
+	{$\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{BD}$.}
+	{$\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{BA'}$.}
+	{\True $\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{BD'}$.}
+	{$\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{BC'}$.}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+				\coordinate (B) at (0,0);
+				\coordinate (C) at (2.8,0);
+				\coordinate (A) at (1.1,0.9);
+				\coordinate (D) at (3.9,0.9);
+				\coordinate (B') at (0,2.7);
+				\coordinate (C') at (2.8,2.7);
+				\coordinate (A') at (1.1,3.6);
+				\coordinate (D') at (3.9,3.6);
+				\draw (B)--(C)--(D)--(D')--(C')--(B')--cycle;
+				\draw (B')--(A')--(D') (C)--(C');
+				\draw[dashed] (B)--(A)--(D) (A)--(A') (B)--(D');
+				\foreach \p/\g in {B/225, C/-45, D/0, A/135, B'/180, C'/-35, D'/45, A'/135}
+					\fill (\p) circle (1pt) node[shift={(\g:2.8mm)}]{$\p$};
+			\end{tikzpicture}
+		\end{center}
+		Theo quy tắc hình hộp ta có: $\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{BD'}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ (tham khảo hình vẽ dưới). Khẳng định nào dưới đây đúng?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			\coordinate (B') at (0,0);
+			\coordinate (C') at (2.6,0);
+			\coordinate (A') at (1.0,0.95);
+			\coordinate (D') at (3.6,0.95);
+			\coordinate (B) at (0,2.5);
+			\coordinate (C) at (2.6,2.5);
+			\coordinate (A) at (1.0,3.45);
+			\coordinate (D) at (3.6,3.45);
+			\draw (B')--(C')--(D')--(D)--(C)--(B)--cycle;
+			\draw (B)--(A)--(D) (C)--(C');
+			\draw[dashed] (B')--(A')--(D') (A)--(A') (A)--(C');
+			\foreach \p/\g in {B'/210, C'/-45, D'/0, A'/160, B/180, C/-30, D/45, A/110}
+				\fill (\p) circle (1pt) node[shift={(\g:2.8mm)}]{$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$\overrightarrow{AC'} = \overrightarrow{BD'}$.}
+	{$\overrightarrow{AC'}$ cùng phương với $\overrightarrow{A'C'}$.}
+	{\True $\overrightarrow{AD}$ cùng hướng với $\overrightarrow{B'C'}$.}
+	{$\overrightarrow{CD}$ cùng hướng với $\overrightarrow{D'C'}$.}
+	\loigiai{
+		Vì $ABCD.A'B'C'D'$ là hình hộp nên $AD \parallel B'C'$ và $AD = B'C'$. Do đó $\overrightarrow{AD}$ cùng hướng với $\overrightarrow{B'C'}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho ba điểm phân biệt $A$, $C$, $E$. Biết $\overrightarrow{a} = \overrightarrow{AE} + \overrightarrow{EC}$, tìm khẳng định đúng?
+	\choice
+	{$\overrightarrow{a} = \overrightarrow{EC}$.}
+	{\True $\overrightarrow{a} = \overrightarrow{AC}$.}
+	{$\overrightarrow{a} = \overrightarrow{AE}$.}
+	{$\overrightarrow{a} = \overrightarrow{CA}$.}
+	\loigiai{
+		Ta có $\overrightarrow{a} = \overrightarrow{AE} + \overrightarrow{EC} = \overrightarrow{AC}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Gọi $G$ là trọng tâm của tứ diện $ABCD$. Trong các khẳng định sau, khẳng định nào \textbf{sai}?
+	\choice
+	{$\overrightarrow{AG} = \dfrac{1}{4}\left(\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}\right)$.}
+	{\True $\overrightarrow{AG} = \dfrac{2}{3}\left(\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}\right)$.}
+	{$\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \overrightarrow{0}$.}
+	{$\overrightarrow{OG} = \dfrac{1}{4}\left(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD}\right)$ với $O$ bất kì.}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+				\coordinate (B) at (0,0);
+				\coordinate (C) at (1.5,-1.1);
+				\coordinate (D) at (3.7,0);
+				\coordinate (A) at (0.8,2.7);
+				\coordinate (G) at (1.5,0.4);
+				\draw (A)--(B)--(C)--(D)--cycle (A)--(C);
+				\draw[dashed] (B)--(D) (G)--(A) (G)--(B) (G)--(C) (G)--(D);
+				\foreach \p/\g in {A/90, B/180, C/-90, D/0, G/55}
+					\fill (\p) circle (1.2pt) node[shift={(\g:2.6mm)}]{$\p$};
+			\end{tikzpicture}
+		\end{center}
+		Vì $G$ là trọng tâm của tứ diện $ABCD$ nên ta luôn có $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \overrightarrow{0}$.
+		\begin{itemize}
+			\item Xét $\overrightarrow{AG} = \dfrac{1}{4}\left(\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}\right)$: ta có
+			\begin{align*}
+				\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \overrightarrow{0}
+				&\Leftrightarrow \overrightarrow{AG} = \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD}\\
+				&\Leftrightarrow \overrightarrow{AG} = \left(\overrightarrow{AB} - \overrightarrow{AG}\right) + \left(\overrightarrow{AC} - \overrightarrow{AG}\right) + \left(\overrightarrow{AD} - \overrightarrow{AG}\right)\\
+				&\Leftrightarrow \overrightarrow{AG} = \dfrac{1}{4}\left(\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}\right).
+			\end{align*}
+			Do đó khẳng định $\overrightarrow{AG} = \dfrac{1}{4}\left(\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}\right)$ đúng và khẳng định $\overrightarrow{AG} = \dfrac{2}{3}\left(\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}\right)$ sai.
+			\item Với $O$ bất kì, ta có
+			\begin{align*}
+				\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \overrightarrow{0}
+				&\Leftrightarrow \overrightarrow{OA} - \overrightarrow{OG} + \overrightarrow{OB} - \overrightarrow{OG} + \overrightarrow{OC} - \overrightarrow{OG} + \overrightarrow{OD} - \overrightarrow{OG} = \overrightarrow{0}\\
+				&\Leftrightarrow 4\overrightarrow{OG} = \overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD}\\
+				&\Leftrightarrow \overrightarrow{OG} = \dfrac{1}{4}\left(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD}\right).
+			\end{align*}
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho hình chóp tứ giác đều $S.ABCD$.
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Chỉ ra các vectơ có điểm đầu là $S$ và điểm cuối là các đỉnh của đáy.
+		\item Trong các vectơ ở ý a, những vectơ nào có độ dài bằng độ dài của vectơ $\overrightarrow{SA}$? Vì sao?
+		\item Tìm các vectơ (có điểm đầu, điểm cuối là đỉnh của hình chóp) đối của vectơ $\overrightarrow{CB}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (2.8,0);
+				\coordinate (D) at (1.1,0.95);
+				\coordinate (C) at (3.9,0.95);
+				\coordinate (O) at (1.95,0.475);
+				\coordinate (S) at (1.95,3.275);
+				\draw (S)--(A)--(B)--(C)--cycle (S)--(B);
+				\draw[dashed] (A)--(D)--(C) (A)--(C) (B)--(D) (S)--(D) (S)--(O);
+				\foreach \p/\g in {S/90, A/215, B/-45, C/0, D/165, O/-90}
+					\fill (\p) circle (1.1pt) node[shift={(\g:2.6mm)}]{$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item Đó là các vectơ $\overrightarrow{SA}$, $\overrightarrow{SB}$, $\overrightarrow{SC}$, $\overrightarrow{SD}$.
+			\item Độ dài các vectơ $\overrightarrow{SA}$, $\overrightarrow{SB}$, $\overrightarrow{SC}$, $\overrightarrow{SD}$ lần lượt bằng $SA$, $SB$, $SC$, $SD$.\\
+			Hình chóp đều có các cạnh bên bằng nhau nên $SA = SB = SC = SD$.\\
+			Vậy $\overrightarrow{SB}$, $\overrightarrow{SC}$, $\overrightarrow{SD}$ có độ dài bằng độ dài của $\overrightarrow{SA}$.
+			\item Đáy $ABCD$ là hình vuông nên $\overrightarrow{AD}$ cùng độ dài và ngược hướng với $\overrightarrow{CB}$.\\
+			Vậy các vectơ đối của $\overrightarrow{CB}$ là $\overrightarrow{BC}$ và $\overrightarrow{AD}$.
+		\end{enumerate}
+	}
+\end{ex}
+
 \begin{ex}%[2H2N1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	\immini{
 		Cho hình lăng trụ $ABC.A'B'C'$ (tham khảo hình vẽ). Vectơ nào sau đây bằng vectơ $\overrightarrow{BC}$?
@@ -145,6 +290,203 @@
 	}
 \end{ex}
 
+\begin{ex}%[2H2H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho tứ diện $ABCD$. Gọi $M$, $N$ lần lượt là trung điểm của $AB$, $CD$ và $G$ là trung điểm của $MN$. Trong các khẳng định sau, khẳng định nào \textbf{sai}?
+	\choice
+	{\True $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \overrightarrow{GD}$.}
+	{$\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \overrightarrow{0}$.}
+	{$\overrightarrow{GM} + \overrightarrow{GN} = \overrightarrow{0}$.}
+	{$\overrightarrow{MA} + \overrightarrow{MB} + \overrightarrow{MC} + \overrightarrow{MD} = 4\overrightarrow{MG}$.}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+				\coordinate (B) at (0,0);
+				\coordinate (C) at (1.8,-1.1);
+				\coordinate (D) at (4.0,0);
+				\coordinate (A) at (1.8,2.9);
+				\coordinate (M) at (0.9,1.45);
+				\coordinate (N) at (2.9,-0.55);
+				\coordinate (G) at (1.9,0.45);
+				\draw (A)--(B)--(C)--(D)--cycle (A)--(C);
+				\draw[dashed] (B)--(D) (M)--(N);
+				\foreach \p/\g in {A/90, B/180, C/-90, D/0, M/150, N/-45, G/25}
+					\fill (\p) circle (1.2pt) node[shift={(\g:2.8mm)}]{$\p$};
+			\end{tikzpicture}
+		\end{center}
+		Vì $G$ là trung điểm của $MN$ nên $\overrightarrow{GM} + \overrightarrow{GN} = \overrightarrow{0}$ đúng.\\
+		Ta có
+		$$\heva{&\overrightarrow{GA} + \overrightarrow{GB} = 2\overrightarrow{GM} \\ &\overrightarrow{GC} + \overrightarrow{GD} = 2\overrightarrow{GN}} \Rightarrow \overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = 2\left(\overrightarrow{GM} + \overrightarrow{GN}\right) = 2 \cdot \overrightarrow{0} = \overrightarrow{0}.$$
+		Do đó khẳng định $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \overrightarrow{0}$ đúng, suy ra khẳng định $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \overrightarrow{GD}$ sai.\\
+		Ta có $\overrightarrow{MA} + \overrightarrow{MB} + \overrightarrow{MC} + \overrightarrow{MD} = 4\overrightarrow{MG} + \overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = 4\overrightarrow{MG}$.\\
+		Suy ra khẳng định $\overrightarrow{MA} + \overrightarrow{MB} + \overrightarrow{MC} + \overrightarrow{MD} = 4\overrightarrow{MG}$ đúng.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho tứ diện $ABCD$. Gọi $E$, $F$ lần lượt là trung điểm của cạnh $AB$ và cạnh $CD$. Gọi $G$ là trung điểm của đoạn $EF$. Khẳng định nào dưới đây đúng?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (1.5,-1.1);
+			\coordinate (D) at (3.6,0);
+			\coordinate (A) at (1.4,2.8);
+			\coordinate (E) at (0.7,1.4);
+			\coordinate (F) at (2.55,-0.55);
+			\coordinate (G) at (1.625,0.425);
+			\draw (A)--(B)--(C)--(D)--cycle (A)--(C);
+			\draw[dashed] (B)--(D) (E)--(F);
+			\foreach \p/\g in {A/90, B/200, C/-80, D/0, E/155, F/-45, G/45}
+				\fill (\p) circle (1.2pt) node[shift={(\g:2.8mm)}]{$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$\overrightarrow{GA} + \overrightarrow{GB} = \overrightarrow{GC} + \overrightarrow{GD}$.}
+	{$\overrightarrow{EF} = \overrightarrow{AD} + \overrightarrow{BC}$.}
+	{$\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD} = 3\overrightarrow{AG}$.}
+	{\True $2\overrightarrow{EF} = \overrightarrow{AD} + \overrightarrow{BC}$.}
+	\loigiai{
+		Ta có $\overrightarrow{AD} + \overrightarrow{BC} = 2\overrightarrow{EF} + \overrightarrow{AE} + \overrightarrow{BE} + \overrightarrow{FD} + \overrightarrow{FC}$.\\
+		Do $E$, $F$ lần lượt là trung điểm của hai cạnh $AB$ và $CD$ nên $\overrightarrow{AE} + \overrightarrow{BE} = \overrightarrow{0}$ và $\overrightarrow{FC} + \overrightarrow{FD} = \overrightarrow{0}$.\\
+		Vậy $\overrightarrow{AD} + \overrightarrow{BC} = 2\overrightarrow{EF}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh các đẳng thức vectơ sau.
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item $\overrightarrow{AB} + \overrightarrow{B'C'} + \overrightarrow{DD'} = \overrightarrow{AC'}$.
+		\item $\overrightarrow{DB'} + \overrightarrow{D'D} + \overrightarrow{BD'} = \overrightarrow{BB'}$.
+		\item $\overrightarrow{AC} + \overrightarrow{BA'} + \overrightarrow{DB} + \overrightarrow{C'D} = \overrightarrow{0}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (2.8,0);
+				\coordinate (D) at (1.1,0.75);
+				\coordinate (C) at (3.9,0.75);
+				\coordinate (A') at (0,2.3);
+				\coordinate (B') at (2.8,2.3);
+				\coordinate (D') at (1.1,3.05);
+				\coordinate (C') at (3.9,3.05);
+				\draw (A)--(B)--(C)--(C')--(B')--(A')--cycle;
+				\draw (A')--(D')--(C') (B)--(B') (A')--(B) (A)--(B');
+				\draw[dashed] (A)--(D)--(C) (D)--(D') (A)--(C) (A)--(C') (B)--(D) (B)--(D') (D)--(B') (C')--(D);
+				\foreach \p/\g in {A/225, B/-45, C/0, D/-110, A'/180, B'/100, C'/45, D'/100}
+					\fill (\p) circle (1pt) node[shift={(\g:2.7mm)}]{$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item Vì $\overrightarrow{DD'} = \overrightarrow{BB'}$ nên
+			$$\overrightarrow{AB} + \overrightarrow{B'C'} + \overrightarrow{DD'} = \left(\overrightarrow{AB} + \overrightarrow{BB'}\right) + \overrightarrow{B'C'} = \overrightarrow{AB'} + \overrightarrow{B'C'} = \overrightarrow{AC'}.$$
+			\item Ta có
+			$$\overrightarrow{DB'} + \overrightarrow{D'D} + \overrightarrow{BD'} = \left(\overrightarrow{BD'} + \overrightarrow{D'D}\right) + \overrightarrow{DB'} = \overrightarrow{BD} + \overrightarrow{DB'} = \overrightarrow{BB'}.$$
+			\item Ta có $\overrightarrow{DB} + \overrightarrow{BA'} = \overrightarrow{DA'}$ và $\overrightarrow{C'D} + \overrightarrow{DA'} = \overrightarrow{C'A'}$.\\
+			Suy ra vế trái bằng $\overrightarrow{AC} + \overrightarrow{C'A'}$.\\
+			Vì $ACC'A'$ là hình bình hành nên $\overrightarrow{C'A'} = \overrightarrow{CA}$.\\
+			Vậy vế trái bằng $\overrightarrow{AC} + \overrightarrow{CA} = \overrightarrow{0}$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho hình chóp $S.ABCD$, có đáy $ABCD$ là hình thoi, $SA = AB = 2$, $\widehat{ABC} = 60^\circ$, $SA$ vuông góc với mặt đáy. Gọi $H$ là trung điểm của $SA$. Tính $D = \left|2\overrightarrow{SH} + \overrightarrow{AD} - 2\overrightarrow{BH}\right|$.
+	\choice
+	{\True $2\sqrt{7}$.}
+	{$2\sqrt{2}$.}
+	{$\sqrt{5}$.}
+	{$4$.}
+	\loigiai{
+		Ta có $ABCD$ là hình thoi $\Rightarrow BA = BC \Rightarrow \triangle ABC$ cân tại $B$.\\
+		Lại có $\widehat{ABC} = 60^\circ \Rightarrow \triangle ABC$ là tam giác đều $\Rightarrow BA = BC = AC = 2$.\\
+		Suy ra $\triangle SAB = \triangle SAC$ (c.g.c) $\Rightarrow SB = SC$. Do đó $\triangle SBC$ cân tại $S$.\\
+		Gọi $I$ là trung điểm của $BC$ thì ta có $SI \perp BC$, suy ra
+		$$SI^2 = SB^2 - BI^2 = SA^2 + AB^2 - \left(\dfrac{1}{2}BC\right)^2 = 2^2 + 2^2 - 1^2 = 7.$$
+		Mặt khác:
+		$$2\overrightarrow{SH} + \overrightarrow{AD} - 2\overrightarrow{BH} = 2\left(\overrightarrow{SH} + \overrightarrow{HB}\right) + \overrightarrow{BC} = \overrightarrow{SB} + \overrightarrow{SB} + \overrightarrow{BC} = \overrightarrow{SB} + \overrightarrow{SC} = 2\overrightarrow{SI}.$$
+		Suy ra $D^2 = \left|2\overrightarrow{SI}\right|^2 = 2^2 \cdot 7 = 28 \Rightarrow D = 2\sqrt{7}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Trong không gian cho hai vectơ $\overrightarrow{a}$ và $\overrightarrow{b}$ biết $\left|\overrightarrow{a}\right| = 1$, $\left|\overrightarrow{b}\right| = 2$ và $\left(\overrightarrow{a}, \overrightarrow{b}\right) = 60^\circ$. Tích vô hướng của $\overrightarrow{a}$ và $\overrightarrow{b}$ bằng
+	\choice
+	{$-1$.}
+	{\True $1$.}
+	{$0$.}
+	{$2$.}
+	\loigiai{
+		Ta có $\overrightarrow{a} \cdot \overrightarrow{b} = \left|\overrightarrow{a}\right| \cdot \left|\overrightarrow{b}\right| \cdot \cos\left(\overrightarrow{a}, \overrightarrow{b}\right) = 1 \cdot 2 \cdot \cos 60^\circ = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Trong không gian, cho ba vectơ $\overrightarrow{a}$, $\overrightarrow{b}$, $\overrightarrow{c}$ và số thực $k$. Khẳng định nào sau đây \textbf{sai}?
+	\choice
+	{$\overrightarrow{a} \cdot \overrightarrow{b} = \overrightarrow{b} \cdot \overrightarrow{a}$.}
+	{\True $\left(\overrightarrow{a} \cdot \overrightarrow{b}\right)^2 = \overrightarrow{a}^2 \cdot \overrightarrow{b}^2$.}
+	{$\overrightarrow{a} \cdot \left(\overrightarrow{b} + \overrightarrow{c}\right) = \overrightarrow{a} \cdot \overrightarrow{b} + \overrightarrow{a} \cdot \overrightarrow{c}$.}
+	{$\left(k\overrightarrow{a}\right) \cdot \overrightarrow{b} = k\left(\overrightarrow{a} \cdot \overrightarrow{b}\right) = \overrightarrow{a} \cdot \left(k\overrightarrow{b}\right)$.}
+	\loigiai{
+		Ta có $\left(\overrightarrow{a} \cdot \overrightarrow{b}\right)^2 = \left[\left|\overrightarrow{a}\right| \cdot \left|\overrightarrow{b}\right| \cdot \cos\left(\overrightarrow{a}, \overrightarrow{b}\right)\right]^2$.\\
+		Đẳng thức $\left(\overrightarrow{a} \cdot \overrightarrow{b}\right)^2 = \overrightarrow{a}^2 \cdot \overrightarrow{b}^2$ chỉ xảy ra khi hai vectơ cùng phương.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho tứ diện đều $ABCD$ có tất cả các cạnh bằng $a$. Tích vô hướng $\overrightarrow{AB} \cdot \overrightarrow{AC}$ bằng
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (1.5,-1.0);
+			\coordinate (D) at (3.6,0);
+			\coordinate (A) at (1.7,2.7);
+			\draw (A)--(B)--(C)--(D)--cycle (A)--(C);
+			\draw[dashed] (B)--(D);
+			\foreach \p/\g in {A/90, B/200, C/-90, D/0}
+				\fill (\p) circle (1.1pt) node[shift={(\g:2.6mm)}]{$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$-\dfrac{a^2\sqrt{3}}{2}$.}
+	{$\dfrac{a^2\sqrt{3}}{2}$.}
+	{$-\dfrac{a^2}{2}$.}
+	{\True $\dfrac{a^2}{2}$.}
+	\loigiai{
+		Do $ABCD$ là tứ diện đều cạnh $a$ nên tam giác $ABC$ là tam giác đều cạnh $a$.\\
+		Vậy ta có $\overrightarrow{AB} \cdot \overrightarrow{AC} = \left|\overrightarrow{AB}\right| \cdot \left|\overrightarrow{AC}\right| \cdot \cos\left(\overrightarrow{AB}, \overrightarrow{AC}\right) = a \cdot a \cdot \cos 60^\circ = \dfrac{a^2}{2}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Trong không gian, cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai vectơ $\overrightarrow{BD}$, $\overrightarrow{B'C}$ bằng
+	\begin{center}
+		\begin{tikzpicture}[scale=0.82, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			\coordinate (A') at (0,0);
+			\coordinate (D') at (2.5,0);
+			\coordinate (B') at (0.85,1.0);
+			\coordinate (C') at (3.35,1.0);
+			\coordinate (A) at (0,2.5);
+			\coordinate (D) at (2.5,2.5);
+			\coordinate (B) at (0.85,3.5);
+			\coordinate (C) at (3.35,3.5);
+			\draw (A')--(D')--(C')--(C)--(B)--(A)--cycle;
+			\draw (A)--(D)--(C) (D)--(D') (B)--(D);
+			\draw[dashed] (A')--(B')--(C') (B)--(B') (B')--(C);
+			\foreach \p/\g in {A'/225, D'/-45, C'/0, B'/170, A/180, D/-35, C/45, B/135}
+				\fill (\p) circle (1pt) node[shift={(\g:2.8mm)}]{$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $60^\circ$.}
+	{$30^\circ$.}
+	{$90^\circ$.}
+	{$45^\circ$.}
+	\loigiai{
+		Ta có $\overrightarrow{BD} = \overrightarrow{B'D'}$, do đó $\left(\overrightarrow{BD}; \overrightarrow{B'C}\right) = \left(\overrightarrow{B'D'}; \overrightarrow{B'C}\right) = \widehat{CB'D'} = 60^\circ$ (vì $\triangle CB'D'$ là tam giác đều).
+	}
+\end{ex}
+
 \begin{ex}%[2H2H1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $2$. Tích vô hướng $\overrightarrow{AB'}\cdot\overrightarrow{AD'}$ bằng
 	\choice
@@ -171,7 +513,226 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (1 câu) ----------
+\begin{ex}%[2H2H1-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Lực cản của không khí tác dụng lên máy bay ngược hướng với lực đẩy của động cơ và có độ lớn tỉ lệ thuận với bình phương vận tốc máy bay. Một máy bay giữ nguyên hướng bay và tăng vận tốc từ $900\text{ km/h}$ lên $920\text{ km/h}$. Lực cản của không khí khi máy bay có vận tốc $900\text{ km/h}$ và $920\text{ km/h}$ lần lượt biểu diễn bởi $\overrightarrow{F_1}$ và $\overrightarrow{F_2}$, với $\overrightarrow{F_1} = k\overrightarrow{F_2}$. Giá trị của $k$ (làm tròn đến hàng phần trăm) là
+	\begin{center}
+		\begin{tikzpicture}[scale=0.95, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			% Thân máy bay
+			\draw[fill=gray!15] (-2.2,0) .. controls (-2.0,0.22) and (-0.8,0.28) .. (0.8,0.25)
+				.. controls (1.5,0.22) and (1.9,0.10) .. (2.1,0)
+				.. controls (1.9,-0.12) and (1.3,-0.20) .. (0.5,-0.20)
+				-- (-1.6,-0.16) .. controls (-2.0,-0.13) and (-2.15,-0.07) .. (-2.2,0);
+			% Đuôi đứng
+			\draw[fill=gray!25] (-2.05,0.08) -- (-2.45,0.72) -- (-2.15,0.72) -- (-1.65,0.18) -- cycle;
+			% Cánh trên
+			\draw[fill=gray!25] (-0.35,0.22) -- (-1.05,0.95) -- (-0.65,0.95) -- (0.35,0.24) -- cycle;
+			% Các lực
+			\draw[->, thick] (0.55,0.24) -- (0.55,1.65) node[above]{Lực nâng};
+			\draw[->, thick] (0.55,-0.20) -- (0.55,-1.55) node[below]{Trọng lực};
+			\draw[->, thick] (2.1,0) -- (3.6,0) node[right]{Lực đẩy};
+			\draw[->, thick] (-2.2,0) -- (-3.7,0) node[left]{Lực cản};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$1{,}04$.}
+	{\True $0{,}96$.}
+	{$0{,}98$.}
+	{$1{,}02$.}
+	\loigiai{
+		Máy bay giữ nguyên hướng bay nên $\overrightarrow{F_1}$, $\overrightarrow{F_2}$ cùng hướng, do đó $k > 0$ và $k = \dfrac{\left|\overrightarrow{F_1}\right|}{\left|\overrightarrow{F_2}\right|}$.\\
+		Độ lớn lực cản tỉ lệ thuận với bình phương vận tốc nên $k = \dfrac{900^2}{920^2} = \dfrac{2025}{2116} \approx 0{,}96$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Ba lực $\overrightarrow{F_1}$, $\overrightarrow{F_2}$, $\overrightarrow{F_3}$ cùng tác động vào một vật. $\overrightarrow{F_1}$, $\overrightarrow{F_2}$ hợp với nhau góc $110^\circ$ và có độ lớn lần lượt $24\text{ N}$ và $16\text{ N}$. $\overrightarrow{F_3}$ vuông góc với mặt phẳng chứa $\overrightarrow{F_1}$, $\overrightarrow{F_2}$ và có độ lớn $4\text{ N}$.
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Tính các tích vô hướng $\overrightarrow{F_1} \cdot \overrightarrow{F_2}$, $\overrightarrow{F_1} \cdot \overrightarrow{F_3}$, $\overrightarrow{F_2} \cdot \overrightarrow{F_3}$.
+		\item Viết biểu thức của $\left|\overrightarrow{F_1} + \overrightarrow{F_2} + \overrightarrow{F_3}\right|^2$ theo độ lớn các lực và các tích vô hướng.
+		\item Tính độ lớn hợp lực của ba lực (làm tròn đến hàng phần chục).
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item $\overrightarrow{F_1} \cdot \overrightarrow{F_2} = 24 \cdot 16 \cdot \cos 110^\circ = 384\cos 110^\circ$; $\overrightarrow{F_1} \cdot \overrightarrow{F_3} = \overrightarrow{F_2} \cdot \overrightarrow{F_3} = 0$ vì $\overrightarrow{F_3}$ vuông góc với mặt phẳng chứa hai lực kia.
+			\item $\left|\overrightarrow{F_1} + \overrightarrow{F_2} + \overrightarrow{F_3}\right|^2 = F_1^2 + F_2^2 + F_3^2 + 2\overrightarrow{F_1} \cdot \overrightarrow{F_2} + 2\overrightarrow{F_2} \cdot \overrightarrow{F_3} + 2\overrightarrow{F_3} \cdot \overrightarrow{F_1}$.
+			\item Đặt $\overrightarrow{F} = \overrightarrow{F_1} + \overrightarrow{F_2} + \overrightarrow{F_3}$, ta có:
+			$$\left|\overrightarrow{F}\right|^2 = 24^2 + 16^2 + 4^2 + 2 \cdot 384\cos 110^\circ = 848 + 768\cos 110^\circ \approx 585{,}3.$$
+			Suy ra $\left|\overrightarrow{F}\right| \approx 24{,}2\text{ N}$.
+		\end{enumerate}
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (2 câu) ----------
+\begin{ex}%[2H2H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho hình lập phương $ABCD.A'B'C'D'$ (tham khảo hình vẽ bên).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.82, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (2.7,0);
+			\coordinate (A) at (0.95,0.95);
+			\coordinate (D) at (3.65,0.95);
+			\coordinate (B') at (0,2.7);
+			\coordinate (C') at (2.7,2.7);
+			\coordinate (A') at (0.95,3.65);
+			\coordinate (D') at (3.65,3.65);
+			\draw (B)--(C)--(D)--(D')--(C')--(B')--cycle;
+			\draw (B')--(A')--(D') (C)--(C');
+			\draw[dashed] (B)--(A)--(D) (A)--(A');
+			\foreach \p/\g in {B/210, C/-45, D/0, A/165, B'/180, C'/-35, D'/45, A'/135}
+				\fill (\p) circle (1pt) node[shift={(\g:2.8mm)}]{$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{Có $3$ vectơ đối với vectơ $\overrightarrow{AB}$.}
+	{Gọi $G$ là trọng tâm tam giác $BA'D$. Khi đó $\overrightarrow{AC'} = 2\overrightarrow{AG}$.}
+	{\True $\overrightarrow{AB} + \overrightarrow{AD} = \overrightarrow{B'C'} + \overrightarrow{D'C'}$.}
+	{Góc giữa hai vectơ $\overrightarrow{BD}$ và $\overrightarrow{CD'}$ bằng $120^\circ$.}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.82, line join=round, line cap=round, >=stealth, font=\footnotesize]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (2.5,0);
+				\coordinate (D) at (1.0,0.85);
+				\coordinate (C) at (3.5,0.85);
+				\coordinate (A') at (0,2.5);
+				\coordinate (B') at (2.5,2.5);
+				\coordinate (D') at (1.0,3.35);
+				\coordinate (C') at (3.5,3.35);
+				\draw (A)--(B)--(C)--(C')--(B')--(A')--cycle;
+				\draw (A')--(D')--(C') (B)--(B') (A')--(B);
+				\draw[dashed] (A)--(D)--(C) (D)--(D') (B)--(D) (A')--(D) (C)--(D');
+				\foreach \p/\g in {A/225, B/-45, C/0, D/165, A'/160, B'/120, C'/45, D'/100}
+					\fill (\p) circle (1pt) node[shift={(\g:2.8mm)}]{$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Các vectơ đối với vectơ $\overrightarrow{AB}$ (có điểm đầu và điểm cuối là đỉnh của hình lập phương) là $\overrightarrow{BA}$, $\overrightarrow{CD}$, $\overrightarrow{C'D'}$ và $\overrightarrow{B'A'}$ (có $4$ vectơ).
+			\itemch \textbf{Sai.} Vì $G$ là trọng tâm tam giác $BA'D$ nên
+			$$\overrightarrow{GB} + \overrightarrow{GA'} + \overrightarrow{GD} = \overrightarrow{0} \Leftrightarrow \overrightarrow{AB} + \overrightarrow{AA'} + \overrightarrow{AD} = 3\overrightarrow{AG} \Leftrightarrow \overrightarrow{AC'} = 3\overrightarrow{AG} \quad \text{(quy tắc hình hộp)}.$$
+			\itemch \textbf{Đúng.} Ta có:
+			\begin{itemize}
+				\item $\overrightarrow{AB} + \overrightarrow{AD} = \overrightarrow{AC}$ (quy tắc hình bình hành).
+				\item $\overrightarrow{B'C'} + \overrightarrow{D'C'} = \overrightarrow{B'C'} - \overrightarrow{B'A'} = \overrightarrow{A'C'}$.
+				\item $\overrightarrow{AC} = \overrightarrow{A'C'}$ (do $AA'C'C$ là hình chữ nhật).
+			\end{itemize}
+			Do đó $\overrightarrow{AB} + \overrightarrow{AD} = \overrightarrow{B'C'} + \overrightarrow{D'C'}$.
+			\itemch \textbf{Sai.} Ta có $CD' \parallel BA'$ và $CD' = BA'$ (cùng hướng) nên $\overrightarrow{CD'} = \overrightarrow{BA'}$. Suy ra
+			$$\left(\overrightarrow{BD}, \overrightarrow{CD'}\right) = \left(\overrightarrow{BD}, \overrightarrow{BA'}\right) = 60^\circ \quad \text{(do } \triangle BDA' \text{ đều)}.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Biết $AB = a$, $AD = 2a$, cạnh bên $SA = 2a$ và vuông góc với mặt đáy. Gọi $M$, $N$ lần lượt là trung điểm của các cạnh $SB$, $SD$.
+	\choiceTF
+	{Hai vectơ $\overrightarrow{AB}$, $\overrightarrow{CD}$ cùng hướng.}
+	{\True Giá trị $\tan$ của góc giữa hai vectơ $\overrightarrow{CS}$ và $\overrightarrow{CA}$ bằng $\dfrac{2\sqrt{5}}{5}$.}
+	{\True Tích vô hướng $\overrightarrow{AM} \cdot \overrightarrow{AB} = \dfrac{a^2}{2}$.}
+	{Độ dài của vectơ $\overrightarrow{AM} - \overrightarrow{AN}$ là $\dfrac{a\sqrt{3}}{2}$.}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+				\coordinate (B) at (0,0);
+				\coordinate (C) at (2.8,0);
+				\coordinate (A) at (1.0,1.25);
+				\coordinate (D) at (3.8,1.25);
+				\coordinate (S) at (1.0,3.6);
+				\coordinate (M) at (0.5,1.8);
+				\coordinate (N) at (2.4,2.425);
+				\draw (S)--(B)--(C)--(D)--cycle (S)--(C);
+				\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(M) (A)--(N) (M)--(N);
+				\foreach \p/\g in {S/90, B/210, C/-45, D/0, A/170, M/155, N/45}
+					\fill (\p) circle (1.1pt) node[shift={(\g:2.6mm)}]{$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Ta thấy $ABCD$ là hình chữ nhật nên $AB \parallel CD$, do đó hai vectơ $\overrightarrow{AB}$, $\overrightarrow{CD}$ ngược hướng.
+			\itemch \textbf{Đúng.} Ta có $\left(\overrightarrow{CS}, \overrightarrow{CA}\right) = \widehat{SCA}$.\\
+			Do $ABCD$ là hình chữ nhật nên $AC = \sqrt{AB^2 + AD^2} = a\sqrt{5}$.\\
+			Hình chóp $S.ABCD$ có $SA$ vuông góc với mặt đáy nên tam giác $SAC$ vuông tại $A$.\\
+			Suy ra $\tan\widehat{SCA} = \dfrac{SA}{AC} = \dfrac{2a}{a\sqrt{5}} = \dfrac{2\sqrt{5}}{5}$. Do đó $\tan\left(\overrightarrow{CS}, \overrightarrow{CA}\right) = \dfrac{2\sqrt{5}}{5}$.
+			\itemch \textbf{Đúng.} Ta có:
+			$$\overrightarrow{AM} \cdot \overrightarrow{AB} = \left|\overrightarrow{AM}\right| \cdot \left|\overrightarrow{AB}\right| \cdot \cos\left(\overrightarrow{AM}, \overrightarrow{AB}\right) = \left|\overrightarrow{AM}\right| \cdot \left|\overrightarrow{AB}\right| \cdot \cos\widehat{MAB}.$$
+			Hình chóp $S.ABCD$ có $SA$ vuông góc với mặt đáy nên tam giác $SAB$ vuông tại $A$.\\
+			Suy ra $SB = \sqrt{SA^2 + AB^2} = a\sqrt{5}$.\\
+			Trong tam giác $SAB$ vuông tại $A$ có $AM$ là đường trung tuyến nên $AM = \dfrac{1}{2}SB = \dfrac{a\sqrt{5}}{2}$. Lại có $M$ là trung điểm của $SB$ nên $MB = \dfrac{1}{2}SB = \dfrac{a\sqrt{5}}{2}$, suy ra tam giác $MAB$ cân tại $M$.\\
+			Do đó $\cos\widehat{MAB} = \cos\widehat{MBA} = \dfrac{AB}{SB}$.\\
+			Suy ra $\overrightarrow{AM} \cdot \overrightarrow{AB} = AM \cdot AB \cdot \dfrac{AB}{SB} = \dfrac{AM}{SB} \cdot AB^2 = \dfrac{a^2}{2}$.
+			\itemch \textbf{Sai.} Ta có $\left|\overrightarrow{AM} - \overrightarrow{AN}\right| = \left|\overrightarrow{NM}\right| = MN$.\\
+			Vì $M$, $N$ lần lượt là trung điểm của các cạnh $SB$, $SD$ nên $MN$ là đường trung bình của tam giác $SBD$. Do đó
+			$$MN = \dfrac{1}{2}BD = \dfrac{1}{2}\sqrt{AB^2 + AD^2} = \dfrac{a\sqrt{5}}{2}.$$
+			Vậy $\left|\overrightarrow{AM} - \overrightarrow{AN}\right| = \dfrac{a\sqrt{5}}{2}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (5 câu) ----------
+\begin{ex}%[2H2H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho hình lăng trụ $ABC.A'B'C'$. Gọi $O$ là giao điểm của $AB'$ và $A'B$, $M$ là trung điểm của $AB$. Biết $\overrightarrow{CC'} = k\overrightarrow{OM}$. Giá trị $k$ bằng
+	\shortans{-2}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (1.0,-0.85);
+				\coordinate (C) at (2.8,0);
+				\coordinate (A') at (0.55,2.7);
+				\coordinate (B') at (1.55,1.85);
+				\coordinate (C') at (3.35,2.7);
+				\coordinate (O) at (0.775,0.925);
+				\coordinate (M) at (0.5,-0.425);
+				\draw (A)--(B)--(C)--(C')--(B')--(A')--cycle;
+				\draw (A')--(C') (B)--(B') (A)--(B') (A')--(B);
+				\draw[dashed] (A)--(C);
+				\draw[->, thick] (O)--(M);
+				\draw[->, thick] (C)--(C');
+				\foreach \p/\g in {A/180, B/-75, C/0, A'/150, B'/-30, C'/30, O/20, M/215}
+					\fill (\p) circle (1.1pt) node[shift={(\g:2.6mm)}]{$\p$};
+			\end{tikzpicture}
+		\end{center}
+		Ta có tứ giác $ABB'A'$ là hình bình hành nên $O$ là trung điểm của $AB'$ và $M$ là trung điểm của $AB$.\\
+		Do đó $OM$ là đường trung bình của tam giác $AB'B$. Suy ra $BB' \parallel OM$ và $BB' = 2OM$.\\
+		Tứ giác $BCC'B'$ là hình bình hành nên $BB' \parallel CC'$ và $BB' = CC'$. Do đó $CC' = 2OM$.\\
+		Mặt khác $\overrightarrow{CC'}$ và $\overrightarrow{OM}$ ngược hướng nên $\overrightarrow{CC'} = (-2)\overrightarrow{OM}$.\\
+		Vậy $k = -2$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Cho $2$ vectơ $\overrightarrow{a}$, $\overrightarrow{b}$ biết $\left|\overrightarrow{a}\right| = \left|\overrightarrow{b}\right| = 1$ và hai vectơ $\overrightarrow{u} = \dfrac{2}{5}\overrightarrow{a} - 3\overrightarrow{b}$ và $\overrightarrow{v} = \overrightarrow{a} + \overrightarrow{b}$ vuông góc với nhau. Khi đó cosin góc giữa $2$ vectơ $\overrightarrow{a}$ và $\overrightarrow{b}$ bằng
+	\shortans{-1}
+	\loigiai{
+		Ta có:
+		\begin{align*}
+			\overrightarrow{u} \cdot \overrightarrow{v} = 0
+			&\Leftrightarrow \left(\dfrac{2}{5}\overrightarrow{a} - 3\overrightarrow{b}\right) \cdot \left(\overrightarrow{a} + \overrightarrow{b}\right) = 0\\
+			&\Leftrightarrow \dfrac{2}{5}\overrightarrow{a}^2 + \dfrac{2}{5}\overrightarrow{a} \cdot \overrightarrow{b} - 3\overrightarrow{a} \cdot \overrightarrow{b} - 3\overrightarrow{b}^2 = 0\\
+			&\Leftrightarrow \dfrac{2}{5}\left|\overrightarrow{a}\right|^2 - \dfrac{13}{5}\overrightarrow{a} \cdot \overrightarrow{b} - 3\left|\overrightarrow{b}\right|^2 = 0\\
+			&\Leftrightarrow \dfrac{2}{5} - \dfrac{13}{5}\overrightarrow{a} \cdot \overrightarrow{b} - 3 = 0\\
+			&\Leftrightarrow \overrightarrow{a} \cdot \overrightarrow{b} = -1.
+		\end{align*}
+		Mà $\cos\left(\overrightarrow{a}; \overrightarrow{b}\right) = \dfrac{\overrightarrow{a} \cdot \overrightarrow{b}}{\left|\overrightarrow{a}\right| \cdot \left|\overrightarrow{b}\right|} = -1$ nên cosin góc giữa $2$ vectơ $\overrightarrow{a}$ và $\overrightarrow{b}$ bằng $-1$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Trong không gian, cho hai vectơ $\overrightarrow{a}$ và $\overrightarrow{b}$ có cùng độ dài bằng $6$. Biết độ dài của vectơ $\overrightarrow{a} + 2\overrightarrow{b}$ bằng $6\sqrt{3}$. Biết số đo góc giữa hai vectơ $\overrightarrow{a}$ và $\overrightarrow{b}$ là $x$ độ. Giá trị của $x$ là bao nhiêu?
+	\shortans{120}
+	\loigiai{
+		Ta có:
+		\begin{align*}
+			\left|\overrightarrow{a} + 2\overrightarrow{b}\right| = 6\sqrt{3}
+			&\Leftrightarrow \left|\overrightarrow{a} + 2\overrightarrow{b}\right|^2 = 108\\
+			&\Leftrightarrow \left|\overrightarrow{a}\right|^2 + 4\overrightarrow{a} \cdot \overrightarrow{b} + 4\left|\overrightarrow{b}\right|^2 = 108\\
+			&\Leftrightarrow 36 + 4\overrightarrow{a} \cdot \overrightarrow{b} + 4 \cdot 36 = 108\\
+			&\Leftrightarrow 4\overrightarrow{a} \cdot \overrightarrow{b} = -72\\
+			&\Leftrightarrow \overrightarrow{a} \cdot \overrightarrow{b} = -18.
+		\end{align*}
+		Mà $\cos\left(\overrightarrow{a}, \overrightarrow{b}\right) = \dfrac{\overrightarrow{a} \cdot \overrightarrow{b}}{\left|\overrightarrow{a}\right| \cdot \left|\overrightarrow{b}\right|} = \dfrac{-18}{6 \cdot 6} = -\dfrac{1}{2}$.\\
+		Suy ra $\left(\overrightarrow{a}, \overrightarrow{b}\right) = 120^\circ$ hay $x = 120$.
+	}
+\end{ex}
+
 \begin{ex}%[2H2H1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Cho tứ diện $OABC$ có các cạnh $OA, OB, OC$ đôi một vuông góc và $OA = OB = OC = 6$. Gọi $M$ là trung điểm của cạnh $AC$. Tích vô hướng $\overrightarrow{OA}\cdot\overrightarrow{BM}$ bằng bao nhiêu?
 	\shortans{18}
@@ -180,5 +741,16 @@
 		Do đó $\overrightarrow{BM} = \overrightarrow{OM} - \overrightarrow{OB} = \dfrac{1}{2}\overrightarrow{OA} + \dfrac{1}{2}\overrightarrow{OC} - \overrightarrow{OB}$.\\
 		Vì $OA, OB, OC$ đôi một vuông góc nên $\overrightarrow{OA}\cdot\overrightarrow{OB} = 0$, $\overrightarrow{OA}\cdot\overrightarrow{OC} = 0$.\\
 		Suy ra $\overrightarrow{OA}\cdot\overrightarrow{BM} = \dfrac{1}{2}\overrightarrow{OA}^2 + \dfrac{1}{2}\overrightarrow{OA}\cdot\overrightarrow{OC} - \overrightarrow{OA}\cdot\overrightarrow{OB} = \dfrac{1}{2}\cdot 6^2 = 18$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H1-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Một máy bay bay theo phương ngang với vận tốc so với không khí có độ lớn $300\text{ km/h}$ theo hướng đông. Gió thổi theo phương ngang với vận tốc có độ lớn $50\text{ km/h}$ theo hướng đông bắc (hợp với hướng đông góc $45^\circ$). Tính độ lớn vận tốc (đơn vị: $\text{km/h}$) của máy bay so với mặt đất (kết quả làm tròn đến hàng đơn vị).
+	\shortans{337}
+	\loigiai{
+		Vận tốc của máy bay so với mặt đất là $\overrightarrow{v} = \overrightarrow{v_1} + \overrightarrow{v_2}$, với $\left(\overrightarrow{v_1}, \overrightarrow{v_2}\right) = 45^\circ$.\\
+		Ta có:
+		$$\left|\overrightarrow{v}\right|^2 = 300^2 + 50^2 + 2 \cdot 300 \cdot 50 \cdot \cos 45^\circ = 92\,500 + 15\,000\sqrt{2} \approx 113\,713{,}2.$$
+		Vậy $\left|\overrightarrow{v}\right| \approx 337\text{ (km/h)}$.
 	}
 \end{ex}

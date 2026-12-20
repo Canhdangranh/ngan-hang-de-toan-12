@@ -1,9 +1,78 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 3. Đường tiệm cận của đồ thị hàm số
-% Tổng số câu: 11 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 29 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (10 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (23 câu) ----------
+\begin{ex}%[2D1N3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Đồ thị hàm số $y = \dfrac{1 - 3x}{x + 2}$ có các đường tiệm cận đứng và tiệm cận ngang lần lượt là
+	\choice
+	{$x = -2$ và $y = 1$}
+	{\True $x = -2$ và $y = -3$}
+	{$x = -2$ và $y = 3$}
+	{$x = 2$ và $y = 1$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to +\infty} \dfrac{1 - 3x}{x + 2} = \lim\limits_{x \to +\infty} \dfrac{\dfrac{1}{x} - 3}{1 + \dfrac{2}{x}} = -3$ và $\lim\limits_{x \to -\infty} \dfrac{1 - 3x}{x + 2} = \lim\limits_{x \to -\infty} \dfrac{\dfrac{1}{x} - 3}{1 + \dfrac{2}{x}} = -3$ nên đường thẳng $y = -3$ là tiệm cận ngang của đồ thị hàm số.\\
+		Ta có $\lim\limits_{x \to -2^-} \dfrac{1 - 3x}{x + 2} = -\infty$ và $\lim\limits_{x \to -2^+} \dfrac{1 - 3x}{x + 2} = +\infty$ nên đường thẳng $x = -2$ là tiệm cận đứng của đồ thị hàm số.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Cho hàm số $y = 2x - 3 + \dfrac{1}{x - 1}$, tiệm cận xiên của đồ thị hàm số có phương trình
+	\choice
+	{\True $y = 2x - 3$}
+	{$y = 2x + 1$}
+	{$x = 1$}
+	{$y = 2x$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to \pm\infty} \left[y - (2x - 3)\right] = \lim\limits_{x \to \pm\infty} \left(\dfrac{1}{x - 1}\right) = 0$.\\
+		Do đó $y = 2x - 3$ là tiệm cận xiên của đồ thị hàm số.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Tổng số lượng đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = \dfrac{2}{x^2 - x}$ bằng
+	\choice
+	{\True $3$}
+	{$2$}
+	{$1$}
+	{$0$}
+	\loigiai{
+		Tập xác định: $D = \mathbb{R} \setminus \{0; 1\}$.\\
+		Ta có:\\
+		$\lim\limits_{x \to -\infty} y = 0$. Tương tự: $\lim\limits_{x \to +\infty} y = 0$. Đồ thị hàm số có tiệm cận ngang $y = 0$.\\
+		$\lim\limits_{x \to 0^-} y = +\infty$. Tương tự: $\lim\limits_{x \to 0^+} y = -\infty$.\\
+		$\lim\limits_{x \to 1^-} y = -\infty$. Tương tự: $\lim\limits_{x \to 1^+} y = +\infty$.\\
+		Đồ thị hàm số có tiệm cận đứng là $x = 0$ và $x = 1$.\\
+		Vậy tổng số lượng đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số đã cho là $3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Tiệm cận đứng của đồ thị hàm số $y = \dfrac{5}{x - 1}$ là đường thẳng có phương trình
+	\choice
+	{$x = 5$}
+	{$y = 0$}
+	{$y = 1$}
+	{\True $x = 1$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 1^-} y = -\infty$; $\lim\limits_{x \to 1^+} y = +\infty$.\\
+		Suy ra $x = 1$ là đường tiệm cận đứng của đồ thị hàm số.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Tâm đối xứng của đồ thị hàm số $y = \dfrac{ax + b}{cx + d}$ ($c \ne 0$, $ad - bc \ne 0$) là giao điểm của hai đường thẳng nào sau đây?
+	\choice
+	{$x = \dfrac{d}{c}$ và $y = \dfrac{a}{c}$}
+	{$y = \dfrac{d}{c}$ và $x = \dfrac{a}{c}$}
+	{\True $x = -\dfrac{d}{c}$ và $y = \dfrac{a}{c}$}
+	{$y = -\dfrac{d}{c}$ và $x = \dfrac{a}{c}$}
+	\loigiai{
+		Đồ thị hàm số $y = \dfrac{ax + b}{cx + d}$ có tiệm cận đứng $x = -\dfrac{d}{c}$ và tiệm cận ngang $y = \dfrac{a}{c}$; tâm đối xứng là giao điểm của hai đường tiệm cận này.
+	}
+\end{ex}
+
 \begin{ex}%[2D1N3-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Đường tiệm cận xiên của đồ thị hàm số $y = x + 1 - \dfrac{1}{x}$ có phương trình là
 	\choice
@@ -110,6 +179,123 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D1H3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Đường tiệm cận xiên của đồ thị hàm số $y = \dfrac{2x^2 + x - 3}{x + 1}$ có phương trình là
+	\choice
+	{$y = x + 2$}
+	{$y = x - 2$}
+	{$y = 2x + 1$}
+	{\True $y = 2x - 1$}
+	\loigiai{
+		Ta có $y = \dfrac{2x^2 + x - 3}{x + 1} = 2x - 1 - \dfrac{2}{x + 1}$.\\
+		Mà $\lim\limits_{x \to +\infty} \left(\dfrac{2x^2 + x - 3}{x + 1} - (2x - 1)\right) = \lim\limits_{x \to +\infty} \dfrac{-2}{x + 1} = 0$ nên đường tiệm cận xiên của đồ thị hàm số $y = \dfrac{2x^2 + x - 3}{x + 1}$ có phương trình là $y = 2x - 1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Đường tiệm cận xiên của đồ thị hàm số $y = \dfrac{2x^2 - x + 2}{x + 1}$ có phương trình là
+	\choice
+	{\True $y = 2x - 3$}
+	{$y = 2x + 3$}
+	{$y = x + 1$}
+	{$y = 2x - 1$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to +\infty} \dfrac{2x^2 - x + 2}{x(x + 1)} = 2$ và
+		\[\lim\limits_{x \to +\infty} (y - 2x) = \lim\limits_{x \to +\infty} \dfrac{2x^2 - x + 2}{x + 1} - 2x = \lim\limits_{x \to +\infty} \dfrac{-3x + 2}{x + 1} = -3.\]
+		Vậy đồ thị hàm số đã cho có một đường tiệm cận xiên là $y = 2x - 3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Đường tiệm cận xiên của đồ thị hàm số $y = \dfrac{x^2 + 2x - 2}{x - 2}$ là
+	\choice
+	{$y = -x + 3$}
+	{$y = x + 3$}
+	{$y = x - 3$}
+	{\True $y = x + 4$}
+	\loigiai{
+		Ta có $y = \dfrac{x^2 + 2x - 2}{x - 2} = x + 4 + \dfrac{6}{x - 2}$.\\
+		Vì $\lim\limits_{x \to \infty} \left[y - (x + 4)\right] = \lim\limits_{x \to \infty} \dfrac{6}{x - 2} = 0$, nên đường thẳng $y = x + 4$ là tiệm cận xiên của đồ thị hàm số.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Tìm tiệm cận đứng và tiệm cận xiên của đồ thị các hàm số sau:
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item $y = \dfrac{x^2 - x - 5}{x - 2}$;
+		\item $y = \dfrac{3x^2 + 8x - 2}{x + 3}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]
+			\item Tập xác định: $D = \mathbb{R} \setminus \{2\}$.\\
+			Chia tử cho mẫu: $y = x + 1 - \dfrac{3}{x - 2}$.\\
+			$\lim\limits_{x \to \pm\infty} \left[y - (x + 1)\right] = \lim\limits_{x \to \pm\infty} \left(-\dfrac{3}{x - 2}\right) = 0$ nên $y = x + 1$ là tiệm cận xiên.\\
+			$\lim\limits_{x \to 2^+} y = -\infty$ nên $x = 2$ là tiệm cận đứng.
+			\item Tập xác định: $D = \mathbb{R} \setminus \{-3\}$.\\
+			Chia tử cho mẫu: $y = 3x - 1 + \dfrac{1}{x + 3}$.\\
+			$\lim\limits_{x \to \pm\infty} \left[y - (3x - 1)\right] = \lim\limits_{x \to \pm\infty} \dfrac{1}{x + 3} = 0$ nên $y = 3x - 1$ là tiệm cận xiên.\\
+			$\lim\limits_{x \to -3^+} y = +\infty$ nên $x = -3$ là tiệm cận đứng.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Cho hàm số $f(x) = \dfrac{x^2 - x - 1}{x + 1}$ có đồ thị $(C)$ và điểm $A(-1; -3)$.
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Tính $f'(x)$ và tìm số điểm cực trị của hàm số.
+		\item Tìm các đường tiệm cận của $(C)$. Chứng tỏ $A$ là giao điểm của hai đường tiệm cận.
+		\item Xét điểm $M$ thuộc $(C)$. Tìm giá trị nhỏ nhất của độ dài đoạn $AM$ (làm tròn đến hàng phần nghìn). Có phải $AM$ luôn lớn hơn $2{,}2$ không?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]
+			\item $f'(x) = \dfrac{(2x - 1)(x + 1) - (x^2 - x - 1)}{(x + 1)^2} = \dfrac{x^2 + 2x}{(x + 1)^2}$;\\
+			$f'(x) = 0 \Leftrightarrow x = 0$ hoặc $x = -2$, đều là nghiệm đơn.\\
+			Hàm số có $2$ điểm cực trị.\\
+			Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2, deltacl=0.5]
+					{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
+					{$-\infty$, $-2$, $-1$, $0$, $+\infty$}
+					\tkzTabLine{,+,0,-,d,-,0,+,}
+					\tkzTabVar{-/$-\infty$, +/$-5$, -D+/$-\infty$/$+\infty$, -/$-1$, +/$+\infty$}
+				\end{tikzpicture}
+			\end{center}
+			\item $f(x) = x - 2 + \dfrac{1}{x + 1}$.\\
+			Tiệm cận đứng $x = -1$, tiệm cận xiên $y = x - 2$.\\
+			Hai đường này cắt nhau tại điểm có hoành độ $-1$, tung độ $-1 - 2 = -3$, chính là $A(-1; -3)$.
+			\item Đặt $t = x + 1 \ne 0$.\\
+			Khi đó $M\left(t - 1; t - 3 + \dfrac{1}{t}\right)$ nên $AM^2 = t^2 + \left(t + \dfrac{1}{t}\right)^2 = 2t^2 + \dfrac{1}{t^2} + 2$.\\
+			Đặt $u = t^2 > 0$, xét $g(u) = 2u + \dfrac{1}{u} + 2$: $g'(u) = 2 - \dfrac{1}{u^2} = 0 \Leftrightarrow u = \dfrac{1}{\sqrt{2}}$; $g' < 0$ trên $\left(0; \dfrac{1}{\sqrt{2}}\right)$, $g' > 0$ trên $\left(\dfrac{1}{\sqrt{2}}; +\infty\right)$ nên $\min g = g\left(\dfrac{1}{\sqrt{2}}\right) = 2 + 2\sqrt{2}$.\\
+			Vậy $AM$ nhỏ nhất bằng $\sqrt{2 + 2\sqrt{2}} \approx 2{,}197 < 2{,}2$; do đó $AM$ không phải luôn lớn hơn $2{,}2$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2}
+			{$-\infty$, $2$, $+\infty$}
+			\tkzTabLine{,+,d,+,}
+			\tkzTabVar{-/$4$, +D-/$+\infty$/$-\infty$, +/$4$}
+		\end{tikzpicture}
+	\end{center}
+	Đồ thị của hàm số đã cho có mấy đường tiệm cận?
+	\choice
+	{$4$}
+	{$3$}
+	{$1$}
+	{\True $2$}
+	\loigiai{
+		Có $\lim\limits_{x \to \pm\infty} y = 4$ nên $y = 4$ là đường tiệm cận ngang.\\
+		Có $\lim\limits_{x \to 2^+} y = -\infty$ nên $x = 2$ là đường tiệm cận đứng.\\
+		Vậy đồ thị của hàm số đã cho có $2$ đường tiệm cận.
+	}
+\end{ex}
+
 \begin{ex}%[2D1N3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	\immini{
 		Cho hàm số $y = \dfrac{ax+b}{cx+d}$ ($c \neq 0$, $ad - bc \neq 0$) có đồ thị như hình vẽ. Đường tiệm cận đứng của đồ thị hàm số đã cho có phương trình là
@@ -163,12 +349,173 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (1 câu) ----------
+\begin{ex}%[2D1H3-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như hình vẽ sau.
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.2, deltacl=0.5]
+			{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
+			{$-\infty$, $1$, $2$, $+\infty$}
+			\tkzTabLine{,-,d,+,0,-,}
+			\tkzTabVar{+/$3$, -D-/$-2$/$-\infty$, +/$4$, -/$2$}
+		\end{tikzpicture}
+	\end{center}
+	Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số đã cho là
+	\choice
+	{$2$}
+	{\True $3$}
+	{$4$}
+	{$1$}
+	\loigiai{
+		Từ bảng biến thiên, ta có:
+		\begin{itemize}
+			\item $\lim\limits_{x \to -\infty} y = 3 \Rightarrow$ tiệm cận ngang $y = 3$.
+			\item $\lim\limits_{x \to +\infty} y = 2 \Rightarrow$ tiệm cận ngang $y = 2$.
+			\item $\lim\limits_{x \to 1^+} y = -\infty \Rightarrow$ tiệm cận đứng $x = 1$.
+		\end{itemize}
+		Vậy tổng số đường tiệm cận đứng và tiệm cận ngang là $3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H3-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Cho hàm số $y = \dfrac{2x - m}{mx + 1}$ với $m \ne 0$. Tìm $m$ để hai đường tiệm cận của đồ thị hàm số cùng với hai trục tọa độ tạo thành một hình chữ nhật có diện tích bằng $2$.
+	\choice
+	{$m = \pm 2$}
+	{$m = \pm\sqrt{2}$}
+	{\True $m = \pm 1$}
+	{$m = 1$}
+	\loigiai{
+		Mẫu bằng $0$ tại $x = -\dfrac{1}{m}$; tử tại đó bằng $-\dfrac{2}{m} - m = -\dfrac{2 + m^2}{m} \ne 0$ với mọi $m \ne 0$, nên đồ thị luôn có tiệm cận đứng $x = -\dfrac{1}{m}$.\\
+		$\lim\limits_{x \to \pm\infty} y = \dfrac{2}{m}$ nên đồ thị có tiệm cận ngang $y = \dfrac{2}{m}$.\\
+		Hình chữ nhật tạo bởi hai tiệm cận và hai trục tọa độ có hai cạnh $\left|-\dfrac{1}{m}\right|$ và $\left|\dfrac{2}{m}\right|$, diện tích $\dfrac{2}{m^2}$.\\
+		Ta có $\dfrac{2}{m^2} = 2 \Leftrightarrow m^2 = 1 \Leftrightarrow m = \pm 1$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (2 câu) ----------
+\begin{ex}%[2D1V3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Cho hàm số $y = \dfrac{x^2 - 3x + 6}{x - 1}$ có đồ thị $(C)$.
+	\choiceTF
+	{\True Hàm số có đạo hàm $y' = \dfrac{x^2 - 2x - 3}{(x - 1)^2}$}
+	{Hàm số có tập xác định $D = \mathbb{R} \setminus \{-1\}$}
+	{Các khoảng nghịch biến của hàm số chứa $5$ số nguyên}
+	{Gọi $I$ tâm đối xứng của đồ thị $(C)$. Tiếp tuyến của đồ thị tại điểm có hoành độ $x = 2$ cắt hai đường tiệm cận tại $A$, $B$. Diện tích tam giác $IAB$ bằng $12$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Ta có
+			\[y' = \dfrac{(x^2 - 3x + 6)'(x - 1) - (x^2 - 3x + 6)(x - 1)'}{(x - 1)^2} = \dfrac{(2x - 3)(x - 1) - (x^2 - 3x + 6) \cdot 1}{(x - 1)^2} = \dfrac{x^2 - 2x - 3}{(x - 1)^2}.\]
+			\itemch \textbf{Sai.} Tập xác định của hàm số là $D = \mathbb{R} \setminus \{1\}$.
+			\itemch \textbf{Sai.} Ta có $y' = 0 \Leftrightarrow x^2 - 2x - 3 = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.\\
+			Bảng xét dấu:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2, deltacl=0.5]
+					{$x$/0.7, $f'(x)$/0.7}
+					{$-\infty$, $-1$, $1$, $3$, $+\infty$}
+					\tkzTabLine{,+,0,-,d,-,0,+,}
+				\end{tikzpicture}
+			\end{center}
+			Hàm số nghịch biến trên khoảng $(-1; 1)$ và $(1; 3)$, chứa các số nguyên là $0$; $2$ (chỉ có $2$ số nguyên).
+			\itemch \textbf{Sai.} Ta có $\lim\limits_{x \to 1^+} y = \lim\limits_{x \to 1^+} \dfrac{x^2 - 3x + 6}{x - 1} = +\infty$ và $\lim\limits_{x \to 1^-} y = \lim\limits_{x \to 1^-} \dfrac{x^2 - 3x + 6}{x - 1} = -\infty \Rightarrow x = 1$ là đường tiệm cận đứng của đồ thị hàm số.\\
+			Ta có $y = \dfrac{x^2 - 3x + 6}{x - 1} = \dfrac{(x - 1)^2 - (x - 1) + 4}{x - 1} = x - 2 + \dfrac{4}{x - 1} \Rightarrow y = x - 2$ là đường tiệm cận xiên của đồ thị hàm số.\\
+			Tâm đối xứng $I$ của đồ thị $(C)$ là giao điểm của hai đường tiệm cận $\Rightarrow I(1; -1)$.\\
+			Ta có $y'(2) = -3$; $y(2) = 4$.\\
+			Phương trình tiếp tuyến của đồ thị tại điểm có hoành độ $x = 2$ là $y - 4 = -3(x - 2) \Leftrightarrow y = -3x + 10$.\\
+			Tiếp tuyến giao với đường tiệm cận đứng $x = 1$ tại điểm $A(1; 7)$.\\
+			Tiếp tuyến giao với đường tiệm cận xiên tại điểm $B(3; 1)$.\\
+			Ta có $IA = 8$, $IB = 2\sqrt{2}$, $AB = 2\sqrt{10}$. Nửa chu vi tam giác $IAB$ là $p = 4 + \sqrt{2} + \sqrt{10}$.\\
+			Diện tích tam giác $IAB$ là
+			\begin{align*}
+				S &= \sqrt{p(p - IA)(p - IB)(p - AB)} \\
+				&= \sqrt{\left(4 + \sqrt{2} + \sqrt{10}\right)\left(\sqrt{2} + \sqrt{10} - 4\right)\left(4 - \sqrt{2} + \sqrt{10}\right)\left(4 + \sqrt{2} - \sqrt{10}\right)} = 8.
+			\end{align*}
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V3-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Cho hàm số $y = g(x)$ có bảng biến thiên như hình vẽ sau
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.4, deltacl=0.5]
+			{$x$/0.7, $g'(x)$/0.7, $g(x)$/2}
+			{$-\infty$, $-2$, $0$, $+\infty$}
+			\tkzTabLine{,h,d,+,d,-,}
+			\tkzTabVar{+H/, -/$0$, +D+/$+\infty$/$1$, -/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Hàm số $y = g(x)$ nghịch biến trên $(0; +\infty)$}
+	{Hàm số $y = g(x)$ đạt cực đại tại $x = 0$}
+	{\True Đồ thị hàm số $y = g(x)$ luôn cắt trục hoành tại ít nhất một điểm}
+	{Đồ thị hàm số $y = \dfrac{1}{g(x) - 1}$ có $a$ đường tiệm cận đứng và $b$ đường tiệm cận ngang. Khi đó $a^2 + b^2 = 10$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Từ bảng biến thiên ta thấy hàm số nghịch biến trên $(0; +\infty)$.
+			\itemch \textbf{Sai.} Vì $\lim\limits_{x \to 0^-} g(x) = +\infty$ nên hàm số không đạt cực đại tại $x = 0$.
+			\itemch \textbf{Đúng.} Trên $(0; +\infty)$, $g$ liên tục, giảm từ $1$ xuống $-\infty$ nên phương trình $g(x) = 0$ có nghiệm. Do đó đồ thị luôn cắt trục hoành tại ít nhất một điểm.
+			\itemch \textbf{Sai.} Trên $(-2; 0)$, $g$ tăng từ $0$ đến $+\infty$ nên $g(x) = 1$ có đúng một nghiệm $x_1 \in (-2; 0)$; trên $(0; +\infty)$ ta có $g(x) < 1$ nên không có nghiệm. Vì thế $x = x_1$ là tiệm cận đứng của $y = \dfrac{1}{g(x) - 1}$.\\
+			Do $\lim\limits_{x \to 0^+} g(x) = 1^-$ nên $\lim\limits_{x \to 0^+} \dfrac{1}{g(x) - 1} = -\infty$, suy ra $x = 0$ là tiệm cận đứng. Vậy $a = 2$.\\
+			Vì $\lim\limits_{x \to +\infty} g(x) = -\infty$ nên $y = 0$ là tiệm cận ngang; hàm số không xác định khi $x < -2$ nên $b = 1$.\\
+			Khi đó $a^2 + b^2 = 5 \ne 10$, mệnh đề sai.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (4 câu) ----------
+\begin{ex}%[2D1H3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Cho hàm số $y = \dfrac{x^2 + 3x + 2}{x - 3}$ có đường tiệm cận xiên của đồ thị là $y = g(x) = ax + b$. Tính $g(-2)$?
+	\shortans{4}
+	\loigiai{
+		Ta có $a = \lim\limits_{x \to +\infty} \dfrac{f(x)}{x} = \lim\limits_{x \to +\infty} \dfrac{x^2 + 3x + 2}{x(x - 3)} = 1$ và $b = \lim\limits_{x \to +\infty} \left[f(x) - x\right] = \lim\limits_{x \to +\infty} \dfrac{6x + 2}{x - 3} = 6$.\\
+		Vậy đường tiệm cận xiên của đồ thị hàm số là $y = g(x) = x + 6$.\\
+		Do đó $g(-2) = 4$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Đường tiệm cận đứng và đường tiệm cận ngang của đồ thị hàm số $y = \dfrac{5x + 2026}{x - 2025}$ cùng với hai trục tọa độ tạo thành hình chữ nhật có chu vi bằng bao nhiêu?
+	\shortans{4060}
+	\loigiai{
+		Xét hàm số $y = \dfrac{5x + 2026}{x - 2025}$. Tập xác định: $D = \mathbb{R} \setminus \{2025\}$.
+		\begin{itemize}
+			\item Tiệm cận đứng: Ta có $\lim\limits_{x \to 2025^+} y = +\infty$ và $\lim\limits_{x \to 2025^-} y = -\infty$.\\
+			Vậy đường tiệm cận đứng của đồ thị hàm số là đường thẳng $x = 2025$.
+			\item Tiệm cận ngang: Ta có
+			\[\lim\limits_{x \to \pm\infty} y = \lim\limits_{x \to \pm\infty} \dfrac{5x + 2026}{x - 2025} = \lim\limits_{x \to \pm\infty} \dfrac{5 + \dfrac{2026}{x}}{1 - \dfrac{2025}{x}} = 5.\]
+			Vậy đường tiệm cận ngang của đồ thị hàm số là đường thẳng $y = 5$.
+			\item Các trục tọa độ là các đường thẳng $x = 0$ (trục $Oy$) và $y = 0$ (trục $Ox$).\\
+			Bốn đường thẳng $x = 2025$, $y = 5$, $x = 0$ và $y = 0$ tạo thành một hình chữ nhật có các đỉnh tại $(0; 0)$, $(2025; 0)$, $(2025; 5)$ và $(0; 5)$.
+		\end{itemize}
+		Hình chữ nhật này có chiều dài là $2025 - 0 = 2025$ và chiều rộng là $5 - 0 = 5$.\\
+		Chu vi của hình chữ nhật là $P = 2 \cdot (2025 + 5) = 2 \cdot 2030 = 4060$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1H3-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
 	Tìm giá trị của tham số $m$ để đường tiệm cận xiên của đồ thị hàm số $y = \dfrac{mx^2 + 2x - 5}{x - 2}$ đi qua điểm $A(1;11)$.
 	\shortans{3}
 	\loigiai{
 		Chia đa thức: $y = mx + (2m + 2) + \dfrac{4m - 1}{x - 2}$. Đường tiệm cận xiên là $y = mx + 2m + 2$ ($m \neq 0, m \neq \dfrac{1}{4}$).\\
 		Đi qua $A(1;11) \Leftrightarrow m\cdot 1 + 2m + 2 = 11 \Leftrightarrow 3m = 9 \Leftrightarrow m = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V3-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Hàm số $y = f(x) = \dfrac{x + 1}{(3 - x) \cdot \sqrt{x - m}}$, $m$ là tham số. Có tất cả bao nhiêu giá trị nguyên của $m \in [-50; 50]$ để đồ thị hàm số có đúng $2$ đường tiệm cận?
+	\shortans{49}
+	\loigiai{
+		Tập xác định $D = (m; +\infty) \setminus \{3\}$.\\
+		Ta có $\lim\limits_{x \to +\infty} f(x) = 0$ nên đồ thị hàm số có tiệm cận ngang là $y = 0$.\\
+		Đồ thị hàm số có đúng $2$ đường tiệm cận khi và chỉ khi đồ thị hàm số có đúng $1$ đường tiệm cận đứng. Khi đó xảy ra $2$ trường hợp sau:
+		\begin{itemize}
+			\item \textbf{Trường hợp 1:} $m = -1$. Tập xác định $D = (-1; +\infty) \setminus \{3\}$.\\
+			Khi đó $f(x) = \dfrac{x + 1}{(3 - x)\sqrt{x + 1}} = \dfrac{\sqrt{x + 1}}{3 - x} \Rightarrow \lim\limits_{x \to 3^+} f(x) = -\infty$, $\lim\limits_{x \to 3^-} f(x) = +\infty$ nên đồ thị hàm số có duy nhất $1$ tiệm cận đứng là $x = 3$.
+			\item \textbf{Trường hợp 2:} $m \ne -1$. Ta có $\lim\limits_{x \to m^+} |f(x)| = +\infty$ nên $x = m$ là một tiệm cận đứng của đồ thị hàm số.\\
+			Để $x = m$ là tiệm cận đứng duy nhất của đồ thị hàm số thì $m \ge 3$.
+		\end{itemize}
+		Do đó $m = -1$ hoặc $m \ge 3$.\\
+		Với $m$ nguyên và $m \in [-50; 50] \Rightarrow m \in \{-1; 3; 4; 5; \ldots; 50\}$.\\
+		Vậy có $49$ giá trị nguyên của $m$ thỏa mãn.
 	}
 \end{ex}

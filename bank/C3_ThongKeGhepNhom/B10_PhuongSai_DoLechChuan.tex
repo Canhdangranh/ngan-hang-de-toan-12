@@ -1,9 +1,82 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 10. Phương sai và độ lệch chuẩn
-% Tổng số câu: 19 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 40 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (8 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (23 câu) ----------
+\begin{ex}%[2D3N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Cho mẫu số liệu ghép nhóm
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Nhóm & $[u_1; u_2)$ & $[u_2; u_3)$ & $\dots$ & $[u_k; u_{k+1})$ \\
+			\hline
+			Giá trị đại diện & $c_1$ & $c_2$ & & $c_k$ \\
+			\hline
+			Tần số & $n_1$ & $n_2$ & $\dots$ & $n_k$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gọi $\overline{x}$ là số trung bình. Phương sai của mẫu số liệu ghép nhóm được tính theo công thức
+	\choice
+	{\True $s^2 = \dfrac{n_1 c_1^2 + n_2 c_2^2 + \dots + n_k c_k^2}{n} - \overline{x}^2$.}
+	{$s^2 = \dfrac{n_1(c_1 - \overline{x}) + n_2(c_2 - \overline{x}) + \dots + n_k(c_k - \overline{x})}{n}$.}
+	{$s^2 = \dfrac{n_1 c_1^2 + n_2 c_2^2 + \dots + n_k c_k^2 - \overline{x}^2}{n}$.}
+	{$s^2 = \dfrac{n_1 c_1 + n_2 c_2 + \dots + n_k c_k}{n} - \overline{x}$.}
+	\loigiai{
+		Công thức tính phương sai của mẫu số liệu ghép nhóm là $s^2 = \dfrac{n_1 c_1^2 + n_2 c_2^2 + \dots + n_k c_k^2}{n} - \overline{x}^2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Cho mẫu số liệu ghép nhóm có phương sai bằng $16$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đó bằng
+	\choice
+	{$8$.}
+	{$256$.}
+	{\True $4$.}
+	{$2$.}
+	\loigiai{
+		Độ lệch chuẩn bằng căn bậc hai số học của phương sai: $s = \sqrt{16} = 4$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Qua thống kê thời gian chơi Pickleball mỗi ngày trong một tuần (đơn vị: giờ) của một người, tính được phương sai của mẫu số liệu ghép nhóm là $0{,}1314$. Độ lệch chuẩn của mẫu số liệu trên là (làm tròn đến hàng phần trăm)
+	\choice
+	{$3{,}39$.}
+	{$11{,}62$.}
+	{\True $0{,}36$.}
+	{$0{,}13$.}
+	\loigiai{
+		Độ lệch chuẩn bằng căn bậc hai của phương sai: $s = \sqrt{0{,}1314} \approx 0{,}36$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Cho mẫu số liệu ghép nhóm có phương sai bằng $32$. Độ lệch chuẩn của mẫu số liệu trên là
+	\choice
+	{$1024$.}
+	{\True $4\sqrt{2}$.}
+	{$16$.}
+	{$4\sqrt{3}$.}
+	\loigiai{
+		Mẫu số liệu ghép nhóm có phương sai bằng $32$ suy ra độ lệch chuẩn của mẫu số liệu trên là $\sqrt{32} = 4\sqrt{2}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Một mẫu số liệu ghép nhóm có phương sai bằng $2{,}25$. Khi đó độ lệch chuẩn của mẫu số liệu bằng
+	\choice
+	{$5{,}06$.}
+	{$2{,}25$.}
+	{\True $1{,}5$.}
+	{$1{,}25$.}
+	\loigiai{
+		Độ lệch chuẩn là căn bậc hai số học của phương sai: $s = \sqrt{2{,}25} = 1{,}5$.
+	}
+\end{ex}
+
 \begin{ex}%[2D3N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Cho một mẫu số liệu ghép nhóm có phương sai bằng $0{,}25$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đã cho bằng
 	\choice
@@ -100,7 +173,385 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (6 câu) ----------
+\begin{ex}%[2D3H2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Một mẫu số liệu ghép nhóm có cỡ mẫu $n = 50$, các giá trị đại diện của các nhóm là $c_1, c_2, \dots, c_k$ với tần số tương ứng $n_1, n_2, \dots, n_k$. Biết số trung bình của mẫu là $\overline{x} = 12$ và độ lệch chuẩn là $s = 3$. Giá trị của tổng $T = n_1 c_1^2 + n_2 c_2^2 + \dots + n_k c_k^2$ là
+	\choice
+	{\True $7\,650$.}
+	{$7\,209$.}
+	{$7\,350$.}
+	{$7\,500$.}
+	\loigiai{
+		Ta có $s^2 = \dfrac{1}{n}\left(n_1 c_1^2 + \dots + n_k c_k^2\right) - \overline{x}^2 = \dfrac{T}{n} - \overline{x}^2$.\\
+		Suy ra $T = n\left(s^2 + \overline{x}^2\right) = 50(9 + 144) = 7\,650$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Thống kê độ tuổi tập thể dục thể thao hàng ngày trong một cụm dân cư có bảng số liệu sau
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Độ tuổi & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ \\
+			\hline
+			Số người & $10$ & $6$ & $15$ & $19$ & $25$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính phương sai của mẫu số liệu trên (kết quả làm tròn đến hàng phần trăm).
+	\choice
+	{$189{,}66$.}
+	{$13{,}68$.}
+	{\True $187{,}13$.}
+	{$187{,}03$.}
+	\loigiai{
+		Ta có cỡ mẫu $n = 10 + 6 + 15 + 19 + 25 = 75$.\\
+		Ta tính giá trị đại diện của mẫu số liệu:
+		\begin{center}
+			\renewcommand{\arraystretch}{1.2}
+			\begin{tabular}{|c|c|c|c|c|c|}
+				\hline
+				Độ tuổi & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ \\
+				\hline
+				Giá trị đại diện & $15$ & $25$ & $35$ & $45$ & $55$ \\
+				\hline
+				Số người & $10$ & $6$ & $15$ & $19$ & $25$ \\
+				\hline
+			\end{tabular}
+		\end{center}
+		Giá trị trung bình của mẫu số liệu là
+		$$\overline{x} = \dfrac{15 \cdot 10 + 25 \cdot 6 + 35 \cdot 15 + 45 \cdot 19 + 55 \cdot 25}{75} = \dfrac{611}{15} \approx 40{,}73.$$
+		Phương sai của mẫu số liệu là
+		\begin{align*}
+			s^2 &= \dfrac{1}{75} \cdot \left(10 \cdot 15^2 + 6 \cdot 25^2 + 15 \cdot 35^2 + 19 \cdot 45^2 + 25 \cdot 55^2\right) - \left(\dfrac{611}{15}\right)^2 \\
+			&\approx 187{,}13.
+		\end{align*}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Chiều cao (đơn vị: mét) của $40$ học sinh nam khối $12$ của một trường được thống kê trong bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\setlength{\tabcolsep}{5pt}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Chiều cao (m) & $[1{,}50; 1{,}55)$ & $[1{,}55; 1{,}60)$ & $[1{,}60; 1{,}65)$ & $[1{,}65; 1{,}70)$ & $[1{,}70; 1{,}75]$ \\
+			\hline
+			Số học sinh & $4$ & $9$ & $13$ & $10$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Độ lệch chuẩn của mẫu số liệu ghép nhóm trên, tính theo đơn vị xăng-ti-mét (làm tròn đến hàng phần mười), là
+	\choice
+	{$5{,}7\text{ cm}$.}
+	{\True $5{,}6\text{ cm}$.}
+	{$4{,}4\text{ cm}$.}
+	{$0{,}6\text{ cm}$.}
+	\loigiai{
+		Giá trị đại diện của các nhóm lần lượt là $1{,}525$; $1{,}575$; $1{,}625$; $1{,}675$; $1{,}725$.\\
+		Cỡ mẫu $n = 40$.\\
+		Số trung bình $\overline{x} = 1{,}62625$.\\
+		Phương sai
+		$$s^2 = \dfrac{1}{n}\left(n_1 c_1^2 + n_2 c_2^2 + \dots + n_k c_k^2\right) - \overline{x}^2 = \dfrac{2039}{640000} \approx 0{,}0032.$$
+		Độ lệch chuẩn $s = \sqrt{s^2} \approx 0{,}0564$.\\
+		Đổi sang xăng-ti-mét: $s \approx 0{,}0564\text{ m} \approx 5{,}6\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Thống kê tổng số giờ nắng trong tháng $9$ tại một trạm quan trắc đặt ở Cà Mau trong các năm từ $2001$ đến $2021$ được thống kê như sau
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Số giờ nắng & $[80; 98)$ & $[98; 116)$ & $[116; 134)$ & $[134; 152)$ & $[152; 170)$ \\
+			\hline
+			Số năm & $3$ & $6$ & $3$ & $5$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần chục).
+	\choice
+	{\True $23{,}8$.}
+	{$566{,}2$.}
+	{$22{,}7$.}
+	{$515{,}5$.}
+	\loigiai{
+		Ta có bảng giá trị đại diện và tần số:
+		\begin{center}
+			\renewcommand{\arraystretch}{1.2}
+			\begin{tabular}{|c|c|c|c|c|c|}
+				\hline
+				$x_i$ & $89$ & $107$ & $125$ & $143$ & $161$ \\
+				\hline
+				$n_i$ & $3$ & $6$ & $3$ & $5$ & $3$ \\
+				\hline
+			\end{tabular}
+		\end{center}
+		Cỡ mẫu $N = 3 + 6 + 3 + 5 + 3 = 20$.\\
+		Số trung bình:
+		$$\overline{x} = \dfrac{3 \cdot 89 + 6 \cdot 107 + 3 \cdot 125 + 5 \cdot 143 + 3 \cdot 161}{20} = 124{,}1.$$
+		Phương sai:
+		$$s^2 = \dfrac{1}{20}\left[3(89 - 124{,}1)^2 + 6(107 - 124{,}1)^2 + \dots + 3(161 - 124{,}1)^2\right].$$
+		Độ lệch chuẩn: $s = \sqrt{s^2} \approx 23{,}8$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Số sản phẩm bán được mỗi ngày của một cửa hàng trong $40$ ngày được thống kê như sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Số sản phẩm & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\
+			\hline
+			Số ngày & $5$ & $8$ & $12$ & $9$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gọi $\overline{x}$ và $s$ lần lượt là số trung bình và độ lệch chuẩn của mẫu số liệu ghép nhóm trên. Giá trị của $\overline{x} - s$ (làm tròn đến hàng phần trăm) là
+	\choice
+	{$58{,}08$.}
+	{\True $33{,}42$.}
+	{$33{,}27$.}
+	{$30{,}56$.}
+	\loigiai{
+		Giá trị đại diện của các nhóm lần lượt là $25$; $35$; $45$; $55$; $65$.\\
+		Cỡ mẫu $n = 40$.\\
+		Số trung bình $\overline{x} = 45{,}75$.\\
+		Phương sai $s^2 = \dfrac{1}{n}\left(n_1 c_1^2 + n_2 c_2^2 + \dots + n_k c_k^2\right) - \overline{x}^2 = 151{,}9375$.\\
+		Độ lệch chuẩn $s = \sqrt{s^2} \approx 12{,}3263$.\\
+		Vậy $\overline{x} - s \approx 33{,}42$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3V2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Tuổi của $40$ khách hàng đến mua sắm tại một cửa hàng nội thất trong một buổi sáng được thống kê như sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Tuổi & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\
+			\hline
+			Số khách hàng & $4$ & $10$ & $14$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gọi $\Delta_Q$ là khoảng tứ phân vị và $s$ là độ lệch chuẩn của mẫu số liệu ghép nhóm trên. Giá trị của $\Delta_Q - s$ (làm tròn đến hàng phần mười) là
+	\choice
+	{$16{,}5$.}
+	{$11{,}2$.}
+	{$4{,}0$.}
+	{\True $5{,}3$.}
+	\loigiai{
+		Tần số tích luỹ: $4$; $14$; $28$; $36$; $40$.\\
+		$\dfrac{n}{4} = 10$ nên nhóm chứa $Q_1$ là $[30; 40)$: $Q_1 = 30 + \dfrac{10 - 4}{10} \cdot 10 = 36$.\\
+		$\dfrac{3n}{4} = 30$ nên nhóm chứa $Q_3$ là $[50; 60)$: $Q_3 = 50 + \dfrac{30 - 28}{8} \cdot 10 = 52{,}5$.\\
+		$\Delta_Q = 52{,}5 - 36 = 16{,}5$.\\
+		Giá trị đại diện: $25$; $35$; $45$; $55$; $65$; $\overline{x} = 44{,}5$; $s^2 = 124{,}75$; $s \approx 11{,}1692$.\\
+		Vậy $\Delta_Q - s \approx 5{,}3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3V2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Lớp trưởng lớp 12B thống kê quãng đường từ nhà đến trường (đơn vị: km) của $40$ học sinh trong lớp và lập được bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Quãng đường (km) & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10]$ \\
+			\hline
+			Số học sinh & $8$ & $14$ & $10$ & $5$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Sau đó, lớp trưởng phát hiện đã ghi nhầm $2$ học sinh có quãng đường thuộc nhóm $[2; 4)$ vào nhóm $[6; 8)$. Phương sai của mẫu số liệu ghép nhóm sau khi đã sửa lại cho đúng (làm tròn đến hàng phần trăm) là
+	\choice
+	{$5{,}40$.}
+	{\True $4{,}98$.}
+	{$5{,}74$.}
+	{$2{,}23$.}
+	\loigiai{
+		Sau khi sửa, tần số các nhóm lần lượt là $8$; $16$; $10$; $3$; $3$ (cỡ mẫu vẫn là $n = 40$).\\
+		Giá trị đại diện của các nhóm lần lượt là $1$; $3$; $5$; $7$; $9$.\\
+		Số trung bình
+		$$\overline{x} = \dfrac{8 \cdot 1 + 16 \cdot 3 + 10 \cdot 5 + 3 \cdot 7 + 3 \cdot 9}{40} = \dfrac{154}{40} = 3{,}85.$$
+		Phương sai
+		\begin{align*}
+			s^2 &= \dfrac{8 \cdot 1^2 + 16 \cdot 3^2 + 10 \cdot 5^2 + 3 \cdot 7^2 + 3 \cdot 9^2}{40} - 3{,}85^2 \\
+			&= \dfrac{792}{40} - 14{,}8225 = 4{,}9775 \approx 4{,}98.
+		\end{align*}
+	}
+\end{ex}
+
+\begin{ex}%[2D3V2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Số cuộc điện thoại một người thực hiện mỗi ngày trong $30$ ngày được chọn ngẫu nhiên được thống kê như sau.
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\setlength{\tabcolsep}{5pt}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Số cuộc gọi & $[2{,}5; 5{,}5)$ & $[5{,}5; 8{,}5)$ & $[8{,}5; 11{,}5)$ & $[11{,}5; 14{,}5)$ & $[14{,}5; 17{,}5)$ \\
+			\hline
+			Số ngày & $5$ & $13$ & $7$ & $3$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Tính số trung bình của mẫu số liệu.
+		\item Tính phương sai và độ lệch chuẩn (làm tròn đến hàng phần trăm).
+		\item Một ngày người đó thực hiện $17$ cuộc gọi. Số $17$ có phải là giá trị ngoại lệ của mẫu số liệu không?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item Giá trị đại diện: $4$; $7$; $10$; $13$; $16$.\\
+			Số trung bình: $\overline{x} = \dfrac{5 \cdot 4 + 13 \cdot 7 + 7 \cdot 10 + 3 \cdot 13 + 2 \cdot 16}{30} = 8{,}4$.
+			\item Phương sai:
+			\begin{align*}
+				s^2 &= \dfrac{5 \cdot 16 + 13 \cdot 49 + 7 \cdot 100 + 3 \cdot 169 + 2 \cdot 256}{30} - 8{,}4^2 \\
+				&= \dfrac{2\,436}{30} - 70{,}56 = 10{,}64.
+			\end{align*}
+			Độ lệch chuẩn: $s = \sqrt{10{,}64} \approx 3{,}26$.
+			\item Ta có $Q_1 = 5{,}5 + \dfrac{7{,}5 - 5}{13} \cdot 3 = \dfrac{79}{13}$, $Q_3 = 8{,}5 + \dfrac{22{,}5 - 18}{7} \cdot 3 = \dfrac{73}{7}$, $\Delta_Q = \dfrac{396}{91}$.\\
+			Suy ra $Q_3 + 1{,}5\Delta_Q = \dfrac{1\,543}{91} \approx 16{,}96 < 17$ nên $17$ là giá trị ngoại lệ.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2D3V2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Kết quả nhảy xa (m) của hai vận động viên nữ trong $30$ lần nhảy được cho trong bảng sau.
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\setlength{\tabcolsep}{4pt}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			Kết quả (m) & $[3; 3{,}5)$ & $[3{,}5; 4)$ & $[4; 4{,}5)$ & $[4{,}5; 5)$ & $[5; 5{,}5)$ & $[5{,}5; 6)$ \\
+			\hline
+			Vận động viên 1 & $2$ & $3$ & $5$ & $8$ & $7$ & $5$ \\
+			\hline
+			Vận động viên 2 & $1$ & $2$ & $6$ & $7$ & $10$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Tính số trung bình của mỗi mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm).
+		\item Tính độ lệch chuẩn của mỗi mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm).
+		\item Vận động viên nào có thành tích trung bình tốt hơn? Vận động viên nào có thành tích đồng đều hơn?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item Mẫu 1:
+			\begin{align*}
+				\overline{x}_1 &= \dfrac{2 \cdot 3{,}25 + 3 \cdot 3{,}75 + 5 \cdot 4{,}25 + 8 \cdot 4{,}75 + 7 \cdot 5{,}25 + 5 \cdot 5{,}75}{30} \\
+				&= \dfrac{142{,}5}{30} = 4{,}75.
+			\end{align*}
+			Mẫu 2:
+			\begin{align*}
+				\overline{x}_2 &= \dfrac{1 \cdot 3{,}25 + 2 \cdot 3{,}75 + 6 \cdot 4{,}25 + 7 \cdot 4{,}75 + 10 \cdot 5{,}25 + 4 \cdot 5{,}75}{30} \\
+				&= \dfrac{145}{30} \approx 4{,}83.
+			\end{align*}
+			\item Mẫu 1:
+			$$s_1^2 = \dfrac{1}{n}\left(n_1 c_1^2 + n_2 c_2^2 + \dots\right) - \overline{x}_1^2 = \dfrac{692{,}375}{30} - (4{,}75)^2 \approx 0{,}52,$$
+			suy ra $s_1 \approx 0{,}72$.\\
+			Mẫu 2:
+			$$s_2^2 = \dfrac{1}{n}\left(n_1 c_1^2 + n_2 c_2^2 + \dots\right) - \overline{x}_2^2 = \dfrac{712{,}875}{30} - \left(\dfrac{145}{30}\right)^2 \approx 0{,}40,$$
+			suy ra $s_2 \approx 0{,}63$.
+			\item Vì $\overline{x}_1 = 4{,}75$ và $\overline{x}_2 \approx 4{,}83$ nên xét theo thành tích trung bình, vận động viên $2$ có kết quả tốt hơn.\\
+			Vì $s_1 \approx 0{,}72 > s_2 \approx 0{,}63$ nên vận động viên $2$ có kết quả đồng đều (ổn định) hơn.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2D3V2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Thời gian hoàn thành bài kiểm tra môn Toán (phút) của học sinh hai lớp 12A và 12B được ghi lại ở bảng sau.
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ & $[40; 45)$ \\
+			\hline
+			Lớp 12A & $7$ & $16$ & $15$ & $4$ \\
+			\hline
+			Lớp 12B & $5$ & $14$ & $17$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Tính số trung bình của mỗi mẫu số liệu ghép nhóm (làm tròn đến hàng phần nghìn).
+		\item Tính độ lệch chuẩn của mỗi mẫu số liệu ghép nhóm (làm tròn đến hàng phần nghìn).
+		\item Học sinh lớp nào làm bài nhanh hơn (theo số trung bình)? Học sinh lớp nào có tốc độ làm bài đồng đều hơn (theo độ lệch chuẩn)?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item Mẫu A:
+			$$\overline{x}_A = \dfrac{7 \cdot 27{,}5 + 16 \cdot 32{,}5 + 15 \cdot 37{,}5 + 4 \cdot 42{,}5}{42} = \dfrac{1445}{42} \approx 34{,}405.$$
+			Mẫu B:
+			$$\overline{x}_B = \dfrac{5 \cdot 27{,}5 + 14 \cdot 32{,}5 + 17 \cdot 37{,}5 + 6 \cdot 42{,}5}{42} = \dfrac{1485}{42} \approx 35{,}357.$$
+			\item Mẫu A:
+			$$s_A^2 = \dfrac{1}{n}\left(n_1 c_1^2 + n_2 c_2^2 + \dots\right) - \overline{x}_A^2 = \dfrac{50\,512{,}5}{42} - \left(\dfrac{1445}{42}\right)^2 \approx 18{,}991,$$
+			suy ra $s_A \approx 4{,}358$.\\
+			Mẫu B:
+			$$s_B^2 = \dfrac{1}{n}\left(n_1 c_1^2 + n_2 c_2^2 + \dots\right) - \overline{x}_B^2 = \dfrac{53\,312{,}5}{42} - \left(\dfrac{1485}{42}\right)^2 \approx 19{,}218,$$
+			suy ra $s_B \approx 4{,}384$.
+			\item Vì $\overline{x}_A \approx 34{,}405$ và $\overline{x}_B \approx 35{,}357$ nên xét theo số trung bình, lớp 12A có kết quả tốt hơn.\\
+			Vì $s_A \approx 4{,}358 < s_B \approx 4{,}384$ nên lớp 12A có kết quả đồng đều (ổn định) hơn. (Thời gian càng nhỏ càng tốt.)
+		\end{enumerate}
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (8 câu) ----------
+\begin{ex}%[2D3H2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Thành tích môn nhảy cao của các vận động viên tại một giải điền kinh dành cho học sinh trung học phổ thông như sau
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Mức xà & $[170; 172)$ & $[172; 174)$ & $[174; 176)$ & $[176; 178)$ \\
+			\hline
+			Số vận động viên & $3$ & $10$ & $6$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Khoảng biến thiên của mẫu số liệu ghép nhóm này là $8$.}
+	{\True Thành tích trung bình của môn nhảy cao là $\overline{x} = 173{,}5$.}
+	{Phương sai của mẫu số liệu ghép nhóm (làm tròn đến hàng phần chục) là $2{,}3$.}
+	{\True Độ lệch chuẩn của mẫu số liệu ghép nhóm (làm tròn đến hàng phần chục) là $1{,}5$.}
+	\loigiai{
+		Ta có bảng tần số tích luỹ:
+		\begin{center}
+			\renewcommand{\arraystretch}{1.2}
+			\begin{tabular}{|c|c|c|}
+				\hline
+				Nhóm & Tần số & Tần số tích luỹ \\
+				\hline
+				$[170; 172)$ & $3$ & $3$ \\
+				\hline
+				$[172; 174)$ & $10$ & $13$ \\
+				\hline
+				$[174; 176)$ & $6$ & $19$ \\
+				\hline
+				$[176; 178)$ & $1$ & $20$ \\
+				\hline
+				& $n = 20$ & \\
+				\hline
+			\end{tabular}
+		\end{center}
+		\begin{itemchoice}
+			\itemch Đúng. Khoảng biến thiên của mẫu số liệu ghép nhóm này là $178 - 170 = 8$.
+			\itemch Đúng. Thành tích trung bình của môn nhảy cao là
+			$$\overline{x} = \dfrac{171 \cdot 3 + 173 \cdot 10 + 175 \cdot 6 + 177}{20} = 173{,}5.$$
+			\itemch Sai. Phương sai của mẫu số liệu ghép nhóm là
+			\begin{align*}
+				s^2 &= \dfrac{(171 - 173{,}5)^2 \cdot 3 + (173 - 173{,}5)^2 \cdot 10 + (175 - 173{,}5)^2 \cdot 6 + (177 - 173{,}5)^2}{20} \\
+				&\approx 2{,}4.
+			\end{align*}
+			\itemch Đúng. Độ lệch chuẩn của mẫu số liệu ghép nhóm là $\sqrt{2{,}4} \approx 1{,}5$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Kiểm tra khối lượng $50$ gói cà phê của một dây chuyền đóng gói, người ta thu được mẫu số liệu ghép nhóm như sau:
 	\begin{center}
@@ -266,7 +717,139 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (5 câu) ----------
+\begin{ex}%[2D3V2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Thời gian hoàn thành một bài viết chính tả của một số học sinh lớp $4$ hai trường X và Y được ghi lại ở bảng sau
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[6; 7)$ & $[7; 8)$ & $[8; 9)$ & $[9; 10)$ & $[10; 11)$ \\
+			\hline
+			Số học sinh trường X & $8$ & $10$ & $13$ & $10$ & $9$ \\
+			\hline
+			Số học sinh trường Y & $4$ & $12$ & $17$ & $14$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Nếu so sánh theo độ lệch chuẩn thì học sinh trường Y có tốc độ viết đồng đều hơn.}
+	{Nếu so sánh theo khoảng tứ phân vị thì học sinh trường X có tốc độ viết đồng đều hơn.}
+	{Phương sai của mẫu số liệu ghép nhóm của trường X là $1{,}08$ và phương sai của mẫu số liệu ghép nhóm của trường Y là $1{,}7584$.}
+	{\True Nếu so sánh theo số trung bình thì học sinh trường Y viết nhanh hơn.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Để giải bài toán này, ta xác định giá trị đại diện $x_i$ (trung điểm các khoảng) và tần số $n_i$ của hai trường. Tổng số học sinh mỗi trường là $n = 50$.\\
+			Xét trường X:\\
+			Số trung bình
+			$$\overline{x}_X = \dfrac{6{,}5 \cdot 8 + 7{,}5 \cdot 10 + 8{,}5 \cdot 13 + 9{,}5 \cdot 10 + 10{,}5 \cdot 9}{50} = 8{,}54.$$
+			Phương sai
+			\begin{align*}
+				s_X^2 &= \dfrac{8 \cdot 6{,}5^2 + 10 \cdot 7{,}5^2 + 13 \cdot 8{,}5^2 + 10 \cdot 9{,}5^2 + 9 \cdot 10{,}5^2}{50} - (8{,}54)^2 \\
+				&= 1{,}7584.
+			\end{align*}
+			Độ lệch chuẩn $s_X = \sqrt{1{,}7584} \approx 1{,}326$.\\
+			Xét trường Y:\\
+			Số trung bình
+			$$\overline{x}_Y = \dfrac{6{,}5 \cdot 4 + 7{,}5 \cdot 12 + 8{,}5 \cdot 17 + 9{,}5 \cdot 14 + 10{,}5 \cdot 3}{50} = 8{,}5.$$
+			Phương sai
+			$$s_Y^2 = \dfrac{4 \cdot 6{,}5^2 + 12 \cdot 7{,}5^2 + 17 \cdot 8{,}5^2 + 14 \cdot 9{,}5^2 + 3 \cdot 10{,}5^2}{50} - (8{,}5)^2 = 1{,}08.$$
+			Độ lệch chuẩn $s_Y = \sqrt{1{,}08} \approx 1{,}039$.\\
+			Vì $s_Y < s_X$ nên tốc độ viết của học sinh trường Y đồng đều hơn.
+			\itemch Sai. Xét trường X:\\
+			Tứ phân vị thứ nhất $Q_{1X}$ thuộc nhóm $[7; 8)$, $Q_{1X} = 7 + \dfrac{12{,}5 - 8}{10} \cdot 1 = 7{,}45$.\\
+			Tứ phân vị thứ ba $Q_{3X}$ thuộc nhóm $[9; 10)$, $Q_{3X} = 9 + \dfrac{37{,}5 - 31}{10} \cdot 1 = 9{,}65$.\\
+			Khoảng tứ phân vị $\Delta_{Q_X} = 9{,}65 - 7{,}45 = 2{,}2$.\\
+			Xét trường Y:\\
+			Tứ phân vị thứ nhất $Q_{1Y}$ thuộc nhóm $[7; 8)$, $Q_{1Y} = 7 + \dfrac{12{,}5 - 4}{12} \cdot 1 \approx 7{,}71$.\\
+			Tứ phân vị thứ ba $Q_{3Y}$ thuộc nhóm $[9; 10)$, $Q_{3Y} = 9 + \dfrac{37{,}5 - 33}{14} \cdot 1 \approx 9{,}32$.\\
+			Khoảng tứ phân vị $\Delta_{Q_Y} = 9{,}32 - 7{,}71 = 1{,}61$.\\
+			Vì $\Delta_{Q_Y} < \Delta_{Q_X}$ nên theo tiêu chí này, trường Y vẫn đồng đều hơn trường X.
+			\itemch Sai. Dựa vào kết quả tính toán trên ta có $s_X^2 = 1{,}7584$ và $s_Y^2 = 1{,}08$.\\
+			Do đó, số liệu trong nhận định bị đảo ngược giá trị giữa hai trường.
+			\itemch Đúng. Vì thời gian trung bình để hoàn thành bài viết của trường Y ($\overline{x}_Y = 8{,}5$) nhỏ hơn trường X ($\overline{x}_X = 8{,}54$) nên tính trung bình học sinh trường Y viết nhanh hơn.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (9 câu) ----------
+\begin{ex}%[2D3N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Một mẫu số liệu ghép nhóm có độ lệch chuẩn bằng $1{,}2$. Tính phương sai của mẫu số liệu đó.
+	\shortans{1,44}
+	\loigiai{
+		Phương sai bằng bình phương độ lệch chuẩn: $s^2 = 1{,}2^2 = 1{,}44$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Bác Hải đo chiều cao của $50$ cây giống được lựa chọn ngẫu nhiên. Kết quả được ghi lại trong bảng số liệu ghép nhóm dưới đây.
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Nhóm & $[15; 16)$ & $[16; 17)$ & $[17; 18)$ & $[18; 19)$ & $[19; 20)$ \\
+			\hline
+			Tần số & $6$ & $12$ & $18$ & $10$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính tỉ số giữa độ lệch chuẩn và số trung bình của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm).
+	\shortans{0,06}
+	\loigiai{
+		Bảng tần số ghép nhóm:
+		\begin{center}
+			\renewcommand{\arraystretch}{1.2}
+			\begin{tabular}{|c|c|c|c|c|c|}
+				\hline
+				Nhóm & $[15; 16)$ & $[16; 17)$ & $[17; 18)$ & $[18; 19)$ & $[19; 20)$ \\
+				\hline
+				Tần số & $6$ & $12$ & $18$ & $10$ & $4$ \\
+				\hline
+			\end{tabular}
+		\end{center}
+		Số trung bình của mẫu số liệu ghép nhóm là
+		$$\overline{x} = \dfrac{15{,}5 \cdot 6 + 16{,}5 \cdot 12 + 17{,}5 \cdot 18 + 18{,}5 \cdot 10 + 19{,}5 \cdot 4}{50} = 17{,}38.$$
+		Phương sai của mẫu số liệu ghép nhóm là
+		\begin{align*}
+			S^2 &= \dfrac{1}{50}\left[6 \cdot (15{,}5 - 17{,}38)^2 + 12 \cdot (16{,}5 - 17{,}38)^2 + 18 \cdot (17{,}5 - 17{,}38)^2\right. \\
+			&\qquad \left.+ 10 \cdot (18{,}5 - 17{,}38)^2 + 4 \cdot (19{,}5 - 17{,}38)^2\right] = 1{,}2256.
+		\end{align*}
+		Độ lệch chuẩn của mẫu số liệu ghép nhóm là
+		$$S = \sqrt{\dfrac{1}{50}\left[6 \cdot (15{,}5 - 17{,}38)^2 + \dots + 4 \cdot (19{,}5 - 17{,}38)^2\right]} = \sqrt{1{,}2256} \approx 1{,}107068.$$
+		Tỉ số của độ lệch chuẩn và số trung bình của mẫu số liệu ghép nhóm trên là
+		$$\dfrac{S}{\overline{x}} \approx \dfrac{1{,}107068}{17{,}38} \approx 0{,}06.$$
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Bảng dưới đây thống kê cự li ném tạ của một vận động viên.
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\setlength{\tabcolsep}{5pt}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Cự li (m) & $[19; 19{,}5)$ & $[19{,}5; 20)$ & $[20; 20{,}5)$ & $[20{,}5; 21)$ & $[21; 21{,}5)$ \\
+			\hline
+			Tần số & $13$ & $45$ & $24$ & $12$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Phương sai của mẫu số liệu ghép nhóm trên bằng bao nhiêu? (Kết quả làm tròn đến hàng phần trăm)
+	\shortans{0,28}
+	\loigiai{
+		Cỡ mẫu $n = 100$.\\
+		Số trung bình:
+		\begin{align*}
+			\overline{x} &= \dfrac{13 \cdot 19{,}25 + 45 \cdot 19{,}75 + 24 \cdot 20{,}25 + 12 \cdot 20{,}75 + 6 \cdot 21{,}25}{100} \\
+			&= 20{,}015.
+		\end{align*}
+		Phương sai:
+		\begin{align*}
+			S^2 &= \dfrac{13 \cdot 19{,}25^2 + 45 \cdot 19{,}75^2 + 24 \cdot 20{,}25^2 + 12 \cdot 20{,}75^2 + 6 \cdot 21{,}25^2}{100} - 20{,}015^2 \\
+			&\approx 0{,}28.
+		\end{align*}
+	}
+\end{ex}
+
 \begin{ex}%[2D3H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Khối lượng của $40$ con cá song (cá mú) nuôi lồng bè trên vịnh Bái Tử Long khi thu hoạch được thống kê trong bảng sau:
 	\begin{center}
@@ -364,5 +947,33 @@
 		Giá trị đại diện là $9; 11; 13; 15; 17$. Số trung bình $\bar{x} = \dfrac{10\cdot 9 + 25\cdot 11 + 35\cdot 13 + 20\cdot 15 + 10\cdot 17}{100} = 12{,}9$.\\
 		Phương sai $s^2 = \dfrac{10\cdot 81 + 25\cdot 121 + 35\cdot 169 + 20\cdot 225 + 10\cdot 289}{100} - 12{,}9^2 = 171{,}4 - 166{,}41 = 4{,}99$.\\
 		Độ lệch chuẩn $s = \sqrt{4{,}99} \approx 2{,}2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3V2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9]
+	Số tiền (đơn vị: nghìn đồng) mà $60$ khách hàng mua sách ở mỗi cửa hàng A, B trong một ngày được cho trong bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			\textbf{Số tiền (nghìn đồng)} & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ & $[70; 80)$ & $[80; 90)$ \\
+			\hline
+			Số khách hàng cửa hàng A & $3$ & $6$ & $19$ & $23$ & $9$ \\
+			\hline
+			Số khách hàng cửa hàng B & $5$ & $9$ & $15$ & $20$ & $11$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gọi $s_A^2$, $s_B^2$ lần lượt là phương sai của mẫu số liệu ghép nhóm của cửa hàng A, B. Tính $s_B^2 - s_A^2$ (làm tròn kết quả đến hàng phần mười).
+	\shortans{35,3}
+	\loigiai{
+		Giá trị đại diện các nhóm: $45$; $55$; $65$; $75$; $85$.\\
+		Cửa hàng A:
+		$$\overline{x}_A = \dfrac{3 \cdot 45 + 6 \cdot 55 + 19 \cdot 65 + 23 \cdot 75 + 9 \cdot 85}{60} = \dfrac{4190}{60} \approx 69{,}83;$$
+		$$s_A^2 = \dfrac{3 \cdot 45^2 + 6 \cdot 55^2 + 19 \cdot 65^2 + 23 \cdot 75^2 + 9 \cdot 85^2}{60} - \overline{x}_A^2 \approx 104{,}97.$$
+		Cửa hàng B:
+		$$\overline{x}_B = \dfrac{5 \cdot 45 + 9 \cdot 55 + 15 \cdot 65 + 20 \cdot 75 + 11 \cdot 85}{60} = \dfrac{4130}{60} \approx 68{,}83;$$
+		$$s_B^2 = \dfrac{5 \cdot 45^2 + 9 \cdot 55^2 + 15 \cdot 65^2 + 20 \cdot 75^2 + 11 \cdot 85^2}{60} - \overline{x}_B^2 \approx 140{,}31.$$
+		Suy ra $s_B^2 - s_A^2 \approx 140{,}31 - 104{,}97 \approx 35{,}3$.
 	}
 \end{ex}

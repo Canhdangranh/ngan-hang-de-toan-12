@@ -1,9 +1,147 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số
-% Tổng số câu: 12 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 31 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (6 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (20 câu) ----------
+\begin{ex}%[2D1N4-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Bảng biến thiên dưới đây là của hàm số nào trong bốn hàm số được liệt kê ở bốn phương án A, B, C, D?
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.2,deltacl=0.5]
+			{$x$ /0.7,$y'$ /0.7,$y$ /2.0}
+			{$-\infty$,$0$,$2$,$+\infty$}
+			\tkzTabLine{ ,-,0,+,0,-, }
+			\tkzTabVar{+/$+\infty$,-/$-1$,+/$3$,-/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$y = x^3 - 3x^2 - 1$.}
+	{$y = x^3 + 3x^2 + 1$.}
+	{$y = -x^3 - 3x^2 - 1$.}
+	{\True $y = -x^3 + 3x^2 - 1$.}
+	\loigiai{
+		Ta có đồ thị hàm số đi qua các điểm $(0; -1)$ và $(2; 3)$ nên chọn $y = -x^3 + 3x^2 - 1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Đường cong trong hình vẽ bên là của đồ thị hàm số nào sau đây?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.65,>=stealth]
+			\draw[->] (-3.5,0) -- (6.2,0) node[below] {$x$};
+			\draw[->] (0,-3.2) -- (0,5.2) node[left] {$y$};
+			\draw[dashed] (2,-3.0) -- (2,4.9);
+			\draw[dashed] (-3.3,1) -- (5.9,1);
+			\draw[thick,smooth,samples=100,domain=-3.2:1.05] plot (\x,{(\x+2)/(\x-2)});
+			\draw[thick,smooth,samples=100,domain=2.95:5.9] plot (\x,{(\x+2)/(\x-2)});
+			\node[below left,font=\footnotesize] at (0,0) {$O$};
+			\node[above left,font=\footnotesize] at (0,1) {$1$};
+			\node[below right,font=\footnotesize] at (2,0) {$2$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $y = \dfrac{x + 2}{x - 2}$.}
+	{$y = -x^3 + 3x^2 - 1$.}
+	{$y = \dfrac{x - 1}{x - 2}$.}
+	{$y = x^4 - 3x^2 + 2$.}
+	\loigiai{
+		Đồ thị hàm số có tiệm cận đứng $x = 2$ và tiệm cận ngang $y = 1$.\\
+		Đồ thị hàm số cắt trục $Oy$ tại điểm có tung độ âm.\\
+		Với hàm số $y = \dfrac{x + 2}{x - 2}$, ta có $x = 0$ suy ra $y = \dfrac{0 + 2}{0 - 2} = -1 < 0$.\\
+		Vậy đường cong trong hình vẽ bên là của đồ thị hàm số $y = \dfrac{x + 2}{x - 2}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Đồ thị của hàm số nào dưới đây có dạng đường cong như hình bên?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.8,yscale=0.6,>=stealth]
+			\draw[->] (-1.3,0) -- (3.5,0) node[below] {$x$};
+			\draw[->] (0,-2.2) -- (0,4.2) node[left] {$y$};
+			\draw[thick,smooth,samples=100,domain=-0.88:3.08] plot (\x,{-(\x)^3 + 3*(\x)^2 - 1});
+			\node[above right,font=\footnotesize] at (0,0) {$O$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $y = -x^3 + 3x^2 - 1$.}
+	{$y = x^3 - 3x^2 - 1$.}
+	{$y = \dfrac{x^2 - 3x + 1}{x - 1}$.}
+	{$y = \dfrac{x + 1}{x - 1}$.}
+	\loigiai{
+		Dựa vào đồ thị, ta thấy đây là đồ thị của hàm số bậc ba có dạng $y = ax^3 + bx^2 + cx + d$ với $a < 0$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Hình vẽ bên là đồ thị của hàm số nào sau đây?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.85,yscale=0.7,>=stealth]
+			\draw[->] (-3.4,0) -- (1.6,0) node[below] {$x$};
+			\draw[->] (0,-3.0) -- (0,3.2) node[left] {$y$};
+			\draw[thick,smooth,samples=100,domain=-3.05:1.05] plot (\x,{(\x)^3 + 3*(\x)^2 - 2});
+			\draw[dashed] (-2,0) -- (-2,2) -- (0,2);
+			\node[below right,font=\footnotesize] at (0,0) {$O$};
+			\node[below,font=\footnotesize] at (-2,0) {$-2$};
+			\node[above right,font=\footnotesize] at (-1,0) {$-1$};
+			\node[right,font=\footnotesize] at (0,2) {$2$};
+			\node[below left,font=\footnotesize] at (0,-2) {$-2$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $y = x^3 + 3x^2 - 2$.}
+	{$y = -x^3 + 3x^2 - 2$.}
+	{$y = x^3 - 3x^2 - 2$.}
+	{$y = \dfrac{1}{2}x^3 + \dfrac{3}{2}x^2 - 2$.}
+	\loigiai{
+		Đường cong ở hình vẽ đi qua điểm $(-2; 2)$ nên là đồ thị của hàm số $y = x^3 + 3x^2 - 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Cho hàm số $y = \dfrac{ax + b}{cx + d}$ có đồ thị như đường cong trong hình bên. Tâm đối xứng của đồ thị hàm số có tọa độ là
+	\begin{center}
+		\begin{tikzpicture}[scale=0.65,>=stealth]
+			\draw[->] (-4.6,0) -- (3.8,0) node[below] {$x$};
+			\draw[->] (0,-3.6) -- (0,5.6) node[left] {$y$};
+			\draw[blue] (-1,-3.4) -- (-1,5.3);
+			\draw[blue] (-4.4,2) -- (3.5,2);
+			\draw[thick,smooth,samples=100,domain=-4.4:-1.85] plot (\x,{(2*\x-1)/(\x+1)});
+			\draw[thick,smooth,samples=100,domain=-0.4:3.5] plot (\x,{(2*\x-1)/(\x+1)});
+			\node[below left,font=\footnotesize] at (0,0) {$O$};
+			\node[above left,font=\footnotesize] at (-1,0) {$-1$};
+			\node[above right,font=\footnotesize] at (0,2) {$2$};
+			\node[below right,font=\footnotesize] at (0,-1) {$-1$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(2; 0)$.}
+	{\True $(-1; 2)$.}
+	{$(2; -1)$.}
+	{$(-1; 0)$.}
+	\loigiai{
+		Dựa vào đồ thị ta có tiệm cận ngang là $y = 2$ và tiệm cận đứng là $x = -1$.\\
+		Suy ra tâm đối xứng của đồ thị có tọa độ $(-1; 2)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Cho hàm số $y = \dfrac{2x + 1}{x - 1}$ có đồ thị $(C)$.
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Tìm các đường tiệm cận và tọa độ tâm đối xứng $I$ của $(C)$.
+		\item Gọi $A$ là giao điểm của $(C)$ với trục $Oy$. Tìm điểm $B$ đối xứng với $A$ qua $I$ và chứng minh rằng $B$ cũng thuộc $(C)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item $\lim\limits_{x \to \pm\infty} y = 2$ nên $(C)$ có tiệm cận ngang $y = 2$; $\lim\limits_{x \to 1^+} y = +\infty$, $\lim\limits_{x \to 1^-} y = -\infty$ nên $(C)$ có tiệm cận đứng $x = 1$.\\
+			Tâm đối xứng của $(C)$ là giao điểm của hai tiệm cận: $I(1; 2)$.
+			\item Với $x = 0$ thì $y = -1$ nên $A(0; -1)$. $I$ là trung điểm của $AB$ nên $x_B = 2 \cdot 1 - 0 = 2$, $y_B = 2 \cdot 2 - (-1) = 5$, tức là $B(2; 5)$.\\
+			Thay $x = 2$ vào hàm số: $y = \dfrac{2 \cdot 2 + 1}{2 - 1} = 5$.\\
+			Vậy $B \in (C)$.
+		\end{enumerate}
+	}
+\end{ex}
+
 \begin{ex}%[2D1N4-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	\immini{
 		Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?
@@ -156,7 +294,424 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (5 câu) ----------
+\begin{ex}%[2D1H4-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Khảo sát sự biến thiên và vẽ đồ thị của các hàm số sau:
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item $y = -x^3 + 6x^2 - 9x + 12$;
+		\item $y = \dfrac{2x - 1}{x + 1}$;
+		\item $y = \dfrac{x^2 - 2x}{x - 1}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item Tập xác định: $\mathbb{R}$.\\
+			Sự biến thiên: $y' = -3x^2 + 12x - 9 = -3(x - 1)(x - 3)$; $y' = 0 \Leftrightarrow x = 1$ hoặc $x = 3$.\\
+			$\lim\limits_{x \to -\infty} y = +\infty$, $\lim\limits_{x \to +\infty} y = -\infty$; $y(1) = 8$, $y(3) = 12$.\\
+			Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.2,deltacl=0.5]
+					{$x$ /0.7,$y'$ /0.7,$y$ /2.0}
+					{$-\infty$,$1$,$3$,$+\infty$}
+					\tkzTabLine{ ,-,0,+,0,-, }
+					\tkzTabVar{+/$+\infty$,-/$8$,+/$12$,-/$-\infty$}
+				\end{tikzpicture}
+			\end{center}
+			Hàm số đồng biến trên khoảng $(1; 3)$; nghịch biến trên các khoảng $(-\infty; 1)$, $(3; +\infty)$.\\
+			Hàm số đạt cực tiểu tại $x = 1$, $y_{\text{CT}} = 8$; đạt cực đại tại $x = 3$, $y_{\text{CĐ}} = 12$.\\
+			Đồ thị: cắt trục tung tại điểm $(0; 12)$, đi qua các điểm $(1; 8)$, $(3; 12)$, $(4; 8)$ và nhận điểm $(2; 10)$ làm tâm đối xứng.
+			\begin{center}
+				\begin{tikzpicture}[xscale=0.85,yscale=0.3,>=stealth]
+					\draw[->] (-0.8,0) -- (5.2,0) node[below] {$x$};
+					\draw[->] (0,-1.5) -- (0,15.2) node[left] {$y$};
+					\draw[thick,smooth,samples=100,domain=-0.12:4.3] plot (\x,{-(\x)^3 + 6*(\x)^2 - 9*\x + 12});
+					\draw[dashed] (1,0) -- (1,8) -- (0,8);
+					\draw[dashed] (2,0) -- (2,10) -- (0,10);
+					\draw[dashed] (3,0) -- (3,12);
+					\draw[dashed] (4,0) -- (4,8);
+					\node[below left,font=\footnotesize] at (0,0) {$O$};
+					\foreach \x in {1,2,3,4}{\node[below,font=\footnotesize] at (\x,0) {$\x$};}
+					\node[left,font=\footnotesize] at (0,8) {$8$};
+					\node[left,font=\footnotesize] at (0,10) {$10$};
+					\node[left,font=\footnotesize] at (0,12) {$12$};
+				\end{tikzpicture}
+			\end{center}
+
+			\item Tập xác định: $D = \mathbb{R} \setminus \{-1\}$.\\
+			Sự biến thiên: $y' = \dfrac{3}{(x + 1)^2} > 0$ với mọi $x \ne -1$.\\
+			$\lim\limits_{x \to \pm\infty} y = 2$ nên đường thẳng $y = 2$ là tiệm cận ngang; $\lim\limits_{x \to -1^-} y = +\infty$, $\lim\limits_{x \to -1^+} y = -\infty$ nên đường thẳng $x = -1$ là tiệm cận đứng.\\
+			Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]
+					{$x$ /0.7,$y'$ /0.7,$y$ /2.0}
+					{$-\infty$,$-1$,$+\infty$}
+					\tkzTabLine{ ,+,d,+, }
+					\tkzTabVar{-/$2$,+D-/$+\infty$/$-\infty$,+/$2$}
+				\end{tikzpicture}
+			\end{center}
+			Hàm số đồng biến trên các khoảng $(-\infty; -1)$ và $(-1; +\infty)$, không có cực trị.\\
+			Đồ thị: cắt trục tung tại điểm $(0; -1)$, cắt trục hoành tại điểm $\left(\dfrac{1}{2}; 0\right)$, nhận giao điểm $I(-1; 2)$ của hai tiệm cận làm tâm đối xứng.
+			\begin{center}
+				\begin{tikzpicture}[scale=0.68,>=stealth]
+					\draw[->] (-4.6,0) -- (3.2,0) node[below] {$x$};
+					\draw[->] (0,-3.2) -- (0,5.8) node[left] {$y$};
+					\draw[dashed] (-1,-3.0) -- (-1,5.5);
+					\draw[dashed] (-4.4,2) -- (3.0,2);
+					\draw[thick,smooth,samples=100,domain=-4.4:-1.85] plot (\x,{(2*\x-1)/(\x+1)});
+					\draw[thick,smooth,samples=100,domain=-0.4:3.0] plot (\x,{(2*\x-1)/(\x+1)});
+					\node[above left,font=\footnotesize] at (-1,2) {$I$};
+					\node[above right,font=\footnotesize] at (0,2) {$2$};
+					\node[above left,font=\footnotesize] at (0,0) {$O$};
+					\node[below left,font=\footnotesize] at (-1,0) {$-1$};
+					\node[below right,font=\footnotesize] at (0.5,0) {$\frac{1}{2}$};
+					\node[below left,font=\footnotesize] at (0,-1) {$-1$};
+				\end{tikzpicture}
+			\end{center}
+
+			\item Tập xác định: $D = \mathbb{R} \setminus \{1\}$.\\
+			Sự biến thiên: $y = x - 1 - \dfrac{1}{x - 1}$; $y' = 1 + \dfrac{1}{(x - 1)^2} > 0$ với mọi $x \ne 1$.\\
+			$\lim\limits_{x \to 1^-} y = +\infty$, $\lim\limits_{x \to 1^+} y = -\infty$ nên đường thẳng $x = 1$ là tiệm cận đứng.\\
+			$\lim\limits_{x \to \pm\infty} [y - (x - 1)] = \lim\limits_{x \to \pm\infty} \dfrac{-1}{x - 1} = 0$ nên đường thẳng $y = x - 1$ là tiệm cận xiên; $\lim\limits_{x \to -\infty} y = -\infty$, $\lim\limits_{x \to +\infty} y = +\infty$.\\
+			Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]
+					{$x$ /0.7,$y'$ /0.7,$y$ /2.0}
+					{$-\infty$,$1$,$+\infty$}
+					\tkzTabLine{ ,+,d,+, }
+					\tkzTabVar{-/$-\infty$,+D-/$+\infty$/$-\infty$,+/$+\infty$}
+				\end{tikzpicture}
+			\end{center}
+			Hàm số đồng biến trên các khoảng $(-\infty; 1)$ và $(1; +\infty)$, không có cực trị.\\
+			Đồ thị: cắt trục hoành tại các điểm $(0; 0)$, $(2; 0)$, nhận giao điểm $I(1; 0)$ của hai tiệm cận làm tâm đối xứng.
+			\begin{center}
+				\begin{tikzpicture}[scale=0.72,>=stealth]
+					\draw[->] (-2.8,0) -- (4.8,0) node[below] {$x$};
+					\draw[->] (0,-3.8) -- (0,4.2) node[left] {$y$};
+					\draw[dashed] (1,-3.6) -- (1,3.9);
+					\draw[dashed] (-2.4,-3.4) -- (4.6,3.6) node[below right,font=\footnotesize] {$y = x - 1$};
+					\draw[thick,smooth,samples=100,domain=-2.3:0.74] plot (\x,{\x - 1 - 1/(\x-1)});
+					\draw[thick,smooth,samples=100,domain=1.27:4.5] plot (\x,{\x - 1 - 1/(\x-1)});
+					\node[above left,font=\footnotesize] at (0,0) {$O$};
+					\node[below right,font=\footnotesize] at (1,0) {$I$};
+					\node[below right,font=\footnotesize] at (2,0) {$2$};
+				\end{tikzpicture}
+			\end{center}
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2D1H4-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Cho hàm số $y = f(x)$ liên tục trên $\mathbb{R}$ và đồ thị hàm số $y = f'(x)$ như hình vẽ bên. Phát biểu nào sau đây đúng?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.95,yscale=0.85,>=stealth]
+			\draw[->] (-2.1,0) -- (3.1,0) node[below] {$x$};
+			\draw[->] (0,-1.6) -- (0,2.7) node[left] {$y$};
+			\draw[thick,smooth,samples=100,domain=-1.3:2.55] plot (\x,{0.7*(\x+1)*(\x-1)*(\x-2)});
+			\node[below left,font=\footnotesize] at (0,0) {$O$};
+			\node[above left,font=\footnotesize] at (-1,0) {$-1$};
+			\node[above right,font=\footnotesize] at (1,0) {$1$};
+			\node[above left,font=\footnotesize] at (2,0) {$2$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Hàm số đã cho nghịch biến trên $(-1; 2)$.}
+	{Hàm số đã cho nghịch biến trên $(0; 1)$.}
+	{Hàm số đã cho đồng biến trên $(-\infty; -1)$.}
+	{\True Hàm số đã cho đồng biến trên $(-1; 1)$.}
+	\loigiai{
+		Đồ thị hàm số $y = f'(x)$ cắt trục $Ox$ tại $3$ điểm nên phương trình $f'(x) = 0$ có $3$ nghiệm phân biệt $x = -1$, $x = 1$ và $x = 2$.\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1.3,espcl=2.1,deltacl=0.5]
+				{$x$ /0.7,$f'(x)$ /0.7,$f(x)$ /2.0}
+				{$-\infty$,$-1$,$1$,$2$,$+\infty$}
+				\tkzTabLine{ ,-,0,+,0,-,0,+, }
+				\tkzTabVar{+/$ $,-/$f(-1)$,+/$f(1)$,-/$f(2)$,+/$ $}
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào hình vẽ, đồ thị hàm số $y = f'(x)$ nằm phía trên trục $Ox$ trên khoảng $(-1; 1)$, khi đó $f'(x) > 0$, $\forall x \in (-1; 1)$ nên hàm số $y = f(x)$ đồng biến trên $(-1; 1)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V4-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Cho đồ thị của ba hàm số $y = f(x)$, $y = f'(x)$, $y = f''(x)$ được vẽ mô tả ở hình dưới đây. Hỏi đồ thị các hàm số $y = f(x)$, $y = f'(x)$ và $y = f''(x)$ theo thứ tự, lần lượt tương ứng với đường cong nào?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.95,yscale=0.8,>=stealth]
+			\draw[->] (-2.8,0) -- (2.9,0) node[below] {$x$};
+			\draw[->] (0,-2.6) -- (0,2.8) node[left] {$y$};
+			% (C1): f(x) = (1/6)x^4 - x^2 + 0.35
+			\draw[thick,smooth,samples=100,domain=-2.55:2.55] plot (\x,{(1/6)*(\x)^4 - (\x)^2 + 0.35});
+			% (C2): f'(x) = (2/3)x^3 - 2x
+			\draw[thick,smooth,samples=100,domain=-2.08:2.08] plot (\x,{(2/3)*(\x)^3 - 2*\x});
+			% (C3): f''(x) = 2x^2 - 2
+			\draw[thick,smooth,samples=100,domain=-1.52:1.52] plot (\x,{2*(\x)^2 - 2});
+			\draw (1,0.08)--(1,-0.08);
+			\draw (0.08,1)--(-0.08,1);
+			\node[below left,font=\footnotesize] at (0,0) {$O$};
+			\node[below right,font=\footnotesize] at (1,0) {$1$};
+			\node[left,font=\footnotesize] at (0,1) {$1$};
+			\node[left,font=\footnotesize] at (-2.48,1.2) {$(C_1)$};
+			\node[right,font=\footnotesize] at (2.05,1.8) {$(C_2)$};
+			\node[below right,font=\footnotesize] at (0.15,-2.05) {$(C_3)$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(C_3)$; $(C_1)$; $(C_2)$.}
+	{$(C_1)$; $(C_3)$; $(C_2)$.}
+	{$(C_2)$; $(C_1)$; $(C_3)$.}
+	{\True $(C_1)$; $(C_2)$; $(C_3)$.}
+	\loigiai{
+		Dựa vào các điểm cực trị của đồ thị hàm số và các giao điểm của đồ thị hàm số với trục hoành, ta thấy:\\
+		- Đường cong $(C_1)$ là đồ thị của hàm số $y = f(x)$.\\
+		- Đường cong $(C_2)$ là đồ thị của hàm số $y = f'(x)$.\\
+		- Đường cong $(C_3)$ là đồ thị của hàm số $y = f''(x)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Cho hàm số bậc ba $y = f(x)$ có đồ thị là đường cong trong hình bên. Số nghiệm thực của phương trình $f(x) = -1$ là
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.8,yscale=0.68,>=stealth]
+			\draw[->] (-2.4,0) -- (2.8,0) node[below] {$x$};
+			\draw[->] (0,-2.9) -- (0,3.1) node[left] {$y$};
+			\draw[thick,smooth,samples=100,domain=-2.05:2.05] plot (\x,{(\x)^3 - 3*\x});
+			\draw[dashed] (-1,0) -- (-1,2) -- (0,2);
+			\draw[dashed] (1,0) -- (1,-2) -- (0,-2);
+			\foreach \x in {-2,-1,1,2}{\draw (\x,0.08)--(\x,-0.08);}
+			\foreach \y in {-2,-1,1,2}{\draw (0.08,\y)--(-0.08,\y);}
+			\node[below left,font=\footnotesize] at (0,0) {$O$};
+			\node[below left,font=\footnotesize] at (-2,0) {$-2$};
+			\node[below,font=\footnotesize] at (-1,0) {$-1$};
+			\node[above,font=\footnotesize] at (1,0) {$1$};
+			\node[below,font=\footnotesize] at (2,0) {$2$};
+			\node[right,font=\footnotesize] at (0,2) {$2$};
+			\node[right,font=\footnotesize] at (0,1) {$1$};
+			\node[left,font=\footnotesize] at (0,-1) {$-1$};
+			\node[left,font=\footnotesize] at (0,-2) {$-2$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$2$.}
+	{$1$.}
+	{$0$.}
+	{\True $3$.}
+	\loigiai{
+		Vẽ đường thẳng $y = -1$.
+		\begin{center}
+			\begin{tikzpicture}[xscale=0.85,yscale=0.7,>=stealth]
+				\draw[->] (-2.5,0) -- (2.7,0) node[below] {$x$};
+				\draw[->] (0,-2.9) -- (0,3.1) node[left] {$y$};
+				\draw[thick,smooth,samples=100,domain=-2.05:2.05] plot (\x,{(\x)^3 - 3*\x});
+				\draw[dashed] (-1,0) -- (-1,2) -- (0,2);
+				\draw[dashed] (1,0) -- (1,-2) -- (0,-2);
+				\draw[thick,blue] (-2.3,-1) -- (2.4,-1) node[right,black,font=\footnotesize] {$y = -1$};
+				\foreach \x in {-2,-1,1,2}{\draw (\x,0.08)--(\x,-0.08);}
+				\foreach \y in {-2,-1,1,2}{\draw (0.08,\y)--(-0.08,\y);}
+				\node[above right,font=\footnotesize] at (0,0) {$O$};
+				\node[below left,font=\footnotesize] at (-2,0) {$-2$};
+				\node[below,font=\footnotesize] at (-1,0) {$-1$};
+				\node[above,font=\footnotesize] at (1,0) {$1$};
+				\node[below right,font=\footnotesize] at (2,0) {$2$};
+				\node[right,font=\footnotesize] at (0,2) {$2$};
+				\node[right,font=\footnotesize] at (0,1) {$1$};
+				\node[below left,font=\footnotesize] at (0,-1) {$-1$};
+				\node[left,font=\footnotesize] at (0,-2) {$-2$};
+			\end{tikzpicture}
+		\end{center}
+		Đường thẳng $y = -1$ cắt đồ thị hàm số tại $3$ điểm nên phương trình $f(x) = -1$ có $3$ nghiệm.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Số giao điểm của đồ thị hàm số $y = x^3 - 3x^2 + 2x$ với trục $Ox$ là
+	\choice
+	{$2$.}
+	{$0$.}
+	{\True $3$.}
+	{$1$.}
+	\loigiai{
+		Phương trình hoành độ giao điểm của đồ thị hàm số $y = x^3 - 3x^2 + 2x$ với trục $Ox$ là
+		\[x^3 - 3x^2 + 2x = 0. \qquad (1)\]
+		Ta thấy phương trình $(1)$ có $3$ nghiệm phân biệt là $0$, $1$, $2$ nên đồ thị hàm số $y = x^3 - 3x^2 + 2x$ cắt trục $Ox$ tại $3$ điểm phân biệt.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Cho hàm số $y = f(x)$ liên tục trên $\mathbb{R}$ có đồ thị như hình vẽ bên dưới. Số điểm cực trị của hàm số $y = |f(x)|$ là
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.75,yscale=0.65,>=stealth]
+			\draw[->] (-2.4,0) -- (4.9,0) node[below] {$x$};
+			\draw[->] (0,-3.3) -- (0,3.4) node[left] {$y$};
+			\draw[thick,blue,smooth,samples=120,domain=-0.12:4.13] plot (\x,{(\x)^3 - 6*(\x)^2 + 9*\x - 2});
+			\draw[dashed] (0,2) -- (1,2);
+			\foreach \x in {-2,2,4}{\draw (\x,0.08)--(\x,-0.08);}
+			\foreach \y in {-2,2}{\draw (0.08,\y)--(-0.08,\y);}
+			\node[below left,font=\footnotesize] at (0,0) {$O$};
+			\node[below,font=\footnotesize] at (-2,0) {$-2$};
+			\node[below left,font=\footnotesize] at (2,0) {$2$};
+			\node[below,font=\footnotesize] at (4,0) {$4$};
+			\node[left,font=\footnotesize] at (0,2) {$2$};
+			\node[left,font=\footnotesize] at (0,-2) {$-2$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$4$.}
+	{$3$.}
+	{\True $5$.}
+	{$6$.}
+	\loigiai{
+		Từ đồ thị, hàm số $y = f(x)$ có $2$ điểm cực trị ($x = 1$, $x = 3$) và phương trình $f(x) = 0$ có $3$ nghiệm phân biệt (đồ thị cắt trục hoành tại $3$ điểm, khác các điểm cực trị).\\
+		Đồ thị $y = |f(x)|$ có được bằng cách giữ phần đồ thị $y = f(x)$ phía trên trục hoành và lấy đối xứng phần phía dưới qua trục hoành.\\
+		Khi đó $y = |f(x)|$ có các điểm cực trị là $2$ điểm cực trị của $f$ và $3$ giao điểm với trục hoành (đều là điểm cực tiểu).\\
+		Vậy hàm số $y = |f(x)|$ có $5$ điểm cực trị.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Đường thẳng $x + y = 2m$ là tiếp tuyến của đường cong $y = -x^3 + 2x + 4$ khi $m$ bằng
+	\choice
+	{$-3$ hoặc $1$.}
+	{\True $1$ hoặc $3$.}
+	{$-1$ hoặc $3$.}
+	{$-3$ hoặc $-1$.}
+	\loigiai{
+		$x + y = 2m \Leftrightarrow y = -x + 2m$ $(d)$. Đường thẳng $d$ tiếp xúc với đường cong $y = -x^3 + 2x + 4$ khi và chỉ khi
+		\[\begin{cases}
+			-3x^2 + 2 = -1 \\
+			-x^3 + 2x + 4 = -x + 2m.
+		\end{cases}\]
+		Giải hệ ta được $x = \pm 1$, suy ra $m = 1$ hoặc $m = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Cho hàm số $y = \dfrac{2x - 1}{x - 1}$ có đồ thị $(H)$.
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Khảo sát sự biến thiên và vẽ đồ thị $(H)$ của hàm số. Tìm tọa độ tâm đối xứng $I$ của đồ thị.
+		\item Tìm điều kiện của tham số $m$ để đường thẳng $d\colon y = -x + m$ cắt đồ thị $(H)$ tại hai điểm phân biệt.
+		\item Chứng minh rằng tiếp tuyến của đồ thị $(H)$ tại mọi điểm $M$ thuộc $(H)$ luôn cắt hai tiệm cận của $(H)$ tại hai điểm $A$ và $B$ và diện tích tam giác $IAB$ không đổi.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item Tập xác định: $D = \mathbb{R} \setminus \{1\}$.\\
+			Sự biến thiên: $y' = \dfrac{-1}{(x - 1)^2} < 0$ với mọi $x \ne 1$.\\
+			Tiệm cận: $\lim\limits_{x \to \pm\infty} y = 2$ nên $y = 2$ là tiệm cận ngang; $\lim\limits_{x \to 1^-} y = -\infty$, $\lim\limits_{x \to 1^+} y = +\infty$ nên $x = 1$ là tiệm cận đứng.\\
+			Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]
+					{$x$ /0.7,$y'$ /0.7,$y$ /2.0}
+					{$-\infty$,$1$,$+\infty$}
+					\tkzTabLine{ ,-,d,-, }
+					\tkzTabVar{+/$2$,-D+/$-\infty$/$+\infty$,-/$2$}
+				\end{tikzpicture}
+			\end{center}
+			Hàm số nghịch biến trên mỗi khoảng $(-\infty; 1)$ và $(1; +\infty)$, không có cực trị.\\
+			Đồ thị: cắt trục tung tại $(0; 1)$, cắt trục hoành tại $\left(\dfrac{1}{2}; 0\right)$.
+			\begin{center}
+				\begin{tikzpicture}[scale=0.68,>=stealth]
+					\draw[->] (-3.2,0) -- (5.2,0) node[below] {$x$};
+					\draw[->] (0,-2.4) -- (0,6.2) node[left] {$y$};
+					\draw[dashed] (1,-2.2) -- (1,5.9);
+					\draw[dashed] (-3.0,2) -- (5.0,2);
+					\draw[thick,smooth,samples=100,domain=-3.0:0.76] plot (\x,{(2*\x-1)/(\x-1)});
+					\draw[thick,smooth,samples=100,domain=1.27:5.0] plot (\x,{(2*\x-1)/(\x-1)});
+					\node[below left,font=\footnotesize] at (0,0) {$O$};
+					\node[below right,font=\footnotesize] at (1,0) {$1$};
+					\node[below left,font=\footnotesize] at (0,1) {$1$};
+					\node[above left,font=\footnotesize] at (0,2) {$2$};
+					\node[above right,font=\footnotesize] at (1,2) {$I$};
+				\end{tikzpicture}
+			\end{center}
+			Đồ thị nhận giao điểm $I(1; 2)$ của hai đường tiệm cận làm tâm đối xứng.
+
+			\item Phương trình hoành độ giao điểm:
+			\[\dfrac{2x - 1}{x - 1} = -x + m \Leftrightarrow x^2 + (1 - m)x + m - 1 = 0 \quad (1) \text{ với } x \ne 1.\]
+			$d$ cắt $(H)$ tại hai điểm phân biệt khi và chỉ khi $(1)$ có hai nghiệm phân biệt khác $1$:
+			\[\begin{cases}
+				\Delta = (1 - m)^2 - 4(m - 1) > 0 \\
+				1^2 + (1 - m)\cdot 1 + m - 1 \ne 0
+			\end{cases}
+			\Leftrightarrow \begin{cases}
+				m^2 - 6m + 5 > 0 \\
+				1 \ne 0
+			\end{cases}
+			\Leftrightarrow m < 1 \text{ hoặc } m > 5.\]
+			Vậy $m \in (-\infty; 1) \cup (5; +\infty)$.
+
+			\item Lấy $M\left(t; \dfrac{2t - 1}{t - 1}\right) \in (H)$ với $t \ne 1$.\\
+			Tiếp tuyến $\Delta$ của $(H)$ tại $M$:
+			\[y = -\dfrac{1}{(t - 1)^2}(x - t) + \dfrac{2t - 1}{t - 1}.\]
+			Với $x = 1$: $y = \dfrac{1}{t - 1} + \dfrac{2t - 1}{t - 1} = \dfrac{2t}{t - 1}$, nên $\Delta$ cắt tiệm cận đứng tại $A\left(1; \dfrac{2t}{t - 1}\right)$.\\
+			Với $y = 2$: $\dfrac{x - t}{(t - 1)^2} = \dfrac{2t - 1}{t - 1} - 2 = \dfrac{1}{t - 1} \Leftrightarrow x = 2t - 1$, nên $\Delta$ cắt tiệm cận ngang tại $B(2t - 1; 2)$.
+			\begin{center}
+				\begin{tikzpicture}[scale=0.72,>=stealth]
+					\fill[gray!25] (1,2) -- (1,4) -- (3,2) -- cycle;
+					\draw[->] (-2.2,0) -- (5.2,0) node[below] {$x$};
+					\draw[->] (0,-1.8) -- (0,6.2) node[left] {$y$};
+					\draw[dashed] (1,-1.6) -- (1,5.9);
+					\draw[dashed] (-2.0,2) -- (5.0,2);
+					\draw[thick,smooth,samples=100,domain=-2.0:0.72] plot (\x,{(2*\x-1)/(\x-1)});
+					\draw[thick,smooth,samples=100,domain=1.27:5.0] plot (\x,{(2*\x-1)/(\x-1)});
+					% Tiếp tuyến tại M(2,3): y = -x + 5
+					\draw[thick] (0.4,4.6) -- (3.8,1.2);
+					\fill (1,4) circle (1.5pt) node[below left,font=\footnotesize] {$A$};
+					\fill (2,3) circle (1.5pt) node[above right,font=\footnotesize] {$M$};
+					\fill (3,2) circle (1.5pt) node[below,font=\footnotesize] {$B$};
+					\node[below left,font=\footnotesize] at (1,2) {$I$};
+					\node[below left,font=\footnotesize] at (0,0) {$O$};
+					\node[below right,font=\footnotesize] at (1,0) {$1$};
+					\node[above left,font=\footnotesize] at (0,2) {$2$};
+				\end{tikzpicture}
+			\end{center}
+			Ta có $IA = \left|\dfrac{2t}{t - 1} - 2\right| = \dfrac{2}{|t - 1|}$, $IB = |2t - 1 - 1| = 2|t - 1|$, và $IA \perp IB$ (hai tiệm cận vuông góc).
+			\[S_{IAB} = \dfrac{1}{2} IA \cdot IB = \dfrac{1}{2} \cdot \dfrac{2}{|t - 1|} \cdot 2|t - 1| = 2\]
+			(không phụ thuộc vào $t$).\\
+			Vậy diện tích tam giác $IAB$ không đổi, bằng $2$.
+		\end{enumerate}
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (7 câu) ----------
+\begin{ex}%[2D1H4-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Cho hàm số $y = f(x) = \dfrac{ax + b}{cx + 1}$ với $a$, $b$, $c \in \mathbb{R}$ có đồ thị như hình vẽ:
+	\begin{center}
+		\begin{tikzpicture}[scale=0.68,>=stealth]
+			\draw[->] (-3.2,0) -- (4.2,0) node[below] {$x$};
+			\draw[->] (0,-4.2) -- (0,3.8) node[left] {$y$};
+			\draw[dashed] (1,-4.0) -- (1,3.6);
+			\draw[dashed] (-3.0,-1) -- (3.9,-1);
+			\draw[thick,smooth,samples=100,domain=-3.0:0.65] plot (\x,{(\x-2)/(-\x+1)});
+			\draw[thick,smooth,samples=100,domain=1.22:3.9] plot (\x,{(\x-2)/(-\x+1)});
+			\node[above left,font=\footnotesize] at (0,0) {$O$};
+			\node[above left,font=\footnotesize] at (1,0) {$1$};
+			\node[above right,font=\footnotesize] at (2,0) {$2$};
+			\node[above left,font=\footnotesize] at (0,-1) {$-1$};
+			\node[below left,font=\footnotesize] at (0,-2) {$-2$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{Đạo hàm của hàm số $f'(x) < 0$, $\forall x \in \mathbb{R}$.}
+	{Hàm số $y = f(x)$ nghịch biến trên khoảng $(1; +\infty)$ và đồng biến trên khoảng $(-\infty; 1)$.}
+	{\True Đồ thị hàm số có tiệm cận đứng là $x = 1$ và tiệm cận ngang là $y = -1$.}
+	{Tổng $a + b + c = 5$.}
+	\loigiai{
+		Đồ thị nhận đường thẳng $y = -1$ làm tiệm cận ngang nên $\lim\limits_{x \to +\infty} \dfrac{ax + b}{cx + 1} = -1 \Leftrightarrow \dfrac{a}{c} = -1$. \quad $(1)$\\
+		Đồ thị nhận đường thẳng $x = 1$ làm tiệm cận đứng nên $1 \cdot c + 1 = 0$ và $1 \cdot a + b \ne 0$. \quad $(2)$\\
+		Đồ thị đi qua các điểm $(2; 0)$, $(0; -2)$ nên ta có $2a + b = 0$ và $f(0) = -2$. \quad $(3)$\\
+		Từ $(1)$, $(2)$ và $(3)$ ta có $\begin{cases} b = -2 \\ c = -1 \\ a = 1. \end{cases}$\\
+		Vậy đồ thị đã cho là đồ thị của hàm số $y = \dfrac{x - 2}{-x + 1}$.
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Ta có $f'(x) = \dfrac{-2}{(-x + 1)^2} < 0$, $\forall x \in \mathbb{R} \setminus \{1\}$.
+			\itemch \textbf{Sai.} Hàm số nghịch biến trên mỗi khoảng $(-\infty; 1)$, $(1; +\infty)$.
+			\itemch \textbf{Đúng.} Đồ thị hàm số có tiệm cận đứng là đường thẳng $x = 1$ và tiệm cận ngang là đường thẳng $y = -1$.
+			\itemch \textbf{Sai.} Vì $\begin{cases} b = -2 \\ c = -1 \\ a = 1 \end{cases}$ nên $a + b + c = -2$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[2D1H4-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Cho hàm số $y = f(x) = \dfrac{x^2 - x - 1}{x - 2}$.
 	\choiceTF
@@ -233,6 +788,37 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D1H4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Cho hàm số $y = f(x) = \dfrac{x^2 - x + 2}{x - 2}$ có đồ thị $(C)$.
+	\choiceTF
+	{\True Đồ thị $(C)$ có tiệm cận đứng là đường thẳng $x = 2$.}
+	{\True Đường thẳng $y = x + 1$ là tiệm cận xiên của đồ thị hàm số.}
+	{Đồ thị $(C)$ đi qua điểm $M(0; 1)$.}
+	{\True Có đúng $3$ giá trị $m$ nguyên thuộc đoạn $[0; 10]$ để đường thẳng $y = m$ cắt đồ thị $(C)$ tại hai điểm phân biệt.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Tập xác định $D = \mathbb{R} \setminus \{2\}$.\\
+			$\lim\limits_{x \to 2^+} f(x) = +\infty$ nên đồ thị $(C)$ có tiệm cận đứng là đường thẳng $x = 2$.
+			\itemch \textbf{Đúng.} $y = \dfrac{x^2 - x + 2}{x - 2} = x + 1 + \dfrac{4}{x - 2}$ nên $y = x + 1$ là tiệm cận xiên của đồ thị hàm số.
+			\itemch \textbf{Sai.} Với $x = 0$ suy ra $y = -1$. Vậy điểm $(0; -1) \in (C)$.
+			\itemch \textbf{Đúng.} $y' = \dfrac{x^2 - 4x}{(x - 2)^2}$.\\
+			$y' = 0 \Leftrightarrow \left[\begin{aligned} &x = 0 \\ &x = 4. \end{aligned}\right.$\\
+			Ta có bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false,lgt=1.3,espcl=2.0,deltacl=0.5]
+					{$x$ /0.7,$f'(x)$ /0.7,$f(x)$ /2.0}
+					{$-\infty$,$0$,$2$,$4$,$+\infty$}
+					\tkzTabLine{ ,+,0,-,d,-,0,+, }
+					\tkzTabVar{-/$-\infty$,+/$-1$,-D+/$-\infty$/$+\infty$,-/$7$,+/$+\infty$}
+				\end{tikzpicture}
+			\end{center}
+			Đường thẳng $y = m$ cắt $(C)$ tại hai điểm phân biệt khi và chỉ khi $m > 7$ hoặc $m < -1$.\\
+			Vì $m$ là số nguyên thuộc $[0; 10]$ nên $m \in \{8; 9; 10\}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[2D1V4-3][Nguồn: Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124]
 	\immini{
 		Cho hàm số $y = f(x) = \dfrac{x^2+2x+4}{x}$ có đồ thị $(C)$ như hình vẽ bên. Trong một mô hình kinh tế, khi cơ sở sản xuất $x$ trăm sản phẩm mỗi tháng ($x > 0$) thì tổng chi phí sản xuất là $C(x) = x^2 + 2x + 4$ (triệu đồng); khi đó $f(x) = \dfrac{C(x)}{x}$ là chi phí trung bình (đơn vị: triệu đồng/trăm sản phẩm) để sản xuất mỗi trăm sản phẩm.
@@ -265,7 +851,7 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (1 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (4 câu) ----------
 \begin{ex}%[2D1H4-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	\immini{
 		Cho hàm số $y = f(x) = \dfrac{x^2 - x + m}{x - n}$ (với $m, n$ là hằng số) có đồ thị như hình vẽ. Giá trị của $m+n$ bằng bao nhiêu?
@@ -288,5 +874,44 @@
 		Từ đồ thị, đường tiệm cận đứng của đồ thị hàm số là $x = 1$ nên $n = 1$.\\
 		Đồ thị đi qua điểm $(0;-1)$ nên $f(0) = -1$, tức là $\dfrac{m}{0-1} = -1$, suy ra $m = 1$.\\
 		Vậy $m + n = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Tính tổng hoành độ các giao điểm của đồ thị hàm số $y = x^3 - 2x^2 + x$ và đường thẳng $y = 4x$.
+	\shortans{2}
+	\loigiai{
+		Phương trình hoành độ giao điểm:
+		\[x^3 - 2x^2 + x = 4x \Leftrightarrow x(x^2 - 2x - 3) = 0 \Leftrightarrow x = 0,\; x = -1 \text{ hoặc } x = 3.\]
+		Tổng hoành độ các giao điểm: $0 + (-1) + 3 = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=1.3,espcl=2.0,deltacl=0.5]
+			{$x$ /0.7,$f'(x)$ /0.7,$f(x)$ /2.0}
+			{$-\infty$,$-2$,$0$,$2$,$+\infty$}
+			\tkzTabLine{ ,-,0,+,0,-,0,+, }
+			\tkzTabVar{+/$+\infty$,-/$-4$,+/$2$,-/$-4$,+/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Có bao nhiêu giá trị nguyên của tham số $m$ thuộc đoạn $[-10; 10]$ để phương trình $f(x) = m$ có đúng hai nghiệm thực phân biệt?
+	\shortans{9}
+	\loigiai{
+		Từ bảng biến thiên: với $m > 2$ đường thẳng $y = m$ cắt đồ thị tại $2$ điểm; với $m = 2$ tại $3$ điểm; với $-4 < m < 2$ tại $4$ điểm; với $m = -4$ tại $2$ điểm; với $m < -4$ không cắt.\\
+		Phương trình có đúng hai nghiệm $\Leftrightarrow m > 2$ hoặc $m = -4$.\\
+		Với $m \in [-10; 10]$ nguyên: $m \in \{3; 4; \ldots; 10\}$ ($8$ giá trị) và $m = -4$. Có $9$ giá trị.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Trong các tiếp tuyến của đồ thị hàm số $y = x^3 + 3x^2 - 1$, tiếp tuyến có hệ số góc nhỏ nhất cắt trục tung tại điểm có tung độ bằng bao nhiêu?
+	\shortans{-2}
+	\loigiai{
+		Hệ số góc tiếp tuyến tại điểm có hoành độ $x_0$ là $k = y'(x_0) = 3x_0^2 + 6x_0 = 3(x_0 + 1)^2 - 3 \ge -3$, nhỏ nhất khi $x_0 = -1$.\\
+		Khi đó $y_0 = -1 + 3 - 1 = 1$, tiếp tuyến $y = -3(x + 1) + 1 = -3x - 2$, cắt trục tung tại điểm có tung độ $-2$.
 	}
 \end{ex}

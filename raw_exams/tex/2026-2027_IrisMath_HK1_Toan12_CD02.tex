@@ -1,0 +1,574 @@
+%=============================================================================
+% ĐỀ CƯƠNG HK1 TOÁN 12 (2026-2027) - CHỦ ĐỀ 2: CỰC TRỊ CỦA HÀM SỐ
+% Tổng số câu: 21 câu (12 TN + 2 Đ/S + 4 TLN + 3 Tự luận)
+%=============================================================================
+
+\begin{center}
+	\textbf{\large PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn}
+\end{center}
+\noindent\textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+\Opensolutionfile{ans}[ans/iris-cd02-P1]
+
+%--- Câu 1 ---
+\begin{ex}%[2D1N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Hàm số $f(x) = x^3 - 3x^2 - 9x + 1$ đạt cực đại tại điểm
+\choice
+{$x = -3$.}
+{\True $x = -1$.}
+{$x = 1$.}
+{$x = 3$.}
+\loigiai{
+	Ta có $y' = 3x^2 - 6x - 9$.\\
+	$y' = 0 \Leftrightarrow 3x^2 - 6x - 9 = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.\\
+	Bảng biến thiên của hàm số như hình vẽ:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[lgt=1.3,espcl=2.2]
+			{$x$/0.8, $y'$/0.8, $y$/2.0}
+			{$-\infty$, $-1$, $3$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/ , +/ , -/ , +/ }
+		\end{tikzpicture}
+	\end{center}
+	Dựa vào bảng biến thiên, hàm số đạt cực đại tại điểm $x = -1$.
+}
+\end{ex}
+
+%--- Câu 2 ---
+\begin{ex}%[2D1N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Hàm số $y = -x^3 + 3x^2 + 1$ đạt cực tiểu tại điểm
+\choice
+{$x = 1$.}
+{$x = 2$.}
+{$x = -2$.}
+{\True $x = 0$.}
+\loigiai{
+	Ta có $y' = -3x^2 + 6x$; $y' = 0 \Leftrightarrow x = 0$ hoặc $x = 2$. Khi đó $y(0) = 1$, $y(2) = 5$.\\
+	Bảng biến thiên:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[lgt=1.3,espcl=2.2]
+			{$x$/0.8, $y'$/0.8, $y$/2.0}
+			{$-\infty$, $0$, $2$, $+\infty$}
+			\tkzTabLine{,-,0,+,0,-,}
+			\tkzTabVar{+/ $+\infty$, -/ $1$, +/ $5$, -/ $-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Hàm số đạt cực tiểu tại $x = 0$.
+}
+\end{ex}
+
+%--- Câu 3 ---
+\begin{ex}%[2D1N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Giá trị cực đại của hàm số $f(x) = 2x^3 - 9x^2 - 24x + 1$ là
+\choice
+{$-1$.}
+{\True $14$.}
+{$4$.}
+{$111$.}
+\loigiai{
+	Tập xác định $\mathcal{D} = \mathbb{R}$.\\
+	Đạo hàm $f'(x) = 6x^2 - 18x - 24$.\\
+	Cho $f'(x) = 0 \Leftrightarrow x = -1$ hoặc $x = 4$.\\
+	Ta có $f(-1) = 14$ và $f(4) = -111$.\\
+	Bảng biến thiên:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[lgt=1.5,espcl=2.2]
+			{$x$/0.8, $f'(x)$/0.8, $f(x)$/2.0}
+			{$-\infty$, $-1$, $4$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/ $-\infty$, +/ $14$, -/ $-111$, +/ $+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Dựa vào bảng biến thiên, giá trị cực đại của hàm số là $y_{\text{CĐ}} = 14$ tại $x = -1$.
+}
+\end{ex}
+
+%--- Câu 4 ---
+\begin{ex}%[2D1N1-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $f(x)$ có bảng biến thiên như sau
+\begin{center}
+	\begin{tikzpicture}
+		\tkzTabInit[lgt=1.5,espcl=2.2]
+		{$x$/0.8, $f'(x)$/0.8, $f(x)$/2.0}
+		{$-\infty$, $0$, $1$, $+\infty$}
+		\tkzTabLine{,-,0,+,0,-,}
+		\tkzTabVar{+/ $+\infty$, -/ $4$, +/ $5$, -/ $-\infty$}
+	\end{tikzpicture}
+\end{center}
+Điểm cực đại của hàm số đã cho là
+\choice
+{$x = 4$.}
+{$x = 5$.}
+{\True $x = 1$.}
+{$x = 0$.}
+\loigiai{
+	Dựa vào bảng biến thiên ta có hàm số đạt cực đại tại điểm $x = 1$.
+}
+\end{ex}
+
+%--- Câu 5 ---
+\begin{ex}%[2D1N1-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $y = f(x)$ liên tục trên $[-3; 3]$ có bảng xét dấu như hình vẽ sau
+\begin{center}
+	\begin{tikzpicture}
+		\tkzTabInit[lgt=1.5,espcl=2.0]
+		{$x$/0.8, $f'(x)$/0.8}
+		{$-3$, $0$, $1$, $3$}
+		\tkzTabLine{,+, ,-,0,+,}
+	\end{tikzpicture}
+\end{center}
+Hàm số đã cho đạt cực đại tại điểm
+\choice
+{$x = 1$.}
+{$x = -2$.}
+{\True $x = 0$.}
+{$x = 3$.}
+\loigiai{
+	Dựa vào bảng xét dấu, ta thấy $f'(x)$ đổi dấu từ $+$ sang $-$ khi qua $x = 0$ nên hàm số đã cho đạt cực đại tại điểm $x = 0$.
+}
+\end{ex}
+
+%--- Câu 6 ---
+\begin{ex}%[2D1N1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $y = ax^3 + bx^2 + cx + d$ $(a, b, c, d \in \mathbb{R})$ có đồ thị là đường cong trong hình bên. Giá trị cực đại của hàm số đã cho bằng
+\begin{center}
+	\begin{tikzpicture}[scale=0.82, >=stealth]
+		\draw[->] (-2.4,0) -- (2.6,0) node[below] {$x$};
+		\draw[->] (0,-1.6) -- (0,3.8) node[right] {$y$};
+		\node[below right, font=\small] at (0,0) {$O$};
+		\draw[thick, red, smooth, samples=120, domain=-2.05:2.05] plot (\x, {-(\x)^3 + 3*(\x) + 1});
+		\draw[dashed] (-1,0) node[above, font=\small] {$-1$} -- (-1,-1) -- (0,-1) node[right, font=\small] {$-1$};
+		\draw[dashed] (1,0) node[below, font=\small] {$1$} -- (1,3) -- (0,3) node[left, font=\small] {$3$};
+		\fill (-1,-1) circle (1.3pt) (1,3) circle (1.3pt);
+	\end{tikzpicture}
+\end{center}
+\choice
+{$0$.}
+{$1$.}
+{\True $3$.}
+{$-1$.}
+\loigiai{
+	Dựa vào đồ thị hàm số ta có $y_{\text{CĐ}} = 3$.
+}
+\end{ex}
+
+%--- Câu 7 ---
+\begin{ex}%[2D1N1-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $y = f(x)$ có bảng biến thiên như sau
+\begin{center}
+	\begin{tikzpicture}
+		\tkzTabInit[lgt=1.5,espcl=2.2]
+		{$x$/0.8, $f'(x)$/0.8, $f(x)$/2.0}
+		{$-\infty$, $0$, $3$, $+\infty$}
+		\tkzTabLine{,+,0,-,0,+,}
+		\tkzTabVar{-/ $-\infty$, +/ $2$, -/ $-4$, +/ $+\infty$}
+	\end{tikzpicture}
+\end{center}
+Giá trị cực đại của hàm số đã cho bằng
+\choice
+{\True $2$.}
+{$3$.}
+{$0$.}
+{$-4$.}
+\loigiai{
+	Từ bảng biến thiên ta thấy giá trị cực đại của hàm số đã cho là $y = 2$.
+}
+\end{ex}
+
+%--- Câu 8 ---
+\begin{ex}%[2D1N1-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $y = f(x)$ có bảng biến thiên như hình bên. Gọi $D$ là giá trị cực đại và $d$ là giá trị cực tiểu của hàm số $y = f(x)$. Tính giá trị $D - d$.
+\begin{center}
+	\begin{tikzpicture}
+		\tkzTabInit[lgt=1.5,espcl=2.2]
+		{$x$/0.8, $f'(x)$/0.8, $f(x)$/2.0}
+		{$-\infty$, $-1$, $1$, $+\infty$}
+		\tkzTabLine{,+,0,-,0,+,}
+		\tkzTabVar{-/ $-\infty$, +/ $3$, -/ $-2$, +/ $+\infty$}
+	\end{tikzpicture}
+\end{center}
+\choice
+{\True $5$.}
+{$-5$.}
+{$2$.}
+{$-2$.}
+\loigiai{
+	Dựa vào bảng biến thiên:\\
+	- Hàm số đạt cực đại tại $x_{\text{CĐ}} = -1$ và $y_{\text{CĐ}} = 3$, suy ra $D = 3$.\\
+	- Hàm số đạt cực tiểu tại $x_{\text{CT}} = 1$ và $y_{\text{CT}} = -2$, suy ra $d = -2$.\\
+	Vậy $D - d = 3 - (-2) = 5$.
+}
+\end{ex}
+
+%--- Câu 9 ---
+\begin{ex}%[2D1H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Biết đồ thị hàm số $f(x) = ax^3 + bx^2 + cx + d$ $(a, b, c, d \in \mathbb{R})$ có $2$ điểm cực trị là $M(-2; 0)$ và $N(0; 4)$. Tính giá trị biểu thức $T = 10a + 5b + 100c - 7d$.
+\choice
+{\True $T = -53$.}
+{$T = 11$.}
+{$T = -33$.}
+{$T = 33$.}
+\loigiai{
+	Ta có $f'(x) = 3ax^2 + 2bx + c$.\\
+	Vì $M, N$ thuộc đồ thị hàm số nên $d = 4$ và $-8a + 4b - 2c + 4 = 0$. Hơn nữa
+	\[
+		\heva{&f'(-2) = 0 \\ &f'(0) = 0} \Rightarrow \heva{&12a - 4b + c = 0 \\ &c = 0.}
+	\]
+	Do đó $d = 4$, $c = 0$ và
+	\[
+		\heva{&12a - 4b = 0 \\ &-8a + 4b = -4} \Rightarrow \heva{&a = -1 \\ &b = -3.}
+	\]
+	Vậy $T = 10a + 5b + 100c - 7d = -10 - 15 + 0 - 28 = -53$.
+}
+\end{ex}
+
+%--- Câu 10 ---
+\begin{ex}%[2D1H1-4][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Tập hợp tất cả các giá trị của tham số $m$ để hàm số $y = mx^4 + (m^2 - 9)x^2 + 10$ có ba điểm cực trị là
+\choice
+{$(-3; 0) \cup (3; +\infty)$.}
+{$(-3; 3)$.}
+{\True $(-\infty; -3) \cup (0; 3)$.}
+{$(0; 3)$.}
+\loigiai{
+	Với $m = 0$, $y = -9x^2 + 10$ chỉ có một điểm cực trị.\\
+	Với $m \ne 0$: $y' = 4mx^3 + 2(m^2 - 9)x = 2x(2mx^2 + m^2 - 9)$.\\
+	Hàm số có ba điểm cực trị $\Leftrightarrow$ phương trình $2mx^2 + m^2 - 9 = 0$ có hai nghiệm phân biệt khác $0 \Leftrightarrow m(m^2 - 9) < 0$.\\
+	Lập bảng xét dấu: $m(m^2 - 9) < 0 \Leftrightarrow m < -3$ hoặc $0 < m < 3$.
+}
+\end{ex}
+
+%--- Câu 11 ---
+\begin{ex}%[2D1H1-4][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Có bao nhiêu giá trị nguyên của tham số $m$ thuộc đoạn $[-10; 10]$ để hàm số $y = (x^2 + m)\mathrm{e}^x$ có hai điểm cực trị?
+\choice
+{$10$.}
+{\True $11$.}
+{$12$.}
+{$21$.}
+\loigiai{
+	Ta có $y' = 2x\mathrm{e}^x + (x^2 + m)\mathrm{e}^x = (x^2 + 2x + m)\mathrm{e}^x$.\\
+	Vì $\mathrm{e}^x > 0$ nên hàm số có hai điểm cực trị $\Leftrightarrow x^2 + 2x + m = 0$ có hai nghiệm phân biệt $\Leftrightarrow \Delta' = 1 - m > 0 \Leftrightarrow m < 1$.\\
+	Các giá trị nguyên thuộc $[-10; 10]$: $m \in \{-10; -9; \ldots; 0\}$, có $11$ giá trị.
+}
+\end{ex}
+
+%--- Câu 12 ---
+\begin{ex}%[2D1H5-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 + 9t^2 + 5$ (mét), với $t$ (giây) là thời gian tính từ lúc bắt đầu chuyển động, $0 \le t \le 6$. Giá trị cực đại của vận tốc tức thời của chất điểm là
+\choice
+{$81\text{ m/s}$.}
+{$54\text{ m/s}$.}
+{$32\text{ m/s}$.}
+{\True $27\text{ m/s}$.}
+\loigiai{
+	Vận tốc $v(t) = s'(t) = -3t^2 + 18t$; $v'(t) = -6t + 18 = 0 \Leftrightarrow t = 3$.\\
+	Bảng biến thiên:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[lgt=1.5,espcl=2.2]
+			{$t$/0.8, $v'(t)$/0.8, $v(t)$/2.0}
+			{$0$, $3$, $6$}
+			\tkzTabLine{,+,0,-,}
+			\tkzTabVar{-/ $0$, +/ $27$, -/ $0$}
+		\end{tikzpicture}
+	\end{center}
+	$v'(t)$ đổi dấu từ dương sang âm qua $t = 3$ nên $v$ đạt cực đại tại $t = 3$, $v(3) = -27 + 54 = 27\text{ (m/s)}$.
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{\large PHẦN II. Câu trắc nghiệm đúng sai}
+\end{center}
+\noindent\textit{Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+\Opensolutionfile{ans}[ans/iris-cd02-P2]
+
+%--- Câu 1 Đ/S ---
+\begin{ex}%[2D1H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $f(x) = \mathrm{e}^{x^3 - 3x^2 - 9x + 2026}$.
+\choiceTF
+{Hàm số đã cho có đạo hàm là $f'(x) = \mathrm{e}^{x^3 - 3x^2 - 9x + 2026}$.}
+{Hàm số $f(x)$ đồng biến trên khoảng $(-\infty; +\infty)$.}
+{Hàm số $f(x)$ có hai cực trị trái dấu.}
+{\True Tích giá trị lớn nhất và giá trị nhỏ nhất của hàm số $f(x)$ trên đoạn $[-2; 2]$ bằng $\mathrm{e}^{4035}$.}
+\loigiai{
+	\begin{itemchoice}
+		\itemch \textbf{Sai.} Ta có $f'(x) = (3x^2 - 6x - 9)\mathrm{e}^{x^3 - 3x^2 - 9x + 2026}$.
+		\itemch \textbf{Sai.} Xét $f'(x) = 0 \Leftrightarrow \hoac{&x = -1 \\ &x = 3.}$\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1.3,espcl=2.2]
+				{$x$/0.8, $y'$/0.8, $y$/2.0}
+				{$-\infty$, $-1$, $3$, $+\infty$}
+				\tkzTabLine{,+,0,-,0,+,}
+				\tkzTabVar{-/ $0$, +/ $\mathrm{e}^{2031}$, -/ $\mathrm{e}^{1999}$, +/ $+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Do đó hàm số không đồng biến trên $(-\infty; +\infty)$.
+		\itemch \textbf{Sai.} Dựa vào bảng biến thiên, ta có $y_{\text{CĐ}} \cdot y_{\text{CT}} = \mathrm{e}^{2031} \cdot \mathrm{e}^{1999} = \mathrm{e}^{4030} > 0$, nên hai giá trị cực trị cùng dấu.
+		\itemch \textbf{Đúng.} Ta có $-1 \in [-2; 2] \Rightarrow \max_{[-2; 2]} f(x) = f(-1) = \mathrm{e}^{2031}$.\\
+		Lại có $f(-2) = \mathrm{e}^{2024}$ và $f(2) = \mathrm{e}^{2004}$ nên $\min_{[-2; 2]} f(x) = \mathrm{e}^{2004}$.\\
+		Vậy $\max_{[-2; 2]} f(x) \cdot \min_{[-2; 2]} f(x) = \mathrm{e}^{2031} \cdot \mathrm{e}^{2004} = \mathrm{e}^{4035}$.
+	\end{itemchoice}
+}
+\end{ex}
+
+%--- Câu 2 Đ/S ---
+\begin{ex}%[2D1H1-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $y = f(x)$ có bảng biến thiên như sau
+\begin{center}
+	\begin{tikzpicture}
+		\tkzTabInit[lgt=1.3,espcl=2.2]
+		{$x$/0.8, $y'$/0.8, $y$/2.0}
+		{$-\infty$, $-1$, $1$, $+\infty$}
+		\tkzTabLine{,+,0,-,0,+,}
+		\tkzTabVar{-/ $-\infty$, +/ $3$, -/ $-1$, +/ $+\infty$}
+	\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True $f'(x) = 0 \Leftrightarrow \hoac{&x = -1 \\ &x = 1.}$}
+{\True Đồ thị hàm số $y = f(x)$ cắt trục $Ox$ tại $3$ điểm phân biệt.}
+{Cực tiểu của hàm số bằng $1$.}
+{\True Hàm số $y = f(2 - x)$ đồng biến trên khoảng $(1; 3)$.}
+\loigiai{
+	\begin{itemchoice}
+		\itemch \textbf{Đúng.} Dựa vào bảng biến thiên ta có $f'(x) = 0 \Leftrightarrow \hoac{&x = -1 \\ &x = 1.}$
+		\itemch \textbf{Đúng.} Dựa vào bảng biến thiên ta thấy đồ thị hàm số đạt cực đại tại điểm $(-1; 3)$ và đạt cực tiểu tại điểm $(1; -1)$.\\
+		Khi đó $y_{\text{CĐ}} \cdot y_{\text{CT}} < 0$ suy ra đồ thị hàm số cắt trục hoành tại $3$ điểm phân biệt.
+		\itemch \textbf{Sai.} Dựa vào bảng biến thiên, giá trị cực tiểu của hàm số bằng $-1$.
+		\itemch \textbf{Đúng.} Ta có $y' = -f'(2 - x)$.\\
+		Cho $y' = 0 \Leftrightarrow f'(2 - x) = 0 \Leftrightarrow \hoac{&2 - x = -1 \\ &2 - x = 1} \Leftrightarrow \hoac{&x = 3 \\ &x = 1.}$\\
+		Ta có bảng biến thiên của hàm số $y = f(2 - x)$ như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=2.6,espcl=2.2]
+				{$x$/0.8, $y'$/0.8, $y = f(2-x)$/2.0}
+				{$-\infty$, $1$, $3$, $+\infty$}
+				\tkzTabLine{,-,0,+,0,-,}
+				\tkzTabVar{+/ $+\infty$, -/ $y_{\text{CT}}$, +/ $y_{\text{CĐ}}$, -/ $-\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào bảng biến thiên, hàm số $y = f(2 - x)$ đồng biến trên khoảng $(1; 3)$.
+	\end{itemchoice}
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{\large PHẦN III. Câu trắc nghiệm trả lời ngắn}
+\end{center}
+\noindent\textit{Thí sinh trả lời từ câu 1 đến câu 4.}
+
+\Opensolutionfile{ans}[ans/iris-cd02-P3]
+
+%--- Câu 1 TLN ---
+\begin{ex}%[2D1H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $f(x)$ có đạo hàm $f'(x) = (x - 1)(x^2 - 3)(x^4 - 1)$, $\forall x \in \mathbb{R}$. Tìm số điểm cực đại của hàm số $y = f(x)$.
+\shortans{1}
+\loigiai{
+	Xét phương trình:
+	\[
+		f'(x) = 0 \Leftrightarrow (x - 1)(x^2 - 3)(x^4 - 1) = 0 \Leftrightarrow \hoac{&x - 1 = 0 \\ &x^2 - 3 = 0 \\ &x^4 - 1 = 0} \Leftrightarrow \hoac{&x = 1 \\ &x = \sqrt{3} \\ &x = -\sqrt{3} \\ &x = -1.}
+	\]
+	Bảng xét dấu:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[lgt=1.5,espcl=1.8]
+			{$x$/0.8, $f'(x)$/0.8}
+			{$-\infty$, $-\sqrt{3}$, $-1$, $1$, $\sqrt{3}$, $+\infty$}
+			\tkzTabLine{,-,0,+,0,-,0,-,0,+,}
+		\end{tikzpicture}
+	\end{center}
+	Vì $f'(x)$ đổi dấu từ dương sang âm $1$ lần tại $x = -1$ nên hàm số $f(x)$ có $1$ điểm cực đại.
+}
+\end{ex}
+
+%--- Câu 2 TLN ---
+\begin{ex}%[2D1V1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $f(x) = x^3 + bx^2 + cx + d$ có đồ thị như hình vẽ dưới. Tính giá trị của biểu thức $T = f(20) - f(0)$.
+\begin{center}
+	\begin{tikzpicture}[scale=0.82, >=stealth]
+		\draw[->] (-2.8,0) -- (3.9,0) node[below] {$x$};
+		\draw[->] (0,-2.4) -- (0,2.5) node[left] {$y$};
+		\node[above left, font=\small] at (0,0) {$O$};
+		\draw[thick, smooth, samples=120, domain=-2.28:3.55] plot (\x, {0.28*((\x)^3 - 1.5*(\x)^2 - 6*(\x) + 3)});
+		\node[right, font=\small] at (3.55, 1.95) {$f(x)$};
+		\draw[dashed] (-1,0) node[below, font=\small] {$-1$} -- (-1, 1.82);
+		\draw[dashed] (2,0) node[above, font=\small] {$2$} -- (2, -1.96);
+		\fill (-1, 1.82) circle (1.3pt) (2, -1.96) circle (1.3pt);
+	\end{tikzpicture}
+\end{center}
+\shortans{7280}
+\loigiai{
+	Ta có $f'(x) = 3x^2 + 2bx + c$. Dựa vào đồ thị, hàm số đạt cực trị tại $x = -1$ và $x = 2$, nên
+	\[
+		\heva{&f'(-1) = 0 \\ &f'(2) = 0} \Leftrightarrow \heva{&3 - 2b + c = 0 \\ &12 + 4b + c = 0} \Leftrightarrow \heva{&b = -\dfrac{3}{2} \\ &c = -6.}
+	\]
+	Do đó $f(x) = x^3 - \dfrac{3}{2}x^2 - 6x + d$. Suy ra $T = f(20) - f(0) = 20^3 - \dfrac{3}{2}\cdot 20^2 - 6\cdot 20 = 7280$.
+}
+\end{ex}
+
+%--- Câu 3 TLN ---
+\begin{ex}%[2D1H1-4][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $y = 2x^3 - 6x^2 - m$, với $m$ là tham số. Hỏi giá trị $m$ bằng bao nhiêu thì điểm cực tiểu của đồ thị hàm số thuộc vào trục $Ox$?
+\shortans{-8}
+\loigiai{
+	Ta có $y' = 6x^2 - 12x$; $y' = 0 \Leftrightarrow x = 0$ hoặc $x = 2$.\\
+	Bảng biến thiên:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[lgt=1.5,espcl=2.2]
+			{$x$/0.8, $f'(x)$/0.8, $f(x)$/2.0}
+			{$-\infty$, $0$, $2$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/ $-\infty$, +/ $-m$, -/ $-8-m$, +/ $+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Để điểm cực tiểu của đồ thị hàm số thuộc trục $Ox$ thì $y_{\text{CT}} = 0$, suy ra $-8 - m = 0 \Leftrightarrow m = -8$.
+}
+\end{ex}
+
+%--- Câu 4 TLN ---
+\begin{ex}%[2D1V5-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Khi loại thuốc $A$ được tiêm vào bệnh nhân, nồng độ $\text{mg/l}$ của thuốc trong máu sau $x$ phút (kể từ khi bắt đầu tiêm) được xác định bởi công thức $C(x) = \dfrac{30x}{x^2 + 2}$. Để đưa ra những lời khuyên và cách xử lí phù hợp cho bệnh nhân, ta cần tìm khoảng thời gian mà nồng độ của thuốc trong máu đang tăng. Em hãy cho biết hàm nồng độ thuốc trong máu $C(x)$ đạt giá trị cực đại là bao nhiêu trong khoảng thời gian $6$ phút sau khi tiêm (kết quả làm tròn đến hàng phần mười)?
+\shortans{10,6}
+\loigiai{
+	Ta có $C'(x) = \dfrac{-30x^2 + 60}{(x^2 + 2)^2}$.\\
+	Suy ra $C'(x) = 0 \Leftrightarrow -30x^2 + 60 = 0 \Leftrightarrow \hoac{&x = \sqrt{2} \in [0; 6] \\ &x = -\sqrt{2} \notin [0; 6].}$\\
+	Tại $x = \sqrt{2}$, ta có $C(\sqrt{2}) = \dfrac{15\sqrt{2}}{2} \approx 10,6$; tại $x = 0$, $C(0) = 0$; tại $x = 6$, $C(6) = \dfrac{180}{38} \approx 4,7$.\\
+	Bảng biến thiên:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[lgt=1.5,espcl=2.2]
+			{$x$/0.8, $C'(x)$/0.8, $C(x)$/2.0}
+			{$0$, $\sqrt{2}$, $6$}
+			\tkzTabLine{,+,0,-,}
+			\tkzTabVar{-/ $0$, +/ {$10,6$}, -/ {$4,7$}}
+		\end{tikzpicture}
+	\end{center}
+	Vậy $C(x)$ đạt cực đại trên khoảng thời gian $6$ phút sau khi tiêm bằng $10,6\text{ (mg/l)}$.
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{\large PHẦN IV. Tự luận}
+\end{center}
+\noindent\textit{Trình bày lời giải đầy đủ các câu hỏi sau.}
+
+\Opensolutionfile{ans}[ans/iris-cd02-P4]
+
+%--- Câu 1 TL ---
+\begin{ex}%[2D1V1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $f(x)$ có đạo hàm $f'(x) = (x - 1)^2(x^2 - 3x + 2)$ với mọi $x \in \mathbb{R}$.
+\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+	\item Giải phương trình $f'(x) = 0$.
+	\item Lập bảng xét dấu $f'(x)$, từ đó tìm các điểm cực trị của $f(x)$.
+	\item Hàm số $y = f(x^2 - 6x + 1)$ có bao nhiêu điểm cực đại?
+\end{enumerate}
+\loigiai{
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item $f'(x) = (x - 1)^2(x - 1)(x - 2) = (x - 1)^3(x - 2)$.\\
+		$f'(x) = 0 \Leftrightarrow x = 1$ hoặc $x = 2$.
+		\item $f'(x) > 0$ khi $x < 1$ hoặc $x > 2$; $f'(x) < 0$ khi $1 < x < 2$.\\
+		Hàm số đạt cực đại tại $x = 1$, cực tiểu tại $x = 2$ (hai điểm cực trị).\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1.5,espcl=2.2]
+				{$x$/0.8, $f'(x)$/0.8, $f(x)$/2.0}
+				{$-\infty$, $1$, $2$, $+\infty$}
+				\tkzTabLine{,+,0,-,0,+,}
+				\tkzTabVar{-/ , +/ $f(1)$, -/ $f(2)$, +/ }
+			\end{tikzpicture}
+		\end{center}
+		\item Đặt $u = x^2 - 6x + 1$: $y' = (2x - 6)(u - 1)^3(u - 2)$ với $u - 1 = x(x - 6)$, $u - 2 = x^2 - 6x - 1$.\\
+		$y' = 0 \Leftrightarrow x \in \{3 - \sqrt{10}; 0; 3; 6; 3 + \sqrt{10}\}$ (đều là nghiệm bội lẻ).\\
+		Xét dấu: $y' < 0$ trên $(-\infty; 3 - \sqrt{10})$ rồi đổi dấu lần lượt qua từng nghiệm: $-, +, -, +, -, +$.\\
+		$y'$ đổi từ $+$ sang $-$ tại $x = 0$ và $x = 6$: hàm số có $2$ điểm cực đại.\\
+		Bảng xét dấu và biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1.2,espcl=1.65]
+				{$x$/0.8, $y'$/0.8, $y$/2.0}
+				{$-\infty$, $3-\sqrt{10}$, $0$, $3$, $6$, $3+\sqrt{10}$, $+\infty$}
+				\tkzTabLine{,-,0,+,0,-,0,+,0,-,0,+,}
+				\tkzTabVar{+/ , -/ $f(2)$, +/ $f(1)$, -/ $f(-8)$, +/ $f(1)$, -/ $f(2)$, +/ }
+			\end{tikzpicture}
+		\end{center}
+	\end{enumerate}
+}
+\end{ex}
+
+%--- Câu 2 TL ---
+\begin{ex}%[2D1H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $y = \dfrac{x^2 + 3x + 3}{x + 2}$ có đồ thị $(C)$.
+\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+	\item Tính $y'$.
+	\item Tìm tọa độ hai điểm cực trị $A, B$ của $(C)$ (với $x_A < x_B$). Hai điểm này nằm cùng phía hay khác phía đối với trục tung?
+	\item Viết phương trình đường thẳng $AB$ và chứng minh $A, B$ đối xứng nhau qua đường thẳng $\Delta\colon x + 2y + 4 = 0$.
+\end{enumerate}
+\loigiai{
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item $y' = \dfrac{(2x + 3)(x + 2) - (x^2 + 3x + 3)}{(x + 2)^2} = \dfrac{x^2 + 4x + 3}{(x + 2)^2}$.
+		\item $y' = 0 \Leftrightarrow x = -3$ hoặc $x = -1$. Suy ra $A(-3; -3)$ (cực đại), $B(-1; 1)$ (cực tiểu).\\
+		Cả hai điểm có hoành độ âm nên nằm cùng phía đối với trục tung.\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1.3,espcl=2.0]
+				{$x$/0.8, $y'$/0.8, $y$/2.0}
+				{$-\infty$, $-3$, $-2$, $-1$, $+\infty$}
+				\tkzTabLine{,+,0,-,d,-,0,+,}
+				\tkzTabVar{-/ $-\infty$, +/ $-3$, -D+/ $-\infty$ / $+\infty$, -/ $1$, +/ $+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		\item Đường thẳng $AB$ có hệ số góc $\dfrac{1 - (-3)}{-1 - (-3)} = 2$ nên có phương trình $y = 2x + 3$.\\
+		Trung điểm $I(-2; -1)$ của $AB$ thỏa $-2 + 2\cdot(-1) + 4 = 0$ nên $I \in \Delta$.\\
+		Vectơ $\overrightarrow{AB} = (2; 4)$ cùng phương với vectơ pháp tuyến $(1; 2)$ của $\Delta$ nên $AB \perp \Delta$.\\
+		Vậy $A, B$ đối xứng nhau qua $\Delta$.
+	\end{enumerate}
+}
+\end{ex}
+
+%--- Câu 3 TL ---
+\begin{ex}%[2D1H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
+Cho hàm số $y = x^4 - 6x^2 + 8x + 1$.
+\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+	\item Tính $y'$ và phân tích thành nhân tử.
+	\item Tìm điểm cực trị của hàm số. Vì sao $x = 1$ không phải điểm cực trị?
+	\item Tìm $m$ để phương trình $x^4 - 6x^2 + 8x + 1 = m$ có đúng hai nghiệm phân biệt.
+\end{enumerate}
+\loigiai{
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item $y' = 4x^3 - 12x + 8 = 4(x^3 - 3x + 2) = 4(x - 1)^2(x + 2)$.
+		\item $y' = 0 \Leftrightarrow x = -2$ hoặc $x = 1$.\\
+		Vì $(x - 1)^2 \ge 0$ nên dấu của $y'$ là dấu của $x + 2$: $y'$ đổi dấu từ $-$ sang $+$ qua $x = -2$, không đổi dấu qua $x = 1$.\\
+		Hàm số đạt cực tiểu tại $x = -2$, $y_{\text{CT}} = -23$; $x = 1$ không là điểm cực trị.\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[lgt=1.3,espcl=2.2]
+				{$x$/0.8, $y'$/0.8, $y$/2.0}
+				{$-\infty$, $-2$, $1$, $+\infty$}
+				\tkzTabLine{,-,0,+,0,+,}
+				\tkzTabVar{+/ $+\infty$, -/ $-23$, R/, +/ $+\infty$}
+				\tkzTabIma{2}{4}{3}{$4$}
+			\end{tikzpicture}
+		\end{center}
+		\item Hàm số nghịch biến trên $(-\infty; -2)$, đồng biến trên $(-2; +\infty)$, giá trị nhỏ nhất bằng $-23$, và $y \to +\infty$ khi $x \to \pm\infty$.\\
+		Đường thẳng $y = m$ cắt đồ thị tại đúng hai điểm khi $m > -23$.
+	\end{enumerate}
+}
+\end{ex}
+
+\Closesolutionfile{ans}

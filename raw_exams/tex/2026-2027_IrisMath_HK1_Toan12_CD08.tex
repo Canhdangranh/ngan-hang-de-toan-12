@@ -1,0 +1,603 @@
+%=============================================================================
+% CHỦ ĐỀ 8: KHOẢNG BIẾN THIÊN VÀ KHOẢNG TỨ PHÂN VỊ
+% Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8
+% Cấu trúc: 12 TN + 2 Đ/S + 4 TLN + 3 Tự luận = 21 câu
+%=============================================================================
+
+\begin{center}
+	\textbf{\large PHẦN I. CÂU TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN}
+\end{center}
+\noindent\textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+\Opensolutionfile{ans}[ans/iris-cd08-P1]
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Phát biểu nào sau đây là \textbf{sai}?
+	\choice
+	{Khoảng tứ phân vị càng lớn thì mẫu số liệu càng phân tán.}
+	{Khoảng tứ phân vị không phụ thuộc vào các giá trị bất thường.}
+	{Khoảng biến thiên càng bé thì độ phân tán càng bé.}
+	{\True Khoảng biến thiên không phụ thuộc vào các giá trị bất thường.}
+	\loigiai{
+		Nếu mẫu số liệu chứa giá trị bất thường, quá cao hoặc quá thấp thì khoảng biến thiên sẽ thay đổi nhiều. Do đó khoảng biến thiên phụ thuộc vào các giá trị bất thường.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Khảo sát thời gian tập thể dục của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\
+			\hline
+			Số học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm khoảng biến thiên của mẫu số liệu ghép nhóm trên.
+	\choice
+	{$80$.}
+	{$60$.}
+	{\True $100$.}
+	{$12$.}
+	\loigiai{
+		Xác định $u_1 = 0$ là giá trị đầu mút trái của nhóm đầu tiên và $u_{k+1} = 100$ là giá trị đầu mút phải của nhóm cuối cùng có chứa dữ liệu. Suy ra $R = u_{k+1} - u_1 = 100 - 0 = 100$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Thời gian hoàn thành bài kiểm tra môn Toán của các bạn trong lớp 12C được cho trong bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ & $[40; 45)$ \\
+			\hline
+			Số học sinh & $8$ & $16$ & $12$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm khoảng biến thiên của mẫu số liệu ghép nhóm trên.
+	\choice
+	{$24$.}
+	{$15$.}
+	{$2$.}
+	{\True $20$.}
+	\loigiai{
+		Xác định $u_1 = 25$ là giá trị đầu mút trái của nhóm đầu tiên và $u_{k+1} = 45$ là giá trị đầu mút phải của nhóm cuối cùng có chứa dữ liệu. Suy ra $R = u_{k+1} - u_1 = 45 - 25 = 20$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Cho mẫu số liệu ghép nhóm có nhóm thứ nhất là $[a_1; a_2)$, nhóm cuối cùng là $[a_k; a_{k+1})$. Giá trị trung bình của mẫu số liệu trên là $\overline{x}$. Khoảng biến thiên của mẫu số liệu đã cho là
+	\choice
+	{$a_k - a_2$.}
+	{$a_{k+1} - a_2$.}
+	{\True $a_{k+1} - a_1$.}
+	{$a_{k+1} + a_1 - \overline{x}$.}
+	\loigiai{
+		Khoảng biến thiên của mẫu số liệu đã cho là $R = a_{k+1} - a_1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Khi thống kê điểm kiểm tra học kì 1 môn Toán khối 12 ở một trường phổ thông, người ta tổng hợp kết quả bằng một mẫu số liệu ghép nhóm. Mẫu số liệu ghép nhóm đó có tứ phân vị thứ nhất, tứ phân vị thứ hai, tứ phân vị thứ ba lần lượt là $4{,}0$; $5{,}5$ và $7{,}0$. Khoảng tứ phân vị của mẫu số liệu ghép nhóm đó bằng bao nhiêu?
+	\choice
+	{$5{,}5$.}
+	{$7$.}
+	{$2{,}5$.}
+	{\True $3$.}
+	\loigiai{
+		Khoảng tứ phân vị của mẫu số liệu ghép nhóm là $\Delta_Q = Q_3 - Q_1 = 7{,}0 - 4{,}0 = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Một mẫu số liệu ghép nhóm có tứ phân vị là $Q_1 = 4$, $Q_2 = 6$, $Q_3 = 9$. Khoảng tứ phân vị của mẫu số liệu ghép nhóm đó bằng
+	\choice
+	{\True $5$.}
+	{$2$.}
+	{$7$.}
+	{$13$.}
+	\loigiai{
+		Khoảng tứ phân vị của mẫu số liệu ghép nhóm là $\Delta_Q = Q_3 - Q_1 = 9 - 4 = 5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Thời gian (phút) hoàn thành một bài tập của $40$ học sinh được cho trong bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[8; 9)$ & $[9; 10)$ & $[10; 11)$ & $[11; 12)$ & $[12; 13)$ \\
+			\hline
+			Số học sinh & $3$ & $7$ & $15$ & $11$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Giá trị nào sau đây xấp xỉ mức thời gian mà khoảng $75\%$ số học sinh hoàn thành bài tập trong thời gian không vượt quá mức đó?
+	\choice
+	{\True $11{,}45$ phút.}
+	{$10$ phút.}
+	{$1{,}45$ phút.}
+	{$12{,}5$ phút.}
+	\loigiai{
+		Mức thời gian cần tìm là tứ phân vị thứ ba $Q_3$ của mẫu số liệu.\\
+		Cỡ mẫu $n = 40$, $\dfrac{3n}{4} = 30$. Nhóm chứa $Q_3$ là nhóm $[11; 12)$ (vì tần số tích lũy đến nhóm trước là $25 < 30$ và đến nhóm này là $36 \ge 30$), nên
+		$$Q_3 = 11 + \dfrac{30 - 25}{11} \cdot 1 = \dfrac{126}{11} \approx 11{,}45.$$
+		Vậy khoảng $75\%$ số học sinh hoàn thành bài tập trong không quá khoảng $11{,}45$ phút. ($10$ phút là $Q_1$, còn $1{,}45$ là khoảng tứ phân vị.)
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Cân nặng (kg) của $48$ học sinh khối 12 được ghi lại như sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Cân nặng (kg) & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ & $[60; 65)$ \\
+			\hline
+			Số học sinh & $5$ & $12$ & $16$ & $10$ & $5$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gọi $R$ và $\Delta_Q$ lần lượt là khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu ghép nhóm trên. Giá trị của $R - \Delta_Q$ xấp xỉ bằng (làm tròn đến hàng phần trăm)
+	\choice
+	{$8{,}58$.}
+	{$15{,}5$.}
+	{\True $16{,}42$.}
+	{$17{,}08$.}
+	\loigiai{
+		Khoảng biến thiên $R = 65 - 40 = 25$.\\
+		Cỡ mẫu $n = 48$, $\dfrac{n}{4} = 12$, $\dfrac{3n}{4} = 36$.\\
+		Nhóm chứa $Q_1$ là nhóm $[45; 50)$ (vì tần số tích lũy đến nhóm trước là $5 < 12$ và đến nhóm này là $17 \ge 12$), nên
+		$$Q_1 = 45 + \dfrac{12 - 5}{12} \cdot 5 = \dfrac{575}{12} \approx 47{,}92.$$
+		Nhóm chứa $Q_3$ là nhóm $[55; 60)$ (vì tần số tích lũy đến nhóm trước là $33 < 36$ và đến nhóm này là $43 \ge 36$), nên
+		$$Q_3 = 55 + \dfrac{36 - 33}{10} \cdot 5 = 56{,}5.$$
+		Suy ra $\Delta_Q = Q_3 - Q_1 \approx 8{,}58$.\\
+		Vậy $R - \Delta_Q \approx 16{,}42$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Thời gian (phút) mà nhân viên hai bộ phận A và B dùng để di chuyển đến công ty mỗi ngày được thống kê như sau:\\
+	Bộ phận A:
+	\begin{center}
+		\small
+		\setlength{\tabcolsep}{4.5pt}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\
+			\hline
+			Số nhân viên & $2$ & $6$ & $14$ & $13$ & $4$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Bộ phận B:
+	\begin{center}
+		\small
+		\setlength{\tabcolsep}{5pt}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ \\
+			\hline
+			Số nhân viên & $8$ & $12$ & $12$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khẳng định nào sau đây đúng?
+	\choice
+	{Khoảng biến thiên và khoảng tứ phân vị của A đều lớn hơn của B.}
+	{Khoảng biến thiên và khoảng tứ phân vị của A đều nhỏ hơn của B.}
+	{Khoảng biến thiên của A nhỏ hơn của B nhưng khoảng tứ phân vị của A lớn hơn của B.}
+	{\True Khoảng biến thiên của A lớn hơn của B nhưng khoảng tứ phân vị của A nhỏ hơn của B.}
+	\loigiai{
+		Ta có $R_A = 70 - 10 = 60$, $R_B = 60 - 20 = 40$ nên $R_A > R_B$.\\
+		\textit{Bộ phận A:} Cỡ mẫu $n = 40$, $\dfrac{n}{4} = 10$, $\dfrac{3n}{4} = 30$.\\
+		Nhóm chứa $Q_1$ là nhóm $[30; 40)$ (vì tần số tích lũy đến nhóm trước là $8 < 10$ và đến nhóm này là $22 \ge 10$), nên
+		$$Q_1 = 30 + \dfrac{10 - 8}{14} \cdot 10 = \dfrac{220}{7} \approx 31{,}43.$$
+		Nhóm chứa $Q_3$ là nhóm $[40; 50)$ (vì tần số tích lũy đến nhóm trước là $22 < 30$ và đến nhóm này là $35 \ge 30$), nên
+		$$Q_3 = 40 + \dfrac{30 - 22}{13} \cdot 10 = \dfrac{600}{13} \approx 46{,}15.$$
+		Suy ra $\Delta_Q^A \approx 14{,}73$.\\
+		\textit{Bộ phận B:} Cỡ mẫu $n = 40$, $\dfrac{n}{4} = 10$, $\dfrac{3n}{4} = 30$.\\
+		Nhóm chứa $Q_1$ là nhóm $[30; 40)$ (vì tần số tích lũy đến nhóm trước là $8 < 10$ và đến nhóm này là $20 \ge 10$), nên
+		$$Q_1 = 30 + \dfrac{10 - 8}{12} \cdot 10 = \dfrac{95}{3} \approx 31{,}67.$$
+		Nhóm chứa $Q_3$ là nhóm $[40; 50)$ (vì tần số tích lũy đến nhóm trước là $20 < 30$ và đến nhóm này là $32 \ge 30$), nên
+		$$Q_3 = 40 + \dfrac{30 - 20}{12} \cdot 10 = \dfrac{145}{3} \approx 48{,}33.$$
+		Suy ra $\Delta_Q^B \approx 16{,}67$.\\
+		Vậy $R_A > R_B$ nhưng $\Delta_Q^A < \Delta_Q^B$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Thời gian (giây) chạy $200\text{ m}$ của $40$ học sinh nam được ghi lại như sau:
+	\begin{center}
+		\small
+		\setlength{\tabcolsep}{4pt}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|c|c|}
+			\hline
+			\begin{tabular}{@{}c@{}}Thời gian\\(giây)\end{tabular} & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ \\
+			\hline
+			\begin{tabular}{@{}c@{}}Số học\\sinh\end{tabular} & $2$ & $6$ & $12$ & $10$ & $6$ & $3$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khẳng định nào sau đây đúng?
+	\choice
+	{\True $Q_1$ thuộc nhóm $[35; 40)$ và $\Delta_Q \approx 9{,}17$.}
+	{$Q_1$ thuộc nhóm $[30; 35)$ và $\Delta_Q \approx 9{,}17$.}
+	{$Q_1$ thuộc nhóm $[35; 40)$ và $\Delta_Q = 35$.}
+	{$Q_1$ thuộc nhóm $[35; 40)$ và $\Delta_Q \approx 10{,}83$.}
+	\loigiai{
+		Cỡ mẫu $n = 40$, $\dfrac{n}{4} = 10$, $\dfrac{3n}{4} = 30$.\\
+		Nhóm chứa $Q_1$ là nhóm $[35; 40)$ (vì tần số tích lũy đến nhóm trước là $8 < 10$ và đến nhóm này là $20 \ge 10$), nên
+		$$Q_1 = 35 + \dfrac{10 - 8}{12} \cdot 5 = \dfrac{215}{6} \approx 35{,}83.$$
+		Nhóm chứa $Q_3$ là nhóm $[40; 45)$ (vì tần số tích lũy đến nhóm trước là $20 < 30$ và đến nhóm này là $30 \ge 30$), nên
+		$$Q_3 = 40 + \dfrac{30 - 20}{10} \cdot 5 = 45.$$
+		Suy ra $\Delta_Q = 45 - \dfrac{215}{6} \approx 9{,}17$; khoảng biến thiên $R = 60 - 25 = 35$.\\
+		Vậy $Q_1$ thuộc nhóm $[35; 40)$ và $\Delta_Q \approx 9{,}17$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Số tiền điện (nghìn đồng) trong một tháng của $40$ hộ gia đình được thống kê như sau:
+	\begin{center}
+		\small
+		\setlength{\tabcolsep}{4pt}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			\begin{tabular}{@{}c@{}}Tiền điện (nghìn\\đồng)\end{tabular} & $[100; 150)$ & $[150; 200)$ & $[200; 250)$ & $[250; 300)$ & $[300; 350)$ \\
+			\hline
+			Số hộ & $5$ & $9$ & $13$ & $9$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Một hộ được xem là có mức tiền điện bất thường cao nếu số tiền vượt quá $Q_3 + 1{,}5\Delta_Q$. Ngưỡng $Q_3 + 1{,}5\Delta_Q$ bằng
+	\choice
+	{$355{,}56$ nghìn đồng.}
+	{$350$ nghìn đồng.}
+	{$444{,}44$ nghìn đồng.}
+	{\True $400$ nghìn đồng.}
+	\loigiai{
+		Cỡ mẫu $n = 40$, $\dfrac{n}{4} = 10$, $\dfrac{3n}{4} = 30$.\\
+		Nhóm chứa $Q_1$ là nhóm $[150; 200)$ (vì tần số tích lũy đến nhóm trước là $5 < 10$ và đến nhóm này là $14 \ge 10$), nên
+		$$Q_1 = 150 + \dfrac{10 - 5}{9} \cdot 50 = \dfrac{1600}{9} \approx 177{,}78.$$
+		Nhóm chứa $Q_3$ là nhóm $[250; 300)$ (vì tần số tích lũy đến nhóm trước là $27 < 30$ và đến nhóm này là $36 \ge 30$), nên
+		$$Q_3 = 250 + \dfrac{30 - 27}{9} \cdot 50 = \dfrac{800}{3} \approx 266{,}67.$$
+		Suy ra $\Delta_Q = \dfrac{800}{3} - \dfrac{1600}{9} = \dfrac{800}{9}$.\\
+		Do đó
+		$$Q_3 + 1{,}5\Delta_Q = \dfrac{800}{3} + \dfrac{3}{2} \cdot \dfrac{800}{9} = \dfrac{800}{3} + \dfrac{400}{3} = 400 \text{ (nghìn đồng)}.$$
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Điểm thi (thang điểm $100$) của $40$ học sinh lớp 12A và của $80$ học sinh khối 12 một trường được thống kê như sau (nhóm cuối là $[90; 100]$):
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Điểm & $[60; 70)$ & $[70; 80)$ & $[80; 90)$ & $[90; 100]$ \\
+			\hline
+			Lớp 12A & $6$ & $14$ & $16$ & $4$ \\
+			\hline
+			Khối 12 & $12$ & $28$ & $32$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gọi $\Delta_1$, $\Delta_2$ lần lượt là khoảng tứ phân vị của mẫu số liệu lớp 12A và khối 12. Khẳng định nào sau đây đúng?
+	\choice
+	{$\Delta_2 = 2\Delta_1 \approx 26{,}79$.}
+	{\True $\Delta_1 = \Delta_2 \approx 13{,}39$.}
+	{$\Delta_1 = \Delta_2 = 40$.}
+	{$\Delta_1 \approx 13{,}39$ và $\Delta_2 \approx 6{,}70$.}
+	\loigiai{
+		\textit{Lớp 12A:} Cỡ mẫu $n = 40$, $\dfrac{n}{4} = 10$, $\dfrac{3n}{4} = 30$.\\
+		Nhóm chứa $Q_1$ là nhóm $[70; 80)$ (vì tần số tích lũy đến nhóm trước là $6 < 10$ và đến nhóm này là $20 \ge 10$), nên
+		$$Q_1 = 70 + \dfrac{10 - 6}{14} \cdot 10 = \dfrac{510}{7} \approx 72{,}86.$$
+		Nhóm chứa $Q_3$ là nhóm $[80; 90)$ (vì tần số tích lũy đến nhóm trước là $20 < 30$ và đến nhóm này là $36 \ge 30$), nên
+		$$Q_3 = 80 + \dfrac{30 - 20}{16} \cdot 10 = 86{,}25 = \dfrac{345}{4}.$$
+		Suy ra $\Delta_1 = \dfrac{345}{4} - \dfrac{510}{7} \approx 13{,}39$.\\
+		\textit{Khối 12:} Tần số mỗi nhóm gấp đôi, $n = 80$, $\dfrac{n}{4} = 20$, $\dfrac{3n}{4} = 60$.\\
+		Nhóm chứa $Q_1$ là $[70; 80)$: $Q_1 = 70 + \dfrac{20 - 12}{28} \cdot 10 = \dfrac{510}{7}$.\\
+		Nhóm chứa $Q_3$ là $[80; 90)$: $Q_3 = 80 + \dfrac{60 - 40}{32} \cdot 10 = \dfrac{345}{4}$.\\
+		Vậy $\Delta_1 = \Delta_2 \approx 13{,}39$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{\large PHẦN II. CÂU TRẮC NGHIỆM ĐÚNG SAI}
+\end{center}
+\noindent\textit{Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý \textbf{a)}, \textbf{b)}, \textbf{c)}, \textbf{d)} ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+\Opensolutionfile{ans}[ans/iris-cd08-P2]
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Thời gian tập luyện trong một ngày (tính theo giờ) của $39$ vận động viên được ghi lại ở bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian luyện tập (giờ) & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ \\
+			\hline
+			Số vận động viên & $3$ & $8$ & $12$ & $12$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Bảng tần số ghép lớp trên có $5$ nhóm.}
+	{\True Tứ phân vị thứ ba của mẫu số liệu trên (làm tròn đến hàng phần trăm) là $7{,}04$.}
+	{Giá trị đại diện của nhóm $[6; 8)$ là $6{,}5$.}
+	{\True Giá trị trung bình của mẫu số liệu trên (làm tròn đến hàng phần trăm) là $5{,}31$.}
+	\loigiai{
+		Ta lập bảng giá trị đại diện và tần số tích lũy:
+		\begin{center}
+			\renewcommand{\arraystretch}{1.25}
+			\begin{tabular}{|c|c|c|c|c|c|}
+				\hline
+				Thời gian luyện tập (giờ) & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ \\
+				\hline
+				Giá trị đại diện & $1$ & $3$ & $5$ & $7$ & $9$ \\
+				\hline
+				Số vận động viên & $3$ & $8$ & $12$ & $12$ & $4$ \\
+				\hline
+				Tần số tích lũy & $3$ & $11$ & $23$ & $35$ & $39$ \\
+				\hline
+			\end{tabular}
+		\end{center}
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Bảng tần số ghép lớp trên có $5$ nhóm gồm: $[0; 2)$; $[2; 4)$; $[4; 6)$; $[6; 8)$; $[8; 10)$.
+			\itemch \textbf{Đúng.} Ta có $\dfrac{3n}{4} = \dfrac{3 \cdot 39}{4} = 29{,}25$.\\
+			Kể từ nhóm $[6; 8)$ thì tần số tích lũy là $35 > \dfrac{3n}{4}$ nên nhóm $[6; 8)$ chứa $Q_3$.\\
+			Vậy
+			$$Q_3 = 6 + \dfrac{29{,}25 - 23}{12} \cdot (8 - 6) = 6 + \dfrac{6{,}25}{12} \cdot 2 = 6 + \dfrac{12{,}5}{12} \approx 7{,}0416 \approx 7{,}04.$$
+			\itemch \textbf{Sai.} Giá trị đại diện của nhóm $[6; 8)$ là $\dfrac{6 + 8}{2} = 7$.
+			\itemch \textbf{Đúng.} Giá trị trung bình của mẫu số liệu là
+			$$\overline{x} = \dfrac{3 \cdot 1 + 8 \cdot 3 + 12 \cdot 5 + 12 \cdot 7 + 4 \cdot 9}{39} = \dfrac{3 + 24 + 60 + 84 + 36}{39} = \dfrac{207}{39} \approx 5{,}3076 \approx 5{,}31.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Cho mẫu số liệu ghép nhóm có tứ phân vị thứ nhất, thứ hai, thứ ba lần lượt là $Q_1$, $Q_2$, $Q_3$.
+	\choiceTF
+	{Khoảng tứ phân vị của mẫu số liệu ghép nhóm đó bằng $Q_3 + Q_1 - Q_2$.}
+	{\True Khoảng biến thiên của mẫu số liệu ghép nhóm luôn lớn hơn hoặc bằng khoảng biến thiên của mẫu số liệu gốc.}
+	{Khoảng biến thiên được dùng để đo mức độ phân tán của mẫu số liệu ghép nhóm. Khoảng biến thiên càng nhỏ thì mẫu số liệu càng phân tán.}
+	{\True Khoảng tứ phân vị được dùng để đo mức độ phân tán của mẫu số liệu ghép nhóm. Khoảng tứ phân vị càng lớn thì mẫu số liệu càng phân tán.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Khoảng tứ phân vị của mẫu số liệu ghép nhóm bằng $Q_3 - Q_1$.
+			\itemch \textbf{Đúng.} Khoảng biến thiên của mẫu số liệu ghép nhóm luôn lớn hơn hoặc bằng khoảng biến thiên của mẫu số liệu gốc.
+			\itemch \textbf{Sai.} Khoảng biến thiên được dùng để đo mức độ phân tán của mẫu số liệu ghép nhóm. Khoảng biến thiên càng ``lớn'' thì mẫu số liệu càng phân tán.
+			\itemch \textbf{Đúng.} Khoảng tứ phân vị được dùng để đo mức độ phân tán của mẫu số liệu ghép nhóm. Khoảng tứ phân vị càng lớn thì mẫu số liệu càng phân tán.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{\large PHẦN III. CÂU TRẮC NGHIỆM TRẢ LỜI NGẮN}
+\end{center}
+\noindent\textit{Thí sinh trả lời từ câu 1 đến câu 4.}
+
+\Opensolutionfile{ans}[ans/iris-cd08-P3]
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Khảo sát thời gian tự học buổi tối của học sinh lớp 12A thu được mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		\small
+		\setlength{\tabcolsep}{4pt}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			\begin{tabular}{@{}c@{}}\textbf{Thời gian}\\\textbf{(phút)}\end{tabular} & $[0; 30)$ & $[30; 60)$ & $[60; 90)$ & $[90; 120)$ & $[120; 150)$ & $[150; 180)$ \\
+			\hline
+			\textbf{Số học sinh} & $5$ & $9$ & $12$ & $8$ & $5$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm giá trị đại diện của nhóm $[60; 90)$.
+	\shortans{75}
+	\loigiai{
+		Giá trị đại diện của nhóm $[60; 90)$ là $\dfrac{60 + 90}{2} = 75$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Cho bảng thống kê thời gian sử dụng điện thoại vào buổi sáng mỗi ngày trong tháng 4 năm 2024 của Tuấn và An ở bảng như sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[15; 20)$ & $[20; 25)$ & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ \\
+			\hline
+			Tuấn & $5$ & $12$ & $8$ & $3$ & $2$ \\
+			\hline
+			An & $0$ & $25$ & $5$ & $0$ & $0$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gọi $R_1$ và $R_2$ lần lượt là khoảng biến thiên của mẫu số liệu ghép nhóm về thời gian sử dụng điện thoại vào buổi sáng mỗi ngày của Tuấn và An. Tính $R_1 + R_2$.
+	\shortans{35}
+	\loigiai{
+		Khoảng biến thiên của mẫu số liệu ghép nhóm về thời gian sử dụng điện thoại vào buổi sáng mỗi ngày của Tuấn là $R_1 = 40 - 15 = 25$ phút.\\
+		Khoảng biến thiên của mẫu số liệu ghép nhóm về thời gian sử dụng điện thoại vào buổi sáng mỗi ngày của An là $R_2 = 30 - 20 = 10$ phút.\\
+		Vậy $R_1 + R_2 = 35$ (phút).
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Tốc độ của $20$ xe hơi khi đi qua một trạm kiểm tra tốc độ (đơn vị $\text{km/h}$) được thống kê lại như sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Tốc độ (km/h) & $[42; 46)$ & $[46; 50)$ & $[50; 54)$ & $[54; 58)$ & $[58; 62)$ \\
+			\hline
+			Số xe & $3$ & $7$ & $4$ & $3$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm khoảng tứ phân vị của mẫu số liệu trên (kết quả làm tròn đến hàng phần mười).
+	\shortans{8,2}
+	\loigiai{
+		Ta có khoảng biến thiên $R = 62 - 42 = 20$.\\
+		Ta có nhóm chứa trung vị là nhóm $[46; 50)$, từ đó ta có
+		$$Q_2 = 46 + \dfrac{\dfrac{20}{2} - 3}{7}(50 - 46) = 50.$$
+		Ta có nhóm chứa tứ phân vị thứ nhất là nhóm $[46; 50)$, từ đó ta có
+		$$Q_1 = 46 + \dfrac{\dfrac{20}{4} - 3}{7}(50 - 46) = \dfrac{330}{7}.$$
+		Ta có nhóm chứa tứ phân vị thứ ba là nhóm $[54; 58)$, từ đó ta có
+		$$Q_3 = 54 + \dfrac{\dfrac{3 \cdot 20}{4} - 14}{3}(58 - 54) = \dfrac{166}{3}.$$
+		Từ đó suy ra khoảng tứ phân vị $\Delta_Q = Q_3 - Q_1 = \dfrac{172}{21} \approx 8{,}2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Một siêu thị thống kê số tiền (đơn vị: chục nghìn đồng) mà $44$ khách hàng mua hàng ở siêu thị đó trong một ngày. Số liệu được ghi lại trong bảng sau:
+	\begin{center}
+		\small
+		\setlength{\tabcolsep}{4.5pt}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			\textbf{Nhóm} & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ & $[60; 65)$ & $[65; 70)$ \\
+			\hline
+			\textbf{Tần số} & $4$ & $14$ & $8$ & $10$ & $6$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Hiệu giữa khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu trên bằng bao nhiêu?
+	\shortans{19}
+	\loigiai{
+		Khoảng biến thiên: $R = 70 - 40 = 30$.\\
+		Cỡ mẫu $n = 44$; tần số tích lũy: $4$; $18$; $26$; $36$; $42$; $44$.\\
+		Ta có $\dfrac{n}{4} = 11$: nhóm chứa $Q_1$ là $[45; 50)$, suy ra
+		$$Q_1 = 45 + \dfrac{11 - 4}{14} \cdot 5 = 47{,}5.$$
+		Ta có $\dfrac{3n}{4} = 33$: nhóm chứa $Q_3$ là $[55; 60)$, suy ra
+		$$Q_3 = 55 + \dfrac{33 - 26}{10} \cdot 5 = 58{,}5.$$
+		Khoảng tứ phân vị: $\Delta_Q = Q_3 - Q_1 = 11$.\\
+		Hiệu cần tìm: $R - \Delta_Q = 30 - 11 = 19$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{\large PHẦN IV. TỰ LUẬN}
+\end{center}
+\noindent\textit{Thí sinh trình bày lời giải chi tiết từ câu 1 đến câu 3.}
+
+\Opensolutionfile{ans}[ans/iris-cd08-P4]
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Kết quả khảo sát độ tuổi kết hôn của một số phụ nữ vừa lập gia đình ở hai khu vực A, B cho ở bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Tuổi kết hôn & $[19; 22)$ & $[22; 25)$ & $[25; 28)$ & $[28; 31)$ & $[31; 34)$ \\
+			\hline
+			Khu vực A & $10$ & $27$ & $31$ & $25$ & $7$ \\
+			\hline
+			Khu vực B & $47$ & $40$ & $11$ & $2$ & $0$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Tìm khoảng biến thiên của mỗi mẫu số liệu.
+		\item Tìm khoảng tứ phân vị của mỗi mẫu số liệu (làm tròn đến hàng phần trăm).
+		\item Theo khoảng biến thiên và theo khoảng tứ phân vị, độ tuổi kết hôn ở khu vực nào đồng đều hơn?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item Khu vực A: $R_A = 34 - 19 = 15$.\\
+			Khu vực B (nhóm $[31; 34)$ có tần số $0$): $R_B = 31 - 19 = 12$.
+			\item Khu vực A ($n = 100$):
+			$$Q_1 = 22 + \dfrac{25 - 10}{27} \cdot 3 \approx 23{,}67, \quad Q_3 = 28 + \dfrac{75 - 68}{25} \cdot 3 = 28{,}84, \quad \Delta_{Q_A} \approx 5{,}17.$$
+			Khu vực B ($n = 100$):
+			$$Q_1 = 19 + \dfrac{25}{47} \cdot 3 \approx 20{,}60, \quad Q_3 = 22 + \dfrac{75 - 47}{40} \cdot 3 = 24{,}1, \quad \Delta_{Q_B} \approx 3{,}50.$$
+			\item Theo khoảng biến thiên: $R_B = 12 < R_A = 15$.\\
+			Theo khoảng tứ phân vị: $\Delta_{Q_B} \approx 3{,}50 < \Delta_{Q_A} \approx 5{,}17$.\\
+			Cả hai cách so sánh đều cho thấy độ tuổi kết hôn ở khu vực B đồng đều hơn.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Hằng ngày ông Minh đi xe buýt từ nhà đến cơ quan. Thời gian (phút) ông đi xe buýt trong $100$ lần được thống kê như sau:
+	\begin{center}
+		\small
+		\setlength{\tabcolsep}{4.5pt}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[15; 18)$ & $[18; 21)$ & $[21; 24)$ & $[24; 27)$ & $[27; 30)$ & $[30; 33)$ \\
+			\hline
+			Số lần & $22$ & $38$ & $27$ & $8$ & $4$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Tìm khoảng biến thiên của mẫu số liệu ghép nhóm và cho biết thời gian hai lần đi bất kì chênh nhau tối đa bao nhiêu phút.
+		\item Tính tứ phân vị thứ nhất, tứ phân vị thứ ba và khoảng tứ phân vị của mẫu số liệu (làm tròn đến hàng phần trăm).
+		\item Ông Minh phải có mặt ở cơ quan lúc $7$ giờ $30$ phút. Dựa vào tứ phân vị thứ ba, ông nên lên xe buýt muộn nhất lúc mấy giờ để khoảng $75\%$ số ngày ông đến đúng giờ (làm tròn đến phút)?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item Khoảng biến thiên $R = 33 - 15 = 18$.\\
+			Thời gian các lần đi đều thuộc $[15; 33)$ nên hai lần bất kì chênh nhau dưới $18$ phút.
+			\item Cỡ mẫu $n = 100$.\\
+			Ta có $\dfrac{n}{4} = 25$; nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng $25$ là $[18; 21)$ nên
+			$$Q_1 = 18 + \dfrac{25 - 22}{38} \cdot 3 \approx 18{,}24.$$
+			Ta có $\dfrac{3n}{4} = 75$; nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng $75$ là $[21; 24)$ nên
+			$$Q_3 = 21 + \dfrac{75 - 60}{27} \cdot 3 \approx 22{,}67.$$
+			Khoảng tứ phân vị $\Delta_Q = Q_3 - Q_1 \approx 4{,}43$.
+			\item Khoảng $75\%$ số lần đi có thời gian không quá $Q_3 \approx 22{,}67$ phút.\\
+			Vậy ông nên lên xe muộn nhất khoảng $23$ phút trước $7$ giờ $30$ phút, tức lúc $7$ giờ $7$ phút.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
+	Khảo sát chiều cao (cm) của $20$ học sinh nam lớp 12A được kết quả như bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Chiều cao (cm) & $[160; 165)$ & $[165; 170)$ & $[170; 175)$ & $[175; 180)$ & $[180; 185)$ \\
+			\hline
+			Số học sinh & $3$ & $5$ & $7$ & $4$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Tìm khoảng biến thiên của mẫu số liệu ghép nhóm. Gọi $x_1 \le x_2 \le \dots \le x_{20}$ là chiều cao các học sinh; $x_3$ và $x_9$ thuộc nhóm nào?
+		\item Tính tứ phân vị thứ nhất, tứ phân vị thứ ba và khoảng tứ phân vị của mẫu số liệu (làm tròn đến hàng phần trăm).
+		\item Chọn ngẫu nhiên một học sinh trong nhóm. Tính xác suất chọn được học sinh cao từ $175\text{ cm}$ trở lên và so sánh với ý nghĩa của $Q_3$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item Khoảng biến thiên $R = 185 - 160 = 25$.\\
+			Tần số tích lũy các nhóm là $3$; $8$; $15$; $19$; $20$ nên $x_3 \in [160; 165)$, $x_9 \in [170; 175)$.
+			\item Cỡ mẫu $n = 20$.\\
+			Ta có $\dfrac{n}{4} = 5$; nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng $5$ là $[165; 170)$ nên
+			$$Q_1 = 165 + \dfrac{5 - 3}{5} \cdot 5 = 167.$$
+			Ta có $\dfrac{3n}{4} = 15$; nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng $15$ là $[170; 175)$ nên
+			$$Q_3 = 170 + \dfrac{15 - 8}{7} \cdot 5 = 175.$$
+			Khoảng tứ phân vị $\Delta_Q = Q_3 - Q_1 = 8$.
+			\item Số học sinh cao từ $175\text{ cm}$ trở lên là $4 + 1 = 5$, xác suất cần tìm là $\dfrac{5}{20} = 0{,}25$.\\
+			Điều này khớp với $Q_3 = 175$: khoảng $25\%$ số học sinh có chiều cao từ $Q_3$ trở lên.
+		\end{enumerate}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

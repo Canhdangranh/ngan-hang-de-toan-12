@@ -1,9 +1,45 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 7. Hệ trục tọa độ trong không gian
-% Tổng số câu: 12 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 17 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (8 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (11 câu) ----------
+\begin{ex}%[2H2N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
+	Trong không gian $Oxyz$, cho điểm $M(0; -3; 2)$. Mệnh đề nào dưới đây đúng?
+	\choice
+	{$\overrightarrow{OM} = -3\overrightarrow{i} + 2\overrightarrow{k}$.}
+	{$\overrightarrow{OM} = -3\overrightarrow{i} + 2\overrightarrow{j} + \overrightarrow{k}$.}
+	{\True $\overrightarrow{OM} = -3\overrightarrow{j} + 2\overrightarrow{k}$.}
+	{$\overrightarrow{OM} = -3\overrightarrow{i} + 2\overrightarrow{j}$.}
+	\loigiai{
+		Với $M(0; -3; 2)$, ta có $\overrightarrow{OM} = 0\overrightarrow{i} - 3\overrightarrow{j} + 2\overrightarrow{k} = -3\overrightarrow{j} + 2\overrightarrow{k}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
+	Cho $M(1; 2; 3)$. Tìm tọa độ hình chiếu của $M$ lên $Ox$.
+	\choice
+	{$(2; 0; 0)$.}
+	{\True $(1; 0; 0)$.}
+	{$(3; 0; 0)$.}
+	{$(0; 2; 3)$.}
+	\loigiai{
+		Hình chiếu vuông góc của $M(x; y; z)$ lên trục $Ox$ là $(x; 0; 0)$. Vậy hình chiếu của $M$ là $(1; 0; 0)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
+	Cho điểm $A(4; 1; -2)$. Tọa độ điểm $A'$ đối xứng với điểm $A$ qua mặt phẳng $(Oxz)$ là
+	\choice
+	{$A'(4; -1; 2)$.}
+	{$A'(-4; -1; 2)$.}
+	{\True $A'(4; -1; -2)$.}
+	{$A'(4; 1; 2)$.}
+	\loigiai{
+		Điểm đối xứng với $M(x; y; z)$ qua mặt phẳng $(Oxz)$ là $M'(x; -y; z)$. Vậy $A'(4; -1; -2)$.
+	}
+\end{ex}
+
 \begin{ex}%[2H2N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Trong không gian $Oxyz$, cho vectơ $\overrightarrow{OM} = 2\vec{i} + 3\vec{j} - \vec{k}$. Tọa độ của điểm $M$ là
 	\choice
@@ -100,7 +136,50 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (3 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (4 câu) ----------
+\begin{ex}%[2H2H2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
+	Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có đáy $ABCD$ là hình chữ nhật với $AB = 5$, $AD = 6$, $AA' = 10$ và $G$ là trọng tâm của tam giác $BDA'$. Gắn một hệ tọa độ $Oxyz$ có gốc $O$ trùng với điểm $A$, tia $Ox$ trùng với tia $AB$, tia $Oy$ trùng với tia $AD$, tia $Oz$ trùng với tia $AA'$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.88, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (-1.2,-1.1);
+			\coordinate (D) at (2.5,0);
+			\coordinate (C) at (1.3,-1.1);
+			\coordinate (A') at (0,2.2);
+			\coordinate (B') at (-1.2,1.1);
+			\coordinate (D') at (2.5,2.2);
+			\coordinate (C') at (1.3,1.1);
+			\draw (B)--(C)--(D)--(D')--(C')--(B')--cycle;
+			\draw (B')--(A')--(D') (C)--(C');
+			\draw[dashed] (A)--(B) (A)--(D) (A)--(A');
+			\draw[->] (B)--(-1.8,-1.65) node[right]{$x$};
+			\draw[->] (D)--(3.5,0) node[below]{$y$};
+			\draw[->] (A')--(0,3.1) node[right]{$z$};
+			\foreach \p/\g in {A/155, B/155, C/-60, D/45, A'/155, B'/180, C'/-25, D'/45}
+				\fill (\p) circle (1.1pt) node[shift={(\g:2.8mm)}]{$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Tọa độ của điểm $C$ là $(5; 6; 0)$.}
+	{\True $\left|\overrightarrow{AC} + 2\overrightarrow{A'B}\right| = \sqrt{661}$.}
+	{Tọa độ điểm $G$ là $\left(2; \dfrac{5}{3}; \dfrac{10}{3}\right)$.}
+	{\True $\overrightarrow{AG} \cdot \overrightarrow{B'C} = -\dfrac{64}{3}$.}
+	\loigiai{
+		Thiết lập tọa độ các điểm: $A(0; 0; 0)$, $B(5; 0; 0)$, $D(0; 6; 0)$, $C(5; 6; 0)$, $A'(0; 0; 10)$, $B'(5; 0; 10)$.
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Điểm $C$ có tọa độ $(5; 6; 0)$.
+			\itemch \textbf{Đúng.} $\overrightarrow{AC} = (5; 6; 0)$; $\overrightarrow{A'B} = (5; 0; -10) \Rightarrow 2\overrightarrow{A'B} = (10; 0; -20)$.\\
+			Đặt $\overrightarrow{u} = \overrightarrow{AC} + 2\overrightarrow{A'B} = (15; 6; -20)$. Suy ra
+			$$\left|\overrightarrow{u}\right| = \sqrt{15^2 + 6^2 + (-20)^2} = \sqrt{225 + 36 + 400} = \sqrt{661}.$$
+			\itemch \textbf{Sai.} $G$ là trọng tâm $\triangle BDA'$ nên
+			$$x_G = \dfrac{5 + 0 + 0}{3} = \dfrac{5}{3}; \quad y_G = \dfrac{0 + 6 + 0}{3} = 2; \quad z_G = \dfrac{0 + 0 + 10}{3} = \dfrac{10}{3}.$$
+			Vậy $G\left(\dfrac{5}{3}; 2; \dfrac{10}{3}\right)$.
+			\itemch \textbf{Đúng.} $\overrightarrow{AG} = \left(\dfrac{5}{3}; 2; \dfrac{10}{3}\right)$ và $\overrightarrow{B'C} = (5 - 5; 6 - 0; 0 - 10) = (0; 6; -10)$.\\
+			Suy ra $\overrightarrow{AG} \cdot \overrightarrow{B'C} = \dfrac{5}{3} \cdot 0 + 2 \cdot 6 + \dfrac{10}{3} \cdot (-10) = -\dfrac{64}{3}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[2H2H2-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	\immini{
 		Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $A$. Biết $AB = 6$, $AC = 3$ và $AA' = 3$. Xét hệ tọa độ $Oxyz$ với gốc tọa độ $O$ trùng với điểm $A$ và các tia $Ox, Oy, Oz$ lần lượt trùng với các tia $AB, AC, AA'$ (tham khảo hình vẽ). Gọi $G$ là trọng tâm của tam giác $A'BC$.
@@ -214,7 +293,35 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (1 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (2 câu) ----------
+\begin{ex}%[2H2H2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
+	Trong không gian $Oxyz$, cho hình chóp $S.ABCD$ có đáy là hình thang vuông tại $A$ và $D$. Điểm $A$ trùng với gốc tọa độ $O$, $S\left(0; 0; 3\sqrt{2}\right)$, $B(0; 4; 0)$, $C(3; 2; 0)$ (như hình vẽ). Gọi $G$ là trọng tâm của tam giác $SBC$. Tính côsin của góc giữa hai vectơ $\overrightarrow{AG}$ và $\overrightarrow{BD}$ (kết quả làm tròn đến hàng phần chục).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.95, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (-0.9,-0.75);
+			\coordinate (B) at (3.4,0);
+			\coordinate (C) at (0.8,-0.75);
+			\coordinate (S) at (0,2.8);
+			\draw (S)--(D)--(C)--(B)--(S) (S)--(C);
+			\draw (A)--(D) (A)--(B) (A)--(S);
+			\draw[->] (D)--(-1.45,-1.21) node[below left]{$x$};
+			\draw[->] (B)--(4.35,0) node[right]{$y$};
+			\draw[->] (S)--(0,3.45) node[left]{$z$};
+			\foreach \p/\g in {S/155, A/135, D/150, C/-80, B/65}
+				\fill (\p) circle (1.1pt) node[shift={(\g:2.6mm)}]{$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{-0,4}
+	\loigiai{
+		Ta có $S\left(0; 0; 3\sqrt{2}\right)$; $B(0; 4; 0)$, $C(3; 2; 0)$ và $A(0; 0; 0)$.\\
+		Vì $ABCD$ là hình thang vuông tại $A$ và $D$ nên $D(3; 0; 0)$.\\
+		Vì $G$ là trọng tâm của tam giác $SBC$ nên $G\left(1; 2; \sqrt{2}\right)$.\\
+		Khi đó ta có $\overrightarrow{AG} = \left(1; 2; \sqrt{2}\right) \Rightarrow AG = \sqrt{7}$; $\overrightarrow{BD} = (3; -4; 0) \Rightarrow BD = 5$. Do đó
+		$$\cos\left(\overrightarrow{AG}; \overrightarrow{BD}\right) = \dfrac{\overrightarrow{AG} \cdot \overrightarrow{BD}}{AG \cdot BD} = \dfrac{-5}{\sqrt{7} \cdot 5} \approx -0{,}4.$$
+	}
+\end{ex}
+
 \begin{ex}%[2H2H2-3][Nguồn: Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124]
 	\immini{
 		Một phòng học có thiết kế dạng hình hộp chữ nhật với chiều dài là $12\text{ m}$, chiều rộng là $9\text{ m}$ và chiều cao là $4\text{ m}$. Một chiếc đèn được treo tại chính giữa trần nhà của phòng học. Xét hệ trục tọa độ $Oxyz$ có gốc $O$ trùng với một góc phòng và mặt phẳng $(Oxy)$ trùng với mặt sàn, đơn vị đo được lấy theo mét như hình vẽ bên. Tính khoảng cách từ gốc tọa độ $O$ đến điểm treo đèn (đơn vị: mét).

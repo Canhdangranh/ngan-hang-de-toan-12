@@ -1,9 +1,105 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số
-% Tổng số câu: 11 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 26 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (9 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (20 câu) ----------
+\begin{ex}%[2D1N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Cho hàm số $y = x^3 - 12x + 6$. Giá trị lớn nhất của hàm số trên đoạn $[-3;3]$ là
+	\choice
+	{$17$}
+	{$6$}
+	{$15$}
+	{\True $22$}
+	\loigiai{
+		Đặt $f(x) = x^3 - 12x + 6$, ta có $f'(x) = 3x^2 - 12$.\\
+		$f'(x) = 0 \Leftrightarrow 3x^2 - 12 = 0 \Leftrightarrow x = -2$ hoặc $x = 2$.\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.2, deltacl=0.5]
+				{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
+				{$-3$, $-2$, $2$, $3$}
+				\tkzTabLine{,+,0,-,0,+,}
+				\tkzTabVar{-/$15$, +/$22$, -/$-10$, +/$-3$}
+			\end{tikzpicture}
+		\end{center}
+		Ta có $f(-3) = 15$, $f(-2) = 22$, $f(2) = -10$, $f(3) = -3$ nên $\max\limits_{x\in[-3;3]} f(x) = f(-2) = 22$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Giá trị nhỏ nhất của hàm số $y = x^2 - 2x + 3$ trên đoạn $[2;4]$ là
+	\choice
+	{$-1$}
+	{$2$}
+	{\True $3$}
+	{$1$}
+	\loigiai{
+		Ta có $y' = 2x - 2 > 0$, $\forall x \in [2;4]$.\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=3.0, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/1.9}
+				{$2$, $4$}
+				\tkzTabLine{,+,}
+				\tkzTabVar{-/$3$, +/$11$}
+			\end{tikzpicture}
+		\end{center}
+		Suy ra hàm số đồng biến trên $[2;4]$, vậy giá trị nhỏ nhất của hàm số trên đoạn $[2;4]$ là $y(2) = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Giá trị nhỏ nhất của hàm số $y = \dfrac{2x-1}{x+1}$ trên đoạn $[1;2]$ là
+	\choice
+	{$-1$}
+	{\True $\dfrac{1}{2}$}
+	{$1$}
+	{$-\dfrac{1}{2}$}
+	\loigiai{
+		Tập xác định $D = \mathbb{R} \setminus \{-1\}$.\\
+		Ta có $y' = \dfrac{3}{(x+1)^2} > 0$, $\forall x \in [1;2]$. Suy ra hàm số $y = f(x)$ đồng biến trên $[1;2]$.\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=3.0, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2}
+				{$1$, $2$}
+				\tkzTabLine{,+,}
+				\tkzTabVar{-/$\dfrac{1}{2}$, +/$1$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy $\min\limits_{x\in[1;2]} f(x) = f(1) = \dfrac{1}{2}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Giá trị lớn nhất của hàm số $f(x) = \dfrac{2x-3}{x+1}$ trên đoạn $[0;2]$ là
+	\choice
+	{$-3$}
+	{$3$}
+	{\True $\dfrac{1}{3}$}
+	{$1$}
+	\loigiai{
+		Tập xác định $D = \mathbb{R} \setminus \{-1\}$.\\
+		Ta có $f'(x) = \dfrac{5}{(x+1)^2} > 0$, $\forall x \neq -1$.\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=3.0, deltacl=0.5]
+				{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
+				{$0$, $2$}
+				\tkzTabLine{,+,}
+				\tkzTabVar{-/$-3$, +/$\dfrac{1}{3}$}
+			\end{tikzpicture}
+		\end{center}
+		Suy ra hàm số $f(x)$ đồng biến trên đoạn $[0;2]$.\\
+		Vậy $\max\limits_{[0;2]} f(x) = f(2) = \dfrac{1}{3}$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1N2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Giá trị nhỏ nhất của hàm số $y = x^4 - 2x^2 + 3$ trên đoạn $[0;2]$ bằng
 	\choice
@@ -44,6 +140,60 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D1H2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Giá trị nhỏ nhất của hàm số $y = x + \dfrac{9}{x}$ trên đoạn $[2;4]$ là
+	\choice
+	{\True $\min\limits_{[2;4]} y = 6$}
+	{$\min\limits_{[2;4]} y = \dfrac{25}{4}$}
+	{$\min\limits_{[2;4]} y = \dfrac{13}{2}$}
+	{$\min\limits_{[2;4]} y = -6$}
+	\loigiai{
+		Xét hàm số $y = x + \dfrac{9}{x}$ trên đoạn $[2;4]$.\\
+		Ta có $y' = 1 - \dfrac{9}{x^2}$.\\
+		$y' = 0 \Leftrightarrow x^2 = 9 \Leftrightarrow x = \pm 3$. Vì $x \in [2;4]$ nên $x = 3$.\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.4, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.1}
+				{$2$, $3$, $4$}
+				\tkzTabLine{,-,0,+,}
+				\tkzTabVar{+/$\dfrac{13}{2}$, -/$6$, +/$\dfrac{25}{4}$}
+			\end{tikzpicture}
+		\end{center}
+		Ta có $y(2) = 2 + \dfrac{9}{2} = 6{,}5$; $y(3) = 3 + \dfrac{9}{3} = 6$; $y(4) = 4 + \dfrac{9}{4} = 6{,}25$.\\
+		Vậy giá trị nhỏ nhất của hàm số trên đoạn $[2;4]$ là $6$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Cho hàm số $y = \ln(2x - 1) - x^2$.
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+		\item Tìm tập xác định của hàm số.
+		\item Tính $y'$ và giải phương trình $y' = 0$.
+		\item Tìm giá trị lớn nhất của hàm số.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]
+			\item Hàm số xác định khi $2x - 1 > 0 \Leftrightarrow x > \dfrac{1}{2}$. Vậy tập xác định là $D = \left(\dfrac{1}{2}; +\infty\right)$.
+			\item Ta có $y' = \dfrac{2}{2x-1} - 2x = \dfrac{-4x^2 + 2x + 2}{2x-1}$.\\
+			$y' = 0 \Leftrightarrow -4x^2 + 2x + 2 = 0 \Leftrightarrow x = 1$ hoặc $x = -\dfrac{1}{2}$; đối chiếu điều kiện $x > \dfrac{1}{2}$ chỉ nhận $x = 1$.
+			\item Trên $D$, mẫu $2x - 1 > 0$ và $-4x^2 + 2x + 2 = -2(x-1)(2x+1)$ nên $y' > 0$ trên $\left(\dfrac{1}{2}; 1\right)$, $y' < 0$ trên $(1; +\infty)$.\\
+			Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.5, deltacl=0.5]
+					{$x$/1.15, $y'$/0.7, $y$/2}
+					{$\dfrac{1}{2}$, $1$, $+\infty$}
+					\tkzTabLine{,+,0,-,}
+					\tkzTabVar{-/$-\infty$, +/$-1$, -/$-\infty$}
+				\end{tikzpicture}
+			\end{center}
+			Vậy giá trị lớn nhất của hàm số là $y(1) = \ln 1 - 1 = -1$.
+		\end{enumerate}
+	}
+\end{ex}
+
 \begin{ex}%[2D1H2-1][Nguồn: Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124]
 	Giá trị lớn nhất của hàm số $y = x^3 - 12x + 7$ trên đoạn $[0;3]$ bằng
 	\choice
@@ -54,6 +204,142 @@
 	\loigiai{
 		Ta có $y' = 3x^2 - 12 = 0 \Leftrightarrow x = 2 \in [0;3]$ hoặc $x = -2 \notin [0;3]$.\\
 		Tính $y(0) = 7$, $y(2) = -9$, $y(3) = -2$. Vậy $\max\limits_{[0;3]} y = y(0) = 7$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	\immini{
+		Cho hàm số $f(x)$ liên tục trên đoạn $[-1;3]$ và có đồ thị như hình vẽ bên. Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số đã cho trên $[-1;3]$. Giá trị của $M - m$ bằng
+	}{
+		\begin{tikzpicture}[scale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-1.9,0) -- (3.9,0) node[below]{$x$};
+			\draw[->] (0,-2.8) -- (0,3.8) node[left]{$y$};
+			\node[below right] at (0,0) {$O$};
+			\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,1) -- (0,1) node[right]{$1$};
+			\draw[dashed] (2,0) node[above]{$2$} -- (2,-2) -- (0,-2);
+			\node[left] at (0,-2) {$-2$};
+			\draw[dashed] (3,0) node[below]{$3$} -- (3,3) -- (0,3) node[left]{$3$};
+			\node[above left] at (0,2) {$2$};
+			\draw[thick, smooth] plot coordinates {(-1,1) (-0.5,1.75) (0,2) (0.7,1.4) (1.2,0) (2,-2)};
+			\draw[thick] (2,-2) -- (3,3);
+			\node[right] at (3,2.7) {$y=f(x)$};
+		\end{tikzpicture}
+	}
+	\choice
+	{$1$}
+	{$3$}
+	{$-4$}
+	{\True $5$}
+	\loigiai{
+		Theo đồ thị trên đoạn $[-1;3]$ ta có $M = 3$, $m = -2$ suy ra $M - m = 3 - (-2) = 5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Cho hàm số $y = f(x)$ liên tục và có bảng biến thiên trên đoạn $[-1;3]$ như sau. Khẳng định nào sau đây là đúng?
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2}
+			{$-1$, $0$, $2$, $3$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$0$, +/$5$, -/$1$, +/$4$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $\max\limits_{[-1;3]} f(x) = f(0)$}
+	{$\max\limits_{[-1;3]} f(x) = f(2)$}
+	{$\max\limits_{[-1;3]} f(x) = f(-1)$}
+	{$\max\limits_{[-1;3]} f(x) = f(3)$}
+	\loigiai{
+		Dựa vào bảng biến thiên của hàm số $y = f(x)$, ta có $\max\limits_{[-1;3]} f(x) = 5 = f(0)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	\immini{
+		Cho hàm số $y = f(x)$ xác định, liên tục trên $\left[-1;\dfrac{5}{2}\right]$ và có đồ thị là đường cong như hình vẽ bên. Giá trị lớn nhất $M$ và giá trị nhỏ nhất $m$ của hàm số $f(x)$ trên $\left[-1;\dfrac{5}{2}\right]$ là
+	}{
+		\begin{tikzpicture}[xscale=1.0, yscale=0.58, >=stealth, font=\footnotesize]
+			\draw[->] (-1.6,0) -- (3.6,0) node[below]{$x$};
+			\draw[->] (0,-2.5) -- (0,4.9) node[left]{$y$};
+			\node[below right] at (0.02,-0.02) {$O$};
+			\foreach \x/\lab in {-1/{-1}, 1/{1}, 2/{2}, 3/{3}}{
+				\draw (\x,0.12) -- (\x,-0.12);
+			}
+			\node[below] at (-1,-0.12) {$-1$};
+			\node[below left] at (1.05,-0.1) {$1$};
+			\node[below right] at (1.88,-0.1) {$2$};
+			\node[below] at (3,-0.12) {$3$};
+			\draw (2.5,0.12) -- (2.5,-0.12);
+			\node[below] at (2.5,-0.15) {$\frac{5}{2}$};
+			\foreach \y in {-2,-1,1,2,4}{
+				\draw (0.08,\y) -- (-0.08,\y) node[left]{$\y$};
+			}
+			\draw (0.08,3) -- (-0.08,3) node[below left, yshift=2pt]{$3$};
+			\draw[dashed] (0,4) -- (2.5,4) -- (2.5,0);
+			\draw[dashed] (0,-1) -- (1.5,-1);
+			\draw[thick, smooth] plot coordinates {(-1,0) (-0.65,2.35) (-0.25,3.4) (0,3) (0.5,1.5) (1,0) (1.5,-1) (2,0) (2.3,2.0) (2.5,4)};
+		\end{tikzpicture}
+	}
+	\choice
+	{$M = 4$; $m = 1$}
+	{\True $M = 4$; $m = -1$}
+	{$M = \dfrac{7}{2}$; $m = -1$}
+	{$M = \dfrac{7}{2}$; $m = 1$}
+	\loigiai{
+		Dựa vào đồ thị hàm số, ta có:
+		\begin{itemize}
+			\item Giá trị lớn nhất của hàm số trên đoạn $\left[-1;\dfrac{5}{2}\right]$ là $M = 4$.
+			\item Giá trị nhỏ nhất của hàm số trên đoạn $\left[-1;\dfrac{5}{2}\right]$ là $m = -1$.
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	\immini{
+		Cho hàm số $y = f(x)$ liên tục trên đoạn $[1;5]$ và có đồ thị như hình vẽ bên. Trên đoạn $[1;5]$, hàm số đã cho đạt giá trị lớn nhất tại điểm
+	}{
+		\begin{tikzpicture}[scale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-0.6,0) -- (6.0,0) node[below]{$x$};
+			\draw[->] (0,-0.6) -- (0,4.8) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[dashed] (1,0) node[below]{$1$} -- (1,3) -- (0,3) node[left]{$3$};
+			\draw[dashed] (2,0) node[below]{$2$} -- (2,4) -- (0,4) node[left]{$4$};
+			\draw[dashed] (5,0) node[below]{$5$} -- (5,2) -- (0,2) node[left]{$2$};
+			\draw[thick, smooth, samples=50, domain=1:4] plot (\x, {4 - (\x-2)^2});
+			\draw[thick] (4,0) -- (5,2);
+		\end{tikzpicture}
+	}
+	\choice
+	{$x = 4$}
+	{\True $x = 2$}
+	{$x = 5$}
+	{$x = 1$}
+	\loigiai{
+		Dựa vào đồ thị hàm số, trên đoạn $[1;5]$ hàm số đạt giá trị lớn nhất bằng $4$ tại $x = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2}
+			{$-\infty$, $-1$, $2$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$11$, -/$4$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Hàm số đã cho đạt giá trị lớn nhất trên khoảng $(-\infty;2)$ tại điểm
+	\choice
+	{$x = 2$}
+	{$x = 11$}
+	{$x = 4$}
+	{\True $x = -1$}
+	\loigiai{
+		Dựa vào bảng biến thiên ta thấy hàm số đạt giá trị lớn nhất trên khoảng $(-\infty;2)$ tại điểm $x = -1$.
 	}
 \end{ex}
 
@@ -174,7 +460,57 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (2 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (1 câu) ----------
+\begin{ex}%[2D1H2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Cho hàm số $y = x + \sqrt{9 - x^2}$ có đồ thị $(C)$.
+	\choiceTF
+	{\True Hàm số có tập xác định $D = [-3;3]$}
+	{Hàm số có hai điểm cực trị}
+	{\True Hàm số đồng biến trên khoảng $(-3;0)$}
+	{\True Giá trị lớn nhất của hàm số là $3\sqrt{2}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Điều kiện $9 - x^2 \ge 0 \Leftrightarrow -3 \le x \le 3$. Hàm số có tập xác định $D = [-3;3]$.
+			\itemch Sai. Ta có $y' = 1 - \dfrac{x}{\sqrt{9 - x^2}}$ với $x \in (-3;3)$.\\
+			$y' = 0 \Leftrightarrow 1 = \dfrac{x}{\sqrt{9-x^2}} \Leftrightarrow x = \sqrt{9-x^2} \Leftrightarrow \begin{cases} x \ge 0 \\ 9 - 2x^2 = 0 \end{cases} \Leftrightarrow x = \dfrac{3\sqrt{2}}{2}$.\\
+			Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]
+					{$x$/1.15, $f'(x)$/0.7, $f(x)$/2}
+					{$-3$, $\dfrac{3\sqrt{2}}{2}$, $3$}
+					\tkzTabLine{,+,0,-,}
+					\tkzTabVar{-/$-3$, +/$3\sqrt{2}$, -/$3$}
+				\end{tikzpicture}
+			\end{center}
+			Hàm số có $1$ điểm cực trị.
+			\itemch Đúng. Dựa vào bảng biến thiên, hàm số đồng biến trên khoảng $\left(-3;\dfrac{3\sqrt{2}}{2}\right)$ nên đồng biến trên khoảng $(-3;0)$.
+			\itemch Đúng. Dựa vào bảng biến thiên, giá trị lớn nhất của hàm số là $3\sqrt{2}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (5 câu) ----------
+\begin{ex}%[2D1H2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Gọi $m$ là giá trị nhỏ nhất của hàm số $y = \dfrac{x^2 - 2x + 5}{x - 1}$ trên khoảng $(1;+\infty)$. Giá trị của $m$ bằng bao nhiêu?
+	\shortans{4}
+	\loigiai{
+		Xét hàm số $y = \dfrac{x^2 - 2x + 5}{x - 1}$ trên khoảng $(1;+\infty)$.\\
+		Ta có $y' = \dfrac{x^2 - 2x - 3}{(x-1)^2} \Rightarrow y' = 0 \Leftrightarrow x = -1$ (loại) hoặc $x = 3$ (nhận).\\
+		Bảng biến thiên trên khoảng $(1;+\infty)$:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.5, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2}
+				{$1$, $3$, $+\infty$}
+				\tkzTabLine{d,-,0,+,}
+				\tkzTabVar{D+/$+\infty$, -/$4$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Suy ra $m = \min\limits_{(1;+\infty)} y = 4$ khi $x = 3$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1H2-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
 	Tìm giá trị lớn nhất của hàm số $y = x + \sqrt{4 - x^2}$ (làm tròn đến hàng phần trăm).
 	\shortans{2,83}
@@ -185,6 +521,26 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D1V2-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Cho hàm số $y = f(x) = ax^3 + bx^2 + cx + d$ có đồ thị cắt trục hoành tại ba điểm phân biệt có hoành độ lần lượt là $-1$; $1$; $2$. Biết rằng giá trị nhỏ nhất của hàm số $f(x)$ trên đoạn $\left[0;\dfrac{1}{2}\right]$ bằng $\dfrac{45}{8}$. Tính tổng $a^2 + b^2 + c^2 + d^2$.
+	\shortans{250}
+	\loigiai{
+		Đồ thị hàm số $y = f(x) = ax^3 + bx^2 + cx + d$ cắt trục hoành tại ba điểm phân biệt có hoành độ là $-1$; $1$; $2$ nên $f(x) = a(x+1)(x-1)(x-2)$ ($a \neq 0$).\\
+		Khai triển biểu thức trên, ta có $f(x) = a(x^2-1)(x-2) = a(x^3 - 2x^2 - x + 2)$.\\
+		Ta có $f'(x) = a(3x^2 - 4x - 1)$.\\
+		Giải phương trình $f'(x) = 0 \Leftrightarrow 3x^2 - 4x - 1 = 0$ (vì $a \neq 0$).\\
+		Ta được hai nghiệm $x_1 = \dfrac{2 - \sqrt{7}}{3} \approx -0{,}22$ và $x_2 = \dfrac{2 + \sqrt{7}}{3} \approx 1{,}55$.\\
+		Cả hai nghiệm này đều không thuộc đoạn $\left[0;\dfrac{1}{2}\right]$. Do đó, giá trị nhỏ nhất của hàm số trên đoạn này đạt được tại một trong hai đầu mút $x = 0$ hoặc $x = \dfrac{1}{2}$.\\
+		Ta có $f(0) = 2a$ và $f\left(\dfrac{1}{2}\right) = \dfrac{9a}{8}$.
+		\begin{itemize}
+			\item Trường hợp 1: Nếu $a > 0$ thì $2a > \dfrac{9a}{8}$ nên $\min\limits_{\left[0;\frac{1}{2}\right]} f(x) = f\left(\dfrac{1}{2}\right) = \dfrac{9a}{8} = \dfrac{45}{8} \Rightarrow a = 5$ (thỏa mãn $a > 0$).
+			\item Trường hợp 2: Nếu $a < 0$ thì $f(0) = 2a < 0 < \dfrac{45}{8}$ nên $\min\limits_{\left[0;\frac{1}{2}\right]} f(x) < \dfrac{45}{8}$, vô lí.
+		\end{itemize}
+		Vậy $a = 5$ và $f(x) = 5(x^3 - 2x^2 - x + 2) = 5x^3 - 10x^2 - 5x + 10$, suy ra $b = -10$, $c = -5$, $d = 10$.\\
+		Do đó $a^2 + b^2 + c^2 + d^2 = 25 + 100 + 25 + 100 = 250$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1H2-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
 	Tìm giá trị của tham số $m$ ($m \neq 1$) để giá trị nhỏ nhất của hàm số $y = \dfrac{x+m}{x+1}$ trên đoạn $[1;2]$ bằng $3$.
 	\shortans{7}
@@ -192,5 +548,30 @@
 		Ta có $y' = \dfrac{1-m}{(x+1)^2}$.\\
 		- Nếu $m < 1$ thì hàm số đồng biến trên $[1;2] \Rightarrow \min\limits_{[1;2]} y = y(1) = \dfrac{1+m}{2} = 3 \Leftrightarrow m = 5$ (loại).\\
 		- Nếu $m > 1$ thì hàm số nghịch biến trên $[1;2] \Rightarrow \min\limits_{[1;2]} y = y(2) = \dfrac{2+m}{3} = 3 \Leftrightarrow m = 7$ (nhận).
+	}
+\end{ex}
+
+\begin{ex}%[2D1C2-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Cho hàm số $y = f(x)$ liên tục trên $\mathbb{R}$ và thoả mãn $f(-2) = m + 1$, $f(1) = m - 2$. Hàm số $y = f'(x)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.2, deltacl=0.5]
+			{$x$/0.7, $f'(x)$/2}
+			{$-\infty$, $0$, $2$, $+\infty$}
+			\tkzTabVar{-/$-\infty$, +/$0$, -/$-2$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Có tất cả bao nhiêu giá trị nguyên của tham số $m$ thuộc khoảng $(-2024; 2024)$ để bất phương trình $\dfrac{1}{2}f(x) - \dfrac{2x+1}{x+3} \le m$ có nghiệm trên $[-2;1]$?
+	\shortans{2027}
+	\loigiai{
+		Ta có $\dfrac{1}{2}f(x) - \dfrac{2x+1}{x+3} \le m$ hay $m \ge \dfrac{1}{2}f(x) - \dfrac{2x+1}{x+3} = g(x)$.\\
+		Từ bảng biến thiên của $f'(x)$, ta có $f'(x) \le 0$, $\forall x \in [-2;1]$.\\
+		Khi đó $g'(x) = \dfrac{1}{2}f'(x) - \dfrac{5}{(x+3)^2} < 0$, $\forall x \in [-2;1]$.\\
+		Do đó $g(x)$ nghịch biến trên $[-2;1]$.\\
+		Để bất phương trình $g(x) \le m$ có nghiệm trên $[-2;1]$ thì $m \ge \min\limits_{[-2;1]} g(x) = g(1)$, mà
+		\[g(1) = \dfrac{1}{2}f(1) - \dfrac{3}{4} = \dfrac{1}{2}(m-2) - \dfrac{3}{4} = \dfrac{1}{2}m - \dfrac{7}{4}.\]
+		Do đó $m \ge \dfrac{1}{2}m - \dfrac{7}{4} \Leftrightarrow m \ge -\dfrac{7}{2}$.\\
+		Mà $m \in \mathbb{Z}$ và $m \in (-2024;2024)$ nên $-\dfrac{7}{2} \le m < 2024 \Rightarrow m \in \{-3;-2;\dots;2023\}$.\\
+		Vậy có $2023 - (-3) + 1 = 2027$ giá trị nguyên của $m$ thoả mãn yêu cầu bài toán.
 	}
 \end{ex}
