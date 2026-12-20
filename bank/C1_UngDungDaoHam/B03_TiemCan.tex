@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 3. Đường tiệm cận của đồ thị hàm số
-% Tổng số câu: 9 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 11 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (8 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (10 câu) ----------
 \begin{ex}%[2D1N3-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Đường tiệm cận xiên của đồ thị hàm số $y = x + 1 - \dfrac{1}{x}$ có phương trình là
 	\choice
@@ -37,6 +37,28 @@
 	{\True $y = 3$}
 	\loigiai{
 		Ta có $\lim\limits_{x \to \pm\infty} \dfrac{6x-5}{2x+4} = \dfrac{6}{2} = 3$ nên tiệm cận ngang là đường thẳng $y = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124]
+	Cho hàm số $y = \dfrac{ax+b}{cx+d}$ ($c \neq 0$, $ad-bc \neq 0$) có bảng biến thiên như hình dưới đây:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.6, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2}
+			{$-\infty$, $-1$, $+\infty$}
+			\tkzTabLine{,-,d,-,}
+			\tkzTabVar{+/$3$, -D+/$-\infty$/$+\infty$, -/$3$}
+		\end{tikzpicture}
+	\end{center}
+	Đường tiệm cận ngang của đồ thị hàm số đã cho có phương trình là
+	\choice
+	{$x = -1$}
+	{$y = -1$}
+	{$x = 3$}
+	{\True $y = 3$}
+	\loigiai{
+		Từ bảng biến thiên, $\lim\limits_{x \to -\infty} y = 3$ và $\lim\limits_{x \to +\infty} y = 3$ nên đường tiệm cận ngang của đồ thị hàm số là $y = 3$.
 	}
 \end{ex}
 
@@ -111,6 +133,33 @@
 	}
 	\loigiai{
 		Từ đồ thị, đường tiệm cận đứng của đồ thị hàm số là $x = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124]
+	\immini{
+		Cho hàm số $y = \dfrac{ax+b}{cx+d}$ ($c \neq 0$, $ad-bc \neq 0$) có đồ thị như hình vẽ bên. Đường tiệm cận đứng và đường tiệm cận ngang của đồ thị hàm số đã cho lần lượt có phương trình là
+		\choice
+		{$x = -2$ và $y = 1$}
+		{\True $x = 2$ và $y = -1$}
+		{$x = -1$ và $y = 2$}
+		{$y = 2$ và $x = -1$}
+	}{
+		\begin{tikzpicture}[scale=0.58, >=stealth, font=\footnotesize]
+			\draw[->] (-1.8,0) -- (5.0,0) node[below]{$x$};
+			\draw[->] (0,-3.5) -- (0,2.6) node[left]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[dashed] (2,-3.4) -- (2,2.5);
+			\draw[dashed] (-1.7,-1) -- (4.8,-1);
+			\node[below right] at (2,0) {$2$};
+			\node[above] at (1,0) {$1$};
+			\node[below left] at (0,-1) {$-1$};
+			\draw[thick, smooth, samples=80, domain=-1.6:1.72] plot (\x, {(-\x + 1)/(\x - 2)});
+			\draw[thick, smooth, samples=80, domain=2.42:4.7] plot (\x, {(-\x + 1)/(\x - 2)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị, đường tiệm cận đứng là $x = 2$ và đường tiệm cận ngang là $y = -1$.
 	}
 \end{ex}
 

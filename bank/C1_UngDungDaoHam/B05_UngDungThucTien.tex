@@ -1,6 +1,6 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn
-% Tổng số câu: 18 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 20 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
 %---------- PHẦN II. Câu trắc nghiệm đúng sai. (5 câu) ----------
@@ -95,7 +95,7 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (13 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (15 câu) ----------
 \begin{ex}%[2D1V5-1][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03]
 	Một xưởng sản xuất $x$ sản phẩm thủ công mỗi ngày ($1 \le x \le 20$). Tổng chi phí sản xuất $x$ sản phẩm được cho bởi hàm $C(x) = x^3 - 9x^2 + 30x + 40$ (đơn vị: nghìn đồng). Biết toàn bộ sản phẩm đều được bán hết với giá $78$ nghìn đồng/sản phẩm. Hỏi lợi nhuận lớn nhất mỗi ngày mà xưởng thu được là bao nhiêu nghìn đồng?
 	\shortans{408}
@@ -219,6 +219,46 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D1C5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124]
+	\immini{
+		Một dự án hạ tầng năng lượng cần lắp đặt một tuyến đường ống dẫn khí nối từ giàn khai thác ngoài khơi $C$ về nhà máy xử lí khí $B$ nằm sâu trong đất liền. Trên bản đồ mặt bằng phẳng như hình vẽ bên, đường bờ biển được xem là một đường thẳng; khoảng cách từ giàn khai thác $C$ đến bờ biển là $CH = 8\text{ km}$, khoảng cách từ nhà máy $B$ đến bờ biển là $BK = 6\text{ km}$ (với $H, K$ lần lượt là hình chiếu vuông góc của $C, B$ lên đường bờ biển, hai vị trí $C$ và $B$ nằm ở hai phía khác nhau của đường bờ biển) và khoảng cách $HK = 14\text{ km}$.\\
+		Để thuận tiện thi công và kiểm soát áp suất, đơn vị thi công đặt một trạm đấu nối $M$ trên đoạn thẳng $HK$, sau đó lắp đặt đường ống ngầm dưới biển theo đoạn thẳng $CM$ với đơn giá $8\text{ tỉ đồng/km}$ và đường ống trên đất liền theo đoạn thẳng $MB$ với đơn giá $6\text{ tỉ đồng/km}$. Tổng chi phí lắp đặt tuyến đường ống nhỏ nhất bằng bao nhiêu tỉ đồng?
+		\shortans{140}
+	}{
+		\begin{tikzpicture}[scale=0.30, >=stealth, font=\footnotesize]
+			\coordinate (H) at (0,0);
+			\coordinate (K) at (11,0);
+			\coordinate (C) at (0,6.2);
+			\coordinate (B) at (11,-4.6);
+			\coordinate (M) at (5.0,0);
+			\draw[thick] (-1.5,0) -- (14.5,0);
+			\node[above, font=\scriptsize] at (13.3,0.15) {Bờ biển};
+			\draw[thick] (H) -- (C) node[above]{$C$};
+			\draw[thick] (K) -- (B) node[right]{$B$};
+			\draw[thick, dashed] (C) -- (M) -- (B);
+			\draw (0,0.8) -| (0.8,0);
+			\draw (11,-0.8) -| (10.2,0);
+			\node[below left] at (H) {$H$};
+			\node[above] at (K) {$K$};
+			\node[above right] at (M) {$M$};
+			\node[left] at (0,3.1) {$8\text{ km}$};
+			\node[right] at (11,-2.3) {$6\text{ km}$};
+			\draw[<->] (0,-6.0) -- (11,-6.0) node[midway, below]{$14\text{ km}$};
+			\node[font=\scriptsize] at (7.5,2.8) {Biển};
+			\node[font=\scriptsize] at (3.2,-2.6) {Đất liền};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Đặt $HM = x$ (km), $0 \le x \le 14$, suy ra $MK = 14 - x$.\\
+		Ta có $CM = \sqrt{x^2+64}$, $MB = \sqrt{(14-x)^2+36}$. Tổng chi phí là $T(x) = 8\sqrt{x^2+64} + 6\sqrt{(14-x)^2+36}$ (tỉ đồng).\\
+		$T'(x) = \dfrac{8x}{\sqrt{x^2+64}} - \dfrac{6(14-x)}{\sqrt{(14-x)^2+36}} = 0 \Leftrightarrow 4x\sqrt{(14-x)^2+36} = 3(14-x)\sqrt{x^2+64}$.\\
+		Bình phương hai vế (với $0 < x < 14$) và rút gọn được $x^4 - 28x^3 + 196x^2 + 2304x - 16128 = 0 \Leftrightarrow (x-6)(x^3 - 22x^2 + 64x + 2688) = 0$.\\
+		Với $0 < x < 14$: $x^3 - 22x^2 + 64x + 2688 = x[(x-11)^2 - 57] + 2688 > -57\cdot 14 + 2688 > 0$, nên $T'(x) = 0 \Leftrightarrow x = 6$.\\
+		So sánh $T(0) \approx 155{,}39$, $T(6) = 8\cdot 10 + 6\cdot 10 = 140$, $T(14) \approx 165{,}00$, suy ra $\min\limits_{[0;14]} T(x) = T(6) = 140$.\\
+		Vậy đặt trạm $M$ trên đoạn $HK$ cách $H$ một khoảng $6\text{ km}$ thì tổng chi phí nhỏ nhất là $140$ tỉ đồng.
+	}
+\end{ex}
+
 \begin{ex}%[2D1C5-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
 	Từ một tấm tôn rộng $30\text{ cm}$, người ta gấp hai mép (mỗi mép rộng $10\text{ cm}$) lên tạo thành một máng thoát nước có tiết diện là hình thang cân với đáy nhỏ $10\text{ cm}$, hai cạnh bên $10\text{ cm}$ hợp với mặt phẳng nằm ngang của đáy một góc $\theta$ ($0 < \theta < 90^\circ$). Diện tích tiết diện lớn nhất của máng là bao nhiêu centimét vuông (làm tròn đến hàng đơn vị)?
 	\shortans{130}
@@ -251,6 +291,17 @@
 	\loigiai{
 		Tốc độ dâng $v(t) = h'(t) = -\dfrac{3t^2}{250} + \dfrac{3t}{25}$. Ta có $v'(t) = -\dfrac{3t}{125} + \dfrac{3}{25} = 0 \Leftrightarrow t = 5 \in [0;10]$.\\
 		Tốc độ dâng lớn nhất là $v(5) = -\dfrac{75}{250} + \dfrac{15}{25} = 0{,}3\text{ (m/giờ)} = 30\text{ (cm/giờ)}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-3][Nguồn: Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124]
+	Trong một thí nghiệm y học, người ta cấy $1\,500$ vi khuẩn vào môi trường dinh dưỡng. Bằng thực nghiệm, người ta xác định được số lượng vi khuẩn thay đổi theo thời gian bởi công thức
+	\[N(t) = 1\,500 + \dfrac{3\,600t}{64 + t^2} \text{ (con)},\]
+	trong đó $t$ là thời gian tính bằng phút ($t \ge 0$) kể từ lúc bắt đầu cấy. Tính số lượng vi khuẩn lớn nhất kể từ khi thực hiện cấy vi khuẩn vào môi trường dinh dưỡng (đơn vị: con).
+	\shortans{1725}
+	\loigiai{
+		Ta có $N'(t) = \dfrac{3600(64 - t^2)}{(64+t^2)^2}$. Với $t \ge 0$: $N'(t) = 0 \Leftrightarrow t = 8$; $N'(t) > 0$ với $0 \le t < 8$ và $N'(t) < 0$ với $t > 8$.\\
+		Do đó $\max\limits_{t \ge 0} N(t) = N(8) = 1500 + \dfrac{3600\cdot 8}{64+64} = 1725$ (con).
 	}
 \end{ex}
 
