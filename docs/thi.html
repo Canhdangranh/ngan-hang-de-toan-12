@@ -515,6 +515,47 @@
       text-align: center;
     }
     .math-table th { background: #f1f5f9; }
+    .bbt-wrap { overflow-x: auto; margin: 10px 0; }
+    .bbt-table {
+      border-collapse: collapse;
+      margin: 0 auto;
+      background: #fff;
+      font-size: 14px;
+      min-width: 320px;
+    }
+    .bbt-table td {
+      border: 1px solid #64748b;
+      padding: 6px 10px;
+      text-align: center;
+      vertical-align: middle;
+    }
+    .bbt-table td.bbt-hdr {
+      background: #f1f5f9;
+      font-weight: 700;
+      min-width: 68px;
+    }
+    .bbt-table td.bbt-no-v { border-left: none; border-right: none; }
+    .bbt-dbl {
+      display: inline-block;
+      width: 5px;
+      height: 22px;
+      border-left: 1.5px solid #0f172a;
+      border-right: 1.5px solid #0f172a;
+      vertical-align: middle;
+    }
+    .bbt-hatch {
+      background: repeating-linear-gradient(-45deg, #e2e8f0, #e2e8f0 4px, #f8fafc 4px, #f8fafc 8px);
+    }
+    .bbt-var-cell {
+      position: relative;
+      height: 76px;
+      min-width: 52px;
+      padding: 4px 6px !important;
+    }
+    .bbt-pos-top { vertical-align: top !important; padding-top: 6px !important; }
+    .bbt-pos-bot { vertical-align: bottom !important; padding-bottom: 6px !important; }
+    .bbt-pos-mid { vertical-align: middle !important; }
+    .bbt-arrow { width: 42px; height: 64px; display: block; margin: 0 auto; }
     .fig-note {
       padding: 8px 12px;
       background: var(--amber-soft);
@@ -1026,6 +1067,280 @@
         .replace(/"/g, "&quot;");
     }
 
+    // Render tkz-tab (Bảng biến thiên) inside tikzpicture directly to clean HTML + SVG arrows
+    function splitTopLevelCommas(str) {
+      const parts = [];
+      let cur = "", depth = 0, inMath = false;
+      for (let i = 0; i < str.length; i++) {
+        const ch = str[i];
+        if (ch === "$" && str[i - 1] !== "\\") inMath = !inMath;
+        else if (ch === "{") depth++;
+        else if (ch === "}") depth = Math.max(0, depth - 1);
+        if (ch === "," && depth === 0 && !inMath) {
+          parts.push(cur.trim());
+          cur = "";
+        } else {
+          cur += ch;
+        }
+      }
+      parts.push(cur.trim());
+      return parts;
+    }
+
+    function extractBraceArg(str, startPos) {
+      let i = startPos;
+      while (i < str.length && /\s/.test(str[i])) i++;
+      if (str[i] !== "{") return null;
+      let depth = 0;
+      const begin = i + 1;
+      for (; i < str.length; i++) {
+        if (str[i] === "{") depth++;
+        else if (str[i] === "}") {
+          depth--;
+          if (depth === 0) return { content: str.slice(begin, i), next: i + 1 };
+        }
+      }
+      return null;
+    }
+
+    function renderTkzTabToHtml(tikzCode) {
+      const initIdx = tikzCode.indexOf("\\tkzTabInit");
+      if (initIdx === -1) return null;
+      let pos = initIdx + "\\tkzTabInit".length;
+      while (pos < tikzCode.length && /\s/.test(tikzCode[pos])) pos++;
+      if (tikzCode[pos] === "[") {
+        let d = 0;
+        while (pos < tikzCode.length) {
+          if (tikzCode[pos] === "[") d++;
+          else if (tikzCode[pos] === "]") { d--; if (d === 0) { pos++; break; } }
+          pos++;
+        }
+      }
+      const rowsArg = extractBraceArg(tikzCode, pos);
+      if (!rowsArg) return null;
+      const xArg = extractBraceArg(tikzCode, rowsArg.next);
+      if (!xArg) return null;
+
+      const rowHeaders = splitTopLevelCommas(rowsArg.content).map(item => item.split("/")[0].trim());
+      const xVals = splitTopLevelCommas(xArg.content);
+      const n = xVals.length;
+      if (n < 2) return null;
+      const totalCols = 2 * n - 1;
+
+      // Parse all \tkzTabLine{...}
+      const lineRows = [];
+      let searchPos = xArg.next;
+      while (true) {
+        const idx = tikzCode.indexOf("\\tkzTabLine", searchPos);
+        if (idx === -1) break;
+        let p = idx + "\\tkzTabLine".length;
+        while (p < tikzCode.length && /\s/.test(tikzCode[p])) p++;
+        if (tikzCode[p] === "[") {
+          const cb = tikzCode.indexOf("]", p);
+          if (cb !== -1) p = cb + 1;
+        }
+        const arg = extractBraceArg(tikzCode, p);
+        if (!arg) break;
+        lineRows.push(splitTopLevelCommas(arg.content));
+        searchPos = arg.next;
+      }
+
+      // Parse \tkzTabVar{...}
+      let varItems = null;
+      const varIdx = tikzCode.indexOf("\\tkzTabVar");
+      if (varIdx !== -1) {
+        let p = varIdx + "\\tkzTabVar".length;
+        while (p < tikzCode.length && /\s/.test(tikzCode[p])) p++;
+        if (tikzCode[p] === "[") {
+          const cb = tikzCode.indexOf("]", p);
+          if (cb !== -1) p = cb + 1;
+        }
+        const arg = extractBraceArg(tikzCode, p);
+        if (arg) varItems = splitTopLevelCommas(arg.content);
+      }
+
+      let html = '<div class="bbt-wrap"><table class="bbt-table">';
+      // Row 1: x
+      html += `<tr><td class="bbt-hdr">${rowHeaders[0] || "$x$"}</td>`;
+      for (let c = 0; c < totalCols; c++) {
+        const val = c % 2 === 0 ? (xVals[c / 2] || "") : "";
+        html += `<td class="bbt-no-v">${val}</td>`;
+      }
+      html += "</tr>";
+
+      // Sign rows (\tkzTabLine)
+      lineRows.forEach((cells, rIdx) => {
+        const hdr = rowHeaders[1 + rIdx] || "$y'$";
+        html += `<tr><td class="bbt-hdr">${hdr}</td>`;
+        for (let c = 0; c < totalCols; c++) {
+          const rawTok = (cells[c] || "").trim();
+          if (rawTok === "d" || rawTok === "||") {
+            html += `<td class="bbt-no-v"><span class="bbt-dbl"></span></td>`;
+          } else if (rawTok === "h") {
+            html += `<td class="bbt-no-v bbt-hatch"></td>`;
+          } else if (rawTok === "z" || rawTok === "0") {
+            html += `<td class="bbt-no-v">$0$</td>`;
+          } else if (rawTok === "+") {
+            html += `<td class="bbt-no-v">$+$</td>`;
+          } else if (rawTok === "-") {
+            html += `<td class="bbt-no-v">$-$</td>`;
+          } else if (rawTok === "t") {
+            html += `<td class="bbt-no-v" style="border-left:1px dashed #94a3b8;"></td>`;
+          } else {
+            html += `<td class="bbt-no-v">${rawTok}</td>`;
+          }
+        }
+        html += "</tr>";
+      });
+
+      // Variation row (\tkzTabVar)
+      if (varItems && varItems.length) {
+        const hdr = rowHeaders[1 + lineRows.length] || "$y$";
+        const parsed = [];
+        for (let i = 0; i < n; i++) {
+          const tok = (varItems[i] || "").trim();
+          const parts = tok.split("/");
+          const code = (parts[0] || "").trim();
+          const val1 = (parts[1] || "").trim();
+          const val2 = (parts[2] || "").trim();
+          const isDbl = code.includes("D");
+          const isHatch = code.startsWith("H");
+          const isR = code.startsWith("R");
+          let leftPos = "mid", rightPos = "mid";
+          if (isDbl) {
+            const [lCode, rCode] = code.split("D");
+            leftPos = lCode.includes("+") ? "top" : lCode.includes("-") ? "bot" : "mid";
+            rightPos = rCode.includes("+") ? "top" : rCode.includes("-") ? "bot" : "mid";
+          } else {
+            const posStr = code.includes("+") ? "top" : code.includes("-") ? "bot" : "mid";
+            leftPos = rightPos = posStr;
+          }
+          parsed.push({ code, val1, val2, isDbl, isHatch, isR, leftPos, rightPos });
+        }
+
+        const svgArrow = (fromPos, toPos) => {
+          const yMap = { top: 10, mid: 32, bot: 54 };
+          const y1 = yMap[fromPos] ?? 32;
+          const y2 = yMap[toPos] ?? 32;
+          return `<svg class="bbt-arrow" viewBox="0 0 42 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="4" y1="${y1}" x2="36" y2="${y2}" stroke="#0f4c81" stroke-width="1.8"/>
+            <polyline points="${y2 < y1 ? "28," + (y2 + 2) + " 36," + y2 + " 33," + (y2 + 8) : y2 > y1 ? "28," + (y2 - 2) + " 36," + y2 + " 33," + (y2 - 8) : "30," + (y2 - 4) + " 36," + y2 + " 30," + (y2 + 4)}" stroke="#0f4c81" stroke-width="1.8" fill="none"/>
+          </svg>`;
+        };
+
+        html += `<tr><td class="bbt-hdr">${hdr}</td>`;
+        for (let c = 0; c < totalCols; c++) {
+          if (c % 2 === 0) {
+            const p = parsed[c / 2];
+            if (p.isHatch) {
+              html += `<td class="bbt-no-v bbt-var-cell bbt-hatch"></td>`;
+            } else if (p.isDbl) {
+              html += `<td class="bbt-no-v bbt-var-cell"><div style="display:flex;align-items:stretch;justify-content:center;gap:4px;height:100%;">
+                <div style="display:flex;align-items:${p.leftPos === "top" ? "flex-start" : p.leftPos === "bot" ? "flex-end" : "center"};">${p.val1}</div>
+                <div style="width:4px;border-left:1.5px solid #0f172a;border-right:1.5px solid #0f172a;"></div>
+                <div style="display:flex;align-items:${p.rightPos === "top" ? "flex-start" : p.rightPos === "bot" ? "flex-end" : "center"};">${p.val2}</div>
+              </div></td>`;
+            } else if (p.isR) {
+              html += `<td class="bbt-no-v bbt-var-cell bbt-pos-mid">${p.val1}</td>`;
+            } else {
+              const cls = p.leftPos === "top" ? "bbt-pos-top" : p.leftPos === "bot" ? "bbt-pos-bot" : "bbt-pos-mid";
+              html += `<td class="bbt-no-v bbt-var-cell ${cls}">${p.val1}</td>`;
+            }
+          } else {
+            const leftIdx = (c - 1) / 2;
+            const rightIdx = (c + 1) / 2;
+            const pL = parsed[leftIdx], pR = parsed[rightIdx];
+            if (pL.isHatch) {
+              html += `<td class="bbt-no-v bbt-var-cell bbt-hatch"></td>`;
+            } else {
+              // Find nearest non-R endpoints for arrow direction
+              let fromP = pL.rightPos;
+              for (let k = leftIdx; k >= 0 && parsed[k].isR; k--) {
+                if (k > 0) fromP = parsed[k - 1].rightPos;
+              }
+              let toP = pR.leftPos;
+              for (let k = rightIdx; k < n && parsed[k].isR; k++) {
+                if (k + 1 < n) toP = parsed[k + 1].leftPos;
+              }
+              html += `<td class="bbt-no-v bbt-var-cell">${svgArrow(fromP, toP)}</td>`;
+            }
+          }
+        }
+        html += "</tr>";
+      }
+
+      html += "</table></div>";
+      return html;
+    }
+
+    // Parse nested and outer \begin{tabular}{...}...\end{tabular} with balanced brace column specs
+    function convertTabulars(input) {
+      let s = input;
+      const BEGIN = "\\begin{tabular}";
+      const END = "\\end{tabular}";
+      let guard = 0;
+      while (s.includes(BEGIN) && guard++ < 50) {
+        const endIdx = s.indexOf(END);
+        if (endIdx === -1) break;
+        const startIdx = s.lastIndexOf(BEGIN, endIdx);
+        if (startIdx === -1) break;
+
+        // Skip optional [t]/[b]/[c] and balanced {colspec}
+        let pos = startIdx + BEGIN.length;
+        while (pos < endIdx && /\s/.test(s[pos])) pos++;
+        if (s[pos] === "[") {
+          const closeBr = s.indexOf("]", pos);
+          if (closeBr !== -1 && closeBr < endIdx) pos = closeBr + 1;
+        }
+        while (pos < endIdx && /\s/.test(s[pos])) pos++;
+        if (s[pos] === "{") {
+          let depth = 0;
+          while (pos < endIdx) {
+            if (s[pos] === "{") depth++;
+            else if (s[pos] === "}") {
+              depth--;
+              if (depth === 0) { pos++; break; }
+            }
+            pos++;
+          }
+        }
+
+        const body = s.slice(pos, endIdx);
+        const before = s.slice(0, startIdx);
+        const after = s.slice(endIdx + END.length);
+
+        // Is this tabular nested inside an outer tabular?
+        const openBefore = (before.match(/\\begin\{tabular\}/g) || []).length;
+        const closeBefore = (before.match(/\\end\{tabular\}/g) || []).length;
+        const isNested = openBefore > closeBefore;
+
+        let replacement = "";
+        if (isNested) {
+          replacement = body
+            .replace(/\\hline/g, "")
+            .trim()
+            .replace(/\\\\/g, "<br/>");
+        } else {
+          const rows = body
+            .replace(/\\hline/g, "")
+            .trim()
+            .split(/\\\\/)
+            .map(r => r.trim())
+            .filter(Boolean);
+          let html = '<table class="math-table">';
+          rows.forEach((r, idx) => {
+            const cells = r.split("&").map(c => c.trim());
+            const tag = idx === 0 ? "th" : "td";
+            html += "<tr>" + cells.map(c => `<${tag}>${c}</${tag}>`).join("") + "</tr>";
+          });
+          html += "</table>";
+          replacement = html;
+        }
+        s = before + replacement + after;
+      }
+      return s;
+    }
+
     // Improved LaTeX -> HTML preserving \\ inside aligned/cases/matrix environments
     function latexToHtml(raw) {
       if (!raw) return "";
@@ -1033,14 +1348,18 @@
 
       // Clean layout/spacing LaTeX commands that KaTeX doesn't handle in text mode
       s = s.replace(/\\renewcommand\{\\arraystretch\}\{[^}]*\}/g, "");
-      s = s.replace(/\\(centering|noindent|medskip|smallskip|bigskip|hfill)\b/g, "");
+      s = s.replace(/\\setlength\{[^}]*\}\{[^}]*\}/g, "");
+      s = s.replace(/\\(centering|noindent|medskip|smallskip|bigskip|hfill|small|footnotesize|scriptsize|tiny|normalsize|large|Large|LARGE)\b/g, "");
       s = s.replace(/\\vspace\*?\{[^}]*\}/g, "");
       s = s.replace(/\\hspace\*?\{[^}]*\}/g, " ");
       s = s.replace(/\\begin\{center\}([\s\S]*?)\\end\{center\}/g, '<div style="text-align:center;margin:6px 0;">$1</div>');
 
-      // Replace raw unrendered TikZ / tkz-tab blocks cleanly instead of dumping raw LaTeX source
-      s = s.replace(/\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\}/g,
-        '<div class="fig-note">📐 Bảng biến thiên / Hình minh họa (xem bản PDF lời giải chi tiết)</div>');
+      // Render tkz-tab variation tables directly to HTML+SVG; replace other raw TikZ cleanly
+      s = s.replace(/\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\}/g, (block) => {
+        const bbt = renderTkzTabToHtml(block);
+        if (bbt) return bbt;
+        return '<div class="fig-note">📐 Hình minh họa (xem bản PDF lời giải chi tiết)</div>';
+      });
 
       // Wrap standalone align/align*/gather/gather* environments in $$...$$ for KaTeX
       s = s.replace(/\\begin\{(align\*?|gather\*?)\}([\s\S]*?)\\end\{\1\}/g, (_, env, body) => {
@@ -1071,19 +1390,11 @@
       s = s.replace(/\\textit\{([^{}]*)\}/g, "<em>$1</em>");
       s = s.replace(/\\emph\{([^{}]*)\}/g, "<em>$1</em>");
       s = s.replace(/\\underline\{([^{}]*)\}/g, "<u>$1</u>");
+      s = s.replace(/\\qquad\b/g, "&emsp;&emsp;");
+      s = s.replace(/\\quad\b/g, "&emsp;");
 
-      // Convert tabular to HTML table
-      s = s.replace(/\\begin\{tabular\}\{[^}]*\}([\s\S]*?)\\end\{tabular\}/g, (_, body) => {
-        const rows = body.replace(/\\hline/g, "").trim().split(/\\\\/).map(r => r.trim()).filter(Boolean);
-        let html = '<table class="math-table">';
-        rows.forEach((r, idx) => {
-          const cells = r.split("&").map(c => c.trim());
-          const tag = idx === 0 ? "th" : "td";
-          html += "<tr>" + cells.map(c => `<${tag}>${c}</${tag}>`).join("") + "</tr>";
-        });
-        html += "</table>";
-        return html;
-      });
+      // Convert nested & outer \begin{tabular}{...}...\end{tabular} cleanly
+      s = convertTabulars(s);
 
       // Convert itemchoice, itemize, enumerate
       s = s.replace(/\\begin\{itemchoice\}([\s\S]*?)\\end\{itemchoice\}/g, (_, body) => {
