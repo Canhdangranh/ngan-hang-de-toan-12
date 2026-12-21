@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 8. Biểu thức tọa độ của các phép toán vectơ
-% Tổng số câu: 54 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 93 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (26 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (37 câu) ----------
 \begin{ex}%[2H2N3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
 	Trong không gian $Oxyz$ cho các vectơ $\overrightarrow{a} = (2; 3; -1)$, $\overrightarrow{b} = (2; 3; -7)$ và $\overrightarrow{x} = \overrightarrow{a} - \overrightarrow{b}$. Vectơ $\overrightarrow{x}$ có tọa độ bằng
 	\choice
@@ -13,6 +13,18 @@
 	{$(0; 0; -6)$.}
 	\loigiai{
 		Ta có $\overrightarrow{x} = \overrightarrow{a} - \overrightarrow{b} = (2 - 2; 3 - 3; -1 - (-7)) = (0; 0; 6)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Trong không gian $Oxyz$, cho hai điểm $A(1; 1; -2)$ và $B(3; -1; 2)$. Tọa độ của vectơ $\overrightarrow{AB}$ là
+	\choice
+	{\True $(2; -2; 4)$.}
+	{$(2; 0; 0)$.}
+	{$(1; -1; 2)$.}
+	{$(-2; 2; -4)$.}
+	\loigiai{
+		Ta có $\overrightarrow{AB} = (3 - 1; -1 - 1; 2 + 2) = (2; -2; 4)$.
 	}
 \end{ex}
 
@@ -298,6 +310,147 @@
 	}
 \end{ex}
 
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Trong không gian $Oxyz$, cho tam giác $ABC$ có $\overrightarrow{AB} = (-3;0;4)$, $\overrightarrow{AC} = (5;-2;4)$. Độ dài đường trung tuyến $AM$ là
+	\choice
+	{$2\sqrt{3}$.}
+	{$5\sqrt{3}$.}
+	{$4\sqrt{2}$.}
+	{\True $3\sqrt{2}$.}
+	\loigiai{
+		Vì $M$ là trung điểm của $BC$ nên $\overrightarrow{AM} = \dfrac{1}{2}\left(\overrightarrow{AB} + \overrightarrow{AC}\right) = (1;-1;4)$.\\
+		Suy ra $AM = \sqrt{1^2 + (-1)^2 + 4^2} = 3\sqrt{2}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Trong không gian $Oxyz$, cho hai vectơ $\vec{u} = (-1;1;3)$ và $\vec{v} = (-2;1;3)$. Giá trị $|3\vec{u} - 2\vec{v}|$ bằng
+	\choice
+	{\True $\sqrt{11}$}
+	{$\sqrt{44}$}
+	{$\sqrt{26}$}
+	{$\sqrt{126}$}
+	\loigiai{
+		Ta có $3\vec{u} = (-3;3;9)$ và $2\vec{v} = (-4;2;6)$.\\
+		Suy ra $3\vec{u} - 2\vec{v} = (-3 - (-4); 3 - 2; 9 - 6) = (1;1;3)$.\\
+		Do đó $|3\vec{u} - 2\vec{v}| = \sqrt{1^2 + 1^2 + 3^2} = \sqrt{11}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Trong không gian $Oxyz$, cho hai vectơ $\vec{u} = (3; 1; 1)$ và $\vec{v} = (1; 2; -2)$. Vectơ nào dưới đây vuông góc với cả hai vectơ $\vec{u}$ và $\vec{v}$?
+	\choice
+	{$(4; 7; 5)$.}
+	{$(4; -7; 5)$.}
+	{$(-4; 5; 7)$.}
+	{\True $(-4; 7; 5)$.}
+	\loigiai{
+		Xét vectơ $\vec{w} = (-4; 7; 5)$, ta có $\vec{w}\cdot\vec{u} = -12 + 7 + 5 = 0$ và $\vec{w}\cdot\vec{v} = -4 + 14 - 10 = 0$.\\
+		Vậy vectơ $(-4; 7; 5)$ vuông góc với cả hai vectơ $\vec{u}$ và $\vec{v}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Trong không gian $Oxyz$, cho $\vec{u} = \vec{i} + 3\vec{j} - 2\vec{k}$ và $\vec{v} = (2;-1;1)$. Giá trị của $\vec{u}\cdot\vec{v}$ bằng
+	\choice
+	{$2$.}
+	{\True $-3$.}
+	{$1$.}
+	{$5\sqrt{2}$.}
+	\loigiai{
+		Ta có $\vec{u} = (1;3;-2)$ nên $\vec{u}\cdot\vec{v} = 1\cdot 2 + 3\cdot(-1) + (-2)\cdot 1 = -3$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Trong không gian $Oxyz$, số đo góc giữa hai vectơ $\vec{a} = (-2;-1;2)$ và $\vec{b} = (0;1;-1)$ là
+	\choice
+	{$45^\circ$.}
+	{$60^\circ$.}
+	{\True $135^\circ$.}
+	{$90^\circ$.}
+	\loigiai{
+		Ta có $\cos(\vec{a}, \vec{b}) = \dfrac{\vec{a} \cdot \vec{b}}{|\vec{a}| \cdot |\vec{b}|} = \dfrac{-2 \cdot 0 + (-1) \cdot 1 + 2 \cdot (-1)}{\sqrt{(-2)^2 + (-1)^2 + 2^2} \cdot \sqrt{0^2 + 1^2 + (-1)^2}} = \dfrac{-3}{\sqrt{9} \cdot \sqrt{2}} = -\dfrac{1}{\sqrt{2}}$.\\
+		Suy ra $(\vec{a}, \vec{b}) = 135^\circ$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Cho hai vectơ $\vec{a} = (1;-2;3)$, $\vec{b} = (-2;1;2)$. Khi đó, tích vô hướng $(\vec{a} + \vec{b}) \cdot \vec{b}$ bằng
+	\choice
+	{\True $11$.}
+	{$10$.}
+	{$12$.}
+	{$2$.}
+	\loigiai{
+		Ta có $\vec{a} + \vec{b} = (1 + (-2); -2 + 1; 3 + 2) = (-1;-1;5)$.\\
+		Khi đó, tích vô hướng của hai vectơ là
+		\[
+			(\vec{a} + \vec{b}) \cdot \vec{b} = (-1)\cdot(-2) + (-1)\cdot 1 + 5\cdot 2 = 2 - 1 + 10 = 11.
+		\]
+		Vậy $(\vec{a} + \vec{b}) \cdot \vec{b} = 11$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Trong không gian $Oxyz$, cho ba điểm $M(2;3;-1)$, $N(-1;1;1)$, $P(1;m-1;2)$. Giá trị của $m$ để tam giác $MNP$ vuông tại $N$ là
+	\choice
+	{$m = -6$}
+	{\True $m = 0$}
+	{$m = 6$}
+	{$m = 2$}
+	\loigiai{
+		Ta có $\overrightarrow{NM} = (3;2;-2)$, $\overrightarrow{NP} = (2;m-2;1)$.\\
+		Tam giác $MNP$ vuông tại $N$ khi $\overrightarrow{NM} \cdot \overrightarrow{NP} = 6 + 2(m-2) - 2 = 2m = 0$, tức là $m = 0$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Trong không gian $Oxyz$, cho điểm $M(1;-2;3)$. Khoảng cách từ điểm $M$ đến trục $Oy$ là
+	\choice
+	{$2$.}
+	{$\sqrt{7}$.}
+	{\True $\sqrt{10}$.}
+	{$3$.}
+	\loigiai{
+		Hình chiếu vuông góc của $M(1;-2;3)$ lên trục $Oy$ là $H(0;-2;0)$.\\
+		Ta có $\overrightarrow{HM} = (1;0;3)$, nên
+		\[
+			\mathrm{d}(M, Oy) = HM = \sqrt{1^2 + 0^2 + 3^2} = \sqrt{10}.
+		\]
+		Vậy khoảng cách từ $M$ đến trục $Oy$ là $\sqrt{10}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(3;2;-1)$, $B(1;1;1)$ và $C(0;3;3)$. Côsin của góc $\widehat{ABC}$ bằng
+	\choice
+	{$\dfrac{4}{9}$}
+	{$-\dfrac{2}{3}$}
+	{$-\dfrac{4}{3}$}
+	{\True $-\dfrac{4}{9}$}
+	\loigiai{
+		Ta có $\overrightarrow{BA} = (2;1;-2)$ và $\overrightarrow{BC} = (-1;2;2)$.\\
+		Suy ra $\overrightarrow{BA}\cdot\overrightarrow{BC} = 2\cdot(-1) + 1\cdot 2 + (-2)\cdot 2 = -4$, $|\overrightarrow{BA}| = 3$, $|\overrightarrow{BC}| = 3$.\\
+		Vậy $\cos\widehat{ABC} = \dfrac{\overrightarrow{BA}\cdot\overrightarrow{BC}}{|\overrightarrow{BA}|\cdot|\overrightarrow{BC}|} = -\dfrac{4}{9}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Trong không gian $Oxyz$, cho hình vuông $ABCD$ có $B(3;0;8)$ và $D(-5;-4;0)$. Độ dài cạnh của hình vuông đã cho bằng
+	\choice
+	{$6$.}
+	{$12$.}
+	{$5\sqrt{2}$.}
+	{\True $6\sqrt{2}$.}
+	\loigiai{
+		Ta có $\overrightarrow{BD} = (-5-3; -4-0; 0-8) = (-8;-4;-8)$.\\
+		Độ dài đường chéo $BD$ của hình vuông là
+		\[BD = \sqrt{(-8)^2 + (-4)^2 + (-8)^2} = \sqrt{64 + 16 + 64} = \sqrt{144} = 12.\]
+		Vì $ABCD$ là hình vuông nên cạnh của hình vuông là $a = \dfrac{BD}{\sqrt{2}} = \dfrac{12}{\sqrt{2}} = 6\sqrt{2}$.
+	}
+\end{ex}
+
 \begin{ex}%[2H2H3-3][Nguồn: Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124]
 	Trong không gian $Oxyz$, cho ba điểm $A(1;2;-1)$, $B(3;1;1)$ và $C(-2;6;-1)$. Côsin của góc giữa hai vectơ $\overrightarrow{AB}$ và $\overrightarrow{AC}$ bằng
 	\choice
@@ -378,7 +531,7 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (8 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (17 câu) ----------
 \begin{ex}%[2H2H3-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
 	Trong không gian hệ tọa độ $Oxyz$ cho tam giác $ABC$ có $A(1; -2; 0)$, $B(2; 1; -2)$, $C(0; 3; 4)$.
 	\choiceTF
@@ -439,6 +592,71 @@
 			\itemch Đúng. $D = A + C - B = (3+2-1; -1+3-1; 2+5-(-1)) = (4;1;8)$.
 			\itemch Sai. Trọng tâm tam giác $ABC$ là $G(2;1;2)$, có $GA^2 = 5$, $GB^2 = 10$, $GC^2 = 13 \Rightarrow GA^2+GB^2+GC^2 = 28$.\\
 			Vì $M \in (Oxy)$ nên $MG_{\min} = 2$, suy ra $\min(MA^2+MB^2+MC^2) = 3\cdot 2^2 + 28 = 40 \neq 28$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Trong không gian $Oxyz$, cho hình chóp tứ giác đều $S.ABCD$ có đáy $ABCD$ là hình vuông tâm $O(0;0;0)$ nằm trên mặt phẳng $(Oxy)$, đỉnh $S$ thuộc tia $Oz$. Biết $A(-3;-3;0)$, $B(3;-3;0)$ và $S(0;0;6)$. Xét tính đúng sai của các khẳng định sau.
+	\choiceTF
+	{\True $\overrightarrow{SA} + \overrightarrow{SC} = \overrightarrow{SB} + \overrightarrow{SD}$.}
+	{\True Tọa độ đỉnh $D$ là $D(-3;3;0)$.}
+	{Gọi $M$ là trung điểm của cạnh $SC$ và $G$ là trọng tâm của tam giác $SCD$. Toạ độ của hai điểm này là $M\left(\dfrac{3}{2};\dfrac{3}{2};3\right)$ và $G(2;2;2)$.}
+	{\True Gọi $H(x_0;y_0;z_0)$ là điểm thuộc mặt phẳng đáy $(ABCD)$ sao cho biểu thức $T = \left|\overrightarrow{HS} + 2\overrightarrow{HM} - 4\overrightarrow{HG}\right|$ đạt giá trị nhỏ nhất. Khi đó: $x_0 + 3y_0 + z_0 = 12$.}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+				\coordinate (O) at (0,0);
+				\coordinate (A) at (-1.1,0.85);
+				\coordinate (B) at (-3.2,-0.85);
+				\coordinate (C) at (1.1,-0.85);
+				\coordinate (D) at (3.2,0.85);
+				\coordinate (S) at (0,3.8);
+				\coordinate (M) at (0.55,1.475);
+				\coordinate (K) at (2.15,0);
+				\coordinate (G) at (1.433,1.267);
+				\coordinate (H) at (4.6,0.85);
+				\coordinate (I) at (4.6,-1.65);
+				% Các nét đứt
+				\draw[dashed] (A) -- (B) (A) -- (D) (A) -- (S) (A) -- (C) (B) -- (D) (S) -- (O);
+				% Các nét liền
+				\draw (B) -- (C) -- (D) -- (S) -- (B) (S) -- (C) (S) -- (K) (M) -- (G);
+				% Hệ trục tọa độ
+				\draw[->] (O) -- (-1.9,-1.47) node[below left]{$x$};
+				\draw[->] (K) -- (5.1,0) node[below right]{$y$};
+				\draw[dashed] (O) -- (K);
+				\draw[->] (S) -- (0,4.7) node[left]{$z$};
+				% Đường vuông góc H, I
+				\draw (D) -- (H) -- (I);
+				\draw (4.4,0.85) -- (4.4,0.65) -- (4.6,0.65);
+				\fill (I) circle (1.3pt);
+				% Nhãn điểm
+				\node[above right] at (S) {$S$};
+				\node[above left] at (A) {$A$};
+				\node[below left] at (B) {$B$};
+				\node[below] at (C) {$C$};
+				\node[above] at (D) {$D$};
+				\node[below left] at (O) {$O$};
+				\node[above right] at (M) {$M$};
+				\node[right] at (G) {$G$};
+				\node[below right] at (K) {$K$};
+				\node[above] at (H) {$H$};
+				\node[right] at (I) {$I(-3;5;-4)$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{itemchoice}
+			\itemch Đúng. $O$ là trung điểm của $AC$ và $BD$ nên $\overrightarrow{SA} + \overrightarrow{SC} = 2\overrightarrow{SO}$ và $\overrightarrow{SB} + \overrightarrow{SD} = 2\overrightarrow{SO}$. Do đó $\overrightarrow{SA} + \overrightarrow{SC} = \overrightarrow{SB} + \overrightarrow{SD}$.
+			\itemch Đúng. Vì $O$ là tâm hình vuông $ABCD$ nên $O$ là trung điểm của $AC$ và $BD$.\\
+			Suy ra $C(2 \cdot 0 - (-3); 2 \cdot 0 - (-3); 0) = (3;3;0)$ và $D(2 \cdot 0 - 3; 2 \cdot 0 - (-3); 0) = (-3;3;0)$.
+			\itemch Sai. Ta có $S(0;0;6)$, $C(3;3;0)$, $D(-3;3;0)$ nên
+			\[M\left(\dfrac{0+3}{2}; \dfrac{0+3}{2}; \dfrac{6+0}{2}\right) = \left(\dfrac{3}{2};\dfrac{3}{2};3\right), \qquad G\left(\dfrac{0+3-3}{3}; \dfrac{0+3+3}{3}; \dfrac{6+0+0}{3}\right) = (0;2;2).\]
+			\itemch Đúng. Gọi $I$ là điểm thỏa mãn $\overrightarrow{IS} + 2\overrightarrow{IM} - 4\overrightarrow{IG} = \vec{0}$. Vì $1 + 2 - 4 = -1 \neq 0$ nên
+			\[\overrightarrow{OI} = \dfrac{\overrightarrow{OS} + 2\overrightarrow{OM} - 4\overrightarrow{OG}}{1+2-4} = -\left(\overrightarrow{OS} + 2\overrightarrow{OM} - 4\overrightarrow{OG}\right).\]
+			Ta có $\overrightarrow{OS} + 2\overrightarrow{OM} - 4\overrightarrow{OG} = (0+3-0; 0+3-8; 6+6-8) = (3;-5;4)$ nên $I(-3;5;-4)$.\\
+			Với mọi điểm $H$ ta có
+			\[\overrightarrow{HS} + 2\overrightarrow{HM} - 4\overrightarrow{HG} = (1+2-4)\overrightarrow{HI} + \overrightarrow{IS} + 2\overrightarrow{IM} - 4\overrightarrow{IG} = -\overrightarrow{HI}.\]
+			Suy ra $T = HI$. Do $H$ thuộc mặt phẳng $(ABCD)$, tức mặt phẳng $(Oxy)$, nên $T$ nhỏ nhất khi $H$ là hình chiếu vuông góc của $I$ trên mặt phẳng $(Oxy)$, tức $H(-3;5;0)$.\\
+			Khi đó $x_0 + 3y_0 + z_0 = -3 + 3 \cdot 5 + 0 = 12$.
 		\end{itemchoice}
 	}
 \end{ex}
@@ -511,6 +729,471 @@
 	}
 \end{ex}
 
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Một chiếc trực thăng $H$ cất cánh từ một sân bay. Xét hệ trục tọa độ $Oxyz$ có gốc tọa độ $O$ là chân tháp điều khiển sân bay; trục $Ox$ là hướng đông, trục $Oy$ là hướng bắc và trục $Oz$ là trục thẳng đứng, đơn vị trên mỗi trục là kilômét. Trực thăng cất cánh từ điểm $G$ trên mặt đất. Vị trí của trực thăng tại thời điểm $t$ phút sau khi cất cánh ($t \ge 0$) có tọa độ là $M\left(1+t; \dfrac{1}{2}+2t; 2t\right)$. Một hòn đảo ở vị trí $D(150; 115; 0)$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			\coordinate (G) at (2.4,0.1);
+			\coordinate (F) at (3.7,0.1);
+			\coordinate (H) at (3.7,2.4);
+			\coordinate (D) at (6.3,0.15);
+			% Các trục tọa độ
+			\draw[->] (-2.2,0.85) -- (2.5,-1.0) node[below]{$x\text{ (Đ)}$};
+			\draw[->] (O) -- (4.8,1.8) node[right]{$y\text{ (B)}$};
+			\draw[->] (O) -- (0,2.5) node[left]{$z$};
+			% Tháp điều khiển đơn giản tại O
+			\draw[fill=cyan!15, draw=cyan!60!black] (-0.12,0) -- (0.12,0) -- (0.09,0.65) -- (-0.09,0.65) -- cycle;
+			\draw[fill=cyan!25, draw=cyan!60!black] (-0.15,0.65) -- (0.15,0.65) -- (0.12,0.82) -- (-0.12,0.82) -- cycle;
+			\node[below left] at (O) {$O$};
+			% Quỹ đạo bay và hình chiếu
+			\draw[thick] (G) -- (H);
+			\draw[dashed] (G) -- (4.6,0.1);
+			\draw[dashed] (H) -- (F);
+			% Ký hiệu góc vuông tại F và góc theta tại G
+			\draw (F) ++(-0.18,0) -- ++(0,0.18) -- ++(0.18,0);
+			\draw (G) ++(0.45,0) arc (0:60.5:0.45);
+			\node at (2.98,0.32) {$\theta$};
+			% Các điểm G, F, H, D
+			\fill (G) circle (1.4pt) node[left]{$G$};
+			\fill (F) circle (1.4pt) node[below]{$F$};
+			\fill (H) circle (1.6pt);
+			\node[left] at (3.35,2.38) {$H$};
+			\fill[red!70!black] (D) circle (1.6pt) node[below right, black]{$D$};
+			% Biểu tượng trực thăng đơn giản tại H
+			\draw[thick] (3.2,2.62) -- (4.2,2.62);
+			\draw (3.7,2.4) -- (3.7,2.62);
+			\draw[fill=blue!20, draw=blue!60!black] (3.7,2.4) ellipse (0.28 and 0.12);
+			\draw[thick] (3.98,2.4) -- (4.45,2.45) -- (4.5,2.58);
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Gọi $M_1, M_2$ lần lượt là vị trí của trực thăng sau $1$ phút và sau $2$ phút kể từ lúc cất cánh. Khi đó $\overrightarrow{GM_2} = 2\overrightarrow{GM_1}$.}
+	{Tọa độ của vectơ $\overrightarrow{MD}$ là $\left(149-t; \dfrac{129}{2}-2t; -2t\right)$.}
+	{\True Gọi $M_6$ là vị trí của trực thăng sau $6$ phút và $N$ là điểm trên đoạn $GM_6$ sao cho $GN = 2NM_6$. Tọa độ của điểm $N$ là $(5; 8{,}5; 8)$.}
+	{Máy bay $H$ bay đến vị trí $M_0(x_0; y_0; z_0)$ thì khoảng cách từ máy bay đến $D$ là nhỏ nhất. Khi đó $20(x_0 + y_0 + z_0) = 4320$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Tại $t = 0$ ta có $G\left(1; \dfrac{1}{2}; 0\right)$; tại $t = 1$ ta có $M_1\left(2; \dfrac{5}{2}; 2\right)$; tại $t = 2$ ta có $M_2\left(3; \dfrac{9}{2}; 4\right)$.\\
+			Suy ra $\overrightarrow{GM_1} = (1;2;2)$ và $\overrightarrow{GM_2} = (2;4;4)$. Do đó $\overrightarrow{GM_2} = 2\overrightarrow{GM_1}$.
+			\itemch Sai. Ta có tọa độ điểm $D(150; 115; 0)$ và $M\left(1+t; \dfrac{1}{2}+2t; 2t\right)$.\\
+			Vectơ $\overrightarrow{MD} = \left(150 - (1+t); \; 115 - \left(\dfrac{1}{2}+2t\right); \; 0 - 2t\right) = \left(149 - t; \; \dfrac{229}{2} - 2t; \; -2t\right)$.\\
+			Kết quả này khác với tọa độ trong mệnh đề.
+			\itemch Đúng. Ta có $G(1; 0{,}5; 0)$ và $M_6(7; 12{,}5; 12)$ nên $\overrightarrow{GM_6} = (6; 12; 12)$.\\
+			Vì $N$ thuộc đoạn $GM_6$ và $GN = 2NM_6$ nên $\overrightarrow{GN} = \dfrac{2}{3}\overrightarrow{GM_6} = (4; 8; 8)$.\\
+			Suy ra $N(1+4; \; 0{,}5+8; \; 0+8)$, tức là $N(5; 8{,}5; 8)$.
+			\itemch Sai. Bình phương khoảng cách từ $M$ đến $D$ là
+			\[MD^2 = (149 - t)^2 + \left(\dfrac{229}{2} - 2t\right)^2 + (-2t)^2 = 9t^2 - 756t + 149^2 + \dfrac{229^2}{4}.\]
+			Khoảng cách $MD$ nhỏ nhất khi biểu thức bậc hai đạt giá trị nhỏ nhất, tức là tại $t = -\dfrac{-756}{2\cdot 9} = 42$.\\
+			Khi $t = 42$, tọa độ của máy bay là $x_0 = 1 + 42 = 43$, $y_0 = \dfrac{1}{2} + 2\cdot 42 = \dfrac{169}{2}$, $z_0 = 2\cdot 42 = 84$.\\
+			Suy ra $20(x_0 + y_0 + z_0) = 20\left(43 + \dfrac{169}{2} + 84\right) = 20 \cdot \dfrac{423}{2} = 4230 \neq 4320$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Một nhà kho có nền $ABFE$ là hình chữ nhật với mái nghiêng, chiều dài $AE = 30\text{ m}$, chiều rộng $AB = 10\text{ m}$, chiều cao $BC = 15\text{ m}$ và $AD = 20\text{ m}$. Xét hệ trục tọa độ $Oxyz$, mặt phẳng $(Oxy)$ trùng với mặt đất. Ở đó $A(0;0;0)$, $E(30;0;0)$, $B(0;10;0)$, $D(0;0;20)$ và $Q(10;30;0)$ (như hình vẽ).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.58, >=stealth, font=\footnotesize]
+			% Hệ tọa độ chiếu: x -> (-0.11, -0.11), y -> (0.16, 0), z -> (0, 0.14)
+			% A(0,0,0), E(30,0,0), B(0,10,0), F(30,10,0), D(0,0,20), H(30,0,20), C(0,10,15), G(30,10,15)
+			% Q(10,30,0), S(10,30,32)
+			\coordinate (A) at (0,0);
+			\coordinate (E) at (-3.3,-2.7);
+			\coordinate (B) at (2.0,0);
+			\coordinate (F) at (-1.3,-2.7);
+			\coordinate (D) at (0,3.6);
+			\coordinate (H) at (-3.3,0.9);
+			\coordinate (C) at (2.0,2.7);
+			\coordinate (G) at (-1.3,0.0);
+			\coordinate (Qx) at (-1.1,-0.9);
+			\coordinate (Q) at (4.9,-0.9);
+			\coordinate (S) at (4.9,4.9);
+			% Tô mái nghiêng DCGH
+			\fill[gray!35] (D) -- (C) -- (G) -- (H) -- cycle;
+			% Các nét đứt bên trong
+			\draw[dashed] (A) -- (E);
+			\draw[dashed] (A) -- (B);
+			\draw[dashed] (A) -- (D);
+			\draw[dashed] (Qx) -- (Q);
+			% Các cạnh thấy của nhà kho
+			\draw[thick] (E) -- (F) -- (B) -- (C) -- (D) -- (H) -- (E);
+			\draw[thick] (H) -- (G) -- (C) (G) -- (F);
+			% Trục tọa độ kéo dài
+			\draw[->] (E) -- (-4.2,-3.45) node[below]{$x$};
+			\draw[->] (B) -- (4.2,0) node[below]{$y$};
+			\draw[->] (D) -- (0,5.0) node[right]{$z$};
+			% Ăng ten QS
+			\draw[thick] (Q) -- (S);
+			% Nhãn điểm
+			\node[above right] at (A) {$A$};
+			\node[left] at (E) {$E$};
+			\node[above right] at (B) {$B$};
+			\node[below right] at (F) {$F$};
+			\node[above right] at (D) {$D$};
+			\node[left] at (H) {$H$};
+			\node[above right] at (C) {$C$};
+			\node[right] at (G) {$G$};
+			\node[below right] at (Q) {$Q$};
+			\node[right] at (S) {$S$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{$\overrightarrow{EA} + \overrightarrow{EF} = \overrightarrow{AF}$}
+	{Tọa độ điểm $G(30;10;20)$}
+	{\True Điểm $K$ thỏa mãn $\overrightarrow{KA} + 2\overrightarrow{KB} + 3\overrightarrow{KC} = \vec{0}$ có tọa độ là $\left(0;\dfrac{25}{3};\dfrac{15}{2}\right)$}
+	{\True Tại điểm $Q$ dựng một ăng ten cao $32\text{ m}$ vuông góc với mặt đất (ăng ten là điểm $S$ trong hình vẽ). Nếu có một người leo lên mái nhà thì khoảng cách xa nhất từ người đó đến ăng ten bằng $38\text{ m}$}
+	\loigiai{
+		Dựa vào giả thiết, ta có $A(0;0;0)$, $B(0;10;0)$, $E(30;0;0)$, $D(0;0;20)$, $C(0;10;15)$, $F(30;10;0)$, $H(30;0;20)$, $G(30;10;15)$.
+		\begin{itemchoice}
+			\itemch Sai. Nền $ABFE$ là hình chữ nhật nên theo quy tắc hình bình hành, $\overrightarrow{EA} + \overrightarrow{EF} = \overrightarrow{EB}$.
+			\itemch Sai. Ta có $\overrightarrow{CG} = \overrightarrow{DH} \Rightarrow G(30;10;15)$. Tọa độ trong mệnh đề là $(30;10;20)$ nên sai.
+			\itemch Đúng. Ta có $A(0;0;0)$, $B(0;10;0)$, $C(0;10;15)$. Từ $\overrightarrow{KA} + 2\overrightarrow{KB} + 3\overrightarrow{KC} = \vec{0}$ suy ra
+			\[\overrightarrow{OK} = \dfrac{\overrightarrow{OA} + 2\overrightarrow{OB} + 3\overrightarrow{OC}}{6}.\]
+			Do đó $x_K = 0$, $y_K = \dfrac{0 + 2 \cdot 10 + 3 \cdot 10}{6} = \dfrac{25}{3}$, $z_K = \dfrac{0 + 2 \cdot 0 + 3 \cdot 15}{6} = \dfrac{15}{2}$.\\
+			Vậy $K\left(0;\dfrac{25}{3};\dfrac{15}{2}\right)$.
+			\itemch Đúng. Khoảng cách từ điểm tùy ý $M(x;y;z)$ thuộc mái nhà $(DCGH)$ đến $S(10;30;32)$ là độ dài đoạn $SM$.\\
+			Do $SM$ đạt giá trị lớn nhất khi $M$ là một trong các đỉnh của đa giác, ta xét các đỉnh:
+			\begin{align*}
+				SD^2 &= (0 - 10)^2 + (0 - 30)^2 + (20 - 32)^2 = 1144,\\
+				SH^2 &= (30 - 10)^2 + (0 - 30)^2 + (20 - 32)^2 = 1444 \Rightarrow SH = 38,\\
+				SC^2 &= (0 - 10)^2 + (10 - 30)^2 + (15 - 32)^2 = 789,\\
+				SG^2 &= (30 - 10)^2 + (10 - 30)^2 + (15 - 32)^2 = 1089.
+			\end{align*}
+			Khoảng cách lớn nhất là $SH = 38\text{ (m)}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Tại một điểm cao ở khu vực leo núi có một trung tâm điều hành trạm cứu hộ, trung tâm có cột ăngten đặt thiết bị thu phát vô tuyến và radar phục vụ giám sát, nhận tín hiệu cầu cứu và phát thông tin cần thiết đến trực thăng. Hệ $Oxyz$ được thiết lập như hình vẽ (đơn vị mét).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			\draw[->] (-2.4,0) node[left]{Tây} -- (2.4,0) node[above]{$y$} node[right]{Đông};
+			\draw[->] (1.2,1.2) node[above right]{Bắc} -- (-1.2,-1.2) node[above left]{$x$} node[below]{Nam};
+			\draw[->] (0,0) -- (0,3.2) node[right]{$z$};
+			\fill[gray!80] (-0.42,0) rectangle (0.42,0.55);
+			\draw[thick] (0,0.55) -- (0,2.55);
+			\fill (0,2.55) circle (2pt);
+			\node[below right] at (0,0) {$O$};
+		\end{tikzpicture}
+	\end{center}
+	Trực thăng cứu hộ đang ở vị trí $H$ cách trạm cứu hộ $20\text{ m}$ về hướng Nam, $30\text{ m}$ về hướng Tây và cao hơn trạm cứu hộ $100\text{ m}$. Một nhóm người leo núi phát tín hiệu cầu cứu tại vị trí $N(-300; 200; -30)$. Xét tính đúng sai của các khẳng định sau (trạm cứu hộ đặt tại gốc tọa độ $O$).
+	\choiceTF
+	{$\overrightarrow{HN} = \overrightarrow{OH} - \overrightarrow{ON}$.}
+	{\True Tọa độ vị trí của trực thăng cứu hộ là $H(20; -30; 100)$.}
+	{\True Trực thăng bay thẳng từ $H$ đến $N$. Khi đi được $\dfrac{1}{4}$ quãng đường, trực thăng ở vị trí có tọa độ $(-60; 27{,}5; 67{,}5)$.}
+	{\True Trạm cứu hộ xác định vectơ vận tốc gió là $(10; 5; 1)\text{ m/s}$, yêu cầu trực thăng sau $3$ phút đến được vị trí $N$. Trực thăng cần thiết lập vận tốc riêng có tọa độ $\left(-\dfrac{106}{9}; -\dfrac{67}{18}; -\dfrac{31}{18}\right)\text{ m/s}$ để đảm bảo đến đúng nơi, đúng thời gian theo yêu cầu.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Theo quy tắc hiệu, $\overrightarrow{HN} = \overrightarrow{ON} - \overrightarrow{OH}$.
+			\itemch Đúng. Trực thăng cách trạm $20\text{ m}$ về hướng Nam (chiều dương $Ox$) $\Rightarrow x = 20$.\\
+			Cách $30\text{ m}$ về hướng Tây (chiều âm $Oy$) $\Rightarrow y = -30$.\\
+			Cao $100\text{ m}$ so với trạm $\Rightarrow z = 100$.\\
+			Vậy tọa độ của trực thăng là $H(20; -30; 100)$.
+			\itemch Đúng. Ta có $\overrightarrow{HN} = (-300 - 20; 200 - (-30); -30 - 100) = (-320; 230; -130)$.\\
+			Gọi $P$ là vị trí của trực thăng khi đi được $\dfrac{1}{4}$ quãng đường thì $\overrightarrow{HP} = \dfrac{1}{4}\overrightarrow{HN} = (-80; 57{,}5; -32{,}5)$.\\
+			Suy ra $P(20 - 80; -30 + 57{,}5; 100 - 32{,}5)$, tức là $P(-60; 27{,}5; 67{,}5)$.
+			\itemch Đúng. Thời gian $3\text{ phút} = 180\text{ giây}$.\\
+			Vận tốc tổng hợp của trực thăng (gồm vận tốc riêng và vận tốc gió) để đến đúng nơi là
+			\[
+				\vec{v} = \dfrac{1}{180}\cdot\overrightarrow{HN} = \left(-\dfrac{320}{180}; \dfrac{230}{180}; -\dfrac{130}{180}\right) = \left(-\dfrac{16}{9}; \dfrac{23}{18}; -\dfrac{13}{18}\right)\text{ m/s}.
+			\]
+			Ta có $\vec{v} = \vec{v}_t + \vec{v}_g$, trong đó $\vec{v}_g = (10; 5; 1)$ là vận tốc gió.\\
+			Suy ra vận tốc riêng của trực thăng là
+			\[
+				\vec{v}_t = \vec{v} - \vec{v}_g = \left(-\dfrac{16}{9} - 10; \dfrac{23}{18} - 5; -\dfrac{13}{18} - 1\right) = \left(-\dfrac{106}{9}; -\dfrac{67}{18}; -\dfrac{31}{18}\right)\text{ m/s}.
+			\]
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Hai chiếc flycam được điều khiển cùng bay lên tại một địa điểm. Sau một thời gian bay, chiếc flycam thứ nhất cách mặt đất $5\text{ m}$, cách điểm xuất phát $6\text{ m}$ về phía Đông và $3\text{ m}$ về phía Nam. Chiếc flycam thứ hai cách mặt đất $5\text{ m}$, cách điểm xuất phát $2\text{ m}$ về phía Bắc và $4\text{ m}$ về phía Tây. Chọn hệ trục tọa độ $Oxyz$ với gốc $O$ đặt tại điểm xuất phát của hai chiếc flycam, mặt phẳng $(Oxy)$ trùng với mặt đất có trục $Ox$ hướng về phía Đông, trục $Oy$ hướng về phía Nam và trục $Oz$ hướng thẳng đứng lên trời, đơn vị đo theo mét.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			% Mặt đất (Oxy) dạng hình bình hành xanh lá nhạt
+			\fill[green!45!olive!55] (-4.0,-1.5) -- (2.6,-1.5) -- (4.8,1.0) -- (-1.8,1.0) -- cycle;
+			% Hệ trục tọa độ Oxyz: Ox sang phải, Oy chéo xuống trái, Oz lên trên
+			\coordinate (O) at (0,0);
+			\draw[->] (O) -- (3.8,0) node[below]{$x$};
+			\draw[->] (O) -- (-1.5,-1.7) node[left]{$y$};
+			\draw[->] (O) -- (0,3.2) node[right]{$z$};
+			\node[below right] at (0,-0.02) {$O$};
+			\fill (O) circle (1.5pt);
+			% Điểm A(6;3;5) -> vẽ tỉ lệ: x=2.6, y=1.0 -> chiếu xuống (-0.6,-0.7) -> A1=(2.0,-0.7), A=(2.0,1.6)
+			\coordinate (Ax) at (2.6,0);
+			\coordinate (Ay) at (-0.6,-0.7);
+			\coordinate (A1) at (2.0,-0.7);
+			\coordinate (A) at (2.0,1.6);
+			\draw[dashed] (Ax) -- (A1) -- (Ay);
+			\draw[dashed] (A1) -- (A);
+			\fill (A) circle (1.6pt) node[right]{$A$};
+			% Điểm B(-4;-2;5) -> vẽ tỉ lệ: x=-2.0, y=-0.7 -> chiếu lên (+0.45,+0.55) -> B1=(-1.55,0.55), B=(-1.55,2.85)
+			\coordinate (Bx) at (-2.0,0);
+			\coordinate (By) at (0.45,0.55);
+			\coordinate (B1) at (-1.55,0.55);
+			\coordinate (B) at (-1.55,2.85);
+			\draw[dashed] (O) -- (Bx) -- (B1) -- (By) -- (O);
+			\draw[dashed] (B1) -- (B);
+			\fill (B) circle (1.6pt) node[right]{$B$};
+			% Biểu tượng flycam đơn giản phía trên A và B
+			\begin{scope}[shift={(A)}, yshift=5pt, scale=0.45]
+				\draw[thick, fill=gray!60] (-0.4,-0.08) rectangle (0.4,0.08);
+				\draw[thick] (-0.9,0.22) -- (-0.3,0.05) (0.9,0.22) -- (0.3,0.05);
+				\draw[thick] (-1.2,0.24) -- (-0.6,0.24) (0.6,0.24) -- (1.2,0.24);
+			\end{scope}
+			\begin{scope}[shift={(B)}, yshift=5pt, scale=0.45]
+				\draw[thick, fill=gray!60] (-0.4,-0.08) rectangle (0.4,0.08);
+				\draw[thick] (-0.9,0.22) -- (-0.3,0.05) (0.9,0.22) -- (0.3,0.05);
+				\draw[thick] (-1.2,0.24) -- (-0.6,0.24) (0.6,0.24) -- (1.2,0.24);
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	Gọi $A$, $B$ lần lượt là vị trí của chiếc flycam thứ nhất và thứ hai.
+	\choiceTF
+	{\True Gọi $A_1$, $B_1$ lần lượt là hình chiếu vuông góc của $A$, $B$ trên mặt đất. Khi đó $\overrightarrow{AA_1} = \overrightarrow{BB_1}$.}
+	{Tọa độ của chiếc flycam thứ hai là $B(-2;-4;5)$.}
+	{\True Điểm $C$ sao cho $OACB$ là hình bình hành có tọa độ là $(2;1;10)$.}
+	{\True Người điều khiển đứng tại $O$ quan sát hai chiếc flycam. Góc $\widehat{AOB}$ (làm tròn đến hàng đơn vị của độ) bằng $95^\circ$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Hai flycam cùng cách mặt đất $5\text{ m}$ nên $AA_1 = BB_1 = 5$.\\
+			Hai vectơ $\overrightarrow{AA_1}$, $\overrightarrow{BB_1}$ cùng vuông góc với mặt đất và cùng hướng xuống dưới nên chúng cùng hướng. Do đó $\overrightarrow{AA_1} = \overrightarrow{BB_1}$.
+			\itemch Sai. Flycam thứ hai cách điểm xuất phát $2\text{ m}$ về phía Bắc (ngược hướng Nam nên $y_B = -2$), $4\text{ m}$ về phía Tây (ngược hướng Đông nên $x_B = -4$) và cách mặt đất $5\text{ m}$ ($z_B = 5$). Suy ra tọa độ của flycam thứ hai là $B(-4;-2;5)$.
+			\itemch Đúng. Ta có $A(6;3;5)$, $B(-4;-2;5)$. Tứ giác $OACB$ là hình bình hành khi và chỉ khi $\overrightarrow{OC} = \overrightarrow{OA} + \overrightarrow{OB} = (2;1;10)$. Vậy $C(2;1;10)$.
+			\itemch Đúng. Ta có $\overrightarrow{OA} = (6;3;5)$, $\overrightarrow{OB} = (-4;-2;5)$ nên
+			$$\cos\widehat{AOB} = \dfrac{6\cdot(-4) + 3\cdot(-2) + 5\cdot 5}{\sqrt{6^2+3^2+5^2}\cdot\sqrt{(-4)^2+(-2)^2+5^2}} = \dfrac{-5}{\sqrt{70}\cdot\sqrt{45}} \approx -0{,}089.$$
+			Suy ra $\widehat{AOB} \approx 95^\circ$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Với hệ trục tọa độ $Oxyz$ (đơn vị: mét) sao cho $O$ nằm trên mặt nước, mặt phẳng $(Oxy)$ là mặt nước, trục $Oz$ hướng lên trên, một con chim bói cá đang ở vị trí cách mặt nước $2\text{ m}$, cách mặt phẳng $(Oxz)$, $(Oyz)$ lần lượt là $3\text{ m}$ và $1\text{ m}$ phóng thẳng xuống vị trí con cá, biết con cá cách mặt nước $50\text{ cm}$, cách mặt phẳng $(Oxz)$, $(Oyz)$ lần lượt là $1\text{ m}$ và $1{,}5\text{ m}$. Gọi $A$ là vị trí con cá, $C$ là vị trí con chim bói cá, điểm $B$ là điểm lúc chim bói cá vừa tiếp xúc với mặt nước như hình vẽ.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			\draw[->] (O) -- (-2.1,-2.1) node[left]{$x$};
+			\draw[->] (O) -- (3.3,0) node[right]{$y$};
+			\draw[->] (O) -- (0,3.3) node[left]{$z$};
+			\node[above left] at (O) {$O$};
+			\coordinate (C) at (2.6,2.8);
+			\coordinate (B) at (1.2,-0.65);
+			\coordinate (A) at (0.65,-2.0);
+			% Gợn sóng trên mặt nước tại B
+			\draw[cyan!70!blue] (B) ellipse (0.32 and 0.09);
+			\draw[cyan!55!blue] (B) ellipse (0.58 and 0.16);
+			\draw[cyan!40!blue] (B) ellipse (0.85 and 0.23);
+			% Đường bay CA
+			\draw[thick] (C) -- (B);
+			\draw[dashed] (B) -- (A);
+			\fill (C) circle (1.6pt) node[right]{$C$};
+			\fill (B) circle (1.6pt) node[left]{$B$};
+			\fill (A) circle (1.6pt) node[left]{$A$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Hai vectơ $\overrightarrow{BA}$ và $\overrightarrow{BC}$ ngược hướng.}
+	{$A(1{,}5; 1; 0{,}5)$.}
+	{\True Toạ độ của điểm $B$ là $(1{,}4; 1{,}4; 0)$.}
+	{\True Góc giữa đường bay $CA$ của chim bói cá và phương thẳng đứng (làm tròn đến hàng phần mười của độ) bằng $39{,}5^\circ$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Chim bay thẳng từ $C$ đến $A$ và tiếp xúc mặt nước tại $B$ nên $B$ nằm giữa $A$ và $C$. Do đó hai vectơ $\overrightarrow{BA}$ và $\overrightarrow{BC}$ ngược hướng.
+			\itemch Sai. Khoảng cách từ con cá đến mặt phẳng $(Oyz)$ bằng $1{,}5$ nên $x_A = 1{,}5$.\\
+			Khoảng cách từ con cá đến mặt phẳng $(Oxz)$ bằng $1$ nên $y_A = 1$.\\
+			Khoảng cách từ con cá đến mặt nước bằng $0{,}5$ và cá ở dưới mặt nước nên $z_A = -0{,}5$.\\
+			Vậy $A(1{,}5; 1; -0{,}5)$.
+			\itemch Đúng. Ta có $A(1{,}5; 1; -0{,}5)$, $C(1; 3; 2)$ nên $\overrightarrow{AC} = (-0{,}5; 2; 2{,}5)$.\\
+			Vì $B$ thuộc đoạn $AC$ nên $\overrightarrow{AB} = k\overrightarrow{AC}$ với $0 < k < 1$. Vì $B$ nằm trên mặt nước nên $z_B = 0$, suy ra
+			\[0 - (-0{,}5) = 2{,}5k \Leftrightarrow k = \dfrac{1}{5}.\]
+			Do đó $\overrightarrow{AB} = (-0{,}1; 0{,}4; 0{,}5)$ và $B(1{,}4; 1{,}4; 0)$.
+			\itemch Đúng. Ta có $\overrightarrow{CA} = (0{,}5; -2; -2{,}5)$ và vectơ $\vec{v} = (0; 0; -1)$ hướng thẳng đứng xuống dưới.\\
+			Gọi $\alpha$ là góc giữa đường bay và phương thẳng đứng thì
+			\[\cos\alpha = \cos(\overrightarrow{CA}, \vec{v}) = \dfrac{2{,}5}{\sqrt{0{,}5^2 + (-2)^2 + (-2{,}5)^2} \cdot 1} = \dfrac{2{,}5}{\sqrt{10{,}5}} \approx 0{,}772.\]
+			Suy ra $\alpha \approx 39{,}5^\circ$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Một tháp trung tâm kiểm soát không lưu ở sân bay cao $80\text{ m}$ sử dụng ra đa có phạm vi theo dõi $500\text{ km}$ được đặt trên đỉnh tháp. Chọn hệ trục toạ độ $Oxyz$ có gốc $O$ trùng với vị trí chân tháp, mặt phẳng $(Oxy)$ trùng với mặt đất sao cho trục $Ox$ hướng về phía Tây, trục $Oy$ hướng về phía Nam, trục $Oz$ hướng thẳng đứng lên phía trên (đơn vị trên mỗi trục tính theo kilômét). Một máy bay tại vị trí $A$ cách mặt đất $10\text{ km}$, cách $300\text{ km}$ về phía Tây và $200\text{ km}$ về phía Nam so với tháp trung tâm kiểm soát không lưu.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\footnotesize]
+			% Hệ trục tọa độ Oxyz tại chân tháp
+			\draw[->] (0,0) -- (-1.9,-1.35) node[below left]{$x$};
+			\draw[->] (0,0) -- (3.2,0) node[right]{$y$};
+			\draw[->] (0,0) -- (0,4.5) node[above]{$z$};
+			% Thân tháp kiểm soát không lưu
+			\draw[fill=gray!18, draw=black!80] (-0.55,0) -- (-0.25,2.55) -- (0.25,2.55) -- (0.55,0) -- cycle;
+			\draw[black!60] (-0.18,0) -- (-0.08,2.55) (0.18,0) -- (0.08,2.55);
+			% Đế tháp
+			\draw[fill=gray!35, draw=black!80] (-0.62,0) rectangle (0.62,0.22);
+			% Tầng kỹ thuật & đài quan sát
+			\draw[fill=gray!30, draw=black!80] (-0.36,2.55) rectangle (0.36,2.85);
+			\draw[fill=gray!15, draw=black!80] (-0.36,2.85) -- (-0.55,3.35) -- (0.55,3.35) -- (0.36,2.85) -- cycle;
+			\draw[fill=gray!40, draw=black!80] (-0.60,3.35) rectangle (0.60,3.50);
+			% Trạm ra đa trên đỉnh tháp
+			\draw[fill=gray!25, draw=black!80] (-0.28,3.50) rectangle (0.28,3.70);
+			\draw[thick] (0,3.70) -- (0,3.95);
+			\fill (0,3.72) circle (1.5pt);
+			\node[below right] at (0.05,-0.02) {$O$};
+		\end{tikzpicture}
+	\end{center}
+	Xét tính đúng sai của các mệnh đề sau.
+	\choiceTF
+	{\True Gọi $R$ là vị trí đặt ra đa và $A_1$ là hình chiếu vuông góc của $A$ trên mặt đất. Khi đó $\overrightarrow{OR} \cdot \overrightarrow{OA_1} = 0$.}
+	{\True Vị trí $A$ có toạ độ $(300;200;10)$.}
+	{\True Cùng lúc đó có hai máy bay khác ở các vị trí $B(270;220;9)$ và $C(300;240;11)$. Trọng tâm của tam giác $ABC$ có toạ độ là $(290;220;10)$.}
+	{Từ vị trí $A$, máy bay giữ nguyên độ cao và bay thẳng về phía Tây với vận tốc $800\text{ km/h}$. Sau $10$ phút, máy bay đã ra khỏi phạm vi theo dõi của ra đa.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Tháp vuông góc với mặt đất nên $OR \perp OA_1$. Do đó $\overrightarrow{OR} \cdot \overrightarrow{OA_1} = 0$.
+			\itemch Đúng. Máy bay $A$ cách $300\text{ km}$ về phía Tây (chiều dương trục $Ox$), $200\text{ km}$ về phía Nam (chiều dương trục $Oy$) và cách mặt đất $10\text{ km}$ (chiều dương trục $Oz$) nên $A(300;200;10)$.
+			\itemch Đúng. Trọng tâm $G$ của tam giác $ABC$ có toạ độ
+			\[
+				G\left(\dfrac{300+270+300}{3}; \dfrac{200+220+240}{3}; \dfrac{10+9+11}{3}\right) = (290;220;10).
+			\]
+			\itemch Sai. Trong $10$ phút, máy bay bay được $800 \cdot \dfrac{10}{60} = \dfrac{400}{3}\text{ (km)}$ về phía Tây (chiều dương của trục $Ox$) nên đến vị trí $A'\left(300 + \dfrac{400}{3}; 200; 10\right) = \left(\dfrac{1300}{3}; 200; 10\right)$.\\
+			Ra đa đặt tại $R(0;0;0{,}08)$. Khoảng cách từ ra đa đến máy bay là
+			\[
+				RA' = \sqrt{\left(\dfrac{1300}{3}\right)^2 + 200^2 + (10 - 0{,}08)^2} \approx 477{,}4\text{ (km)}.
+			\]
+			Vì $477{,}4 < 500$ nên máy bay vẫn ở trong phạm vi theo dõi của ra đa.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Một tòa nhà $6$ tầng có dạng hình hộp chữ nhật $ABCD.MNPQ$. Trong đó, mặt sàn của tòa nhà là hình chữ nhật có kích thước $18\text{ m} \times 12\text{ m}$, mỗi tầng của tòa nhà cao bằng nhau và bằng $5\text{ m}$. Để định vị các vị trí trong tòa nhà, người ta đặt một hệ trục tọa độ $Oxyz$ như hình vẽ, với $A \equiv O$, mặt sàn tầng $1$ là mặt phẳng $(Oxy)$ và $1$ đơn vị trên mỗi trục ứng với $1$ mét. Thang máy ở sàn tầng $1$ ở vị trí $T(2;2;0)$ (giả sử bề dày của các mặt sàn, mặt tường là không đáng kể). Cô Đào làm việc tại tòa nhà này.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.72, >=stealth, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (-2.1,-1.5);
+			\coordinate (D) at (4.2,0);
+			\coordinate (C) at (2.1,-1.5);
+			\coordinate (M) at (0,5.0);
+			\coordinate (N) at (-2.1,3.5);
+			\coordinate (Q) at (4.2,5.0);
+			\coordinate (P) at (2.1,3.5);
+			\coordinate (T) at (0.8,-0.35);
+			% Nét khuất
+			\draw[dashed] (A) -- (B) (A) -- (D) (A) -- (M);
+			% Nét thấy
+			\draw[thick] (B) -- (C) -- (D) -- (Q) -- (P) -- (N) -- cycle;
+			\draw[thick] (N) -- (M) -- (Q) (C) -- (P);
+			% Trục tọa độ kéo dài
+			\draw[->] (B) -- (-2.75,-1.96) node[below]{$x$};
+			\draw[->] (D) -- (5.4,0) node[below]{$y$};
+			\draw[->] (M) -- (0,6.0) node[left]{$z$};
+			% Điểm và nhãn
+			\fill (A) circle (1.6pt) (B) circle (1.6pt) (C) circle (1.6pt) (D) circle (1.6pt)
+			      (M) circle (1.6pt) (N) circle (1.6pt) (P) circle (1.6pt) (Q) circle (1.6pt)
+			      (T) circle (1.6pt);
+			\node[left] at (A) {$A$};
+			\node[above left] at (B) {$B$};
+			\node[below] at (C) {$C$};
+			\node[below] at (D) {$D$};
+			\node[left] at (M) {$M$};
+			\node[left] at (N) {$N$};
+			\node[right] at (P) {$P$};
+			\node[right] at (Q) {$Q$};
+			\node[below right] at (T) {$T$};
+			\node[below] at (0,-1.5) {$18\text{ m}$};
+			\node[below right] at (3.2,-0.8) {$12\text{ m}$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True $\overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AM} = \overrightarrow{AP}$.}
+	{Khi thang máy lên đến sàn tầng $2$ thì vị trí thang máy ở tọa độ $(2;2;10)$.}
+	{Giao điểm $I$ các đường chéo của hình hộp $ABCD.MNPQ$ có tọa độ là $(6;9;15)$ và nằm trên mặt sàn tầng $3$.}
+	{\True Bộ phát wifi của tòa nhà được đặt ở tầng $3$ tại vị trí có hoành độ $x = 10{,}5$, tung độ $y = 10{,}5$ và cách mặt sàn tầng $3$ là $3$ mét. Nếu cô Đào uống cà phê ở tòa nhà bên cạnh tại vị trí $(5;20;5)$ thì điện thoại của cô vẫn bắt được sóng wifi từ tòa nhà mà cô làm việc, biết rằng vùng phủ sóng bộ phát wifi đó có bán kính $20\text{ m}$ (giả sử không gặp vấn đề về đường truyền).}
+	\loigiai{
+		Các đỉnh của tòa nhà có tọa độ $A(0;0;0)$, $B(12;0;0)$, $D(0;18;0)$, $M(0;0;30)$, $P(12;18;30)$. Mặt sàn tầng $k$ ($1 \le k \le 6$) có cao độ $z = 5(k-1)$.
+		\begin{itemchoice}
+			\itemch Đúng. $ABCD.MNPQ$ là hình hộp nên theo quy tắc hình hộp, $\overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AM} = \overrightarrow{AP}$.
+			\itemch Sai. Sàn tầng $2$ tương ứng với độ cao $z = 5$.\\
+			Do đó, khi thang máy ở sàn tầng $2$, vị trí thang máy là $(2;2;5)$ chứ không phải $(2;2;10)$.
+			\itemch Sai. $I$ là trung điểm của $AP$ với $A(0;0;0)$, $P(12;18;30)$ nên $I(6;9;15)$.\\
+			Mặt sàn tầng $4$ có cao độ $z = 3 \cdot 5 = 15$ nên $I$ nằm trên mặt sàn tầng $4$, không phải tầng $3$.
+			\itemch Đúng. Sàn tầng $3$ tương ứng với độ cao $z = 10$.\\
+			Bộ phát wifi cách mặt sàn tầng $3$ là $3\text{ m}$ nên có cao độ $z = 10 + 3 = 13$.\\
+			Tọa độ bộ phát wifi là $W(10{,}5; 10{,}5; 13)$.\\
+			Vị trí cô Đào uống cà phê là $K(5;20;5)$.\\
+			Khoảng cách từ cô Đào đến bộ phát wifi là
+			\begin{align*}
+				\mathrm{d}(W,K) &= \sqrt{(5 - 10{,}5)^2 + (20 - 10{,}5)^2 + (5 - 13)^2} \\
+				&= \sqrt{(-5{,}5)^2 + 9{,}5^2 + (-8)^2} = \sqrt{184{,}5} \approx 13{,}58\text{ (m)}.
+			\end{align*}
+			Vì $\mathrm{d}(W,K) \approx 13{,}58 \le 20$ (bán kính phủ sóng), nên điện thoại của cô vẫn bắt được sóng wifi.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Trong không gian, chọn hệ trục tọa độ $Oxyz$ với mặt phẳng $(Oxy)$ trùng với mặt đất, trục $Ox$ hướng về phía nam, trục $Oy$ hướng về phía đông và trục $Oz$ hướng lên trên, đơn vị trên mỗi trục là km.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			% Ox: hướng nam (-1,-0.8), Oy: hướng đông (1,0), Oz: hướng lên (0,1)
+			\draw[->] (O) -- (-1.6,-1.28) node[below left]{nam};
+			\node[below right] at (-1.45,-1.05) {$x$};
+			\draw[dashed] (O) -- (1.1,0.88) node[above right]{bắc};
+			\draw[->] (O) -- (4.5,0) node[right]{đông};
+			\node[below] at (4.1,0) {$y$};
+			\draw[dashed] (O) -- (-4.5,0) node[left]{tây};
+			\draw[->] (O) -- (0,3.8) node[left]{$z$};
+			\node[below] at (0.05,-0.08) {$O$};
+			% Điểm A(2; 3.5; 0.8) -> minh họa trực quan
+			\coordinate (Ax) at (-1.0,-0.8);
+			\coordinate (Ay) at (3.5,0);
+			\coordinate (Axy) at (2.5,-0.8);
+			\coordinate (Az) at (0,2.5);
+			\coordinate (A) at (2.5,1.7);
+			\draw[dashed] (Ax) -- (Axy) -- (Ay);
+			\draw[dashed] (Axy) -- (A) -- (Az);
+			\fill (A) circle (1.5pt) node[above right]{$A$};
+			\fill (Axy) circle (1.2pt) (Az) circle (1.2pt);
+			% Điểm B(-1; -3.5; 0.6) -> minh họa trực quan
+			\coordinate (Bx) at (0.5,0.4);
+			\coordinate (By) at (-3.5,0);
+			\coordinate (Bxy) at (-3.0,0.4);
+			\coordinate (Bz) at (0,1.9);
+			\coordinate (B) at (-3.0,2.3);
+			\draw[dashed] (Bx) -- (Bxy) -- (By);
+			\draw[dashed] (Bxy) -- (B) -- (Bz);
+			\fill (B) circle (1.5pt) node[above left]{$B$};
+			\fill (Bxy) circle (1.2pt) (Bz) circle (1.2pt);
+		\end{tikzpicture}
+	\end{center}
+	Có hai chiếc khinh khí cầu cùng xuất phát từ $O$, chiếc thứ nhất đang ở vị trí $A$ cách điểm xuất phát $2\text{ km}$ về phía nam và $3{,}5\text{ km}$ về phía đông, đồng thời cách mặt đất $0{,}8\text{ km}$; chiếc thứ hai đang ở vị trí $B$ cách điểm xuất phát $1\text{ km}$ về phía bắc và $3{,}5\text{ km}$ về phía tây, đồng thời cách mặt đất $0{,}6\text{ km}$. Khi đó:
+	\choiceTF
+	{\True Gọi $I$ là trung điểm của đoạn thẳng $AB$. Khi đó $\overrightarrow{OA} + \overrightarrow{OB} = 2\overrightarrow{OI}$}
+	{Tọa độ $A(3{,}5; 2; 0{,}8)$}
+	{\True Một chiếc khinh khí cầu thứ ba ở vị trí $D$ sao cho trọng tâm của tam giác $ABD$ là $G(1; 0; 0{,}7)$. Tọa độ của điểm $D$ là $(2; 0; 0{,}7)$}
+	{\True Chiếc khinh khí cầu thứ hai ở vị trí $B$ dự định bay thẳng đến vị trí $C(4; 8{,}5; 0{,}6)$ trong $2$ giờ với vận tốc không đổi. Khi đó, khinh khí cầu cần bay với vận tốc là $6{,}5\text{ km/h}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Vì $I$ là trung điểm của $AB$ nên với điểm $O$ bất kì, $\overrightarrow{OA} + \overrightarrow{OB} = 2\overrightarrow{OI}$.
+			\itemch Sai. Chiếc khinh khí cầu thứ nhất cách $O$ về phía nam $2\text{ km}$ nên hoành độ là $x = 2$.\\
+			Cách phía đông $3{,}5\text{ km}$ nên tung độ là $y = 3{,}5$.\\
+			Cách mặt đất $0{,}8\text{ km}$ nên cao độ là $z = 0{,}8$.\\
+			Vậy tọa độ điểm $A$ là $(2; 3{,}5; 0{,}8)$.
+			\itemch Đúng. Ta có $A(2; 3{,}5; 0{,}8)$, $B(-1; -3{,}5; 0{,}6)$. Vì $G$ là trọng tâm của tam giác $ABD$ nên
+			\[\begin{cases}
+				x_D = 3\cdot 1 - 2 - (-1) = 2,\\
+				y_D = 3\cdot 0 - 3{,}5 - (-3{,}5) = 0,\\
+				z_D = 3\cdot 0{,}7 - 0{,}8 - 0{,}6 = 0{,}7.
+			\end{cases}\]
+			Vậy $D(2; 0; 0{,}7)$.
+			\itemch Đúng. Khoảng cách từ $B$ đến $C$ là
+			\[BC = \sqrt{(4 - (-1))^2 + (8{,}5 - (-3{,}5))^2 + (0{,}6 - 0{,}6)^2} = \sqrt{5^2 + 12^2 + 0^2} = 13\text{ (km)}.\]
+			Để bay đến $C$ trong $2$ giờ, vận tốc cần thiết là $v = \dfrac{13}{2} = 6{,}5\text{ (km/h)}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[2H2V3-4][Nguồn: Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124]
 	Một sân khấu biểu diễn trong nhà có dạng hình hộp chữ nhật với chiều rộng $12\text{ m}$, chiều sâu $16\text{ m}$ và chiều cao $10\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét) sao cho gốc $O$ trùng với một góc dưới của sân khấu, mặt sàn sân khấu nằm trên mặt phẳng $(Oxy)$, hai cạnh đáy ứng với chiều rộng $12\text{ m}$ và chiều sâu $16\text{ m}$ lần lượt nằm trên các tia $Ox, Oy$, tia $Oz$ hướng thẳng đứng lên trên và trần sân khấu cách mặt sàn $10\text{ m}$. Một khung đèn chiếu sáng có trọng tâm tại điểm $S(6;8;6)$ được treo cố định bởi hệ thống dây cáp, trong đó có hai đoạn dây cáp căng nối từ $S$ tới các điểm neo $A(8;12;10)$ và $B(2;1;10)$ trên trần sân khấu.
 	\choiceTF
@@ -531,7 +1214,7 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (20 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (39 câu) ----------
 \begin{ex}%[2H2H3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
 	Trong không gian $Oxyz$ cho ba điểm $A(3; 2; -1)$, $B(-1; x; 1)$, $C(7; -1; y)$. Khi $A$, $B$, $C$ thẳng hàng thì giá trị biểu thức $x + y$ bằng bao nhiêu?
 	\shortans{2}
@@ -542,6 +1225,54 @@
 	}
 \end{ex}
 
+\begin{ex}%[2H2H3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Trong hệ trục tọa độ $Oxyz$, cho hai điểm $A(1;3;-1)$, $B(3;-1;5)$. Điểm $M(x;y;z)$ thỏa mãn hệ thức $\overrightarrow{MA} = 3\overrightarrow{MB}$. Khi đó $x + y + z$ bằng bao nhiêu?
+	\shortans{9}
+	\loigiai{
+		Ta có $\overrightarrow{MA} = (1-x; \; 3-y; \; -1-z)$ và $\overrightarrow{MB} = (3-x; \; -1-y; \; 5-z)$.\\
+		Theo hệ thức $\overrightarrow{MA} = 3\overrightarrow{MB}$, ta có hệ phương trình:
+		\[\heva{&1 - x = 3(3 - x) \\ &3 - y = 3(-1 - y) \\ &-1 - z = 3(5 - z)} \Leftrightarrow \heva{&2x = 8 \\ &2y = -6 \\ &2z = 16} \Leftrightarrow \heva{&x = 4 \\ &y = -3 \\ &z = 8.}\]
+		Vậy điểm $M$ có tọa độ $M(4;-3;8)$. Tổng $x + y + z = 4 + (-3) + 8 = 9$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Trong không gian $Oxyz$, cho ba điểm $A(1;2;-3)$, $B(2;5;7)$, $C(-3;1;4)$. Biết $D(a;b;c)$ là điểm sao cho tứ giác $ABCD$ là hình bình hành. Giá trị của $a + b + c$ bằng bao nhiêu?
+	\shortans{-12}
+	\loigiai{
+		Tứ giác $ABCD$ là hình bình hành khi và chỉ khi $\overrightarrow{AD} = \overrightarrow{BC} = (-5;-4;-3)$.\\
+		Suy ra $D(1 - 5; 2 - 4; -3 - 3) = (-4;-2;-6)$.\\
+		Vậy $a + b + c = -12$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Trong không gian $Oxyz$, cho hai điểm $A(3; 2; 2)$, $B(1; 2; 0)$. Điểm $M(a; b; c)$ thuộc đoạn $AB$ sao cho $AM = 2MB$. Giá trị của $3a + b + 3c$ bằng bao nhiêu?
+	\shortans{9}
+	\loigiai{
+		Vì $M$ thuộc đoạn $AB$ và $AM = 2MB$ nên $\overrightarrow{AM} = \dfrac{2}{3}\overrightarrow{AB} = \dfrac{2}{3}(-2; 0; -2)$, suy ra $M\left(\dfrac{5}{3}; 2; \dfrac{2}{3}\right)$.\\
+		Vậy $3a + b + 3c = 5 + 2 + 2 = 9$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Trong không gian cho $Oxyz$, cho hình hộp $ABCD.A'B'C'D'$ có $A(4;6;-5)$, $B(5;7;-4)$ và $C'(3;1;3)$. Biết toạ độ điểm $D'(m;n;p)$. Khi đó, biểu thức $S = m + 2n + 3p$ có giá trị bằng bao nhiêu?
+	\shortans{8}
+	\loigiai{
+		Trong hình hộp $ABCD.A'B'C'D'$, ta có $\overrightarrow{AB} = \overrightarrow{DC}$ và $\overrightarrow{DC} = \overrightarrow{D'C'}$, suy ra $\overrightarrow{AB} = \overrightarrow{D'C'}$.\\
+		Do đó, tứ giác $ABC'D'$ là hình bình hành, suy ra:
+		\[\overrightarrow{AD'} = \overrightarrow{BC'}.\]
+		Ta có $\overrightarrow{BC'} = (x_{C'} - x_B; y_{C'} - y_B; z_{C'} - z_B) = (3-5; 1-7; 3-(-4)) = (-2;-6;7)$.\\
+		Gọi $D'(m;n;p)$, ta có $\overrightarrow{AD'} = (m-4; n-6; p-(-5)) = (m-4; n-6; p+5)$.\\
+		Vì $\overrightarrow{AD'} = \overrightarrow{BC'}$ nên:
+		\[\heva{&m - 4 = -2 \\ &n - 6 = -6 \\ &p + 5 = 7} \Leftrightarrow \heva{&m = 2 \\ &n = 0 \\ &p = 2.}\]
+		Do đó $D'(2;0;2)$, suy ra $m = 2$, $n = 0$, $p = 2$.\\
+		Giá trị của biểu thức $S$ là:
+		\[S = m + 2n + 3p = 2 + 2 \cdot 0 + 3 \cdot 2 = 8.\]
+		Vậy $S = 8$.
+	}
+\end{ex}
+
 \begin{ex}%[2H2H3-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Trong không gian $Oxyz$, cho hai vectơ $\vec{u}(1;1;2)$ và $\vec{v}(2;y;z)$. Biết rằng, vectơ $\vec{u}$ cùng phương với vectơ $\vec{v}$. Giá trị của $y^2 + z^2$ bằng bao nhiêu?
 	\shortans{20}
@@ -549,6 +1280,42 @@
 		Vì $\vec{u}(1;1;2)$ cùng phương với $\vec{v}(2;y;z)$ nên tồn tại số $k$ sao cho $\vec{v} = k\vec{u}$, tức là $(2;y;z) = (k;k;2k)$.\\
 		Suy ra $k = 2$, $y = 2$, $z = 4$.\\
 		Vậy $y^2 + z^2 = 4 + 16 = 20$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Trong không gian với hệ tọa độ $Oxyz$, cho tam giác $ABC$ với $A(1;-3;1)$; $B(3;-5;4)$, $C(a;-1;b)$ nhận điểm $G(2;c;3)$ làm trọng tâm của nó thì giá trị của tổng $a+b+c$ bằng bao nhiêu?
+	\shortans{3}
+	\loigiai{
+		Vì $G(2;c;3)$ là trọng tâm của tam giác $ABC$ nên tọa độ của $G$ thỏa mãn:
+		$$\heva{&x_G = \dfrac{x_A+x_B+x_C}{3}\\ &y_G = \dfrac{y_A+y_B+y_C}{3}\\ &z_G = \dfrac{z_A+z_B+z_C}{3}} \Leftrightarrow \heva{&2 = \dfrac{1+3+a}{3}\\ &c = \dfrac{-3+(-5)+(-1)}{3}\\ &3 = \dfrac{1+4+b}{3}} \Leftrightarrow \heva{&6 = 4+a\\ &c = -3\\ &9 = 5+b} \Leftrightarrow \heva{&a = 2\\ &b = 4\\ &c = -3.}$$
+		Vậy $a + b + c = 2 + 4 + (-3) = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Trong không gian $Oxyz$, cho hình hộp $ABCD.A'B'C'D'$ có $A(1;0;1)$, $B(2;1;2)$, $D(1;-1;1)$, $C'(4;5;-5)$. Gọi $I(a;b;c)$ là tâm của hình hộp. Giá trị của $c$ bằng bao nhiêu?
+	\shortans{-2}
+	\loigiai{
+		Tâm $I$ của hình hộp là trung điểm của đường chéo $AC'$ nên $c = \dfrac{1 + (-5)}{2} = -2$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Trong không gian $Oxyz$, cho tam giác $ABC$ biết $A(-2;3;-5)$ và trung điểm của $BC$ là điểm $I(1;3;1)$. Gọi $G(a;b;c)$ là trọng tâm của tam giác $ABC$. Tính giá trị biểu thức $P = a + b + c$.
+	\shortans{2}
+	\loigiai{
+		Vì $I$ là trung điểm của $BC$ và $G$ là trọng tâm của tam giác $ABC$ nên ta có hệ thức vectơ
+		\[\overrightarrow{AG} = \dfrac{2}{3}\overrightarrow{AI}.\]
+		Với $A(-2;3;-5)$ và $I(1;3;1)$, ta tính được $\overrightarrow{AI} = (1 - (-2); 3 - 3; 1 - (-5)) = (3;0;6)$.\\
+		Suy ra $\overrightarrow{AG} = \dfrac{2}{3}(3;0;6) = (2;0;4)$.\\
+		Từ đó, tọa độ của điểm $G$ là
+		\[\begin{cases}
+			x_G = x_A + 2 = 0,\\
+			y_G = y_A + 0 = 3,\\
+			z_G = z_A + 4 = -1
+		\end{cases} \Rightarrow G(0;3;-1).\]
+		Ta có $a = 0$, $b = 3$, $c = -1$. Giá trị của biểu thức $P = a + b + c = 0 + 3 - 1 = 2$.
 	}
 \end{ex}
 
@@ -628,6 +1395,126 @@
 		Ta có $\overrightarrow{AB} = (140;50;2)$. Trong $5$ phút tiếp theo, $\overrightarrow{BC} = \dfrac{1}{2}\overrightarrow{AB} = (70;25;1)$.\\
 		Suy ra $C(940+70; 550+25; 9+1) = (1010; 575; 10)$.\\
 		Vậy $x + y\cdot z = 1010 + 575\cdot 10 = 6760$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Một công ty xây dựng muốn lắp đặt một tấm pin mặt trời trên nóc của một tòa nhà. Tấm pin này được cố định bởi bốn trụ thép tại các góc của một hình chữ nhật $PQRS$ như hình vẽ dưới đây.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.72, font=\footnotesize]
+			% Thân nhà
+			\fill[gray!12] (-2.6,-1.6) -- (1.8,-0.8) -- (1.8,-2.2) -- (-2.6,-2.2) -- cycle;
+			\fill[gray!22] (1.8,-0.8) -- (3.6,-0.8) -- (3.6,-2.2) -- (1.8,-2.2) -- cycle;
+			\draw[semithick] (-2.6,-1.6) -- (1.8,-0.8) -- (3.6,-0.8) -- (3.6,-2.2) -- (-2.6,-2.2) -- cycle;
+			\draw[semithick] (1.8,-0.8) -- (1.8,-2.2);
+			% Mái nghiêng
+			\fill[orange!30] (-3.1,-1.6) -- (1.9,-0.75) -- (4.1,2.2) -- (-0.9,1.35) -- cycle;
+			\draw[thick] (-3.1,-1.6) -- (1.9,-0.75) -- (4.1,2.2) -- (-0.9,1.35) -- cycle;
+			\draw[semithick] (3.6,-0.8) -- (4.1,2.2);
+			% Tấm pin mặt trời PQRS
+			\coordinate (Q) at (-2.2,-1.15);
+			\coordinate (R) at (1.5,-0.52);
+			\coordinate (S) at (3.0,1.72);
+			\coordinate (P) at (-0.7,1.09);
+			\filldraw[fill=blue!45!black!70, draw=black, thick] (Q) -- (R) -- (S) -- (P) -- cycle;
+			% Lưới pin mặt trời
+			\foreach \t in {0.2, 0.4, 0.6, 0.8} {
+				\draw[white, thin] ({-2.2 + \t*3.7}, {-1.15 + \t*0.63}) -- ({-0.7 + \t*3.7}, {1.09 + \t*0.63});
+			}
+			\foreach \t in {0.25, 0.5, 0.75} {
+				\draw[white, thin] ({-2.2 + \t*1.5}, {-1.15 + \t*2.24}) -- ({1.5 + \t*1.5}, {-0.52 + \t*2.24});
+			}
+			% Bốn góc P, Q, R, S
+			\fill[black] (P) circle (2pt) node[above left=2pt, fill=white, inner sep=1pt]{$P$};
+			\fill[black] (Q) circle (2pt) node[below left=2pt, fill=white, inner sep=1pt]{$Q$};
+			\fill[black] (R) circle (2pt) node[below right=2pt, fill=white, inner sep=1pt]{$R$};
+			\fill[black] (S) circle (2pt) node[above right=2pt, fill=white, inner sep=1pt]{$S$};
+		\end{tikzpicture}
+	\end{center}
+	Ba trong bốn trụ đã được lắp đặt tại các vị trí có tọa độ như sau trong không gian $Oxyz$: $P(1;3;4)$, $Q(1;0;0)$, $R(5;0;0)$. Biết $S(a;b;c)$, giá trị của biểu thức $T = a + 2b + 3c$ bằng bao nhiêu?
+	\shortans{23}
+	\loigiai{
+		Vì $PQRS$ là hình chữ nhật nên $PQRS$ là hình bình hành, suy ra $\overrightarrow{PS} = \overrightarrow{QR}$.\\
+		Ta có $Q(1;0;0)$ và $R(5;0;0)$ nên $\overrightarrow{QR} = (5 - 1;\ 0 - 0;\ 0 - 0) = (4;0;0)$.\\
+		Gọi $S(a;b;c)$, ta có $\overrightarrow{PS} = (a - 1;\ b - 3;\ c - 4)$.\\
+		Do $\overrightarrow{PS} = \overrightarrow{QR}$ nên
+		\[
+			\left\{\begin{array}{l}
+				a - 1 = 4 \\
+				b - 3 = 0 \\
+				c - 4 = 0
+			\end{array}\right.
+			\Leftrightarrow
+			\left\{\begin{array}{l}
+				a = 5 \\
+				b = 3 \\
+				c = 4.
+			\end{array}\right.
+		\]
+		Kiểm tra: $\overrightarrow{QP} = (0;3;4)$ và $\overrightarrow{QR} = (4;0;0)$ có $\overrightarrow{QP} \cdot \overrightarrow{QR} = 0 \cdot 4 + 3 \cdot 0 + 4 \cdot 0 = 0$, nên $QP \perp QR$. Do đó $S(5;3;4)$ thỏa mãn $PQRS$ là hình chữ nhật.\\
+		Khi đó giá trị của biểu thức $T$ là
+		\[
+			T = a + 2b + 3c = 5 + 2 \cdot 3 + 3 \cdot 4 = 23.
+		\]
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Một phòng học có dạng hình hộp chữ nhật $OABC.O'A'B'C'$ với chiều dài $OA = 8\text{ m}$, chiều rộng $OC = 6\text{ m}$ và chiều cao $OO' = 3{,}6\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ như hình vẽ (điểm $A$ thuộc tia $Ox$, điểm $C$ thuộc tia $Oy$, điểm $O'$ thuộc tia $Oz$, đơn vị trên mỗi trục là mét). Một bóng đèn $L$ được treo bằng một sợi dây thẳng đứng dài $0{,}6\text{ m}$ có đầu dây gắn tại tâm $I$ của trần nhà $O'A'B'C'$. Một camera an ninh được gắn tại góc trần $B'$. Gọi $\overrightarrow{u} = (a;b;c)$ là tọa độ của vectơ $\overrightarrow{B'L}$ (vectơ có điểm đầu là camera, điểm cuối là bóng đèn). Tính $a + b + c$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.72, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			\coordinate (A) at (-2.4,-2.1);
+			\coordinate (C) at (4.4,0);
+			\coordinate (B) at (2.0,-2.1);
+			\coordinate (O1) at (0,2.5);
+			\coordinate (A1) at (-2.4,0.4);
+			\coordinate (C1) at (4.4,2.5);
+			\coordinate (B1) at (2.0,0.4);
+			\coordinate (I) at (1.0,1.45);
+			\coordinate (L) at (1.0,0.9);
+			% Nét khuất
+			\draw[dashed] (O) -- (A) (O) -- (C) (O) -- (O1);
+			% Nét thấy
+			\draw[thick] (A) -- (B) -- (C) -- (C1) -- (B1) -- (A1) -- cycle;
+			\draw[thick] (A1) -- (O1) -- (C1) (B) -- (B1);
+			% Đường chéo trần nhà
+			\draw[thin] (O1) -- (B1) (A1) -- (C1);
+			% Dây treo bóng đèn và vectơ B'L
+			\draw[thin] (I) -- (L);
+			\draw[thick, ->] (B1) -- (L);
+			\draw[fill=white] (L) circle (2.2pt);
+			% Trục tọa độ kéo dài
+			\draw[->] (A) -- (-3.1,-2.7) node[below left]{$x$};
+			\draw[->] (C) -- (5.8,0) node[below]{$y$};
+			\draw[->] (O1) -- (0,3.6) node[left]{$z$};
+			% Nhãn điểm và kích thước
+			\node[below right] at (O) {$O$};
+			\node[above left] at (A) {$A$};
+			\node[below right] at (B) {$B$};
+			\node[below right] at (C) {$C$};
+			\node[above left] at (O1) {$O'$};
+			\node[left] at (A1) {$A'$};
+			\node[right] at (B1) {$B'$};
+			\node[above right] at (C1) {$C'$};
+			\node[above] at (I) {$I$};
+			\node[left] at (L) {$L$};
+			\node[below] at (-0.2,-2.1) {$6\text{ m}$};
+			\node[below right, rotate=41] at (3.2,-1.15) {$8\text{ m}$};
+			\node[right, rotate=90] at (4.7,0.7) {$3{,}6\text{ m}$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{-7,6}
+	\loigiai{
+		Theo hệ trục đã chọn, $A(8;0;0)$, $C(0;6;0)$, $O'(0;0;3{,}6)$, suy ra $B'(8;6;3{,}6)$.\\
+		Tâm $I$ của trần nhà $O'A'B'C'$ là trung điểm của $O'B'$, nên $I(4;3;3{,}6)$.\\
+		Bóng đèn $L$ treo bằng sợi dây thẳng đứng dài $0{,}6\text{ m}$ dưới $I$, nên $L$ có cùng hoành độ, tung độ với $I$ và cao độ $3{,}6 - 0{,}6 = 3$.\\
+		Do đó $L(4;3;3)$.\\
+		Suy ra
+		\[
+			\overrightarrow{u} = \overrightarrow{B'L} = (4 - 8;\, 3 - 6;\, 3 - 3{,}6) = (-4;\, -3;\, -0{,}6).
+		\]
+		Vậy $a + b + c = -4 - 3 - 0{,}6 = -7{,}6$.
 	}
 \end{ex}
 
@@ -752,6 +1639,538 @@
 		Sau $t$ giây viên đạn ở vị trí $(7 + t; 2 + 2t; 5 + 6t)$; độ cao so với mặt đất là $5 + 6t$.\\
 		Viên đạn đạt độ cao $47\text{ m}$ khi $5 + 6t = 47 \Leftrightarrow t = 7$ (giây).\\
 		Quãng đường viên đạn đã bay là $7\left|\overrightarrow{v}\right| = 7\sqrt{1 + 4 + 36} = 7\sqrt{41} \approx 44{,}82 \approx 44{,}8\text{ m}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Để sản xuất những thùng giấy có dạng khối hộp chữ nhật đựng những gói mì tôm, vừa tiện lợi vừa thân thiện với môi trường và chịu được sức nặng, người thiết kế tuân thủ theo quy tắc: Ba đường chéo của ba mặt hộp chữ nhật bao gồm hai mặt bên và một mặt đáy là ba cạnh của một tam giác cho trước gọi là ``tam giác chuẩn'', từ đó tìm các đỉnh còn lại của khối hộp chữ nhật (minh họa như hình vẽ) rồi đưa vào sản xuất hàng loạt. Trong không gian $Oxyz$, giả sử ``tam giác chuẩn'' đó là $\triangle A'BD$ và khối hộp cần sản xuất là $ABCD.A'B'C'D'$ có $A'(1;3;7)$, $B(5;-5;7)$, $D(1;-5;1)$, khi đó $A(a;b;c)$, với $c$ là số nguyên. Tính $2a + 3b + c$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			% Thùng giấy minh họa bên trái
+			\coordinate (T1) at (0,0.4);
+			\coordinate (T2) at (2.0,-0.1);
+			\coordinate (T3) at (3.2,0.5);
+			\coordinate (T4) at (1.2,1.0);
+			\coordinate (T5) at (0,2.2);
+			\coordinate (T6) at (2.0,1.7);
+			\coordinate (T7) at (3.2,2.3);
+			\coordinate (T8) at (1.2,2.8);
+			\fill[brown!35] (T1) -- (T2) -- (T6) -- (T5) -- cycle;
+			\fill[brown!55] (T2) -- (T3) -- (T7) -- (T6) -- cycle;
+			\fill[brown!25] (T5) -- (T6) -- (T7) -- (T8) -- cycle;
+			\draw[brown!60!black, thick] (T1) -- (T2) -- (T3) -- (T7) -- (T8) -- (T5) -- cycle;
+			\draw[brown!60!black, thick] (T5) -- (T6) -- (T7) (T2) -- (T6);
+			\draw[brown!60!black, thin] (0.6,2.5) -- (2.6,2.0);
+			% Mũi tên
+			\draw[->, thick] (3.6,1.3) -- (4.4,1.3);
+			% Hình hộp chữ nhật ABCD.A'B'C'D' bên phải
+			\coordinate (B) at (4.9,0.7);
+			\coordinate (C) at (6.5,-0.1);
+			\coordinate (D) at (8.7,0.7);
+			\coordinate (A) at (7.1,1.5);
+			\coordinate (Bp) at (4.9,2.5);
+			\coordinate (Cp) at (6.5,1.7);
+			\coordinate (Dp) at (8.7,2.5);
+			\coordinate (Ap) at (7.1,3.3);
+			% Các cạnh thấy của hình hộp
+			\draw[thick] (B) -- (C) -- (D) -- (Dp) -- (Ap) -- (Bp) -- cycle;
+			\draw[thick] (Bp) -- (Cp) -- (Dp) (C) -- (Cp);
+			% Tam giác chuẩn A'BD (nét đứt)
+			\draw[dashed] (Ap) -- (B) -- (D) -- cycle;
+			% Điểm A ẩn bên trong
+			\fill (A) circle (1.5pt) node[below]{$A$};
+			\fill (Ap) circle (1.3pt) node[above]{$A'$};
+			\fill (Bp) circle (1.3pt) node[above left]{$B'$};
+			\fill (Cp) circle (1.3pt) node[above right]{$C'$};
+			\fill (Dp) circle (1.3pt) node[above right]{$D'$};
+			\fill (B) circle (1.3pt) node[left]{$B$};
+			\fill (C) circle (1.3pt) node[below]{$C$};
+			\fill (D) circle (1.3pt) node[right]{$D$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{-6}
+	\loigiai{
+		Vì $ABCD.A'B'C'D'$ là khối hộp chữ nhật nên ba đường thẳng $AB$, $AD$ và $AA'$ đôi một vuông góc với nhau tại $A$. Do đó, các vectơ $\overrightarrow{AB}$, $\overrightarrow{AD}$ và $\overrightarrow{AA'}$ đôi một vuông góc.\\
+		Ta có $A'(1;3;7)$, $B(5;-5;7)$, $D(1;-5;1)$ và giả sử $A(a;b;c)$ với $c \in \mathbb{Z}$.\\
+		Ta tính được tọa độ các vectơ:
+		\[\overrightarrow{AB} = (5-a; -5-b; 7-c), \quad \overrightarrow{AD} = (1-a; -5-b; 1-c), \quad \overrightarrow{AA'} = (1-a; 3-b; 7-c).\]
+		Theo tính chất vuông góc, ta có hệ phương trình:
+		\[\heva{&\overrightarrow{AB}\cdot\overrightarrow{AD} = 0 \\ &\overrightarrow{AB}\cdot\overrightarrow{AA'} = 0 \\ &\overrightarrow{AD}\cdot\overrightarrow{AA'} = 0} \Leftrightarrow \heva{&(5-a)(1-a) + (-5-b)^2 + (7-c)(1-c) = 0 \quad (1) \\ &(5-a)(1-a) + (-5-b)(3-b) + (7-c)^2 = 0 \quad (2) \\ &(1-a)^2 + (-5-b)(3-b) + (1-c)(7-c) = 0. \quad (3)}\]
+		Trừ phương trình $(1)$ cho $(2)$ theo vế, ta được:
+		\begin{align*}
+			&(-5-b)^2 - (-5-b)(3-b) + (7-c)(1-c) - (7-c)^2 = 0 \\
+			\Leftrightarrow{}& (-5-b)(-5-b-3+b) + (7-c)(1-c-7+c) = 0 \\
+			\Leftrightarrow{}& 8(5+b) - 6(7-c) = 0 \Leftrightarrow 4b + 3c = 1.
+		\end{align*}
+		Trừ phương trình $(1)$ cho $(3)$ theo vế, ta được:
+		\begin{align*}
+			&(5-a)(1-a) - (1-a)^2 + (-5-b)^2 - (-5-b)(3-b) = 0 \\
+			\Leftrightarrow{}& (1-a)(5-a-1+a) + (-5-b)(-5-b-3+b) = 0 \\
+			\Leftrightarrow{}& 4(1-a) + 8(5+b) = 0 \Leftrightarrow a - 2b = 11.
+		\end{align*}
+		Từ hai kết quả trên, ta rút ra $a = 2b + 11$ và $c = \dfrac{1 - 4b}{3}$. Thay $a$ và $c$ vào phương trình $(3)$, ta có:
+		\begin{align*}
+			&(-10 - 2b)^2 + (-5-b)(3-b) + \left(\dfrac{2+4b}{3}\right)\left(\dfrac{20+4b}{3}\right) = 0 \\
+			\Leftrightarrow{}& 4(b+5)^2 + (b+5)(b-3) + \dfrac{16b^2 + 88b + 40}{9} = 0 \\
+			\Leftrightarrow{}& 5b^2 + 42b + 85 + \dfrac{16b^2 + 88b + 40}{9} = 0 \\
+			\Leftrightarrow{}& 45b^2 + 378b + 765 + 16b^2 + 88b + 40 = 0 \\
+			\Leftrightarrow{}& 61b^2 + 466b + 805 = 0 \Leftrightarrow \hoac{&b = -5 \\ &b = -\dfrac{161}{61}.}
+		\end{align*}
+		Do $c = \dfrac{1-4b}{3}$ là số nguyên nên ta chọn $b = -5$. Suy ra $c = \dfrac{1 - 4\cdot(-5)}{3} = 7$ và $a = 2\cdot(-5) + 11 = 1$.\\
+		Vậy tọa độ đỉnh $A$ là $A(1;-5;7)$. Giá trị biểu thức $2a + 3b + c = 2\cdot 1 + 3\cdot(-5) + 7 = -6$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(3;4;-1)$, $B(1;-1;2)$, $C(-3;1;4)$. Biết $M(a;b;c)$ là điểm sao cho $P = MA^2 + 2MB^2 + MC^2$ đạt giá trị nhỏ nhất. Giá trị của biểu thức $T = 20a + 2025b - 3c$ bằng bao nhiêu? (Làm tròn kết quả đến hàng đơn vị.)
+	\shortans{1524}
+	\loigiai{
+		Gọi $I$ là điểm thỏa mãn $\overrightarrow{IA} + 2\overrightarrow{IB} + \overrightarrow{IC} = \vec{0}$, ta có
+		\[I\left(\dfrac{3 + 2 - 3}{4}; \dfrac{4 - 2 + 1}{4}; \dfrac{-1 + 4 + 4}{4}\right),\]
+		tức là $I\left(\dfrac{1}{2}; \dfrac{3}{4}; \dfrac{7}{4}\right)$.\\
+		Khi đó
+		\[P = 4MI^2 + IA^2 + 2IB^2 + IC^2 + 2\overrightarrow{MI} \cdot (\overrightarrow{IA} + 2\overrightarrow{IB} + \overrightarrow{IC}) = 4MI^2 + IA^2 + 2IB^2 + IC^2\]
+		nên $P$ nhỏ nhất khi $M$ trùng $I$.\\
+		Vậy $T = 20 \cdot \dfrac{1}{2} + 2025 \cdot \dfrac{3}{4} - 3 \cdot \dfrac{7}{4} = 1523{,}5 \approx 1524$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Trong không gian với hệ trục tọa độ $Oxyz$, một tấm bảng đồng chất có dạng hình vuông $ABCD$ tâm $O'$ được treo nghiêng bởi $4$ sợi dây $IA, IB, IC, ID$ gắn cố định tại điểm $I(0; 0; 9)$ như hình vẽ. Biết điểm $O'(0; 0; 5)$, $A(-\sqrt{2}; \sqrt{2}; 5)$, điểm $D(a; b; c)$ với $a > 0$, $c > 5$ và góc $\widehat{O'ID}$ đạt giá trị lớn nhất. Gọi $\vec{F}_1, \vec{F}_2, \vec{F}_3, \vec{F}_4$ lần lượt là lực căng của dây $IB, IC, ID, IA$, biết $|\vec{F}_1| = 50\text{ N}$ và $|\vec{F}_2| = 40\text{ N}$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (3.2,0);
+			\coordinate (A) at (1.3,1.1);
+			\coordinate (D) at (4.5,1.1);
+			\coordinate (O') at (2.25,0.55);
+			\coordinate (I) at (1.9,3.3);
+			\draw[dashed] (B) -- (A) -- (D);
+			\draw (B) -- (C) -- (D);
+			\draw (I) -- (A) (I) -- (B) (I) -- (C) (I) -- (D);
+			\fill (O') circle (1.3pt);
+			\node[above left] at (I) {$I$};
+			\node[below left] at (A) {$A$};
+			\node[below] at (B) {$B$};
+			\node[below] at (C) {$C$};
+			\node[below right] at (D) {$D$};
+			\node[below] at (O') {$O'$};
+		\end{tikzpicture}
+	\end{center}
+	Tính khối lượng $m$ (kg) của tấm bảng (làm tròn kết quả đến hàng đơn vị) (cho gia tốc trọng trường $g = 9{,}8\text{ m/s}^2$ và trọng lượng của tấm bảng được tính bằng công thức $P = mg$).
+	\shortans{15}
+	\loigiai{
+		Ta có điểm $O'(0; 0; 5)$ và $A(-\sqrt{2}; \sqrt{2}; 5)$.\\
+		$\overrightarrow{O'A} = (-\sqrt{2}; \sqrt{2}; 0) \Rightarrow O'A = \sqrt{2 + 2 + 0} = 2$.\\
+		Vì $ABCD$ là hình vuông tâm $O'$ nên $O'D \perp O'A$ và $O'D = O'A = 2$.\\
+		Gọi $D(a; b; c)$ với $a > 0$, $c > 5$.\\
+		Ta có $\overrightarrow{O'D} = (a; b; c - 5)$.\\
+		Do $O'D \perp O'A \Rightarrow -a\sqrt{2} + b\sqrt{2} = 0 \Rightarrow a = b$.\\
+		Do $O'D = 2 \Rightarrow 2a^2 + (c - 5)^2 = 4 \Rightarrow 2a^2 = 4 - (c - 5)^2$.\\
+		Xét góc $\widehat{O'ID}$, ta có $\overrightarrow{IO'} = (0; 0; -4)$ và $\overrightarrow{ID} = (a; a; c - 9)$.
+		\[
+			\cos\widehat{O'ID} = \dfrac{-4(c - 9)}{4\sqrt{2a^2 + (c - 9)^2}} = \dfrac{9 - c}{\sqrt{4 - (c - 5)^2 + (c - 9)^2}} = \dfrac{9 - c}{\sqrt{60 - 8c}} \quad (\text{với } 5 < c < 7).
+		\]
+		Xét hàm số $f(c) = \dfrac{9 - c}{\sqrt{60 - 8c}}$ trên $(5; 7)$, ta có $f'(c) = \dfrac{4c - 24}{(60 - 8c)\sqrt{60 - 8c}}$.\\
+		Cho $f'(c) = 0 \Rightarrow c = 6$ (thỏa mãn).\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.2, deltacl=0.5]
+				{$c$/0.7, $f'(c)$/0.7, $f(c)$/2.2}
+				{$5$, $6$, $7$}
+				\tkzTabLine{,-,0,+,}
+				\tkzTabVar{+/$\dfrac{2\sqrt{5}}{5}$, -/$\dfrac{\sqrt{3}}{2}$, +/$1$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, $f(c)$ đạt giá trị nhỏ nhất trên $(5; 7)$ tại $c = 6$. Khi đó $\cos\widehat{O'ID}$ nhỏ nhất nên góc $\widehat{O'ID}$ lớn nhất.\\
+		Với $c = 6$, ta có $2a^2 = 3 \Rightarrow a = \sqrt{1{,}5}$.\\
+		Vậy $D(\sqrt{1{,}5}; \sqrt{1{,}5}; 6)$.\\
+		Các đỉnh còn lại đối xứng qua tâm $O'(0; 0; 5)$ là $C(\sqrt{2}; -\sqrt{2}; 5)$ và $B(-\sqrt{1{,}5}; -\sqrt{1{,}5}; 4)$.\\
+		Các lực căng hướng từ các đỉnh về $I$ nên tồn tại các số dương $k_1, k_2, k_3, k_4$ sao cho $\vec{F}_1 = k_1\overrightarrow{BI}$, $\vec{F}_2 = k_2\overrightarrow{CI}$, $\vec{F}_3 = k_3\overrightarrow{DI}$, $\vec{F}_4 = k_4\overrightarrow{AI}$, trong đó
+		\[
+			\overrightarrow{BI} = (\sqrt{1{,}5}; \sqrt{1{,}5}; 5),\quad \overrightarrow{CI} = (-\sqrt{2}; \sqrt{2}; 4),\quad \overrightarrow{DI} = (-\sqrt{1{,}5}; -\sqrt{1{,}5}; 3),\quad \overrightarrow{AI} = (\sqrt{2}; -\sqrt{2}; 4).
+		\]
+		Tấm bảng nằm cân bằng nên hợp lực của $\vec{F}_1, \vec{F}_2, \vec{F}_3, \vec{F}_4$ cân bằng với trọng lực $\vec{P} = (0; 0; -P)$, tức là $\vec{F}_1 + \vec{F}_2 + \vec{F}_3 + \vec{F}_4 = (0; 0; P)$.\\
+		Xét hoành độ và tung độ, ta có
+		\[
+			\begin{cases}
+				\sqrt{1{,}5}\,k_1 - \sqrt{2}\,k_2 - \sqrt{1{,}5}\,k_3 + \sqrt{2}\,k_4 = 0 \\
+				\sqrt{1{,}5}\,k_1 + \sqrt{2}\,k_2 - \sqrt{1{,}5}\,k_3 - \sqrt{2}\,k_4 = 0.
+			\end{cases}
+		\]
+		Cộng và trừ vế theo vế hai phương trình, ta suy ra $k_3 = k_1$ và $k_4 = k_2$.\\
+		Độ dài $BI = \sqrt{1{,}5 + 1{,}5 + (9 - 4)^2} = 2\sqrt{7} \Rightarrow k_1 = \dfrac{50}{2\sqrt{7}} = \dfrac{25}{\sqrt{7}}$.\\
+		Độ dài $CI = \sqrt{2 + 2 + (9 - 5)^2} = 2\sqrt{5} \Rightarrow k_2 = \dfrac{40}{2\sqrt{5}} = 4\sqrt{5}$.\\
+		Xét cao độ, ta có
+		\[
+			P = F_{1z} + F_{2z} + F_{3z} + F_{4z} = k_1(9 - 4) + k_2(9 - 5) + k_1(9 - 6) + k_2(9 - 5) = 8(k_1 + k_2).
+		\]
+		Khối lượng tấm bảng là:
+		\[
+			m = \dfrac{P}{g} = \dfrac{8}{9{,}8}\left(\dfrac{25}{\sqrt{7}} + 4\sqrt{5}\right) \approx 15\text{ kg}.
+		\]
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Một xe goòng nhỏ $M$ (coi là một chất điểm) chạy trên một đường ray thẳng trùng với trục $Ox$ của hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét). Ba sợi dây đàn hồi nối xe với ba điểm cố định $A(1;3;3)$, $B(4;2;5)$, $C(2;4;5)$ trên giá đỡ, tác dụng lên xe ba lực lần lượt là $\overrightarrow{F_1} = 2\overrightarrow{MA}$, $\overrightarrow{F_2} = \overrightarrow{MB}$, $\overrightarrow{F_3} = \overrightarrow{MC}$ (đơn vị: N).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			\coordinate (X) at (-3.2,-1.4);
+			\coordinate (Y) at (3.6,0);
+			\coordinate (Z) at (0,3.2);
+			\coordinate (M) at (-2.2,-0.96);
+			\coordinate (A) at (1.8,1.55);
+			\coordinate (B) at (-0.45,1.9);
+			\coordinate (C) at (2.05,2.45);
+			\draw[->] (O) -- (X) node[below]{$x$};
+			\draw[->] (O) -- (Y) node[right]{$y$};
+			\draw[->] (O) -- (Z) node[left]{$z$};
+			\node[below right] at (O) {$O$};
+			\draw[thick] (O) -- (M);
+			\draw (M) -- (A) (M) -- (B) (M) -- (C);
+			\fill (M) circle (2.2pt) node[below right]{$M$};
+			\fill (A) circle (1.5pt) node[right]{$A$};
+			\fill (B) circle (1.5pt) node[left]{$B$};
+			\fill (C) circle (1.5pt) node[above]{$C$};
+		\end{tikzpicture}
+	\end{center}
+	Khi xe thay đổi vị trí trên đường ray, độ lớn của hợp lực $\overrightarrow{F} = \overrightarrow{F_1} + \overrightarrow{F_2} + \overrightarrow{F_3}$ nhỏ nhất bằng bao nhiêu niutơn?
+	\shortans{20}
+	\loigiai{
+		Gọi $I$ là điểm thỏa mãn $2\overrightarrow{IA} + \overrightarrow{IB} + \overrightarrow{IC} = \overrightarrow{0}$. Khi đó $\overrightarrow{OI} = \dfrac{2\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC}}{4}$ nên
+		$$I\left(\dfrac{2\cdot 1 + 4 + 2}{4}; \dfrac{2\cdot 3 + 2 + 4}{4}; \dfrac{2\cdot 3 + 5 + 5}{4}\right) = (2;3;4).$$
+		Với mọi vị trí của $M$, ta có
+		$$\overrightarrow{F} = 2\overrightarrow{MA} + \overrightarrow{MB} + \overrightarrow{MC} = 4\overrightarrow{MI} + \left(2\overrightarrow{IA} + \overrightarrow{IB} + \overrightarrow{IC}\right) = 4\overrightarrow{MI}.$$
+		Suy ra $\left|\overrightarrow{F}\right| = 4MI$.\\
+		Vì $M$ thuộc trục $Ox$ nên $M(m;0;0)$ và
+		$$MI = \sqrt{(2-m)^2 + 3^2 + 4^2} \ge \sqrt{3^2 + 4^2} = 5.$$
+		Dấu bằng xảy ra khi $m = 2$, tức là $M(2;0;0)$.\\
+		Vậy độ lớn của hợp lực nhỏ nhất bằng $4\cdot 5 = 20\text{ (N)}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Hai chiếc flycam được điều khiển cùng bay lên tại một địa điểm. Sau một thời gian bay, chiếc flycam $A$ cách mặt đất $5\text{ m}$, cách điểm xuất phát $3\text{ m}$ về phía Nam và $2\text{ m}$ về phía Đông. Chiếc flycam $B$ cách mặt đất $5\text{ m}$, cách điểm xuất phát $6\text{ m}$ về phía Bắc và $6\text{ m}$ về phía Tây. Chọn hệ trục tọa độ $Oxyz$ với gốc $O$ đặt tại điểm xuất phát của hai chiếc flycam, mặt phẳng $(Oxy)$ trùng với mặt đất có trục $Ox$ hướng về phía Nam, trục $Oy$ hướng về phía Đông và trục $Oz$ hướng thẳng đứng lên trời, đơn vị đo lấy theo mét (xem hình vẽ).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.68, >=stealth, font=\footnotesize]
+			% Mặt đất (Oxy) dạng hình bình hành
+			\fill[green!18!gray!22] (-4.8,-1.6) -- (2.8,-1.6) -- (4.8,1.8) -- (-2.8,1.8) -- cycle;
+			\draw[green!40!black!45] (-4.8,-1.6) -- (2.8,-1.6) -- (4.8,1.8) -- (-2.8,1.8) -- cycle;
+			% Trục tọa độ Oxyz
+			\coordinate (O) at (0,0);
+			\draw[->] (1.3,2.2) -- (-1.6,-2.4) node[left]{$x$};
+			\draw[->] (-3.8,0) -- (4.2,0) node[below]{$y$};
+			\draw[->] (O) -- (0,4.2) node[right]{$z$};
+			\node[above left] at (O) {$O$};
+			% Hình chiếu và điểm A(3;2;5)
+			\coordinate (HA) at (1.1,-0.9);
+			\coordinate (A) at (1.1,1.6);
+			\draw[dashed] (HA) -- (A);
+			\draw[dashed] (HA) -- (-0.54,-0.9) (HA) -- (1.64,0);
+			\fill (HA) circle (1.3pt);
+			\fill (A) circle (2.0pt) node[right]{$A$};
+			% Hình chiếu và điểm B(-6;-6;5)
+			\coordinate (HB) at (-2.1,1.3);
+			\coordinate (B) at (-2.1,3.8);
+			\draw[dashed] (HB) -- (B);
+			\draw[dashed] (HB) -- (0.78,1.3) (HB) -- (-2.88,0);
+			\fill (HB) circle (1.3pt);
+			\fill (B) circle (2.0pt) node[below right]{$B$};
+		\end{tikzpicture}
+	\end{center}
+	Trên mặt đất người ta xác định một vị trí $M(a;b;c)$ sao cho tổng khoảng cách từ $M$ đến hai chiếc flycam ngắn nhất. Tính $a + b - c$.
+	\shortans{-3,5}
+	\loigiai{
+		Chọn hệ trục tọa độ $Oxyz$ như đề bài, điểm xuất phát là gốc tọa độ $O(0;0;0)$.\\
+		Chiếc flycam $A$ cách mặt đất $5\text{ m}$, cách điểm xuất phát $3\text{ m}$ về phía Nam (chiều dương $Ox$), $2\text{ m}$ về phía Đông (chiều dương $Oy$) nên $A(3;2;5)$.\\
+		Chiếc flycam $B$ cách mặt đất $5\text{ m}$, cách điểm xuất phát $6\text{ m}$ về phía Bắc (ngược chiều $Ox$), $6\text{ m}$ về phía Tây (ngược chiều $Oy$) nên $B(-6;-6;5)$.\\
+		Vị trí $M(a;b;c)$ nằm trên mặt đất nên $c = 0$, tức là $M(a;b;0)$.\\
+		Gọi $A'$ là điểm đối xứng với $A$ qua mặt phẳng $(Oxy)$, ta có $A'(3;2;-5)$ và $MA = MA'$.\\
+		Vì $A$ và $B$ cùng nằm về một phía so với mặt phẳng $(Oxy)$ (do $z_A = z_B = 5 > 0$) nên $A'$ và $B$ nằm về hai phía khác nhau của $(Oxy)$.\\
+		Ta có $MA + MB = MA' + MB \ge A'B$. Dấu ``$=$'' xảy ra khi $M$ thuộc đoạn thẳng $A'B$, tức là $A', M, B$ thẳng hàng.\\
+		Ta có $\overrightarrow{A'B} = (-9;-8;10)$ và $\overrightarrow{A'M} = (a - 3; b - 2; 5)$.\\
+		Từ $\overrightarrow{A'M} = t\overrightarrow{A'B}$ ta có
+		\[\heva{&a - 3 = -9t \\ &b - 2 = -8t \\ &5 = 10t} \Leftrightarrow \heva{&t = \dfrac{1}{2} \\ &a = -1{,}5 \\ &b = -2.}\]
+		Vậy $M(-1{,}5;-2;0)$ và $a + b - c = -1{,}5 + (-2) - 0 = -3{,}5$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Trong không gian $Oxyz$, cho tứ diện $ABCD$ có $A(1;3;-2)$, $B(-1;-1;0)$, $C(3;1;-1)$, $D(0;2;-2)$. Xét điểm $M$ thay đổi trên mặt phẳng $(Oxy)$. Khi $f = \left|\overrightarrow{MA} + \overrightarrow{MB} + \overrightarrow{MC}\right| + 3\left|\overrightarrow{MD}\right|$ đạt giá trị nhỏ nhất thì điểm $M$ có toạ độ là $(a;b;c)$. Giá trị của $a + b - c$ bằng bao nhiêu?
+	\shortans{2}
+	\loigiai{
+		Gọi $G(1;1;-1)$ là trọng tâm của tam giác $ABC$, ta có $\overrightarrow{MA} + \overrightarrow{MB} + \overrightarrow{MC} = 3\overrightarrow{MG}$ nên $f = 3(MG + MD)$.\\
+		Hai điểm $G, D$ có cao độ âm nên nằm cùng phía đối với mặt phẳng $(Oxy)$. Gọi $G'(1;1;1)$ là điểm đối xứng của $G$ qua $(Oxy)$, ta có $MG + MD = MG' + MD \ge G'D$, dấu bằng xảy ra khi $M$ là giao điểm của đoạn thẳng $G'D$ với $(Oxy)$.\\
+		Với $M(a;b;0)$, vectơ $\overrightarrow{G'M} = (a-1; b-1; -1)$ cùng phương với $\overrightarrow{G'D} = (-1; 1; -3)$ nên $\overrightarrow{G'M} = \dfrac{1}{3}\overrightarrow{G'D}$, suy ra $a = \dfrac{2}{3}$, $b = \dfrac{4}{3}$, $c = 0$.\\
+		Vậy $a + b - c = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Hệ thống định vị toàn cầu GPS (Global Positioning System) là một hệ thống cho phép xác định vị trí của một vật thể trong không gian. Trong cùng một thời điểm, vị trí của một điểm $M$ trong không gian sẽ được xác định bởi bốn vệ tinh cho trước nhờ các bộ thu phát tín hiệu đặt trên các vệ tinh. Giả sử trong không gian với hệ tọa độ $Oxyz$, có bốn vệ tinh đặt tại các điểm có tọa độ lần lượt là $A(0;4;5)$, $B(-3;-1;3)$, $C(-2;8;9)$, $D(-7;2;-3)$ đang tiến hành theo dõi vật thể $M$ (coi là một chất điểm). Tại một thời điểm, cả bốn vệ tinh đồng thời phát tín hiệu về điểm $M$ và ngay lập tức nhận lại tín hiệu phản hồi sau những khoảng thời gian lần lượt là $t_A = 0{,}2\text{ ms}$, $t_B = \dfrac{1}{3}\text{ ms}$, $t_C = 0{,}6\text{ ms}$, $t_D = \dfrac{2}{3}\text{ ms}$. Biết rằng vận tốc của sóng điện từ bằng vận tốc ánh sáng $c = 3 \cdot 10^8\text{ m/s}$. Tính khoảng cách từ $M$ đến $O$ biết một đơn vị độ dài trên các trục bằng $10\text{ km}$ trên thực tế (đơn vị: $\text{km}$, kết quả làm tròn đến hàng phần chục).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.62, font=\footnotesize]
+			% Trái Đất
+			\shade[ball color=blue!55!cyan!65] (0,0) circle (1.35);
+			% Các quỹ đạo vệ tinh
+			\draw[gray!80, thin, rotate=25] (0,0) ellipse (2.6 and 0.95);
+			\draw[gray!80, thin, rotate=-30] (0,0) ellipse (2.5 and 1.0);
+			\draw[gray!80, thin, rotate=78] (0,0) ellipse (2.4 and 0.9);
+			% Điểm M trên/gần bề mặt
+			\fill[red!85!black] (0.25,0.2) circle (2.2pt) node[below right]{$M$};
+			% 4 vệ tinh và tia tín hiệu
+			\coordinate (SA) at (-2.2,1.1);
+			\coordinate (SB) at (2.3,0.9);
+			\coordinate (SC) at (2.1,-1.1);
+			\coordinate (SD) at (-1.8,-1.3);
+			\foreach \P/\lbl/\pos in {SA/$A$/above left, SB/$B$/above right, SC/$C$/below right, SD/$D$/below left} {
+				\draw[dashed, blue!70!black] (\P) -- (0.25,0.2);
+				\fill[blue!80!black] (\P) circle (2.4pt) node[\pos]{\lbl};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\shortans{37,4}
+	\loigiai{
+		Mỗi vệ tinh phát tín hiệu đến $M$ rồi nhận lại tín hiệu phản hồi nên trong khoảng thời gian $t$, tín hiệu đi hết quãng đường gấp đôi khoảng cách từ vệ tinh đến $M$.\\
+		Do đó khoảng cách thực tế từ các vệ tinh đến $M$ là
+		\begin{align*}
+			MA &= \dfrac{c \cdot t_A}{2} = \dfrac{3 \cdot 10^8 \cdot 0{,}2 \cdot 10^{-3}}{2} = 3 \cdot 10^4\ (\text{m}) = 30\ (\text{km}); \\
+			MB &= \dfrac{c \cdot t_B}{2} = \dfrac{3 \cdot 10^8 \cdot \frac{1}{3} \cdot 10^{-3}}{2} = 5 \cdot 10^4\ (\text{m}) = 50\ (\text{km}); \\
+			MC &= \dfrac{c \cdot t_C}{2} = \dfrac{3 \cdot 10^8 \cdot 0{,}6 \cdot 10^{-3}}{2} = 9 \cdot 10^4\ (\text{m}) = 90\ (\text{km}); \\
+			MD &= \dfrac{c \cdot t_D}{2} = \dfrac{3 \cdot 10^8 \cdot \frac{2}{3} \cdot 10^{-3}}{2} = 10^5\ (\text{m}) = 100\ (\text{km}).
+		\end{align*}
+		Vì một đơn vị độ dài trên các trục bằng $10\text{ km}$ nên trong hệ tọa độ $Oxyz$ ta có $MA = 3$, $MB = 5$, $MC = 9$, $MD = 10$.\\
+		Gọi $M(x;y;z)$. Ta có hệ phương trình
+		\[
+			\left\{\begin{array}{l}
+				x^2 + (y - 4)^2 + (z - 5)^2 = 9 \\
+				(x + 3)^2 + (y + 1)^2 + (z - 3)^2 = 25 \\
+				(x + 2)^2 + (y - 8)^2 + (z - 9)^2 = 81 \\
+				(x + 7)^2 + (y - 2)^2 + (z + 3)^2 = 100.
+			\end{array}\right.
+		\]
+		Trừ phương trình thứ nhất lần lượt khỏi ba phương trình còn lại, ta được
+		\[
+			\left\{\begin{array}{l}
+				6x + 10y + 4z = 38 \\
+				4x - 8y - 8z = -36 \\
+				14x + 4y + 16z = 70
+			\end{array}\right.
+			\Leftrightarrow
+			\left\{\begin{array}{l}
+				3x + 5y + 2z = 19 \\
+				x - 2y - 2z = -9 \\
+				7x + 2y + 8z = 35
+			\end{array}\right.
+			\Leftrightarrow
+			\left\{\begin{array}{l}
+				x = 1 \\
+				y = 2 \\
+				z = 3.
+			\end{array}\right.
+		\]
+		Thử lại, $M(1;2;3)$ thỏa mãn cả bốn phương trình của hệ.\\
+		Do đó $OM = \sqrt{1^2 + 2^2 + 3^2} = \sqrt{14}$ (đơn vị độ dài).\\
+		Vậy khoảng cách thực tế từ $M$ đến $O$ là $10\sqrt{14} \approx 37{,}4$ ($\text{km}$).
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Một chiếc điện thoại được đặt trên một giá đỡ có ba chân với điểm đặt $S(0;0;20)$ và các điểm chạm mặt đất của ba chân lần lượt là $A(0;-6;0)$, $B(3\sqrt{3};3;0)$, $C(-3\sqrt{3};3;0)$ (đơn vị cm). Cho biết điện thoại có trọng lượng là $2\text{ N}$ và ba lực tác dụng lên giá đỡ được phân bố như hình vẽ bên dưới là ba lực $\overrightarrow{F}_1$, $\overrightarrow{F}_2$, $\overrightarrow{F}_3$ có độ lớn bằng nhau. Biết tọa độ của lực $\overrightarrow{F}_1 = (a;b;c)$. Khi đó giá trị $T = 2a + 5b + 6c$ bằng bao nhiêu?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			\coordinate (S) at (0,4.2);
+			\coordinate (A) at (-2.4,0);
+			\coordinate (B) at (0.65,-1.05);
+			\coordinate (C) at (1.75,0.65);
+			% Elip đáy
+			\draw[dashed, gray] (O) ellipse [x radius=2.55, y radius=1.15];
+			% Tam giác ABC nét đứt
+			\draw[dashed, gray] (A) -- (B) -- (C) -- cycle;
+			% Các trục tọa độ
+			\draw[->] (-3.3,0) -- (3.3,0) node[below]{$y$};
+			\draw[->] (1.2,1.65) -- (-1.9,-2.2) node[below]{$x$};
+			\draw[dashed] (O) -- (S);
+			\draw[->] (0,5.25) -- (0,5.95) node[right]{$z$};
+			% Ba chân giá đỡ
+			\draw[line width=2pt, gray!65] (S) -- (A) (S) -- (B) (S) -- (C);
+			\draw[thin] (S) -- (A) (S) -- (B) (S) -- (C);
+			% Ba vectơ lực
+			\draw[very thick, ->] (S) -- (-1.01,2.44) node[above left]{$\overrightarrow{F}_1$};
+			\draw[very thick, ->] (S) -- (0.31,1.68) node[right=2pt]{$\overrightarrow{F}_2$};
+			\draw[very thick, ->] (S) -- (0.74,2.71) node[above right]{$\overrightarrow{F}_3$};
+			% Khung điện thoại trên đỉnh S
+			\draw[rounded corners=2.5pt, fill=gray!20, thick] (-0.85,4.35) rectangle (0.85,5.25);
+			\draw[fill=black!80] (-0.68,4.45) rectangle (0.62,5.15);
+			\draw[fill=white] (0.74,4.8) circle (1.5pt);
+			\draw[thick] (-0.25,4.2) -- (0.25,4.2) (0,4.2) -- (0,4.35);
+			% Điểm và nhãn
+			\fill (O) circle (1.5pt) (S) circle (1.5pt) (A) circle (1.5pt) (B) circle (1.5pt) (C) circle (1.5pt);
+			\node[below right] at (O) {$O$};
+			\node[below right] at (S) {$S$};
+			\node[below left] at (A) {$A$};
+			\node[below] at (B) {$B$};
+			\node[right] at (C) {$C$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{-5}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.82, >=stealth, font=\footnotesize]
+				\coordinate (O) at (0,0);
+				\coordinate (S) at (0,3.8);
+				\coordinate (A) at (-2.4,0);
+				\coordinate (B) at (0.3,-1.05);
+				\coordinate (C) at (1.75,0.65);
+				\draw[dashed, gray] (O) ellipse [x radius=2.55, y radius=1.15];
+				\draw[dashed, gray] (A) -- (B) -- (C) -- cycle;
+				\draw[->] (-3.3,0) -- (3.3,0) node[below]{$y$};
+				\draw[->] (1.2,1.65) -- (-1.9,-2.2) node[below]{$x$};
+				\draw[->] (O) -- (0,4.9) node[right]{$z$};
+				\draw[thick] (S) -- (A) (S) -- (B) (S) -- (C);
+				\draw[very thick, ->] (S) -- (-1.08,2.09) node[above left]{$\overrightarrow{F}_1$};
+				\draw[very thick, ->] (S) -- (0.13,1.68) node[right=2pt]{$\overrightarrow{F}_2$};
+				\draw[very thick, ->] (S) -- (0.79,2.38) node[above right]{$\overrightarrow{F}_3$};
+				\fill[white] (O) circle (1.8pt) (S) circle (1.8pt) (A) circle (1.8pt) (B) circle (1.8pt) (C) circle (1.8pt);
+				\draw (O) circle (1.8pt) (S) circle (1.8pt) (A) circle (1.8pt) (B) circle (1.8pt) (C) circle (1.8pt);
+				\node[below right] at (O) {$O$};
+				\node[right] at (S) {$S$};
+				\node[below left] at (A) {$A$};
+				\node[below] at (B) {$B$};
+				\node[right] at (C) {$C$};
+			\end{tikzpicture}
+		\end{center}
+		Điện thoại có trọng lượng $2\text{ N}$, tác dụng một lực nén hướng thẳng đứng xuống dưới.\\
+		Biểu diễn qua tọa độ, vectơ lực nén do điện thoại tác dụng lên giá đỡ là $\overrightarrow{P} = (0;0;-2)$.\\
+		Lực này được phân tán đều trên ba chân của giá đỡ thành ba lực $\overrightarrow{F}_1$, $\overrightarrow{F}_2$, $\overrightarrow{F}_3$ có độ lớn bằng nhau và hướng từ $S$ đến các điểm $A$, $B$, $C$.\\
+		Theo điều kiện cân bằng và sự truyền lực, tổng hợp ba lực này chính là $\overrightarrow{P}$, tức là:
+		\[
+			\overrightarrow{F}_1 + \overrightarrow{F}_2 + \overrightarrow{F}_3 = \overrightarrow{P} = (0;0;-2).
+		\]
+		Do ba lực có cùng bản chất dọc theo các nhánh $SA$, $SB$, $SC$, ta có $\overrightarrow{F}_1 = k\overrightarrow{SA}$, $\overrightarrow{F}_2 = k\overrightarrow{SB}$, $\overrightarrow{F}_3 = k\overrightarrow{SC}$ với $k$ là một hằng số dương.\\
+		Ta tính các vectơ:
+		\begin{itemize}
+			\item $\overrightarrow{SA} = (0;-6;-20)$
+			\item $\overrightarrow{SB} = (3\sqrt{3};3;-20)$
+			\item $\overrightarrow{SC} = (-3\sqrt{3};3;-20)$
+		\end{itemize}
+		Tổng ba vectơ này là $\overrightarrow{SA} + \overrightarrow{SB} + \overrightarrow{SC} = (0;0;-60)$.\\
+		Do đó $\overrightarrow{F}_1 + \overrightarrow{F}_2 + \overrightarrow{F}_3 = k(0;0;-60) = (0;0;-60k)$.\\
+		Suy ra $-60k = -2 \Leftrightarrow k = \dfrac{1}{30}$.\\
+		Vậy $\overrightarrow{F}_1 = \dfrac{1}{30}(0;-6;-20) = \left(0; -\dfrac{1}{5}; -\dfrac{2}{3}\right)$.\\
+		Đồng nhất tọa độ, ta có $a = 0$, $b = -\dfrac{1}{5}$, $c = -\dfrac{2}{3}$.\\
+		Giá trị của biểu thức $T = 2a + 5b + 6c = 2(0) + 5\left(-\dfrac{1}{5}\right) + 6\left(-\dfrac{2}{3}\right) = -1 - 4 = -5$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Bạn An đang nằm nghe nhạc trong phòng hình hộp chữ nhật, sàn nhà là hình vuông cạnh bằng $4\text{ m}$, chiều cao của phòng là $3{,}2\text{ m}$ và phát hiện ra hai con nhện đang chăng tơ trong căn phòng của An, hai con nhện luôn di chuyển trên hai đường thẳng khác nhau. Giả sử căn phòng được mô hình hóa là hình hộp chữ nhật $ABCD.A'B'C'D'$ với $ABCD$ là nền phòng của An thì con nhện thứ nhất được coi như điểm $E$ di chuyển trên đường dây tơ nối từ đỉnh $A$ đến trung điểm $M$ của $CC'$, còn con nhện thứ hai được coi như điểm $F$ di chuyển trên đường dây tơ nối từ $D'$ đến tâm $I$ của mặt bên $ABB'A'$. Tính khoảng cách giữa hai con nhện khi đường thẳng đi qua hai con nhện vuông góc với trần nhà (đơn vị mét, kết quả làm tròn đến hàng phần chục).
+	\shortans{1,6}
+	\loigiai{
+		\textit{Cách 1: (Tọa độ hóa)}\\
+		Chọn hệ trục tọa độ $Oxyz$ sao cho gốc $O$ trùng với đỉnh $A$, trục $Ox$ qua $B$, trục $Oy$ qua $D$, trục $Oz$ qua $A'$.\\
+		Các đỉnh có tọa độ như sau: $A(0;0;0)$, $B(4;0;0)$, $C(4;4;0)$, $D(0;4;0)$, $A'(0;0;3{,}2)$, $C'(4;4;3{,}2)$, $D'(0;4;3{,}2)$.\\
+		Trung điểm $M$ của $CC'$ là $M(4;4;1{,}6)$.\\
+		Tâm $I$ của hình chữ nhật $ABB'A'$ là trung điểm của $AB'$ nên $I(2;0;1{,}6)$.\\
+		Vì $E$ thuộc đoạn $AM$ nên $\overrightarrow{AE} = t\overrightarrow{AM}$ với $t \in [0;1]$. Mà $\overrightarrow{AM} = (4;4;1{,}6)$ nên $E(4t; 4t; 1{,}6t)$.\\
+		Vì $F$ thuộc đoạn $D'I$ nên $\overrightarrow{D'F} = s\overrightarrow{D'I}$ với $s \in [0;1]$. Mà $\overrightarrow{D'I} = (2;-4;-1{,}6)$ nên $F(2s; 4 - 4s; 3{,}2 - 1{,}6s)$.\\
+		Đường thẳng đi qua hai con nhện vuông góc với trần nhà nên song song với trục $Oz$, tức là $\overrightarrow{EF}$ cùng phương với $\vec{k} = (0;0;1)$. Điều này tương đương với $x_E = x_F$ và $y_E = y_F$.\\
+		Từ đó ta có hệ phương trình
+		\[\begin{cases}
+			4t = 2s\\
+			4t = 4 - 4s
+		\end{cases} \Leftrightarrow \begin{cases}
+			s = \dfrac{2}{3}\\[4pt]
+			t = \dfrac{1}{3}.
+		\end{cases}\]
+		Khi đó, cao độ của hai con nhện là
+		\[z_E = 1{,}6\cdot\dfrac{1}{3} = \dfrac{1{,}6}{3}, \qquad z_F = 3{,}2 - 1{,}6\cdot\dfrac{2}{3} = \dfrac{6{,}4}{3}.\]
+		Khoảng cách giữa hai con nhện là
+		\[EF = |z_E - z_F| = \left|\dfrac{1{,}6}{3} - \dfrac{6{,}4}{3}\right| = \dfrac{4{,}8}{3} = 1{,}6\text{ (m)}.\]
+
+		\textit{Cách 2: (Hình học không gian cổ điển)}
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+				% Hệ chiếu trực quan: A phía sau trái, B phía trước trái, C phía trước phải, D phía sau phải
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (-2.0,-1.3);
+				\coordinate (D) at (4.0,0);
+				\coordinate (C) at (2.0,-1.3);
+				\coordinate (A') at (0,3.2);
+				\coordinate (B') at (-2.0,1.9);
+				\coordinate (D') at (4.0,3.2);
+				\coordinate (C') at (2.0,1.9);
+				% Các điểm phụ
+				\coordinate (M) at (2.0,0.3); % trung điểm CC' = (2,-1.3)+(0,1.6)
+				\coordinate (I0) at (-1.0,-0.65); % trung điểm AB
+				\coordinate (I) at (-1.0,0.95); % tâm ABB'A' = trung điểm AB'
+				% Giao điểm J của AC và DI0: tỉ lệ AJ/AC = 1/3 -> (2/3, -1.3/3)
+				\coordinate (J) at (0.6667,-0.4333);
+				% E trên AM với t = 1/3: (2/3, 0.1)
+				\coordinate (E) at (0.6667,0.1);
+				% F trên D'I với s = 2/3: D' + 2/3*(I - D') = (4 - 10/3, 3.2 - 1.5) = (2/3, 1.7)
+				\coordinate (F) at (0.6667,1.7);
+				% Các cạnh khuất
+				\draw[dashed] (A) -- (B) (A) -- (D) (A) -- (A');
+				% Các cạnh thấy
+				\draw[thick] (B) -- (C) -- (D) -- (D') -- (C') -- (B') -- (B);
+				\draw[thick] (A') -- (B') (A') -- (D') (C) -- (C');
+				% Các đường phụ nét đứt
+				\draw[dashed] (A) -- (C) (D) -- (I0) (A) -- (M) (D') -- (I) (I) -- (I0) (J) -- (F);
+				% Các điểm & nhãn
+				\foreach \p/\pos in {A/above left, B/below left, C/below right, D/right, A'/above left, B'/above left, C'/below right, D'/above right, M/right, I/above left, I0/left, J/below, E/above right, F/below right}
+					\fill (\p) circle (1.3pt);
+				\node[above left] at (A) {$A$};
+				\node[below left] at (B) {$B$};
+				\node[below right] at (C) {$C$};
+				\node[right] at (D) {$D$};
+				\node[above left] at (A') {$A'$};
+				\node[above left] at (B') {$B'$};
+				\node[below right] at (C') {$C'$};
+				\node[above right] at (D') {$D'$};
+				\node[right] at (M) {$M$};
+				\node[above left] at (I) {$I$};
+				\node[left] at (I0) {$I_0$};
+				\node[below] at (J) {$J$};
+				\node[above right] at (E) {$E$};
+				\node[below right] at (F) {$F$};
+			\end{tikzpicture}
+		\end{center}
+		Vì trần nhà $(A'B'C'D')$ song song với sàn nhà $(ABCD)$ nên đường thẳng đi qua hai con nhện vuông góc với trần nhà cũng vuông góc với sàn nhà, tức là $EF \perp (ABCD)$.\\
+		Khi đó hình chiếu của $E$ và $F$ lên $(ABCD)$ phải trùng nhau tại một điểm $J \in (ABCD)$, và đường thẳng $EF$ vuông góc với $(ABCD)$ tại $J$.\\
+		Xét vị trí hình chiếu của con nhện thứ nhất $E$ trên đoạn $AM$: vì $A \in (ABCD)$ và $CC' \perp (ABCD)$ tại $C$ nên hình chiếu của $AM$ lên $(ABCD)$ là $AC$. Do đó $J \in AC$. Theo định lí Ta-lét, đặt $\dfrac{AJ}{AC} = \dfrac{AE}{AM} = t$ ($0 \le t \le 1$) thì
+		\[\mathrm{d}(E,(ABCD)) = t\cdot \mathrm{d}(M,(ABCD)) = t\cdot\dfrac{CC'}{2} = 1{,}6t.\]
+		Xét vị trí hình chiếu của con nhện thứ hai $F$ trên đoạn $D'I$: hình chiếu của $D'$ là $D$, hình chiếu của $I$ là trung điểm $I_0$ của $AB$ với $\mathrm{d}(I,(ABCD)) = \dfrac{AA'}{2} = 1{,}6\text{ m}$. Do đó $J \in DI_0$. Đặt $\dfrac{DJ}{DI_0} = \dfrac{D'F}{D'I} = s$ ($0 \le s \le 1$) thì
+		\[\mathrm{d}(F,(ABCD)) = 3{,}2 - s\cdot(3{,}2 - 1{,}6) = 3{,}2 - 1{,}6s.\]
+		Trong hình vuông $ABCD$, $J = AC \cap DI_0$. Vì $AI_0 \parallel CD$ và $AI_0 = \dfrac{1}{2}CD$ nên theo hệ quả định lí Ta-lét:
+		\[\dfrac{JA}{JC} = \dfrac{JI_0}{JD} = \dfrac{AI_0}{CD} = \dfrac{1}{2} \Rightarrow t = \dfrac{AJ}{AC} = \dfrac{1}{3},\quad s = \dfrac{DJ}{DI_0} = \dfrac{2}{3}.\]
+		Suy ra $\mathrm{d}(E,(ABCD)) = \dfrac{1{,}6}{3}\text{ (m)}$ và $\mathrm{d}(F,(ABCD)) = 3{,}2 - \dfrac{3{,}2}{3} = \dfrac{6{,}4}{3}\text{ (m)}$.\\
+		Vì $E, F, J$ thẳng hàng và cùng vuông góc với $(ABCD)$ nên
+		\[EF = \left|\mathrm{d}(F,(ABCD)) - \mathrm{d}(E,(ABCD))\right| = \left|\dfrac{6{,}4}{3} - \dfrac{1{,}6}{3}\right| = \dfrac{4{,}8}{3} = 1{,}6\text{ (m)}.\]
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Chiếc máy bay A sau khi cất cánh, đạt độ cao nhất định và duy trì hướng bay về phía nam với tốc độ $800\text{ km/h}$. Sau thời điểm đó nửa giờ và ở độ cao thấp hơn vị trí máy bay A $2\text{ km}$, máy bay B cũng duy trì hướng bay về phía nam với tốc độ $920\text{ km/h}$. Tìm thời gian máy bay B bay trong khoảng thời gian $6$ giờ tính từ lúc máy bay B bay theo hướng nam để khoảng cách giữa hai máy bay A và B ngắn nhất (đơn vị: phút).
+	\shortans{200}
+	\loigiai{
+		Gắn hệ trục tọa độ $Oxyz$ sao cho gốc $O$ là hình chiếu của điểm xuất phát của máy bay A (khi bắt đầu bay ngang) lên mặt phẳng quỹ đạo của máy bay B.\\
+		Trục $Oy$ hướng về phía nam, trục $Oz$ hướng thẳng đứng lên trên.\\
+		Vị trí ban đầu của máy bay A khi đạt độ cao ổn định có tọa độ là $(0;0;2)$.\\
+		Do máy bay B xuất phát cùng mốc (theo phương ngang) nhưng sau máy bay A nửa giờ nên tại thời điểm máy bay B bắt đầu bay ngang ($t = 0$), máy bay A đã bay được quãng đường $800 \cdot 0{,}5 = 400\ (\text{km})$.\\
+		Sau thời gian $t$ (giờ, $0 \le t \le 6$) kể từ khi máy bay B bắt đầu bay ngang:
+		\begin{itemize}
+			\item Máy bay B đi được quãng đường $920t$, tọa độ của B là $(0; 920t; 0)$.
+			\item Máy bay A đi được thêm quãng đường $800t$, tọa độ của A là $(0; 400 + 800t; 2)$.
+		\end{itemize}
+		Bình phương khoảng cách giữa hai máy bay là:
+		\[d^2(t) = (400 + 800t - 920t)^2 + (2 - 0)^2 = (400 - 120t)^2 + 4.\]
+		Khoảng cách này đạt giá trị nhỏ nhất khi và chỉ khi $(400 - 120t)^2 = 0 \Leftrightarrow 120t = 400 \Leftrightarrow t = \dfrac{10}{3}\ (\text{giờ})$.\\
+		Đổi ra phút, ta được thời gian máy bay B bay là $\dfrac{10}{3} \cdot 60 = 200$ (phút).
 	}
 \end{ex}
 

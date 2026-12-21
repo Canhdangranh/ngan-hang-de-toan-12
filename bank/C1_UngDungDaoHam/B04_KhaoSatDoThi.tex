@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số
-% Tổng số câu: 31 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 43 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (20 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (30 câu) ----------
 \begin{ex}%[2D1N4-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
 	Bảng biến thiên dưới đây là của hàm số nào trong bốn hàm số được liệt kê ở bốn phương án A, B, C, D?
 	\begin{center}
@@ -139,6 +139,440 @@
 			Thay $x = 2$ vào hàm số: $y = \dfrac{2 \cdot 2 + 1}{2 - 1} = 5$.\\
 			Vậy $B \in (C)$.
 		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Hàm số nào dưới đây có đồ thị như trong hình vẽ?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.76, yscale=0.62, >=stealth, font=\footnotesize]
+			\draw[->] (-2.6,0) -- (5.4,0) node[below]{$x$};
+			\draw[->] (0,-4.6) -- (0,4.8) node[left]{$y$};
+			\node[above left] at (0,0) {$O$};
+			% Tiệm cận đứng x = 2 và tiệm cận xiên y = x - 2
+			\draw[dashed] (2,-4.5) -- (2,4.5);
+			\draw[dashed] (-2.4,-4.4) -- (5.2,3.2);
+			% Đồ thị y = (x^2 - 4x + 3)/(x - 2) = x - 2 - 1/(x - 2)
+			\draw[thick, smooth, samples=80, domain=-2.3:1.78] plot (\x, {(\x - 2) - 1/(\x - 2)});
+			\draw[thick, smooth, samples=80, domain=2.22:5.1] plot (\x, {(\x - 2) - 1/(\x - 2)});
+			\node[below] at (-2,0) {$-2$};
+			\node[below] at (-1,0) {$-1$};
+			\node[below] at (1.12,0) {$1$};
+			\node[below right] at (2,0) {$2$};
+			\node[below] at (3.12,0) {$3$};
+			\node[below] at (4,0) {$4$};
+			\node[right] at (0,1) {$1$};
+			\node[right] at (0,2) {$2$};
+			\node[left] at (0,-1) {$-1$};
+			\node[right] at (0,-2.15) {$-2$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $y = \dfrac{x^2 - 4x + 3}{x - 2}$.}
+	{$y = \dfrac{x^2 + 2x - 3}{x - 2}$.}
+	{$y = \dfrac{x^2 + 2x + 1}{x + 2}$.}
+	{$y = \dfrac{-x^2 - 4x + 3}{x - 2}$.}
+	\loigiai{
+		Quan sát đồ thị hàm số, ta thấy:
+		\begin{itemize}
+			\item Đồ thị hàm số có tiệm cận đứng là đường thẳng $x = 2$, loại phương án $y = \dfrac{x^2 + 2x + 1}{x + 2}$.
+			\item Đồ thị hàm số cắt trục hoành tại hai điểm có hoành độ là $x = 1$ và $x = 3$.
+		\end{itemize}
+		Thay $x = 1$ và $x = 3$ vào tử số của các hàm số còn lại, ta thấy chỉ có hàm số $y = \dfrac{x^2 - 4x + 3}{x - 2}$ thỏa mãn (do $x^2 - 4x + 3 = 0 \Leftrightarrow x = 1$ hoặc $x = 3$).\\
+		Vậy hàm số cần tìm là $y = \dfrac{x^2 - 4x + 3}{x - 2}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	\immini{
+		Hình vẽ sau đây là đồ thị của một trong bốn hàm số được cho ở các đáp án $A, B, C, D$. Hỏi đó là hàm số nào?
+		\choice
+		{$y = x^3 + 3x$}
+		{\True $y = x^3 - 3x$}
+		{$y = -x^3 - 3x$}
+		{$y = -x^3 + 3x$}
+	}{
+		\begin{tikzpicture}[xscale=0.72, yscale=0.45, >=stealth, font=\footnotesize]
+			\draw[->] (-2.5,0) -- (2.5,0) node[below right]{$x$};
+			\draw[->] (0,-3.8) -- (0,3.8) node[above left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=80, domain=-2.1:2.1] plot (\x, {(\x)^3 - 3*(\x)});
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Đồ thị hàm số đi qua gốc tọa độ $O(0;0)$.\\
+		Quan sát đồ thị, ta thấy khi $x \to +\infty$ thì $y \to +\infty$ nên hệ số $a > 0$.\\
+		Đồ thị hàm số có hai điểm cực trị nằm ở hai phía của trục tung.\\
+		Hàm số $y = x^3 + 3x$ có $y' = 3x^2 + 3 > 0$ với mọi $x \in \mathbb{R}$ nên không có cực trị.\\
+		Hai hàm số $y = -x^3 - 3x$ và $y = -x^3 + 3x$ có hệ số $a < 0$, không phù hợp với đồ thị.\\
+		Hàm số $y = x^3 - 3x$ có $y' = 3x^2 - 3$, $y' = 0 \Leftrightarrow x = \pm 1$, phù hợp với đồ thị.\\
+		Vậy đồ thị trên là của hàm số $y = x^3 - 3x$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Cho bảng biến thiên bên dưới. Tìm hàm số thỏa mãn bảng biến thiên đã cho.
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.4, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-\infty$, $-2$, $0$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$5$, -/$1$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$y = -x^3 + 3x^2 - 1$.}
+	{$y = x^3 + 3x^2 - 1$.}
+	{\True $y = x^3 + 3x^2 + 1$.}
+	{$y = -x^3 - 3x^2 - 1$.}
+	\loigiai{
+		Từ bảng biến thiên, $\lim\limits_{x \to +\infty} y = +\infty$ nên hệ số của $x^3$ dương; do đó hai hàm số $y = -x^3 + 3x^2 - 1$ và $y = -x^3 - 3x^2 - 1$ không thỏa mãn.\\
+		Bảng biến thiên còn cho $y' = 0$ tại $x = -2$, $x = 0$ và $y(-2) = 5$, $y(0) = 1$.\\
+		Hàm số $y = x^3 + 3x^2 - 1$ có $y(0) = -1 \neq 1$ nên không thỏa mãn.\\
+		Hàm số $y = x^3 + 3x^2 + 1$ có $y' = 3x^2 + 6x = 3x(x+2)$, suy ra $y' = 0 \Leftrightarrow x = 0$ hoặc $x = -2$; $y' > 0$ trên $(-\infty; -2)$ và $(0; +\infty)$, $y' < 0$ trên $(-2; 0)$.\\
+		Hơn nữa $y(-2) = -8 + 12 + 1 = 5$ và $y(0) = 1$, khớp với bảng biến thiên.\\
+		Vậy hàm số cần tìm là $y = x^3 + 3x^2 + 1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Cho hàm số $y = f(x)$ xác định trên $\mathbb{R} \setminus \{1\}$, liên tục trên mỗi khoảng xác định và có bảng biến thiên như hình vẽ sau
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=3.0, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2}
+			{$-\infty$, $1$, $+\infty$}
+			\tkzTabLine{,+,d,+,}
+			\tkzTabVar{-/$2$, +D-/$+\infty$/$-\infty$, +/$2$}
+		\end{tikzpicture}
+	\end{center}
+	Bảng biến thiên trên là của hàm số nào trong các hàm số sau?
+	\choice
+	{$y = \dfrac{2x+1}{x-1}$.}
+	{\True $y = \dfrac{2x-3}{x-1}$.}
+	{$y = \dfrac{2x-1}{x-1}$.}
+	{$y = \dfrac{x-1}{x-2}$.}
+	\loigiai{
+		Từ bảng biến thiên, đồ thị hàm số có tiệm cận đứng $x = 1$, tiệm cận ngang $y = 2$ và $y' > 0$ với mọi $x \neq 1$.\\
+		Hàm số $y = \dfrac{x-1}{x-2}$ có tiệm cận đứng $x = 2$, loại D.\\
+		Hàm số $y = \dfrac{2x+1}{x-1}$ có $y' = \dfrac{-3}{(x-1)^2} < 0$, loại A.\\
+		Hàm số $y = \dfrac{2x-1}{x-1}$ có $y' = \dfrac{-1}{(x-1)^2} < 0$, loại C.\\
+		Hàm số $y = \dfrac{2x-3}{x-1}$ có tiệm cận đứng $x = 1$, tiệm cận ngang $y = 2$ và $y' = \dfrac{1}{(x-1)^2} > 0$ với mọi $x \neq 1$, phù hợp với bảng biến thiên.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Bảng biến thiên dưới đây là của hàm số nào sau đây?
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-\infty$, $1$, $2$, $3$, $+\infty$}
+			\tkzTabLine{,+,0,-,d,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$1$, -D+/$-\infty$/$+\infty$, -/$5$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $y = \dfrac{x^2 - x - 1}{x - 2}$.}
+	{$y = \dfrac{x^2 - 2x + 9}{x - 2}$.}
+	{$y = \dfrac{-x^2 + 2x - 5}{x - 2}$.}
+	{$y = \dfrac{x^2 - 2x + 1}{x - 2}$.}
+	\loigiai{
+		Hàm số đạt cực đại tại $x = 1$ với giá trị cực đại bằng $1$. Thay $x = 1$ vào bốn hàm số, ta được các giá trị lần lượt là $1$; $-8$; $4$; $0$ nên chỉ hàm số $y = \dfrac{x^2 - x - 1}{x - 2}$ có thể thoả mãn.\\
+		Với hàm số này, $y' = \dfrac{x^2 - 4x + 3}{(x - 2)^2}$ bằng $0$ tại $x = 1$, $x = 3$ và $y(3) = 5$, khớp với bảng biến thiên.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Đồ thị bên dưới là của hàm số nào trong bốn hàm số được cho dưới đây?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-3.2,0) -- (4.8,0) node[below]{$x$};
+			\draw[->] (0,-2.8) -- (0,4.5) node[left]{$y$};
+			\node[below right] at (0,0) {$O$};
+			\draw[dashed] (1,-2.6) -- (1,4.3);
+			\draw[dashed] (-3.0,1) -- (4.6,1);
+			\node[below right] at (1,0) {$1$};
+			\node[above left] at (0,1) {$1$};
+			\node[below left] at (-1,0) {$-1$};
+			\node[below left] at (0,-1) {$-1$};
+			\fill (-1,0) circle (1.8pt) (0,-1) circle (1.8pt);
+			\draw[thick, smooth, samples=80, domain=-3.0:0.42] plot (\x, {(\x + 1)/(\x - 1)});
+			\draw[thick, smooth, samples=80, domain=1.60:4.6] plot (\x, {(\x + 1)/(\x - 1)});
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$y = \dfrac{x-1}{x+1}$.}
+	{\True $y = \dfrac{x+1}{x-1}$.}
+	{$y = \dfrac{x+3}{x-2}$.}
+	{$y = \dfrac{2x}{x-1}$.}
+	\loigiai{
+		Từ đồ thị, ta thấy tiệm cận đứng là $x = 1$, tiệm cận ngang là $y = 1$, đồ thị đi qua các điểm $(-1;0)$ và $(0;-1)$.\\
+		Đồ thị hàm số $y = \dfrac{x-1}{x+1}$ có tiệm cận đứng $x = -1$; đồ thị hàm số $y = \dfrac{x+3}{x-2}$ có tiệm cận đứng $x = 2$; đồ thị hàm số $y = \dfrac{2x}{x-1}$ có tiệm cận ngang $y = 2$, nên ba hàm số này không thỏa mãn.\\
+		Hàm số $y = \dfrac{x+1}{x-1}$ có tiệm cận đứng $x = 1$, tiệm cận ngang $y = 1$, và $y(-1) = 0$, $y(0) = -1$, khớp với đồ thị.\\
+		Vậy hàm số cần tìm là $y = \dfrac{x+1}{x-1}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Hàm số $y = -x^3 - x + 2$ có đồ thị là hình nào dưới đây?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.50, yscale=0.42, >=stealth, font=\scriptsize]
+			% Hình 1
+			\begin{scope}[xshift=0cm]
+				\draw[->] (-2.6,0) -- (2.3,0) node[below]{$x$};
+				\draw[->] (0,-1.8) -- (0,4.2) node[left]{$y$};
+				\node[below right] at (0,0) {$O$};
+				\draw[thick, smooth, samples=60, domain=-2.32:1.38] plot (\x, {-(\x-1)*(\x+1)*(\x+2)});
+				\node[above left] at (0,2) {$2$};
+				\node[above left] at (-2,0) {$-2$};
+				\node[below left] at (-1,0) {$-1$};
+				\node[above right] at (1,0) {$1$};
+				\node at (0,-2.8) {\small Hình 1};
+			\end{scope}
+			% Hình 2
+			\begin{scope}[xshift=6.0cm]
+				\draw[->] (-2.0,0) -- (2.2,0) node[below]{$x$};
+				\draw[->] (0,-1.8) -- (0,4.2) node[left]{$y$};
+				\node[below right] at (0,0) {$O$};
+				\draw[thick, smooth, samples=60, domain=-1.32:1.15] plot (\x, {(\x)^3 + (\x) + 2});
+				\node[above left] at (0,2) {$2$};
+				\node[above left] at (-1,0) {$-1$};
+				\node[below] at (1.1,0) {$1$};
+				\node at (0,-2.8) {\small Hình 2};
+			\end{scope}
+			% Hình 3
+			\begin{scope}[xshift=12.0cm]
+				\draw[->] (-1.7,0) -- (2.6,0) node[above]{$x$};
+				\draw[->] (0,-1.8) -- (0,4.2) node[left]{$y$};
+				\node[below right] at (0,0) {$O$};
+				\draw[thick, smooth, samples=60, domain=-0.80:1.92] plot (\x, {-2*(\x)^3 + 3*(\x)^2 + 1});
+				\node[below left] at (0,1) {$1$};
+				\node[above left] at (0,2.2) {$2$};
+				\node[below] at (-1,0) {$-1$};
+				\node[below] at (1,0) {$1$};
+				\node[below] at (2.1,0) {$2$};
+				\node at (0,-2.8) {\small Hình 3};
+			\end{scope}
+			% Hình 4
+			\begin{scope}[xshift=18.2cm]
+				\draw[->] (-1.7,0) -- (2.3,0) node[below]{$x$};
+				\draw[->] (0,-1.8) -- (0,4.2) node[left]{$y$};
+				\node[below left] at (0,0) {$O$};
+				\draw[thick, smooth, samples=60, domain=-1.10:1.35] plot (\x, {-(\x)^3 - (\x) + 2});
+				\node[below left] at (0,2) {$2$};
+				\node[below left] at (1,0) {$1$};
+				\node at (0,-2.8) {\small Hình 4};
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Hình 3}
+	{Hình 1}
+	{Hình 2}
+	{\True Hình 4}
+	\loigiai{
+		Ta có $y' = -3x^2 - 1 < 0$ với mọi $x \in \mathbb{R}$ nên hàm số nghịch biến trên $\mathbb{R}$, đồ thị đi xuống từ trái sang phải.\\
+		Hình 1 và Hình 3 có đồ thị có hai điểm cực trị, Hình 2 có đồ thị đi lên nên bị loại.\\
+		Vậy đồ thị của hàm số đã cho là Hình 4.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Cho hàm số $y = f(x) = ax^3 + bx^2 + cx + d$ có bảng biến thiên sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.5, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.1}
+			{$-\infty$, $-1$, $1$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$2$, -/$-2$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Đồ thị nào thể hiện hàm số $y = f(x)$?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.62, yscale=0.45, >=stealth, font=\scriptsize]
+			% Đồ thị I: y = x^3 - 3x
+			\begin{scope}[shift={(0,0)}]
+				\draw[->] (-2.4,0) -- (2.4,0) node[above]{$x$};
+				\draw[->] (0,-3.2) -- (0,3.4) node[left]{$y$};
+				\node[below left] at (0,0) {$O$};
+				\draw[thick, smooth, samples=80, domain=-2.08:2.08] plot (\x, {(\x)^3 - 3*(\x)});
+				\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,2) -- (0,2) node[right]{$2$};
+				\draw[dashed] (1,0) node[above]{$1$} -- (1,-2) -- (0,-2) node[left]{$-2$};
+				\fill (-1,2) circle (1.6pt) (1,-2) circle (1.6pt);
+				\node at (0,-4.2) {\textit{I}};
+			\end{scope}
+			% Đồ thị II: y = x^3 - 3x + 2
+			\begin{scope}[shift={(5.8,0)}]
+				\draw[->] (-2.4,0) -- (2.4,0) node[above]{$x$};
+				\draw[->] (0,-1.5) -- (0,5.2) node[left]{$y$};
+				\node[below left] at (0,0) {$O$};
+				\draw[thick, smooth, samples=80, domain=-2.1:2.05] plot (\x, {(\x)^3 - 3*(\x) + 2});
+				\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,4) -- (0,4) node[right]{$4$};
+				\node[below] at (1,0) {$1$};
+				\node[right] at (0,2) {$2$};
+				\fill (-1,4) circle (1.6pt) (1,0) circle (1.6pt);
+				\node at (0,-2.6) {\textit{II}};
+			\end{scope}
+			% Đồ thị III: y = -x^3 + 3x - 2
+			\begin{scope}[shift={(11.6,1.2)}]
+				\draw[->] (-2.4,0) -- (2.4,0) node[above]{$x$};
+				\draw[->] (0,-5.0) -- (0,1.7) node[left]{$y$};
+				\node[below left] at (0,0) {$O$};
+				\draw[thick, smooth, samples=80, domain=-2.1:2.05] plot (\x, {-(\x)^3 + 3*(\x) - 2});
+				\draw[dashed] (-1,0) node[above]{$-1$} -- (-1,-4) -- (0,-4) node[right]{$-4$};
+				\node[above] at (1,0) {$1$};
+				\node[right] at (0,-2) {$-2$};
+				\fill (-1,-4) circle (1.6pt) (1,0) circle (1.6pt);
+				\node at (0,-5.8) {\textit{III}};
+			\end{scope}
+			% Đồ thị IV: y = -x^3 + 3x
+			\begin{scope}[shift={(17.4,0)}]
+				\draw[->] (-2.4,0) -- (2.4,0) node[above]{$x$};
+				\draw[->] (0,-3.2) -- (0,3.4) node[left]{$y$};
+				\node[below right] at (0,0) {$O$};
+				\draw[thick, smooth, samples=80, domain=-2.08:2.08] plot (\x, {-(\x)^3 + 3*(\x)});
+				\draw[dashed] (-1,0) node[above]{$-1$} -- (-1,-2) -- (0,-2) node[right]{$-2$};
+				\draw[dashed] (1,0) node[below]{$1$} -- (1,2) -- (0,2) node[left]{$2$};
+				\fill (-1,-2) circle (1.6pt) (1,2) circle (1.6pt);
+				\node at (0,-4.2) {\textit{IV}};
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True I.}
+	{II.}
+	{III.}
+	{IV.}
+	\loigiai{
+		Từ bảng biến thiên, ta thấy đồ thị hàm số có điểm cực đại là $(-1;2)$ và điểm cực tiểu là $(1;-2)$.\\
+		Giới hạn $\lim\limits_{x \to +\infty} y = +\infty$ chứng tỏ hệ số $a > 0$.\\
+		Xét đồ thị hàm số ở các phương án, chỉ có đồ thị I thỏa mãn đầy đủ các điều kiện:
+		\begin{itemize}
+			\item Đồ thị có hình dạng của hàm bậc ba với hệ số $a > 0$.
+			\item Đồ thị đi qua điểm cực đại $(-1;2)$ và điểm cực tiểu $(1;-2)$.
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Hình nào dưới đây là đồ thị của hàm số $y = \dfrac{x - 2}{x - 1}$?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.52, >=stealth, font=\footnotesize]
+			% Hình (I): y = (x+1)/(x-1)
+			\begin{scope}[xshift=0cm]
+				\draw[->] (-2.4,0) -- (3.4,0) node[below]{$x$};
+				\draw[->] (0,-2.6) -- (0,3.6) node[left]{$y$};
+				\node[below right] at (0,0) {$O$};
+				\draw[dashed] (1,-2.4) -- (1,3.4);
+				\draw[dashed] (-2.2,1) -- (3.2,1);
+				\node[below right] at (1,0) {$1$};
+				\node[above left] at (0,1) {$1$};
+				\node[below left] at (0,-1) {$-1$};
+				\draw[thick, smooth, samples=60, domain=-2.2:0.42] plot (\x, {(\x+1)/(\x-1)});
+				\draw[thick, smooth, samples=60, domain=1.8:3.2] plot (\x, {(\x+1)/(\x-1)});
+				\fill (0,-1) circle (1.5pt) (1,1) circle (1.5pt);
+				\node at (0.5,-3.3) {(I)};
+			\end{scope}
+			% Hình (II): y = x/(x-1)
+			\begin{scope}[xshift=6.8cm]
+				\draw[->] (-2.2,0) -- (3.4,0) node[below]{$x$};
+				\draw[->] (0,-2.6) -- (0,3.6) node[left]{$y$};
+				\node[below left] at (0,0) {$O$};
+				\draw[dashed] (1,-2.4) -- (1,3.4);
+				\draw[dashed] (-2.0,1) -- (3.2,1);
+				\node[below right] at (1,0) {$1$};
+				\node[above left] at (0,1) {$1$};
+				\draw[thick, smooth, samples=60, domain=-2.0:0.7] plot (\x, {(\x)/(\x-1)});
+				\draw[thick, smooth, samples=60, domain=1.42:3.2] plot (\x, {(\x)/(\x-1)});
+				\fill (0,0) circle (1.5pt);
+				\node at (0.5,-3.3) {(II)};
+			\end{scope}
+			% Hình (III): y = x/(x-2)
+			\begin{scope}[xshift=13.6cm]
+				\draw[->] (-1.8,0) -- (4.4,0) node[below]{$x$};
+				\draw[->] (0,-2.6) -- (0,3.6) node[left]{$y$};
+				\node[below left] at (0,0) {$O$};
+				\draw[dashed] (2,-2.4) -- (2,3.4);
+				\draw[dashed] (-1.6,1) -- (4.2,1);
+				\node[below right] at (2,0) {$2$};
+				\node[above left] at (0,1) {$1$};
+				\draw[thick, smooth, samples=60, domain=-1.6:1.42] plot (\x, {(\x)/(\x-2)});
+				\draw[thick, smooth, samples=60, domain=2.82:4.2] plot (\x, {(\x)/(\x-2)});
+				\fill (0,0) circle (1.5pt);
+				\node at (1.2,-3.3) {(III)};
+			\end{scope}
+			% Hình (IV): y = (x-2)/(x-1)
+			\begin{scope}[xshift=20.8cm]
+				\draw[->] (-1.8,0) -- (3.8,0) node[below]{$x$};
+				\draw[->] (0,-2.6) -- (0,3.6) node[left]{$y$};
+				\node[below left] at (0,0) {$O$};
+				\draw[dashed] (1,-2.4) -- (1,3.4);
+				\draw[dashed] (-1.6,1) -- (3.6,1);
+				\node[above right] at (1,0) {$1$};
+				\node[below right] at (2,0) {$2$};
+				\node[below left] at (0,1) {$1$};
+				\node[above left] at (0,2) {$2$};
+				\draw[thick, smooth, samples=60, domain=-1.6:0.62] plot (\x, {(\x-2)/(\x-1)});
+				\draw[thick, smooth, samples=60, domain=1.28:3.6] plot (\x, {(\x-2)/(\x-1)});
+				\fill (0,2) circle (1.5pt) (2,0) circle (1.5pt) (1,0) circle (1.5pt);
+				\node at (0.8,-3.3) {(IV)};
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True (IV)}
+	{(I)}
+	{(III)}
+	{(II)}
+	\loigiai{
+		Tập xác định của hàm số là $D = \mathbb{R} \setminus \{1\}$.\\
+		Đồ thị hàm số có đường tiệm cận đứng là $x = 1$ và đường tiệm cận ngang là $y = 1$.\\
+		Giao điểm của đồ thị với trục tung là $(0;2)$ và giao điểm với trục hoành là $(2;0)$.\\
+		Ta có $y' = \dfrac{1}{(x-1)^2} > 0$ với mọi $x \ne 1$, nên hàm số đồng biến trên từng khoảng xác định.\\
+		Đối chiếu với các hình vẽ đã cho, hình (IV) là đồ thị của hàm số đã cho.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Đồ thị nào sau đây là đồ thị của hàm số $y = f(x) = ax^3 + bx^2 + cx + d$ ($a \neq 0$)?
+	\choice
+	{\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize, baseline=(current bounding box.center)]
+		\draw[->] (-2.2,0) -- (2.4,0) node[below]{$x$};
+		\draw[->] (0,-2.0) -- (0,2.2) node[left]{$y$};
+		\node[below right] at (0,0) {$O$};
+		\draw[dashed] (-0.5,-1.9) -- (-0.5,2.0);
+		\draw[dashed] (-2.0,0.45) -- (2.1,0.45);
+		\draw[thick, smooth, samples=60, domain=-2.0:-0.72] plot (\x, {0.45 - 0.35/(\x + 0.5)});
+		\draw[thick, smooth, samples=60, domain=-0.35:2.1] plot (\x, {0.45 - 0.35/(\x + 0.5)});
+	\end{tikzpicture}}
+	{\True \begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize, baseline=(current bounding box.center)]
+		\draw[->] (-2.2,0) -- (2.4,0) node[below]{$x$};
+		\draw[->] (0,-2.0) -- (0,2.2) node[left]{$y$};
+		\node[below left] at (0,0) {$O$};
+		\draw[thick, smooth, samples=80, domain=-1.7:1.8] plot (\x, {0.65*(\x)^3 - 1.35*(\x) + 0.1});
+	\end{tikzpicture}}
+	{\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize, baseline=(current bounding box.center)]
+		\draw[->] (-2.4,0) -- (2.0,0) node[below]{$x$};
+		\draw[->] (0,-1.4) -- (0,2.2) node[left]{$y$};
+		\node[below right] at (0,0) {$O$};
+		\draw[thick, smooth, samples=80, domain=-2.3:1.1] plot (\x, {0.95*(\x + 0.6)^2 - 0.8});
+	\end{tikzpicture}}
+	{\begin{tikzpicture}[scale=0.55, >=stealth, font=\footnotesize, baseline=(current bounding box.center)]
+		\draw[->] (-2.0,0) -- (2.4,0) node[below]{$x$};
+		\draw[->] (0,-2.1) -- (0,2.2) node[left]{$y$};
+		\node[below left] at (0,0) {$O$};
+		\draw[dashed] (0.5,-2.0) -- (0.5,2.0);
+		\draw[dashed] (-1.6,2.0) -- (2.0,-1.6);
+		\draw[thick, smooth, samples=60, domain=-1.5:0.32] plot (\x, {-(\x) + 0.4 + 0.25/(0.5 - \x)});
+		\draw[thick, smooth, samples=60, domain=0.68:2.0] plot (\x, {-(\x) + 0.4 - 0.25/(\x - 0.5)});
+	\end{tikzpicture}}
+	\loigiai{
+		Đồ thị của hàm số bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \neq 0$) là một đường cong liên tục trên $\mathbb{R}$, không có đường tiệm cận.\\
+		Trong bốn đồ thị đã cho, hai đồ thị có đường tiệm cận đứng là đồ thị của hàm số phân thức; đồ thị có đúng một điểm cực trị là một parabol.\\
+		Đồ thị còn lại là đường cong liền nét có hai điểm cực trị, không có tiệm cận, đúng dạng đồ thị của hàm số bậc ba.
 	}
 \end{ex}
 
@@ -674,7 +1108,64 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (7 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (9 câu) ----------
+\begin{ex}%[2D1V4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Cho hàm số $y = f(x) = \dfrac{2x^2 + 6}{x + 1}$.
+	\choiceTF
+	{\True Đạo hàm của hàm số đã cho $f'(x) = \dfrac{2x^2 + 4x - 6}{(x + 1)^2}$}
+	{Đường thẳng $y = 2x$ là tiệm cận xiên của đồ thị hàm số $y = f(x)$}
+	{Giá trị nhỏ nhất của hàm số $y = f(x)$ trên đoạn $[2;5]$ bằng $\dfrac{28}{3}$}
+	{Khoảng cách từ gốc tọa độ $O$ đến tiệm cận đứng của đồ thị hàm số $y = \dfrac{2x^2 + 6}{x - m}$ bằng $3$ khi và chỉ khi $m = 3$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Tập xác định $D = \mathbb{R} \setminus \{-1\}$. Ta có đạo hàm:
+			\[f'(x) = \dfrac{(2x^2 + 6)'(x + 1) - (2x^2 + 6)(x + 1)'}{(x + 1)^2} = \dfrac{4x(x + 1) - (2x^2 + 6)}{(x + 1)^2} = \dfrac{2x^2 + 4x - 6}{(x + 1)^2}.\]
+			\itemch Sai. Ta có $f(x) = \dfrac{2x^2 + 6}{x + 1} = 2x - 2 + \dfrac{8}{x + 1}$.\\
+			Vì $\lim\limits_{x \to \pm\infty} [f(x) - (2x - 2)] = \lim\limits_{x \to \pm\infty} \dfrac{8}{x + 1} = 0$ nên đường tiệm cận xiên của đồ thị là $y = 2x - 2$.
+			\itemch Sai. Ta có $f'(x) = \dfrac{2(x - 1)(x + 3)}{(x + 1)^2}$.\\
+			Với mọi $x \in [2;5]$, ta có $x - 1 > 0$ và $x + 3 > 0$ nên $f'(x) > 0$.\\
+			Suy ra hàm số đồng biến trên đoạn $[2;5]$. Do đó $\min\limits_{[2;5]} f(x) = f(2) = \dfrac{2 \cdot 2^2 + 6}{2 + 1} = \dfrac{14}{3}$.
+			\itemch Sai. Tử số $2x^2 + 6 > 0$ với mọi $x$ nên tử số khác $0$ tại $x = m$. Do đó với mọi $m$, $\lim\limits_{x \to m^+} y$ và $\lim\limits_{x \to m^-} y$ là vô cực, đồ thị hàm số có tiệm cận đứng là đường thẳng $x = m$.\\
+			Khoảng cách từ $O$ đến đường thẳng $x = m$ bằng $|m|$, và $|m| = 3 \Leftrightarrow m = 3$ hoặc $m = -3$.\\
+			Vì $m = -3$ cũng thỏa mãn nên mệnh đề ``khi và chỉ khi $m = 3$'' là sai.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Xét hàm số $f(x) = \dfrac{x^2 + x}{x - 1}$ với $x \in \mathbb{R} \setminus \{1\}$, có đồ thị là $(H)$. Xét tính đúng sai của các khẳng định sau.
+	\choiceTF
+	{\True Đạo hàm của hàm số đó là $f'(x) = \dfrac{x^2 - 2x - 1}{(x - 1)^2}$ với $x \in \mathbb{R} \setminus \{1\}$}
+	{Đường tiệm cận xiên của $(H)$ có phương trình là $y = x - 1$}
+	{\True Có đúng hai giá trị của tham số $m$ để giao điểm hai đường tiệm cận của đồ thị hàm số $y = \dfrac{x^2 + mx}{x - 1}$ cách gốc tọa độ một khoảng bằng $\sqrt{5}$}
+	{\True Giá trị nhỏ nhất của $f(x)$ trên khoảng $(1;+\infty)$ là $3 + 2\sqrt{2}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Đạo hàm của hàm số là $f'(x) = \dfrac{(2x+1)(x-1) - (x^2+x)\cdot 1}{(x-1)^2} = \dfrac{x^2 - 2x - 1}{(x-1)^2}$.
+			\itemch Sai. Ta có $f(x) = \dfrac{x^2 + x}{x - 1} = x + 2 + \dfrac{2}{x - 1}$.\\
+			Do $\lim\limits_{x \to +\infty} (f(x) - (x+2)) = 0$ nên tiệm cận xiên của đồ thị hàm số là $y = x + 2$.
+			\itemch Đúng. Ta có $\dfrac{x^2 + mx}{x - 1} = x + m + 1 + \dfrac{m + 1}{x - 1}$.\\
+			Nếu $m = -1$ thì $y = x$ với $x \ne 1$, đồ thị không có tiệm cận.\\
+			Nếu $m \ne -1$ thì đồ thị có tiệm cận đứng $x = 1$ và tiệm cận xiên $y = x + m + 1$; giao điểm hai tiệm cận là $I(1; m+2)$.\\
+			$OI = \sqrt{5} \Leftrightarrow 1 + (m+2)^2 = 5 \Leftrightarrow (m+2)^2 = 4 \Leftrightarrow m = 0$ hoặc $m = -4$ (đều thỏa $m \ne -1$).\\
+			Vậy có đúng hai giá trị của $m$.
+			\itemch Đúng. Trên khoảng $(1;+\infty)$, phương trình $f'(x) = 0$ có duy nhất nghiệm $x = 1 + \sqrt{2}$.\\
+			Ta có $\lim\limits_{x \to 1^+} f(x) = +\infty$ và $\lim\limits_{x \to +\infty} f(x) = +\infty$.\\
+			Bảng biến thiên của $f(x)$ trên khoảng $(1;+\infty)$:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.8, deltacl=0.5]
+					{$x$/0.7, $f'(x)$/0.7, $f(x)$/2.0}
+					{$1$, $1+\sqrt{2}$, $+\infty$}
+					\tkzTabLine{,-,0,+,}
+					\tkzTabVar{+/$+\infty$, -/$3+2\sqrt{2}$, +/$+\infty$}
+				\end{tikzpicture}
+			\end{center}
+			Từ bảng biến thiên, hàm số đạt giá trị nhỏ nhất tại $x = 1 + \sqrt{2}$ và $\min\limits_{(1;+\infty)} f(x) = 3 + 2\sqrt{2}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[2D1H4-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
 	Cho hàm số $y = f(x) = \dfrac{ax + b}{cx + 1}$ với $a$, $b$, $c \in \mathbb{R}$ có đồ thị như hình vẽ:
 	\begin{center}

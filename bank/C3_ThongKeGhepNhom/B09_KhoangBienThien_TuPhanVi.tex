@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 9. Khoảng biến thiên và khoảng tứ phân vị
-% Tổng số câu: 37 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 64 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (28 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (48 câu) ----------
 \begin{ex}%[2D3N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
 	Phát biểu nào sau đây là \textbf{sai}?
 	\choice
@@ -71,6 +71,275 @@
 	{$a_{k+1} + a_1 - \overline{x}$.}
 	\loigiai{
 		Khoảng biến thiên của mẫu số liệu đã cho là $R = a_{k+1} - a_1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Cho mẫu số liệu ghép nhóm như sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Nhóm & $[a_1; a_2)$ & $\dots$ & $[a_i; a_{i+1})$ & $\dots$ & $[a_k; a_{k+1})$ \\
+			\hline
+			Tần số & $m_1$ & $\dots$ & $m_i$ & $\dots$ & $m_k$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	trong đó các tần số $m_1 > 0$, $m_k > 0$ và $n = m_1 + \cdots + m_k$ là cỡ mẫu. Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+	\choice
+	{\True $R = a_{k+1} - a_1$.}
+	{$R = a_k - a_1$.}
+	{$R = a_{k+1} + a_1$.}
+	{$R = a_{k-1} - a_1$.}
+	\loigiai{
+		Khoảng biến thiên của mẫu số liệu ghép nhóm được tính bằng hiệu giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên.\\
+		Với mẫu số liệu đã cho, nhóm đầu tiên là $[a_1; a_2)$ và nhóm cuối cùng là $[a_k; a_{k+1})$.\\
+		Vậy khoảng biến thiên là $R = a_{k+1} - a_1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Thống kê thời gian hoàn thành bài kiểm tra môn Toán của học sinh lớp 12A được cho trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[20;25)$ & $[25;30)$ & $[30;35)$ & $[35;40)$ & $[40;45)$ \\
+			\hline
+			Số học sinh & $0$ & $8$ & $20$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+	\choice
+	{$25$}
+	{$10$}
+	{\True $20$}
+	{$15$}
+	\loigiai{
+		Nhóm $[20;25)$ có tần số bằng $0$ nên nhóm này không chứa giá trị nào của mẫu số liệu.\\
+		Do đó nhóm đầu tiên có chứa số liệu là $[25;30)$, còn nhóm cuối cùng có chứa số liệu là $[40;45)$.\\
+		Khoảng biến thiên của mẫu số liệu ghép nhóm là $R = 45 - 25 = 20$.\\
+		Vậy khoảng biến thiên là $20$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Độ tuổi của các thành viên trong một câu lạc bộ cầu lông được thống kê ở bảng sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Độ tuổi & $[20; 26)$ & $[26; 32)$ & $[32; 38)$ & $[38; 44)$ & $[44; 50)$ \\
+			\hline
+			Số thành viên & $7$ & $12$ & $15$ & $9$ & $5$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Giá trị $35$ là giá trị đại diện của nhóm nào dưới đây?
+	\choice
+	{\True $[32; 38)$.}
+	{$[26; 32)$.}
+	{$[38; 44)$.}
+	{$[44; 50)$.}
+	\loigiai{
+		Giá trị đại diện của một nhóm bằng trung bình cộng hai đầu mút của nhóm đó.\\
+		Ta có $\dfrac{32 + 38}{2} = 35$ nên $35$ là giá trị đại diện của nhóm $[32; 38)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Biểu đồ dưới đây biểu diễn số trận đấu theo tổng số điểm ghi được của một giải bóng rổ học sinh.
+	\begin{center}
+		\begin{tikzpicture}[xscale=1.35, yscale=0.18, >=stealth, font=\footnotesize]
+			% Trục tọa độ
+			\draw[->] (0,0) -- (6.0,0) node[right]{Số điểm};
+			\draw[->] (0,0) -- (0,18) node[above]{Số trận};
+			% Các vạch trên trục tung
+			\foreach \y in {0,5,10,15}{
+				\draw (-0.08,\y) -- (0.08,\y);
+				\node[left] at (-0.08,\y) {$\y$};
+			}
+			% Các cột tần số
+			\draw[fill=gray!25] (0.3,0) rectangle (1.3,6);
+			\draw[fill=gray!25] (1.3,0) rectangle (2.3,10);
+			\draw[fill=gray!25] (2.3,0) rectangle (3.3,14);
+			\draw[fill=gray!25] (3.3,0) rectangle (4.3,8);
+			\draw[fill=gray!25] (4.3,0) rectangle (5.3,4);
+			% Giá trị tần số trên đỉnh cột
+			\node[above] at (0.8,6) {$6$};
+			\node[above] at (1.8,10) {$10$};
+			\node[above] at (2.8,14) {$14$};
+			\node[above] at (3.8,8) {$8$};
+			\node[above] at (4.8,4) {$4$};
+			% Nhãn nhóm dưới mỗi cột
+			\node[below] at (0.8,0) {$[60;70)$};
+			\node[below] at (1.8,0) {$[70;80)$};
+			\node[below] at (2.8,0) {$[80;90)$};
+			\node[below] at (3.8,0) {$[90;100)$};
+			\node[below] at (4.8,0) {$[100;110)$};
+		\end{tikzpicture}
+	\end{center}
+	Cỡ mẫu của mẫu số liệu ghép nhóm trên là
+	\choice
+	{$5$.}
+	{$14$.}
+	{$50$.}
+	{\True $42$.}
+	\loigiai{
+		Cỡ mẫu bằng tổng các tần số: $n = 6 + 10 + 14 + 8 + 4 = 42$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Mức thưởng Tết cho các nhân viên của $2$ tổ tại một công ty được thống kê trong bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Mức thưởng Tết (triệu đồng) & $[5;10)$ & $[10;15)$ & $[15;20)$ & $[20;25)$ & $[25;30)$ \\
+			\hline
+			Số nhân viên tổ A & $40$ & $25$ & $20$ & $10$ & $5$ \\
+			\hline
+			Số nhân viên tổ B & $50$ & $30$ & $20$ & $10$ & $0$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gọi $R_1; R_2$ tương ứng là khoảng biến thiên của mẫu số liệu ghép nhóm về mức thưởng Tết của các nhân viên Tổ A và Tổ B. Chọn phương án đúng.
+	\choice
+	{$R_1 = 20$.}
+	{$R_1 = R_2$.}
+	{$R_1 < R_2$.}
+	{\True $R_1 > R_2$.}
+	\loigiai{
+		Đối với mẫu số liệu của tổ A:\\
+		Nhóm chứa dữ liệu nhỏ nhất là $[5;10)$ với tần số là $40$. Suy ra giới hạn dưới của mẫu số liệu là $5$.\\
+		Nhóm chứa dữ liệu lớn nhất là $[25;30)$ với tần số là $5$. Suy ra giới hạn trên của mẫu số liệu là $30$.\\
+		Khoảng biến thiên của mẫu số liệu tổ A là $R_1 = 30 - 5 = 25$.\\
+		Đối với mẫu số liệu của tổ B:\\
+		Nhóm chứa dữ liệu nhỏ nhất là $[5;10)$ với tần số là $50$. Suy ra giới hạn dưới của mẫu số liệu là $5$.\\
+		Do nhóm $[25;30)$ có tần số bằng $0$ nên nhóm chứa dữ liệu lớn nhất là $[20;25)$ với tần số là $10$. Suy ra giới hạn trên của mẫu số liệu là $25$.\\
+		Khoảng biến thiên của mẫu số liệu tổ B là $R_2 = 25 - 5 = 20$.\\
+		Vì $25 > 20$ nên $R_1 > R_2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Khảo sát về độ ẩm không khí trung bình của một số tháng tại Tp HCM (đơn vị: $\%$), người ta thu được một mẫu số liệu ghép nhóm như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Độ ẩm & $[71;74)$ & $[74;77)$ & $[77;80)$ & $[80;83)$ & $[83;86)$ \\
+			\hline
+			Số tháng & $3$ & $12$ & $17$ & $9$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Cỡ mẫu của mẫu số liệu ghép nhóm trên là
+	\choice
+	{$17$.}
+	{$32$.}
+	{\True $43$.}
+	{$34$.}
+	\loigiai{
+		Cỡ mẫu của mẫu số liệu ghép nhóm là tổng số các tháng có độ ẩm không khí trung bình nằm trong các khoảng.\\
+		Ta có cỡ mẫu $n = 3 + 12 + 17 + 9 + 2 = 43$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Thời gian công tác của $50$ nhân viên một công ty được ghi lại ở bảng số liệu ghép nhóm sau (đơn vị: năm).
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|}
+			\hline
+			Nhóm & $[2;6)$ & $[6;10)$ & $[10;14)$ & $[14;18)$ & $[18;22)$ & $[22;26)$ \\
+			\hline
+			Tần số & $10$ & $20$ & $16$ & $3$ & $0$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+	\choice
+	{\True $24$}
+	{$18$}
+	{$21$}
+	{$14$}
+	\loigiai{
+		Trong bảng số liệu ghép nhóm đã cho:\\
+		Nhóm đầu tiên chứa dữ liệu là $[2;6)$ nên đầu mút trái là $a = 2$.\\
+		Nhóm cuối cùng chứa dữ liệu là $[22;26)$ nên đầu mút phải là $b = 26$.\\
+		Khoảng biến thiên của mẫu số liệu ghép nhóm là:
+		\[
+			R = b - a = 26 - 2 = 24.
+		\]
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Thời gian chờ khám bệnh (đơn vị: phút) của các bệnh nhân tại một phòng khám trong một ngày được thống kê ở bảng sau, trong đó $b$ là số thực lớn hơn $42$.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[18;24)$ & $[24;30)$ & $[30;36)$ & $[36;42)$ & $[42;b)$ \\
+			\hline
+			Số bệnh nhân & $6$ & $11$ & $14$ & $8$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Biết khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng $26$ phút. Giá trị của $b$ bằng
+	\choice
+	{$68$.}
+	{\True $44$.}
+	{$50$.}
+	{$48$.}
+	\loigiai{
+		Khoảng biến thiên của mẫu số liệu ghép nhóm là $R = b - 18$.\\
+		Theo giả thiết, $b - 18 = 26 \Leftrightarrow b = 44$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Chiều cao của $40$ học sinh nam ở một trường trung học phổ thông được cho ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Chiều cao (cm) & $[150;155)$ & $[155;160)$ & $[160;165)$ & $[165;170)$ \\
+			\hline
+			Số học sinh & $9$ & $20$ & $7$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Giá trị đại diện của nhóm có tần số lớn nhất trong mẫu số liệu ghép nhóm trên bằng
+	\choice
+	{$160$}
+	{\True $157{,}5$}
+	{$162{,}5$}
+	{$168{,}5$}
+	\loigiai{
+		Nhóm $[155;160)$ có tần số lớn nhất (bằng $20$). Giá trị đại diện của nhóm này là $\dfrac{155+160}{2} = 157{,}5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Thời gian đọc sách mỗi ngày (đơn vị: phút) của một nhóm học sinh được cho ở bảng sau.
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[10;20)$ & $[20;30)$ & $[30;40)$ & $[40;50)$ & $[50;60)$ \\
+			\hline
+			Số học sinh & $4$ & $9$ & $14$ & $8$ & $5$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khẳng định nào sau đây \textbf{sai}?
+	\choice
+	{Mỗi nhóm số liệu đều có độ dài bằng $10$.}
+	{Cỡ mẫu của mẫu số liệu là $40$.}
+	{\True Khoảng biến thiên của mẫu số liệu là $40$ phút.}
+	{Giá trị đại diện của nhóm $[20;30)$ là $25$.}
+	\loigiai{
+		Cỡ mẫu là $n = 4 + 9 + 14 + 8 + 5 = 40$; mỗi nhóm có độ dài $10$; nhóm $[20;30)$ có giá trị đại diện là $\dfrac{20+30}{2} = 25$.\\
+		Khoảng biến thiên của mẫu số liệu là $R = 60 - 10 = 50$ (phút), không phải $40$ phút.
 	}
 \end{ex}
 
@@ -261,6 +530,249 @@
 	{$13$.}
 	\loigiai{
 		Khoảng tứ phân vị của mẫu số liệu ghép nhóm là $\Delta_Q = Q_3 - Q_1 = 9 - 4 = 5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Khảo sát thời gian tập thể dục trong ngày của $42$ học sinh khối 11 thu được kết quả trong bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0;20)$ & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ \\
+			\hline
+			Số học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ ba của mẫu số liệu ghép nhóm trên là
+	\choice
+	{\True $[60;80)$.}
+	{$[40;60)$.}
+	{$[20;40)$.}
+	{$[80;100)$.}
+	\loigiai{
+		Cỡ mẫu là $n = 42$, tần số tích lũy của các nhóm lần lượt là $5$; $14$; $26$; $36$; $42$.\\
+		Vì $\dfrac{3n}{4} = 31{,}5$ và $26 < 31{,}5 \le 36$ nên nhóm chứa tứ phân vị thứ ba là $[60;80)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Bạn Chi rất thích nhảy hiện đại. Thời gian tập nhảy mỗi ngày trong thời gian gần đây của bạn Chi được cho trong bảng sau.
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[20;25)$ & $[25;30)$ & $[30;35)$ & $[35;40)$ & $[40;45)$ \\
+			\hline
+			Số ngày & $6$ & $6$ & $4$ & $1$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm trên thuộc nhóm nào sau đây?
+	\choice
+	{$[25;30)$}
+	{\True $[20;25)$}
+	{$[30;35)$}
+	{$[35;40)$}
+	\loigiai{
+		Cỡ mẫu là $n = 6 + 6 + 4 + 1 + 1 = 18$.\\
+		Tần số tích lũy của hai nhóm đầu tiên lần lượt là $6$; $12$.\\
+		Vì $\dfrac{n}{4} = \dfrac{18}{4} = 4{,}5$ và nhóm đầu tiên có tần số tích lũy không nhỏ hơn $4{,}5$ là nhóm $[20;25)$ (tích lũy bằng $6$) nên tứ phân vị thứ nhất $Q_1$ thuộc nhóm này.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Quãng đường đi làm mỗi ngày (đơn vị: km) của $50$ công nhân ở một nhà máy được cho trong bảng sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Quãng đường (km) & $[0; 4)$ & $[4; 8)$ & $[8; 12)$ & $[12; 16)$ & $[16; 20)$ \\
+			\hline
+			Tần số tích lũy & $6$ & $18$ & $33$ & $43$ & $50$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ ba của mẫu số liệu ghép nhóm trên là
+	\choice
+	{$[16; 20)$.}
+	{$[8; 12)$.}
+	{\True $[12; 16)$.}
+	{$[4; 8)$.}
+	\loigiai{
+		Cỡ mẫu $n = 50$ nên $\dfrac{3n}{4} = 37{,}5$.\\
+		Vì $33 < 37{,}5 \le 43$ nên nhóm chứa tứ phân vị thứ ba là $[12; 16)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Bảng sau thống kê cân nặng (đơn vị: kg) của $45$ học sinh lớp 10 ở một trường trung học phổ thông trong thành phố.
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Nhóm & $[40;44)$ & $[44;48)$ & $[48;52)$ & $[52;56)$ & $[56;60)$ \\
+			\hline
+			Tần số & $8$ & $12$ & $8$ & $10$ & $7$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ nhất và nhóm chứa tứ phân vị thứ ba của mẫu số liệu ghép nhóm trên lần lượt là
+	\choice
+	{$[48;52)$ và $[52;56)$.}
+	{$[44;48)$ và $[56;60)$.}
+	{$[40;44)$ và $[52;56)$.}
+	{\True $[44;48)$ và $[52;56)$.}
+	\loigiai{
+		Cỡ mẫu là $n = 45$, tần số tích lũy của các nhóm lần lượt là $8$; $20$; $28$; $38$; $45$.\\
+		Vì $\dfrac{n}{4} = 11{,}25$ và $8 < 11{,}25 \le 20$ nên nhóm chứa tứ phân vị thứ nhất là $[44;48)$.\\
+		Vì $\dfrac{3n}{4} = 33{,}75$ và $28 < 33{,}75 \le 38$ nên nhóm chứa tứ phân vị thứ ba là $[52;56)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Khối lượng (đơn vị: gam) của $40$ quả cam được chọn ngẫu nhiên trong một vườn được biểu diễn ở biểu đồ sau.
+	\begin{center}
+		\begin{tikzpicture}[xscale=1.65, yscale=0.18, >=stealth, font=\footnotesize]
+			\draw[->] (0,0) -- (5.8,0) node[right]{Gam};
+			\draw[->] (0,0) -- (0,18) node[above]{Số quả};
+			\foreach \y in {5,10,15}{
+				\draw (-0.06,\y) -- (0.06,\y);
+				\node[left] at (-0.06,\y) {$\y$};
+			}
+			\node[left] at (-0.06,0) {$0$};
+			\draw[fill=gray!20] (0.3,0) rectangle (1.3,5);
+			\draw[fill=gray!20] (1.3,0) rectangle (2.3,9);
+			\draw[fill=gray!20] (2.3,0) rectangle (3.3,14);
+			\draw[fill=gray!20] (3.3,0) rectangle (4.3,8);
+			\draw[fill=gray!20] (4.3,0) rectangle (5.3,4);
+			\node[above] at (0.8,5) {$5$};
+			\node[above] at (1.8,9) {$9$};
+			\node[above] at (2.8,14) {$14$};
+			\node[above] at (3.8,8) {$8$};
+			\node[above] at (4.8,4) {$4$};
+			\node[below] at (0.8,0) {$[150;170)$};
+			\node[below] at (1.8,0) {$[170;190)$};
+			\node[below] at (2.8,0) {$[190;210)$};
+			\node[below] at (3.8,0) {$[210;230)$};
+			\node[below] at (4.8,0) {$[230;250)$};
+		\end{tikzpicture}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ nhất của mẫu số liệu ghép nhóm trên là
+	\choice
+	{$[190;210)$.}
+	{$[150;170)$.}
+	{$[210;230)$.}
+	{\True $[170;190)$.}
+	\loigiai{
+		Cỡ mẫu $n = 40$ nên $\dfrac{n}{4} = 10$.\\
+		Tần số tích luỹ của hai nhóm đầu lần lượt là $5$ và $14$. Vì $5 < 10 \le 14$ nên nhóm chứa tứ phân vị thứ nhất là $[170;190)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Một vườn thú ghi lại tuổi thọ (đơn vị: năm) của $20$ con hổ và thu được kết quả ở bảng sau.
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Tuổi thọ & $[14;15)$ & $[15;16)$ & $[16;17)$ & $[17;18)$ & $[18;19)$ \\
+			\hline
+			Số con hổ & $1$ & $3$ & $8$ & $6$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ nhất của mẫu số liệu ghép nhóm đã cho là
+	\choice
+	{\True $[16;17)$.}
+	{$[17;18)$.}
+	{$[14;15)$.}
+	{$[15;16)$.}
+	\loigiai{
+		Cỡ mẫu là $n = 20$, ta có $\dfrac{n}{4} = 5$.\\
+		Tần số tích lũy của các nhóm lần lượt là $1$; $4$; $12$; $18$; $20$ nên nhóm chứa tứ phân vị thứ nhất là $[16;17)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Điểm kiểm tra môn Toán của hai lớp 12A và 12B (mỗi lớp $40$ học sinh) được thống kê ở bảng sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Điểm & $[0;2)$ & $[2;4)$ & $[4;6)$ & $[6;8)$ & $[8;10]$ \\
+			\hline
+			Số học sinh lớp 12A & $4$ & $10$ & $14$ & $8$ & $4$ \\
+			\hline
+			Số học sinh lớp 12B & $6$ & $14$ & $12$ & $5$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ ba của mẫu số liệu lớp 12A và lớp 12B lần lượt là
+	\choice
+	{\True $[6;8)$ và $[4;6)$}
+	{$[4;6)$ và $[6;8)$}
+	{$[4;6)$ và $[4;6)$}
+	{$[6;8)$ và $[6;8)$}
+	\loigiai{
+		Cả hai mẫu số liệu đều có cỡ mẫu $n = 40$ nên $\dfrac{3n}{4} = 30$.\\
+		Lớp 12A có tần số tích luỹ của các nhóm lần lượt là $4;\ 14;\ 28;\ 36;\ 40$. Vì $28 < 30 \le 36$ nên nhóm chứa tứ phân vị thứ ba là $[6;8)$.\\
+		Lớp 12B có tần số tích luỹ của các nhóm lần lượt là $6;\ 20;\ 32;\ 37;\ 40$. Vì $20 < 30 \le 32$ nên nhóm chứa tứ phân vị thứ ba là $[4;6)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Thời gian sử dụng Internet hằng ngày của $28$ học sinh được cho ở bảng sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ & $[150;180)$ \\
+			\hline
+			Số học sinh & $3$ & $7$ & $10$ & $5$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Giá trị đại diện của nhóm chứa tứ phân vị thứ nhất của mẫu số liệu ghép nhóm trên bằng
+	\choice
+	{$45$.}
+	{$105$.}
+	{\True $75$.}
+	{$135$.}
+	\loigiai{
+		Cỡ mẫu $n = 28$ nên $\dfrac{n}{4} = 7$. Vì $3 < 7 \le 10$ nên nhóm chứa tứ phân vị thứ nhất là $[60;90)$.\\
+		Giá trị đại diện của nhóm này là $\dfrac{60+90}{2} = 75$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Chiều cao (đơn vị: cm) của các cây giống trong một vườn ươm được thống kê theo tần số tương đối ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Chiều cao (cm) & $[20;25)$ & $[25;30)$ & $[30;35)$ & $[35;40)$ & $[40;45)$ \\
+			\hline
+			Tần số tương đối & $12\%$ & $18\%$ & $28\%$ & $24\%$ & $18\%$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ ba của mẫu số liệu ghép nhóm trên là
+	\choice
+	{\True $[35;40)$}
+	{$[40;45)$}
+	{$[30;35)$}
+	{$[25;30)$}
+	\loigiai{
+		Tần số tương đối tích lũy của các nhóm lần lượt là $12\%$; $30\%$; $58\%$; $82\%$; $100\%$.\\
+		Vì $58\% < 75\% \le 82\%$ nên nhóm chứa tứ phân vị thứ ba là $[35;40)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Cho mẫu số liệu ghép nhóm có cỡ mẫu $n$ và các nhóm $[a_1;a_2)$, $[a_2;a_3)$, $\ldots$, $[a_k;a_{k+1})$ với tần số tương ứng là $m_1, m_2, \ldots, m_k$. Biết nhóm chứa tứ phân vị thứ ba là $[a_p;a_{p+1})$ với $1 < p < k$. Tứ phân vị thứ ba của mẫu số liệu được tính bằng công thức nào sau đây?
+	\choice
+	{$Q_3 = a_p + \dfrac{\frac{3n}{4} - (m_1 + \cdots + m_{p-1})}{m_{p-1}} \cdot (a_{p+1} - a_p)$.}
+	{\True $Q_3 = a_p + \dfrac{\frac{3n}{4} - (m_1 + \cdots + m_{p-1})}{m_p} \cdot (a_{p+1} - a_p)$.}
+	{$Q_3 = a_p + \dfrac{\frac{3n}{4} - (m_1 + \cdots + m_{p-1})}{n} \cdot (a_{p+1} - a_p)$.}
+	{$Q_3 = a_p + \dfrac{\frac{n}{4} - (m_1 + \cdots + m_{p-1})}{m_p} \cdot (a_{p+1} - a_p)$.}
+	\loigiai{
+		Nhóm chứa tứ phân vị thứ ba là $[a_p;a_{p+1})$, có tần số $m_p$ và độ dài $a_{p+1} - a_p$; tổng tần số của các nhóm đứng trước là $m_1 + \cdots + m_{p-1}$.\\
+		Do đó $Q_3 = a_p + \dfrac{\frac{3n}{4} - (m_1 + \cdots + m_{p-1})}{m_p} \cdot (a_{p+1} - a_p)$.
 	}
 \end{ex}
 
@@ -673,7 +1185,7 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (3 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (4 câu) ----------
 \begin{ex}%[2D3N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
 	Cho mẫu số liệu ghép nhóm có tứ phân vị thứ nhất, thứ hai, thứ ba lần lượt là $Q_1$, $Q_2$, $Q_3$.
 	\choiceTF
@@ -737,6 +1249,46 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D3H1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Bảng sau biểu diễn mẫu số liệu ghép nhóm về độ tuổi của cư dân trong một khu phố.
+	\begin{center}
+		\begin{tabular}{|c|c|}
+			\hline
+			Nhóm & Tần số \\
+			\hline
+			$[20;30)$ & $25$ \\
+			\hline
+			$[30;40)$ & $20$ \\
+			\hline
+			$[40;50)$ & $20$ \\
+			\hline
+			$[50;60)$ & $15$ \\
+			\hline
+			$[60;70)$ & $14$ \\
+			\hline
+			$[70;80)$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Khoảng biến thiên của mẫu số liệu ghép nhóm trên là: $R = 60$}
+	{\True Khi tính phương sai của mẫu số liệu ghép nhóm trên, các số liệu thuộc nhóm $[30;40)$ được thay bằng giá trị $35$}
+	{Tứ phân vị thứ nhất bằng $25$}
+	{Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên là: $\Delta_Q = \dfrac{65}{3}$}
+	\loigiai{
+		Cỡ mẫu là $n = 25 + 20 + 20 + 15 + 14 + 6 = 100$.
+		\begin{itemchoice}
+			\itemch Đúng. Khoảng biến thiên của mẫu số liệu là $R = 80 - 20 = 60$.
+			\itemch Đúng. Khi tính phương sai của mẫu số liệu ghép nhóm, mỗi nhóm được thay bằng giá trị đại diện của nhóm đó. Nhóm $[30;40)$ có giá trị đại diện là $\dfrac{30 + 40}{2} = 35$.
+			\itemch Sai. Ta có $\dfrac{n}{4} = 25$ và nhóm đầu tiên có tần số tích lũy không nhỏ hơn $25$ là nhóm $[20;30)$ nên $Q_1$ thuộc nhóm này. Do đó
+			\[Q_1 = 20 + \dfrac{25 - 0}{25} \cdot 10 = 30 \neq 25.\]
+			\itemch Sai. Ta có $\dfrac{3n}{4} = 75$ và nhóm đầu tiên có tần số tích lũy không nhỏ hơn $75$ là nhóm $[50;60)$ (tần số tích lũy $80$) nên $Q_3$ thuộc nhóm này. Do đó
+			\[Q_3 = 50 + \dfrac{75 - 65}{15} \cdot 10 = \dfrac{170}{3}.\]
+			Khoảng tứ phân vị là $\Delta_Q = Q_3 - Q_1 = \dfrac{170}{3} - 30 = \dfrac{80}{3} \neq \dfrac{65}{3}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[2D3H1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01]
 	Thống kê điểm thi môn Toán của $50$ học sinh lớp 12A được ghi lại trong bảng số liệu ghép nhóm sau:
 	\begin{center}
@@ -763,7 +1315,7 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (6 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (12 câu) ----------
 \begin{ex}%[2D3N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8]
 	Khảo sát thời gian tự học buổi tối của học sinh lớp 12A thu được mẫu số liệu ghép nhóm sau:
 	\begin{center}
@@ -862,6 +1414,144 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D3H1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Thời gian chạy bộ mỗi ngày trong thời gian gần đây của bạn An được thống kê lại ở bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[20;25)$ & $[25;30)$ & $[30;35)$ & $[35;40)$ & $[40;45)$ \\
+			\hline
+			Số ngày & $6$ & $6$ & $4$ & $1$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng tứ phân vị của mẫu số liệu ghép nhóm đã cho bằng bao nhiêu? (\textit{Kết quả làm tròn đến hàng phần trăm})
+	\shortans{8,13}
+	\loigiai{
+		Cỡ mẫu là $n = 6 + 6 + 4 + 1 + 1 = 18$. Tần số tích lũy của các nhóm lần lượt là $6$; $12$; $16$; $17$; $18$.\\
+		Vì $\dfrac{n}{4} = 4{,}5$ nên nhóm chứa tứ phân vị thứ nhất là $[20;25)$. Ta có:
+		\[Q_1 = 20 + \dfrac{4{,}5 - 0}{6}\cdot(25 - 20) = 23{,}75.\]
+		Vì $\dfrac{3n}{4} = 13{,}5$ nên nhóm chứa tứ phân vị thứ ba là $[30;35)$. Ta có:
+		\[Q_3 = 30 + \dfrac{13{,}5 - 12}{4}\cdot(35 - 30) = 31{,}875.\]
+		Khoảng tứ phân vị của mẫu số liệu là:
+		\[\Delta_Q = Q_3 - Q_1 = 31{,}875 - 23{,}75 = 8{,}125 \approx 8{,}13.\]
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Cô Hà thống kê đường kính thân gỗ của một số cây xoan đào $6$ năm tuổi được trồng ở một lâm trường và thu được kết quả ở bảng sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Đường kính (cm) & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ & $[60; 65)$ \\
+			\hline
+			Tần số & $5$ & $20$ & $18$ & $7$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ nhất của mẫu số liệu ghép nhóm trên bằng bao nhiêu xen-ti-mét? (Làm tròn kết quả đến hàng phần mười.)
+	\shortans{47,1}
+	\loigiai{
+		Cỡ mẫu $n = 53$, $\dfrac{n}{4} = 13{,}25$.\\
+		Tần số tích lũy của hai nhóm đầu lần lượt là $5$ và $25$ nên tứ phân vị thứ nhất thuộc nhóm $[45; 50)$. Do đó
+		\[
+			Q_1 = 45 + \dfrac{13{,}25 - 5}{20}\cdot 5 = 47{,}0625 \approx 47{,}1.
+		\]
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Bạn An là học sinh rất giỏi chơi Rubic, bạn có thể giải nhiều loại Rubic khác nhau. Trong một lần luyện tập giải khối Rubic $3\times 3$, bạn An đã tự thống kê lại thời gian giải Rubic trong $25$ lần giải liên tiếp ở bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian giải rubik (giây) & $[8;10)$ & $[10;12)$ & $[12;14)$ & $[14;16)$ & $[16;18)$ \\
+			\hline
+			Số lần & $4$ & $6$ & $8$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng tứ phân vị của mẫu số liệu ghép nhóm bằng bao nhiêu? (Kết quả được làm tròn đến chữ số hàng phần chục)
+	\shortans{3,6}
+	\loigiai{
+		Số lần giải rubik (cỡ mẫu) là $n = 4 + 6 + 8 + 4 + 3 = 25$.\\
+		Vị trí của tứ phân vị thứ nhất là $\dfrac{n}{4} = 6{,}25$.\\
+		Tần số tích lũy đến nhóm $[10;12)$ là $10$, nên $Q_1$ thuộc nhóm $[10;12)$.\\
+		Ta có $Q_1 = 10 + \dfrac{6{,}25 - 4}{6} \cdot 2 = 10{,}75$.\\
+		Vị trí của tứ phân vị thứ ba là $\dfrac{3n}{4} = 18{,}75$.\\
+		Tần số tích lũy đến nhóm $[14;16)$ là $22$, nên $Q_3$ thuộc nhóm $[14;16)$.\\
+		Ta có $Q_3 = 14 + \dfrac{18{,}75 - 18}{4} \cdot 2 = 14{,}375$.\\
+		Khoảng tứ phân vị của mẫu số liệu ghép nhóm là $\Delta_Q = Q_3 - Q_1 = 14{,}375 - 10{,}75 = 3{,}625$.\\
+		Làm tròn đến chữ số hàng phần chục, ta được $3{,}6$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Kết quả điều tra của chủ nông trường về chiều cao (đơn vị: $\text{m}$) của $200$ cây keo $3$ năm tuổi được cho ở biểu đồ dưới đây.
+	\begin{center}
+		\begin{tikzpicture}[xscale=1.05, yscale=0.055, >=stealth, font=\footnotesize]
+			% Trục tọa độ
+			\draw[->] (0,0) -- (8.8,0) node[right]{$\text{m}$};
+			\draw[->] (0,0) -- (0,78) node[above]{Số cây};
+			% Vạch chia trục tung
+			\foreach \y in {0,10,20,30,40,50,60,70} {
+				\draw (-0.08,\y) -- (0.08,\y) node[left=2pt] at (0,\y) {$\y$};
+			}
+			% 5 cột biểu đồ tần số ghép nhóm
+			\filldraw[fill=gray!20, draw=black] (0.5,0) rectangle (2.0,20);
+			\node[above] at (1.25,20) {$20$};
+			\node[below] at (1.25,0) {$[8{,}5;8{,}8)$};
+
+			\filldraw[fill=gray!20, draw=black] (2.0,0) rectangle (3.5,35);
+			\node[above] at (2.75,35) {$35$};
+			\node[below] at (2.75,0) {$[8{,}8;9{,}1)$};
+
+			\filldraw[fill=gray!20, draw=black] (3.5,0) rectangle (5.0,60);
+			\node[above] at (4.25,60) {$60$};
+			\node[below] at (4.25,0) {$[9{,}1;9{,}4)$};
+
+			\filldraw[fill=gray!20, draw=black] (5.0,0) rectangle (6.5,55);
+			\node[above] at (5.75,55) {$55$};
+			\node[below] at (5.75,0) {$[9{,}4;9{,}7)$};
+
+			\filldraw[fill=gray!20, draw=black] (6.5,0) rectangle (8.0,30);
+			\node[above] at (7.25,30) {$30$};
+			\node[below] at (7.25,0) {$[9{,}7;10)$};
+		\end{tikzpicture}
+	\end{center}
+	Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).
+	\shortans{0,53}
+	\loigiai{
+		Cỡ mẫu $n = 200$; $\dfrac{n}{4} = 50$, $\dfrac{3n}{4} = 150$. Tần số tích luỹ của các nhóm lần lượt là $20;\ 55;\ 115;\ 170;\ 200$ nên $Q_1$ thuộc nhóm $[8{,}8;9{,}1)$, $Q_3$ thuộc nhóm $[9{,}4;9{,}7)$ và
+		\[
+			Q_1 = 8{,}8 + \dfrac{50 - 20}{35} \cdot 0{,}3 = \dfrac{317}{35}, \qquad Q_3 = 9{,}4 + \dfrac{150 - 115}{55} \cdot 0{,}3 = \dfrac{211}{22}.
+		\]
+		Vậy $\Delta_Q = \dfrac{211}{22} - \dfrac{317}{35} \approx 0{,}53$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Số lượt xem của $35$ video trên một kênh YouTube mới lập được một tháng được thống kê ở bảng sau.
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Số lượt xem & $[200;500)$ & $[500;800)$ & $[800;1100)$ & $[1100;1400)$ & $[1400;1700)$ \\
+			\hline
+			Số video & $4$ & $7$ & $2$ & $15$ & $7$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ ba của mẫu số liệu ghép nhóm trên bằng bao nhiêu?
+	\shortans{1365}
+	\loigiai{
+		Cỡ mẫu $n = 35$, $\dfrac{3n}{4} = 26{,}25$. Tần số tích luỹ của các nhóm lần lượt là $4$; $11$; $13$; $28$; $35$ và $13 < 26{,}25 \le 28$ nên
+		\[Q_3 = 1100 + \dfrac{26{,}25 - 13}{15} \cdot 300 = 1365.\]
+	}
+\end{ex}
+
 \begin{ex}%[2D3H1-2][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02]
 	Thời gian sử dụng điện thoại sau $22$ giờ mỗi tối (đơn vị: phút) của $40$ học sinh được ghi lại như sau:
 	\begin{center}
@@ -898,5 +1588,28 @@
 		Ta có $\dfrac{n}{4} = 10 \Rightarrow Q_1 = 30 + \dfrac{10-4}{8}\cdot 10 = 37{,}5$.\\
 		$\dfrac{3n}{4} = 30 \Rightarrow Q_3 = 50 + \dfrac{30-26}{10}\cdot 10 = 54$.\\
 		Vậy $\Delta_Q = 54 - 37{,}5 = 16{,}5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3V1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Một siêu thị thống kê số tiền (đơn vị: chục nghìn đồng) mà $44$ khách hàng đã chi khi mua hàng ở siêu thị đó trong một ngày và thu được bảng sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|c|}
+			\hline
+			Nhóm & $[40;45)$ & $[45;50)$ & $[50;55)$ & $[55;60)$ & $[60;65)$ & $[65;70)$ & \\
+			\hline
+			Tần số & $4$ & $14$ & $8$ & $10$ & $6$ & $2$ & $n = 44$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Hiệu giữa khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng bao nhiêu?
+	\shortans{19}
+	\loigiai{
+		Khoảng biến thiên là $R = 70 - 40 = 30$. Tần số tích lũy của các nhóm lần lượt là $4$; $18$; $26$; $36$; $42$; $44$.\\
+		Ta có $\dfrac{n}{4} = 11$, $\dfrac{3n}{4} = 33$ nên $Q_1$ thuộc nhóm $[45;50)$, $Q_3$ thuộc nhóm $[55;60)$ và
+		\[
+			Q_1 = 45 + \dfrac{11-4}{14} \cdot 5 = 47{,}5, \qquad Q_3 = 55 + \dfrac{33-26}{10} \cdot 5 = 58{,}5.
+		\]
+		Vậy $R - \Delta_Q = 30 - (58{,}5 - 47{,}5) = 19$.
 	}
 \end{ex}

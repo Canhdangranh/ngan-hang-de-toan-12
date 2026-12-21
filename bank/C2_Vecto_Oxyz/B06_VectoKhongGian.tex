@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 6. Vectơ trong không gian
-% Tổng số câu: 33 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 43 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (26 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (36 câu) ----------
 \begin{ex}%[2H2N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
 	Cho hình hộp $ABCD.A'B'C'D'$. Phát biểu nào sau đây là đúng?
 	\choice
@@ -146,6 +146,165 @@
 			\item Đáy $ABCD$ là hình vuông nên $\overrightarrow{AD}$ cùng độ dài và ngược hướng với $\overrightarrow{CB}$.\\
 			Vậy các vectơ đối của $\overrightarrow{CB}$ là $\overrightarrow{BC}$ và $\overrightarrow{AD}$.
 		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$ (tham khảo hình vẽ). Phát biểu nào sau đây là đúng?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+			\coordinate (D) at (0,0);
+			\coordinate (C) at (3.2,0);
+			\coordinate (A) at (1.3,1.3);
+			\coordinate (B) at (4.5,1.3);
+			\coordinate (O) at (2.25,0.65);
+			\coordinate (S) at (2.4,3.8);
+			\draw[dashed] (S) -- (A) -- (B) (A) -- (D) (A) -- (C) (B) -- (D) (S) -- (O);
+			\draw[thick] (S) -- (D) -- (C) -- (B) -- (S) -- (C);
+			\fill (S) circle (1.3pt) node[above]{$S$}
+			      (A) circle (1.3pt) node[left]{$A$}
+			      (B) circle (1.3pt) node[right]{$B$}
+			      (C) circle (1.3pt) node[below right]{$C$}
+			      (D) circle (1.3pt) node[below left]{$D$}
+			      (O) circle (1.3pt) node[below]{$O$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $\overrightarrow{SA} + \overrightarrow{SB} + \overrightarrow{SC} + \overrightarrow{SD} = 4\overrightarrow{SO}$.}
+	{$\overrightarrow{SA} + \overrightarrow{SB} + \overrightarrow{SC} + \overrightarrow{SD} = 2\overrightarrow{SO}$.}
+	{$\overrightarrow{SA} + \overrightarrow{SB} + \overrightarrow{SC} + \overrightarrow{SD} = 2\overrightarrow{AO}$.}
+	{$\overrightarrow{SA} + \overrightarrow{SB} + \overrightarrow{SC} + \overrightarrow{SD} = 4\overrightarrow{AO}$.}
+	\loigiai{
+		Vì $ABCD$ là hình bình hành tâm $O$ nên $O$ là trung điểm của $AC$ và $BD$.\\
+		Do đó $\overrightarrow{SA} + \overrightarrow{SC} = 2\overrightarrow{SO}$ và $\overrightarrow{SB} + \overrightarrow{SD} = 2\overrightarrow{SO}$.\\
+		Cộng vế theo vế hai đẳng thức trên, ta được:
+		\[\overrightarrow{SA} + \overrightarrow{SB} + \overrightarrow{SC} + \overrightarrow{SD} = 4\overrightarrow{SO}.\]
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Cho bốn điểm $A, B, C, D$ bất kì trong không gian. Hệ thức đúng là
+	\choice
+	{$\overrightarrow{AB} + \overrightarrow{CD} = \overrightarrow{AC} + \overrightarrow{DB}$}
+	{\True $\overrightarrow{AB} + \overrightarrow{CD} = \overrightarrow{AD} + \overrightarrow{CB}$}
+	{$\overrightarrow{AB} + \overrightarrow{CD} = \overrightarrow{AC} + \overrightarrow{BD}$}
+	{$\overrightarrow{AB} + \overrightarrow{CD} = \overrightarrow{AD} + \overrightarrow{BC}$}
+	\loigiai{
+		Với bốn điểm $A, B, C, D$ bất kì trong không gian, áp dụng quy tắc ba điểm ta có
+		\[\overrightarrow{AD} + \overrightarrow{CB} = (\overrightarrow{AB} + \overrightarrow{BD}) + (\overrightarrow{CD} + \overrightarrow{DB}) = \overrightarrow{AB} + \overrightarrow{CD} + (\overrightarrow{BD} + \overrightarrow{DB}).\]
+		Vì $\overrightarrow{BD} + \overrightarrow{DB} = \vec{0}$ nên $\overrightarrow{AD} + \overrightarrow{CB} = \overrightarrow{AB} + \overrightarrow{CD}$.\\
+		Vậy hệ thức đúng là $\overrightarrow{AB} + \overrightarrow{CD} = \overrightarrow{AD} + \overrightarrow{CB}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Cho hình hộp $ABCD.A'B'C'D'$ như hình dưới đây.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (3.2,0);
+			\coordinate (D) at (1.1,1.0);
+			\coordinate (C) at (4.3,1.0);
+			\coordinate (A') at (-0.4,2.4);
+			\coordinate (B') at (2.8,2.4);
+			\coordinate (D') at (0.7,3.4);
+			\coordinate (C') at (3.9,3.4);
+			\draw[dashed] (A) -- (D) -- (C) (D) -- (D');
+			\draw (A) -- (B) -- (C) -- (C') -- (B') -- (A') -- cycle;
+			\draw (A') -- (D') -- (C') (B) -- (B');
+			\node[below] at (A) {$A$};
+			\node[below] at (B) {$B$};
+			\node[right] at (C) {$C$};
+			\node[left] at (D) {$D$};
+			\node[left] at (A') {$A'$};
+			\node[right] at (B') {$B'$};
+			\node[above] at (C') {$C'$};
+			\node[above] at (D') {$D'$};
+		\end{tikzpicture}
+	\end{center}
+	Vectơ $\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'}$ bằng
+	\choice
+	{$\overrightarrow{D'B}$.}
+	{$\overrightarrow{B'D}$.}
+	{$\overrightarrow{DB'}$.}
+	{\True $\overrightarrow{BD'}$.}
+	\loigiai{
+		Theo quy tắc hình hộp, ta có $\overrightarrow{BA} + \overrightarrow{BC} + \overrightarrow{BB'} = \overrightarrow{BD'}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Cho hình hộp $ABCD.A'B'C'D'$. Gọi $O$ là tâm của hình hộp. Khẳng định nào dưới đây đúng?
+	\choice
+	{$\overrightarrow{OA} + \overrightarrow{OB} = \overrightarrow{0}$.}
+	{$\overrightarrow{OA} + \overrightarrow{OA'} = \overrightarrow{0}$.}
+	{\True $\overrightarrow{OA} + \overrightarrow{OC'} = \overrightarrow{0}$.}
+	{$\overrightarrow{OA} + \overrightarrow{OD} = \overrightarrow{0}$.}
+	\loigiai{
+		Vì $O$ là tâm của hình hộp nên $O$ là trung điểm của đường chéo $AC'$, suy ra $\overrightarrow{OA} + \overrightarrow{OC'} = \overrightarrow{0}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Cho hình tứ diện $ABCD$ có trọng tâm $G$. Mệnh đề nào sau đây sai?
+	\choice
+	{\True $\overrightarrow{AG} = \dfrac{2}{3}\left(\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}\right)$}
+	{$\overrightarrow{OG} = \dfrac{1}{4}\left(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD}\right)$}
+	{$\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \overrightarrow{0}$}
+	{$\overrightarrow{AG} = \dfrac{1}{4}\left(\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}\right)$}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.8, font=\footnotesize]
+				\coordinate (B) at (0,0);
+				\coordinate (D) at (4.2,0);
+				\coordinate (C) at (1.5,-1.4);
+				\coordinate (A) at (1.7,2.8);
+				\coordinate (G) at (1.85,0.35);
+				\draw[dashed] (B) -- (D);
+				\draw (A) -- (B) -- (C) -- (D) -- cycle (A) -- (C);
+				\fill (G) circle (1.3pt) node[above right]{$G$};
+				\node[above] at (A) {$A$};
+				\node[left] at (B) {$B$};
+				\node[below] at (C) {$C$};
+				\node[right] at (D) {$D$};
+			\end{tikzpicture}
+		\end{center}
+		Vì $G$ là trọng tâm của tứ diện $ABCD$ nên với điểm $O$ bất kì, ta luôn có
+		\[
+			\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD} = 4\overrightarrow{OG} \Leftrightarrow \overrightarrow{OG} = \dfrac{1}{4}\left(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD}\right).
+		\]
+		Thay $O \equiv G$, ta được $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \overrightarrow{0}$.\\
+		Thay $O \equiv A$, ta được $\overrightarrow{AA} + \overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD} = 4\overrightarrow{AG} \Leftrightarrow \overrightarrow{AG} = \dfrac{1}{4}\left(\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}\right)$.\\
+		Do đó mệnh đề sai là $\overrightarrow{AG} = \dfrac{2}{3}\left(\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD}\right)$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	\immini{
+		Cho hình lăng trụ tam giác $ABC.A'B'C'$ (tham khảo hình vẽ). Vectơ $\overrightarrow{A'B'} - \overrightarrow{AC'}$ bằng
+		\choice
+		{$\overrightarrow{BC'}$}
+		{\True $\overrightarrow{C'B}$}
+		{$\overrightarrow{C'B'}$}
+		{$\overrightarrow{CB}$}
+	}{
+		\begin{tikzpicture}[scale=0.65, >=stealth, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (C) at (3.6,0);
+			\coordinate (B) at (1.4,-1.2);
+			\coordinate (A') at (0.5,2.7);
+			\coordinate (C') at (4.1,2.7);
+			\coordinate (B') at (1.9,1.5);
+			\draw[dashed] (A) -- (C);
+			\draw[thick] (A) -- (B) -- (C) -- (C') -- (A') -- (A);
+			\draw[thick] (A') -- (B') -- (C') (B) -- (B');
+			\foreach \p/\pos in {A/left, B/below, C/right, A'/above left, B'/below right, C'/above right}
+				\fill (\p) circle (1.5pt) node[\pos]{$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Vì $ABB'A'$ là hình bình hành nên $\overrightarrow{A'B'} = \overrightarrow{AB}$.\\
+		Do đó $\overrightarrow{A'B'} - \overrightarrow{AC'} = \overrightarrow{AB} - \overrightarrow{AC'} = \overrightarrow{C'B}$.
 	}
 \end{ex}
 
@@ -430,6 +589,109 @@
 	\loigiai{
 		Ta có $\left(\overrightarrow{a} \cdot \overrightarrow{b}\right)^2 = \left[\left|\overrightarrow{a}\right| \cdot \left|\overrightarrow{b}\right| \cdot \cos\left(\overrightarrow{a}, \overrightarrow{b}\right)\right]^2$.\\
 		Đẳng thức $\left(\overrightarrow{a} \cdot \overrightarrow{b}\right)^2 = \overrightarrow{a}^2 \cdot \overrightarrow{b}^2$ chỉ xảy ra khi hai vectơ cùng phương.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Cho lăng trụ đều $ABC.A'B'C'$. Khi đó góc giữa vectơ $\overrightarrow{B'A'}$ và vectơ $\overrightarrow{BC}$ bằng bao nhiêu?
+	\choice
+	{$90^\circ$.}
+	{$30^\circ$.}
+	{\True $60^\circ$.}
+	{$120^\circ$.}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (1.1,-1.1);
+				\coordinate (C) at (3.3,0);
+				\coordinate (A') at (0,2.7);
+				\coordinate (B') at (1.1,1.6);
+				\coordinate (C') at (3.3,2.7);
+				\draw[dashed] (A) -- (C);
+				\draw (A) -- (B) -- (C) -- (C') -- (B') -- (A') -- cycle;
+				\draw (A') -- (C') (B) -- (B');
+				\node[below left] at (A) {$A$};
+				\node[below] at (B) {$B$};
+				\node[below right] at (C) {$C$};
+				\node[above left] at (A') {$A'$};
+				\node[above] at (B') {$B'$};
+				\node[above right] at (C') {$C'$};
+			\end{tikzpicture}
+		\end{center}
+		Vì $ABC.A'B'C'$ là hình lăng trụ đều nên đáy $ABC$ là tam giác đều, do đó $\widehat{ABC} = 60^\circ$.\\
+		Các mặt bên là hình chữ nhật nên $\overrightarrow{B'A'} = \overrightarrow{BA}$.\\
+		Suy ra góc giữa hai vectơ $\overrightarrow{B'A'}$ và $\overrightarrow{BC}$ chính là góc giữa hai vectơ $\overrightarrow{BA}$ và $\overrightarrow{BC}$.\\
+		Mặt khác, góc giữa hai vectơ $\overrightarrow{BA}$ và $\overrightarrow{BC}$ bằng $\widehat{ABC} = 60^\circ$.\\
+		Vậy góc giữa $\overrightarrow{B'A'}$ và $\overrightarrow{BC}$ bằng $60^\circ$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Cho hình lập phương $ABCD.A'B'C'D'$ (tham khảo hình vẽ) có cạnh bằng $3$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.2,0);
+			\coordinate (B) at (-1.2,-1.0);
+			\coordinate (C) at (2.0,-1.0);
+			\coordinate (A') at (0,3.0);
+			\coordinate (D') at (3.2,3.0);
+			\coordinate (B') at (-1.2,2.0);
+			\coordinate (C') at (2.0,2.0);
+			\draw[dashed] (A) -- (B) (A) -- (D) (A) -- (A');
+			\draw[thick] (B) -- (C) -- (D) -- (D') -- (A') -- (B') -- (B);
+			\draw[thick] (B') -- (C') -- (D') (C) -- (C');
+			\node[left] at (A) {$A$};
+			\node[below left] at (B) {$B$};
+			\node[below right] at (C) {$C$};
+			\node[right] at (D) {$D$};
+			\node[above left] at (A') {$A'$};
+			\node[above left] at (B') {$B'$};
+			\node[below right] at (C') {$C'$};
+			\node[above right] at (D') {$D'$};
+		\end{tikzpicture}
+	\end{center}
+	Giá trị của $\overrightarrow{AC} \cdot \overrightarrow{B'D'}$.
+	\choice
+	{$9\sqrt{2}$.}
+	{$9$.}
+	{\True $0$.}
+	{$\dfrac{9}{2}$.}
+	\loigiai{
+		Ta có $\overrightarrow{B'D'} = \overrightarrow{BD}$ (do $BDD'B'$ là hình bình hành).\\
+		Khi đó $\overrightarrow{AC} \cdot \overrightarrow{B'D'} = \overrightarrow{AC} \cdot \overrightarrow{BD}$.\\
+		Vì $ABCD.A'B'C'D'$ là hình lập phương nên đáy $ABCD$ là hình vuông, suy ra $AC \perp BD$.\\
+		Do đó $\overrightarrow{AC} \cdot \overrightarrow{BD} = 0$, dẫn đến $\overrightarrow{AC} \cdot \overrightarrow{B'D'} = 0$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Trong không gian với hệ tọa độ $Oxyz$, cho hai vectơ $\overrightarrow{u}$, $\overrightarrow{v}$ tạo với nhau một góc $30^\circ$, $|\overrightarrow{u}| = 3$ và $|\overrightarrow{v}| = 2$. Tích vô hướng $\overrightarrow{u} \cdot \overrightarrow{v}$ bằng
+	\choice
+	{$1$.}
+	{\True $3\sqrt{3}$.}
+	{$2$.}
+	{$3$.}
+	\loigiai{
+		Tích vô hướng của hai vectơ $\overrightarrow{u}$ và $\overrightarrow{v}$ là
+		\[
+			\overrightarrow{u} \cdot \overrightarrow{v} = |\overrightarrow{u}| \cdot |\overrightarrow{v}| \cdot \cos(\overrightarrow{u}, \overrightarrow{v}) = 3 \cdot 2 \cdot \cos 30^\circ = 6 \cdot \dfrac{\sqrt{3}}{2} = 3\sqrt{3}.
+		\]
+		Vậy $\overrightarrow{u} \cdot \overrightarrow{v} = 3\sqrt{3}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Cho hai vectơ $\vec{a}$ và $\vec{b}$ thoả mãn $|\vec{a}| = 3$, $|\vec{b}| = 2$ và $\vec{a} \cdot \vec{b} = -3$. Góc $\alpha$ giữa hai vectơ $\vec{a}$ và $\vec{b}$ là
+	\choice
+	{\True $\alpha = 120^\circ$.}
+	{$\alpha = 60^\circ$.}
+	{$\alpha = 30^\circ$.}
+	{$\alpha = 45^\circ$.}
+	\loigiai{
+		Ta có $\cos \alpha = \dfrac{\vec{a} \cdot \vec{b}}{|\vec{a}| \cdot |\vec{b}|} = \dfrac{-3}{3 \cdot 2} = -\dfrac{1}{2}$.\\
+		Vậy $\alpha = 120^\circ$.
 	}
 \end{ex}
 

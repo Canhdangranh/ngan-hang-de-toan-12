@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 3. Đường tiệm cận của đồ thị hàm số
-% Tổng số câu: 28 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 46 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (22 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (32 câu) ----------
 \begin{ex}%[2D1N3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
 	Đồ thị hàm số $y = \dfrac{1 - 3x}{x + 2}$ có các đường tiệm cận đứng và tiệm cận ngang lần lượt là
 	\choice
@@ -70,6 +70,93 @@
 	{$y = -\dfrac{d}{c}$ và $x = \dfrac{a}{c}$}
 	\loigiai{
 		Đồ thị hàm số $y = \dfrac{ax + b}{cx + d}$ có tiệm cận đứng $x = -\dfrac{d}{c}$ và tiệm cận ngang $y = \dfrac{a}{c}$; tâm đối xứng là giao điểm của hai đường tiệm cận này.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Cho đồ thị hàm số $y = \dfrac{2x^2 + x - 5}{x + 3}$ có đường tiệm cận xiên là đường thẳng $\Delta \colon y = ax + b$ với $a, b \in \mathbb{R}$, $a \neq 0$. Giá trị của tổng $a + b$ bằng
+	\choice
+	{\True $-3$.}
+	{$7$.}
+	{$3$.}
+	{$-5$.}
+	\loigiai{
+		Ta có $y = \dfrac{2x^2 + x - 5}{x + 3}$. Thực hiện phép chia đa thức tử cho đa thức mẫu, ta được:
+		\[2x^2 + x - 5 = 2x(x + 3) - 5x - 5 = 2x(x + 3) - 5(x + 3) + 10 = (2x - 5)(x + 3) + 10.\]
+		Suy ra $y = 2x - 5 + \dfrac{10}{x + 3}$. Khi $x \to \pm\infty$, $\dfrac{10}{x + 3} \to 0$.\\
+		Do đó, đường thẳng $y = 2x - 5$ là tiệm cận xiên của đồ thị hàm số. Suy ra $a = 2$, $b = -5$.\\
+		Vậy tổng $a + b = 2 + (-5) = -3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Số đường tiệm cận ngang của đồ thị hàm số $y = \dfrac{3x^2-2x}{x^2-x-1}$ là
+	\choice
+	{$0$.}
+	{$3$.}
+	{$2$.}
+	{\True $1$.}
+	\loigiai{
+		Tập xác định của hàm số là $\mathcal{D} = \mathbb{R} \setminus \left\{\dfrac{1-\sqrt{5}}{2}; \dfrac{1+\sqrt{5}}{2}\right\}$.\\
+		Ta có $\lim\limits_{x \to +\infty} y = \lim\limits_{x \to +\infty} \dfrac{3x^2-2x}{x^2-x-1} = 3$ và $\lim\limits_{x \to -\infty} y = \lim\limits_{x \to -\infty} \dfrac{3x^2-2x}{x^2-x-1} = 3$.\\
+		Do đó, đồ thị hàm số có đúng một đường tiệm cận ngang là $y = 3$.\\
+		Vậy số đường tiệm cận ngang của đồ thị hàm số đã cho là $1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Trong các hàm số sau, đồ thị hàm số nào có đường tiệm cận xiên?
+	\choice
+	{\True $y = \dfrac{x^2 - 2x + 3}{x - 1}$.}
+	{$y = x^2 + 3$.}
+	{$y = \dfrac{2x - 1}{x + 1}$.}
+	{$y = \dfrac{1}{x}$.}
+	\loigiai{
+		Xét hàm số $y = \dfrac{x^2 - 2x + 3}{x - 1}$, ta có
+		\[y = x - 1 + \dfrac{2}{x - 1}.\]
+		Vì $\lim\limits_{x \to \pm\infty} \left[y - (x - 1)\right] = \lim\limits_{x \to \pm\infty} \dfrac{2}{x - 1} = 0$ nên đường thẳng $y = x - 1$ là tiệm cận xiên của đồ thị hàm số.\\
+		Các đồ thị hàm số còn lại không có tiệm cận xiên: $y = x^2 + 3$ không có tiệm cận; $y = \dfrac{2x - 1}{x + 1}$ và $y = \dfrac{1}{x}$ chỉ có tiệm cận đứng và tiệm cận ngang.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = \dfrac{2x-5}{4-x}$ lần lượt có phương trình là
+	\choice
+	{\True $x = 4$; $y = -2$.}
+	{$x = 4$; $y = \dfrac{1}{2}$.}
+	{$x = 4$; $y = 5$.}
+	{$x = -4$; $y = -2$.}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 4^+} y = -\infty$ nên tiệm cận đứng là đường thẳng $x = 4$; $\lim\limits_{x \to \pm\infty} y = -2$ nên tiệm cận ngang là đường thẳng $y = -2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Tiệm cận đứng của đồ thị hàm số $y = \dfrac{4x^2 - x + 1}{3x + 2}$ là đường thẳng
+	\choice
+	{\True $x = -\dfrac{2}{3}$}
+	{$x = \dfrac{2}{3}$}
+	{$x = \dfrac{4}{3}$}
+	{$x = -\dfrac{3}{2}$}
+	\loigiai{
+		Tập xác định $D = \mathbb{R} \setminus \left\{-\dfrac{2}{3}\right\}$.\\
+		Ta có $\lim\limits_{x \to \left(-\frac{2}{3}\right)^+} \dfrac{4x^2 - x + 1}{3x + 2} = +\infty$ và $\lim\limits_{x \to \left(-\frac{2}{3}\right)^-} \dfrac{4x^2 - x + 1}{3x + 2} = -\infty$.\\
+		Vậy tiệm cận đứng của đồ thị hàm số là đường thẳng $x = -\dfrac{2}{3}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Đường tiệm cận ngang của đồ thị hàm số $y = 1 + \dfrac{2x+2}{x-1}$ có phương trình là
+	\choice
+	{$x = 1$.}
+	{$y = 1$.}
+	{$y = 2$.}
+	{\True $y = 3$.}
+	\loigiai{
+		Tập xác định $D = \mathbb{R} \setminus \{1\}$.\\
+		Ta có
+		\[\lim_{x \to \pm\infty} y = \lim_{x \to \pm\infty} \left(1 + \dfrac{2 + \frac{2}{x}}{1 - \frac{1}{x}}\right) = 1 + 2 = 3.\]
+		Vậy đường tiệm cận ngang của đồ thị hàm số đã cho có phương trình là $y = 3$.
 	}
 \end{ex}
 
@@ -263,6 +350,109 @@
 	}
 \end{ex}
 
+\begin{ex}%[2D1N3-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.5, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2}
+			{$-\infty$, $1$, $3$, $+\infty$}
+			\tkzTabLine{,+,d,+,0,-,}
+			\tkzTabVar{-/$-1$, +D-/$+\infty$/$-\infty$, +/$2$, -/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Đường tiệm cận ngang của đồ thị hàm số đã cho có phương trình là
+	\choice
+	{$x = 3$}
+	{$y = 2$}
+	{$x = 1$}
+	{\True $y = -1$}
+	\loigiai{
+		Từ bảng biến thiên, ta có $\lim\limits_{x \to -\infty} f(x) = -1$.\\
+		Suy ra đường thẳng $y = -1$ là tiệm cận ngang của đồ thị hàm số.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như hình vẽ dưới đây. Hỏi đồ thị của hàm số đã cho có bao nhiêu đường tiệm cận?
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=3.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-2$, $0$, $+\infty$}
+			\tkzTabLine{d,+,d,-,}
+			\tkzTabVar{D-/$-\infty$, +D+/$+\infty$/$1$, -/$0$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$1$.}
+	{$4$.}
+	{\True $3$.}
+	{$2$.}
+	\loigiai{
+		Dựa vào bảng biến thiên ta có:
+		\begin{itemize}
+			\item $\lim\limits_{x \to -2^+} y = -\infty$ nên đường thẳng $x = -2$ là một đường tiệm cận đứng.
+			\item $\lim\limits_{x \to 0^-} y = +\infty$ nên đường thẳng $x = 0$ là một đường tiệm cận đứng.
+			\item $\lim\limits_{x \to +\infty} y = 0$ nên đường thẳng $y = 0$ là một đường tiệm cận ngang.
+		\end{itemize}
+		Vậy đồ thị hàm số đã cho có tất cả $3$ đường tiệm cận.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Cho hàm số $y = f(x)$ xác định trên $\mathbb{R} \setminus \{-1;1\}$, liên tục trên mỗi khoảng xác định và có bảng biến thiên như sau.
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.1, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.1}
+			{$-\infty$, $-1$, $0$, $1$, $+\infty$}
+			\tkzTabLine{,-,d,-,,-,d,-,}
+			\tkzTabVar{+/{$-2$}, -D+/{$-\infty$}/{$+\infty$}, R/, -D+/{$-\infty$}/{$+\infty$}, -/{$2$}}
+			\tkzTabIma{2}{4}{3}{$-1$}
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây đúng?
+	\choice
+	{Đồ thị hàm số có một tiệm cận đứng là $x = 0$}
+	{Đồ thị hàm số có hai tiệm cận ngang là các đường thẳng $x = -2$ và $x = 2$}
+	{\True Đồ thị hàm số có hai tiệm cận đứng là các đường thẳng $x = 1$ và $x = -1$}
+	{Đồ thị hàm số có một tiệm cận đứng là $x = -2$ và một tiệm cận ngang là $y = 1$}
+	\loigiai{
+		Dựa vào bảng biến thiên, ta thấy:\\
+		$\lim\limits_{x \to -1^-} y = -\infty$ và $\lim\limits_{x \to -1^+} y = +\infty$ nên đường thẳng $x = -1$ là tiệm cận đứng.\\
+		$\lim\limits_{x \to 1^-} y = -\infty$ và $\lim\limits_{x \to 1^+} y = +\infty$ nên đường thẳng $x = 1$ là tiệm cận đứng.\\
+		$\lim\limits_{x \to -\infty} y = -2$ và $\lim\limits_{x \to +\infty} y = 2$ nên đồ thị hàm số có hai tiệm cận ngang là $y = -2$ và $y = 2$.\\
+		Vậy khẳng định đúng là ``Đồ thị hàm số có hai tiệm cận đứng là các đường thẳng $x = 1$ và $x = -1$''.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Cho hàm số $y = f(x)$ liên tục trên từng khoảng xác định và có bảng biến thiên như hình vẽ
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.8, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.1}
+			{$-\infty$, $2$, $+\infty$}
+			\tkzTabLine{,-,d,-,}
+			\tkzTabVar{+/$1$, -D+/$-\infty$/$+\infty$, -/$1$}
+		\end{tikzpicture}
+	\end{center}
+	Đường tiệm cận đứng của đồ thị có phương trình nào sau đây?
+	\choice
+	{$x = 1$.}
+	{\True $x = 2$.}
+	{$y = 2$.}
+	{$y = 1$.}
+	\loigiai{
+		Căn cứ vào bảng biến thiên của hàm số, ta có:
+		\[
+			\lim\limits_{x \to 2^-} f(x) = -\infty \quad \text{và} \quad \lim\limits_{x \to 2^+} f(x) = +\infty.
+		\]
+		Do đó, đường thẳng $x = 2$ là đường tiệm cận đứng của đồ thị hàm số.
+	}
+\end{ex}
+
 \begin{ex}%[2D1N3-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	\immini{
 		Cho hàm số $y = \dfrac{ax+b}{cx+d}$ ($c \neq 0$, $ad - bc \neq 0$) có đồ thị như hình vẽ. Đường tiệm cận đứng của đồ thị hàm số đã cho có phương trình là
@@ -359,7 +549,31 @@
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (2 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (10 câu) ----------
+\begin{ex}%[2D1H3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Cho hàm số $f(x) = x + 3 + \dfrac{4}{x-1}$. Xét tính đúng sai của các mệnh đề sau.
+	\choiceTF
+	{\True $f'(x) = 1 - \dfrac{4}{(x-1)^2}$.}
+	{Đồ thị hàm số $y = f(x)$ có tiệm cận đứng là đường thẳng $x = 1$ và tiệm cận ngang là đường thẳng $y = 3$.}
+	{\True Tiệm cận xiên của đồ thị hàm số $y = \dfrac{x^2+mx+2}{x-1}$ đi qua điểm $A(2;5)$ khi $m = 2$.}
+	{\True Giá trị lớn nhất của hàm số $f(x)$ trên $[-2;0]$ bằng $0$.}
+	\loigiai{
+		Tập xác định của hàm số là $\mathcal{D} = \mathbb{R} \setminus \{1\}$.
+		\begin{itemchoice}
+			\itemch Đúng. Với mọi $x \neq 1$, ta có
+			$$f'(x) = (x+3)' + \left(\dfrac{4}{x-1}\right)' = 1 - \dfrac{4}{(x-1)^2}.$$
+			\itemch Sai. Vì $\lim\limits_{x \to 1^+} f(x) = +\infty$ nên đường thẳng $x = 1$ là tiệm cận đứng của đồ thị hàm số.\\
+			Vì $\lim\limits_{x \to +\infty} f(x) = +\infty$ và $\lim\limits_{x \to -\infty} f(x) = -\infty$ nên đồ thị hàm số không có tiệm cận ngang; đồ thị có tiệm cận xiên là đường thẳng $y = x + 3$.
+			\itemch Đúng. Ta có $\dfrac{x^2+mx+2}{x-1} = x + m + 1 + \dfrac{m+3}{x-1}$.\\
+			Với $m = 2$, hàm số là $y = x + 3 + \dfrac{5}{x-1}$. Vì $\lim\limits_{x \to \pm\infty} \left[y - (x+3)\right] = \lim\limits_{x \to \pm\infty} \dfrac{5}{x-1} = 0$ nên tiệm cận xiên là đường thẳng $y = x + 3$.\\
+			Thay $x = 2$ vào ta được $y = 5$, nên tiệm cận xiên đi qua $A(2;5)$.
+			\itemch Đúng. Hàm số $f(x)$ liên tục trên đoạn $[-2;0] \subset (-\infty;1)$ và $f'(x) = 0 \Leftrightarrow x = -1 \in [-2;0]$.\\
+			Ta có $f(-2) = -2 + 3 + \dfrac{4}{-2-1} = -\dfrac{1}{3}$; $f(-1) = -1 + 3 + \dfrac{4}{-1-1} = 0$; $f(0) = 0 + 3 + \dfrac{4}{0-1} = -1$.\\
+			Do đó $\max\limits_{[-2;0]} f(x) = f(-1) = 0$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[2D1V3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
 	Cho hàm số $y = \dfrac{x^2 - 3x + 6}{x - 1}$ có đồ thị $(C)$.
 	\choiceTF
@@ -425,6 +639,177 @@
 			Do $\lim\limits_{x \to 0^+} g(x) = 1^-$ nên $\lim\limits_{x \to 0^+} \dfrac{1}{g(x) - 1} = -\infty$, suy ra $x = 0$ là tiệm cận đứng. Vậy $a = 2$.\\
 			Vì $\lim\limits_{x \to +\infty} g(x) = -\infty$ nên $y = 0$ là tiệm cận ngang; hàm số không xác định khi $x < -2$ nên $b = 1$.\\
 			Khi đó $a^2 + b^2 = 5 \ne 10$, mệnh đề sai.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Cho hàm số $y = f(x) = \dfrac{2x - 1}{x - 1}$.
+	\choiceTF
+	{\True Hàm số nghịch biến trên $(-\infty;1)$ và $(1;+\infty)$.}
+	{Đồ thị hàm số có đường tiệm cận ngang $y = 1$.}
+	{\True Hàm số không có giá trị lớn nhất trên $\mathbb{R} \setminus \{1\}$.}
+	{\True Có đúng một giá trị thực của tham số $m$ để đồ thị hàm số $y = \dfrac{2x - 1}{x - m}$ không có tiệm cận đứng.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Tập xác định $D = \mathbb{R} \setminus \{1\}$. Ta có đạo hàm
+			\[f'(x) = \dfrac{2(x-1) - (2x-1)}{(x-1)^2} = \dfrac{-1}{(x-1)^2} < 0, \; \forall x \neq 1.\]
+			Do đó hàm số nghịch biến trên các khoảng $(-\infty;1)$ và $(1;+\infty)$.
+			\itemch Sai. Ta có $\lim\limits_{x \to +\infty} f(x) = \lim\limits_{x \to +\infty} \dfrac{2x-1}{x-1} = 2$ và $\lim\limits_{x \to -\infty} f(x) = 2$.\\
+			Suy ra đường tiệm cận ngang của đồ thị hàm số là $y = 2$.
+			\itemch Đúng. Ta có $\lim\limits_{x \to 1^+} f(x) = \lim\limits_{x \to 1^+} \dfrac{2x-1}{x-1} = +\infty$ và $\lim\limits_{x \to 1^-} f(x) = \lim\limits_{x \to 1^-} \dfrac{2x-1}{x-1} = -\infty$.\\
+			Do đó hàm số không có giá trị lớn nhất và không có giá trị nhỏ nhất trên $\mathbb{R} \setminus \{1\}$.
+			\itemch Đúng. Nếu $2m - 1 \neq 0$ thì tử số khác $0$ tại $x = m$, nên $\lim\limits_{x \to m^+} y$ và $\lim\limits_{x \to m^-} y$ là vô cực; đồ thị có tiệm cận đứng $x = m$.\\
+			Nếu $2m - 1 = 0 \Leftrightarrow m = \dfrac{1}{2}$ thì $y = \dfrac{2x-1}{x-\frac{1}{2}} = 2$ với mọi $x \neq \dfrac{1}{2}$; đồ thị là đường thẳng $y = 2$ bỏ đi một điểm nên không có tiệm cận đứng. Vậy chỉ có $m = \dfrac{1}{2}$ thỏa mãn.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Cho hàm số $y = f(x) = \dfrac{x + 3}{x - 1}$.
+	\choiceTF
+	{\True Đồ thị hàm số $y = f(x)$ có tiệm cận đứng là đường thẳng $x = 1$ và tiệm cận ngang là đường thẳng $y = 1$.}
+	{\True Hàm số trên không có cực trị.}
+	{Giá trị lớn nhất của hàm số trên $\left[-\dfrac{1}{2}; 0\right]$ bằng $-3$.}
+	{\True Có đúng $4$ giá trị nguyên của tham số $m$ thuộc đoạn $[-5; 5]$ để đồ thị hàm số $y = \dfrac{x + 3}{x - m}$ có tiệm cận đứng nằm bên trái trục tung.}
+	\loigiai{
+		Hàm số $y = f(x) = \dfrac{x + 3}{x - 1}$.
+		\begin{itemchoice}
+			\itemch Đúng. Vì $\lim\limits_{x \to 1^+} \dfrac{x + 3}{x - 1} = +\infty$ nên đường thẳng $x = 1$ là tiệm cận đứng của đồ thị hàm số.\\
+			Vì $\lim\limits_{x \to \pm\infty} \dfrac{x + 3}{x - 1} = 1$ nên đường thẳng $y = 1$ là tiệm cận ngang của đồ thị hàm số.
+			\itemch Đúng. Vì $y' = \dfrac{-4}{(x - 1)^2} < 0$ với mọi $x \neq 1$ nên đạo hàm không đổi dấu và không triệt tiêu trên tập xác định. Do đó hàm số không có cực trị.
+			\itemch Sai. Hàm số xác định và liên tục trên $\left[-\dfrac{1}{2}; 0\right]$.\\
+			Ta có $y' = \dfrac{1\cdot(-1) - 3\cdot 1}{(x - 1)^2} = \dfrac{-4}{(x - 1)^2} < 0$ với mọi $x \in \left[-\dfrac{1}{2}; 0\right]$.\\
+			Do đó hàm số nghịch biến trên $\left[-\dfrac{1}{2}; 0\right]$.\\
+			Suy ra $\max\limits_{\left[-\frac{1}{2};0\right]} y = y\left(-\dfrac{1}{2}\right) = \dfrac{-\frac{1}{2} + 3}{-\frac{1}{2} - 1} = -\dfrac{5}{3}$, còn $\min\limits_{\left[-\frac{1}{2};0\right]} y = y(0) = -3$.
+			\itemch Đúng. Nếu $m = -3$ thì $y = \dfrac{x + 3}{x + 3} = 1$ với mọi $x \neq -3$; đồ thị là đường thẳng $y = 1$ bỏ đi một điểm nên không có tiệm cận đứng.\\
+			Nếu $m \neq -3$ thì tử số $x + 3$ khác $0$ tại $x = m$, nên đồ thị có tiệm cận đứng là đường thẳng $x = m$.\\
+			Tiệm cận đứng $x = m$ nằm bên trái trục tung khi và chỉ khi $m < 0$.\\
+			Vậy $m < 0$ và $m \neq -3$; với $m$ nguyên thuộc $[-5; 5]$ ta được $m \in \{-5; -4; -2; -1\}$, tức là có đúng $4$ giá trị.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Cho hàm số $y = f(x) = \dfrac{x^2 + x - 1}{x - 1}$.
+	\choiceTF
+	{Tiệm cận đứng của đồ thị hàm số là $x = -1$.}
+	{\True $f'(x) = \dfrac{x(x - 2)}{(x - 1)^2}$, $x \neq 1$.}
+	{\True Giá trị lớn nhất của hàm số $f(x)$ trên khoảng $(-1;1)$ bằng $1$.}
+	{Có hai giá trị của tham số $m$ để tiệm cận xiên của đồ thị hàm số $y = \dfrac{x^2 + mx - 1}{x - 1}$ tạo với hai trục tọa độ một tam giác có diện tích bằng $\dfrac{1}{2}$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Ta có $\lim\limits_{x \to 1^+} \dfrac{x^2 + x - 1}{x - 1} = +\infty$ và $\lim\limits_{x \to 1^-} \dfrac{x^2 + x - 1}{x - 1} = -\infty$.\\
+			Do đó, tiệm cận đứng của đồ thị hàm số là đường thẳng $x = 1$, không phải $x = -1$.
+			\itemch Đúng. Với mọi $x \neq 1$, ta có:
+			\[f'(x) = \dfrac{(x^2 + x - 1)'(x - 1) - (x^2 + x - 1)(x - 1)'}{(x - 1)^2} = \dfrac{(2x + 1)(x - 1) - (x^2 + x - 1)}{(x - 1)^2} = \dfrac{x^2 - 2x}{(x - 1)^2} = \dfrac{x(x - 2)}{(x - 1)^2}.\]
+			\itemch Đúng. Tập xác định của hàm số là $D = \mathbb{R} \setminus \{1\}$.\\
+			Ta có $f'(x) = \dfrac{x(x - 2)}{(x - 1)^2}$. Trên khoảng $(-1;1)$, $f'(x) = 0 \Leftrightarrow x = 0$ (do $x = 2 \notin (-1;1)$).\\
+			Với $x \in (-1;0)$ thì $f'(x) > 0$; với $x \in (0;1)$ thì $f'(x) < 0$.\\
+			Do đó hàm số đạt cực đại tại $x = 0$ với $f(0) = 1$.\\
+			Mặt khác, $\lim\limits_{x \to -1^+} f(x) = \dfrac{1}{2}$ và $\lim\limits_{x \to 1^-} f(x) = -\infty$.\\
+			Vậy giá trị lớn nhất của hàm số trên khoảng $(-1;1)$ bằng $1$.
+			\itemch Sai. Ta có $\dfrac{x^2 + mx - 1}{x - 1} = x + m + 1 + \dfrac{m}{x - 1}$.\\
+			Nếu $m = 0$ thì $y = \dfrac{x^2 - 1}{x - 1} = x + 1$ với $x \neq 1$; đồ thị là đường thẳng bỏ đi một điểm nên không có tiệm cận xiên.\\
+			Nếu $m \neq 0$ thì $\lim\limits_{x \to \pm\infty} \left[y - (x + m + 1)\right] = \lim\limits_{x \to \pm\infty} \dfrac{m}{x - 1} = 0$ nên tiệm cận xiên là $y = x + m + 1$.\\
+			Đường thẳng này cắt $Oy$ tại $(0; m + 1)$ và cắt $Ox$ tại $(-m - 1; 0)$. Để tạo thành tam giác cần $m \neq -1$, khi đó diện tích tam giác là $\dfrac{1}{2}(m + 1)^2$.\\
+			$\dfrac{1}{2}(m + 1)^2 = \dfrac{1}{2} \Leftrightarrow m = 0$ hoặc $m = -2$. Loại $m = 0$, chỉ còn $m = -2$.\\
+			Vậy chỉ có một giá trị của $m$, mệnh đề sai.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Cho hàm số $f(x) = \dfrac{x^2 - x + 1}{x - 1}$.
+	\choiceTF
+	{\True Hàm số $y = f(x)$ có đạo hàm là $f'(x) = \dfrac{x^2 - 2x}{(x-1)^2}$.}
+	{Đồ thị hàm số $y = f(x)$ có tất cả $3$ đường tiệm cận.}
+	{\True Không tồn tại giá trị lớn nhất của hàm số $y = f(x)$ trên khoảng $(1;+\infty)$.}
+	{Tiệm cận xiên của đồ thị hàm số $y = \dfrac{mx^2 - x + 1}{x - 1}$ song song với đường thẳng $y = 2x + 1$ khi $m = 2$.}
+	\loigiai{
+		Tập xác định $D = \mathbb{R} \setminus \{1\}$.
+		\begin{itemchoice}
+			\itemch Đúng. Ta có
+			\[
+				f'(x) = \dfrac{(2x-1)(x-1) - (x^2-x+1)}{(x-1)^2} = \dfrac{2x^2 - 3x + 1 - x^2 + x - 1}{(x-1)^2} = \dfrac{x^2 - 2x}{(x-1)^2}.
+			\]
+			\itemch Sai. Ta có $f(x) = x + \dfrac{1}{x-1}$.\\
+			Do $\lim\limits_{x \to 1^+} f(x) = +\infty$ nên $x = 1$ là tiệm cận đứng của đồ thị hàm số.\\
+			Do $\lim\limits_{x \to \pm\infty} [f(x) - x] = \lim\limits_{x \to \pm\infty} \dfrac{1}{x-1} = 0$ nên $y = x$ là tiệm cận xiên của đồ thị hàm số.\\
+			Vậy đồ thị hàm số có đúng $2$ đường tiệm cận (gồm $1$ tiệm cận đứng và $1$ tiệm cận xiên).
+			\itemch Đúng. Vì $\lim\limits_{x \to +\infty} f(x) = +\infty$ nên hàm số không có giá trị lớn nhất trên khoảng $(1;+\infty)$.
+			\itemch Sai. Ta có $\dfrac{mx^2 - x + 1}{x - 1} = mx + m - 1 + \dfrac{m}{x-1}$.\\
+			Nếu $m = 0$ thì $y = \dfrac{-x+1}{x-1} = -1$ với $x \neq 1$, đồ thị không có tiệm cận xiên.\\
+			Nếu $m \neq 0$ thì $\lim\limits_{x \to \pm\infty} [y - (mx + m - 1)] = \lim\limits_{x \to \pm\infty} \dfrac{m}{x-1} = 0$ nên tiệm cận xiên là $y = mx + m - 1$.\\
+			Với $m = 2$, tiệm cận xiên là $y = 2x + 1$, trùng với đường thẳng $y = 2x + 1$ chứ không song song. Vậy mệnh đề sai.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Cho hàm số $y = f(x) = \dfrac{1}{3}x^3 - 3x^2 + 8x + 1$ có đồ thị $(C)$.
+	\choiceTF
+	{\True $y' = f'(x) = x^2 - 6x + 8$}
+	{Đồ thị $(C)$ của hàm số có hai tiệm cận đứng là $x = 2$ và $x = 4$}
+	{\True Giá trị nhỏ nhất của hàm số trên khoảng $(2;+\infty)$ là $\dfrac{19}{3}$}
+	{Có đúng $9$ giá trị nguyên của tham số $m$ thuộc đoạn $[0;10]$ để đồ thị hàm số $y = \dfrac{x - 2}{x^2 - 6x + m}$ có hai tiệm cận đứng}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Đạo hàm của hàm số là $y' = x^2 - 6x + 8$.
+			\itemch Sai. Hàm số đa thức không có tiệm cận đứng.
+			\itemch Đúng. Ta có $y' = x^2 - 6x + 8$ và $y' = 0 \Leftrightarrow \left[\begin{array}{l}x = 2\\x = 4.\end{array}\right.$\\
+			Trên khoảng $(2;4)$ thì $y' < 0$, trên khoảng $(4;+\infty)$ thì $y' > 0$ nên hàm số nghịch biến trên $(2;4]$ và đồng biến trên $[4;+\infty)$.\\
+			Do đó giá trị nhỏ nhất của hàm số trên khoảng $(2;+\infty)$ là $y(4) = \dfrac{19}{3}$.
+			\itemch Sai. Đồ thị có hai tiệm cận đứng khi mẫu số $x^2 - 6x + m$ có hai nghiệm phân biệt và tử số $x - 2$ khác $0$ tại cả hai nghiệm đó.\\
+			Mẫu số có hai nghiệm phân biệt $\Leftrightarrow \Delta' = 9 - m > 0 \Leftrightarrow m < 9$.\\
+			Mẫu số nhận $x = 2$ làm nghiệm $\Leftrightarrow 4 - 12 + m = 0 \Leftrightarrow m = 8$. Khi đó $y = \dfrac{x - 2}{(x-2)(x-4)} = \dfrac{1}{x-4}$ với $x \neq 2$, đồ thị chỉ có một tiệm cận đứng $x = 4$.\\
+			Vậy $m < 9$ và $m \neq 8$; với $m$ nguyên thuộc $[0;10]$ ta được $m \in \{0; 1; \ldots; 7\}$, tức là có $8$ giá trị. Mệnh đề sai.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Cho hàm số $y = f(x) = \dfrac{x-2}{x-1}$. Xét tính đúng sai của các mệnh đề sau.
+	\choiceTF
+	{Đường thẳng $y = 2$ là tiệm cận ngang của đồ thị hàm số đã cho.}
+	{\True Hàm số đã cho không có cực trị.}
+	{\True Hai đường tiệm cận của đồ thị hàm số $y = \dfrac{mx-2}{x-1}$ cùng với hai trục tọa độ tạo thành một hình chữ nhật có diện tích bằng $3$ khi và chỉ khi $m \in \{-3;3\}$.}
+	{\True Giá trị lớn nhất của hàm số đã cho trên đoạn $[2;5]$ bằng $\dfrac{3}{4}$.}
+	\loigiai{
+		Tập xác định của hàm số là $\mathbb{R} \setminus \{1\}$.\\
+		Ta có $y' = \dfrac{1}{(x-1)^2} > 0$ với mọi $x \neq 1$.
+		\begin{itemchoice}
+			\itemch Sai. Vì $\lim\limits_{x \to \pm\infty} \dfrac{x-2}{x-1} = 1$ nên tiệm cận ngang của đồ thị hàm số là đường thẳng $y = 1$.
+			\itemch Đúng. Vì $y' > 0$ với mọi $x \neq 1$ nên $y'$ không đổi dấu, hàm số không có cực trị.
+			\itemch Đúng. Nếu $m = 2$ thì $y = \dfrac{2x-2}{x-1} = 2$ với $x \neq 1$, đồ thị không có tiệm cận đứng (không thỏa mãn).\\
+			Nếu $m \neq 2$ thì tử số khác $0$ tại $x = 1$ nên đồ thị có tiệm cận đứng $x = 1$; $\lim\limits_{x \to \pm\infty} y = m$ nên đồ thị có tiệm cận ngang $y = m$.\\
+			Hình chữ nhật tạo bởi hai tiệm cận và hai trục tọa độ có hai kích thước là $1$ và $|m|$, nên có diện tích $|m|$.\\
+			$|m| = 3 \Leftrightarrow m = \pm 3$ (đều thỏa $m \neq 2$). Vậy mệnh đề đúng.
+			\itemch Đúng. Hàm số đồng biến trên đoạn $[2;5]$ nên $\max\limits_{[2;5]} y = y(5) = \dfrac{3}{4}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Cho hàm số $f(x) = \dfrac{2x+1}{x-2}$.
+	\choiceTF
+	{Phương trình các đường tiệm cận đứng và ngang của đồ thị hàm số $y = f(x) - 1$ là $x = 2$ và $y = 2$.}
+	{\True Hàm số đã cho không có cực trị.}
+	{Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số đã cho trên $[3;5]$. Ta có $M - m = \dfrac{11}{3}$.}
+	{Tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = \dfrac{2x+1}{x+m}$ đối xứng với nhau qua đường thẳng $y = x$ khi $m = 2$.}
+	\loigiai{
+		Tập xác định của hàm số $f(x) = \dfrac{2x+1}{x-2}$ là $D = \mathbb{R} \setminus \{2\}$.\\
+		Đạo hàm: $f'(x) = \dfrac{2 \cdot (-2) - 1 \cdot 1}{(x-2)^2} = \dfrac{-5}{(x-2)^2} < 0\ \forall x \neq 2$.
+		\begin{itemchoice}
+			\itemch Sai. Xét hàm số $y = g(x) = f(x) - 1 = \dfrac{2x+1}{x-2} - 1 = \dfrac{x+3}{x-2}$.\\
+			Ta có $\lim\limits_{x \to 2^+} g(x) = +\infty$ nên đường tiệm cận đứng là $x = 2$.\\
+			Mặt khác $\lim\limits_{x \to \pm\infty} g(x) = 1$ nên đường tiệm cận ngang là $y = 1$ (không phải $y = 2$).
+			\itemch Đúng. Vì $f'(x) = \dfrac{-5}{(x-2)^2} < 0$ với mọi $x \neq 2$ nên $f'(x)$ không triệt tiêu và không đổi dấu trên từng khoảng xác định. Do đó hàm số đã cho không có cực trị.
+			\itemch Sai. Trên đoạn $[3;5]$, $f'(x) < 0$ nên hàm số nghịch biến trên đoạn $[3;5]$. Do đó
+			\[M = \max_{[3;5]} f(x) = f(3) = \dfrac{2 \cdot 3 + 1}{3 - 2} = 7, \qquad m = \min_{[3;5]} f(x) = f(5) = \dfrac{2 \cdot 5 + 1}{5 - 2} = \dfrac{11}{3}.\]
+			Suy ra $M - m = 7 - \dfrac{11}{3} = \dfrac{10}{3}$.
+			\itemch Sai. Với $m = 2$, hàm số là $y = \dfrac{2x+1}{x+2}$. Tử số bằng $-3 \neq 0$ tại $x = -2$ nên đồ thị có tiệm cận đứng $x = -2$; $\lim\limits_{x \to \pm\infty} y = 2$ nên đồ thị có tiệm cận ngang $y = 2$.\\
+			Phép đối xứng qua đường thẳng $y = x$ biến đường thẳng $x = -2$ thành đường thẳng $y = -2$, khác đường thẳng $y = 2$. Vậy mệnh đề sai (giá trị đúng là $m = -2$: tiệm cận đứng $x = 2$, tiệm cận ngang $y = 2$).
 		\end{itemchoice}
 	}
 \end{ex}

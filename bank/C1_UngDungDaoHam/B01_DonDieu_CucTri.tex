@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 1. Tính đơn điệu và cực trị của hàm số
-% Tổng số câu: 57 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 97 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (41 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (71 câu) ----------
 \begin{ex}%[2D1N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1]
 	Hàm số nào sau đây nghịch biến trên $\mathbb{R}$?
 	\choice
@@ -256,6 +256,280 @@ Cho hàm số $y = x^4 - 6x^2 + 8x + 1$.
 }
 \end{ex}
 
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Cho hàm số $y = x^3 - 3x$ có giá trị cực đại và cực tiểu lần lượt là $y_1, y_2$. Khi đó
+	\choice
+	{$y_1 - y_2 = -4$.}
+	{\True $2y_1 - y_2 = 6$.}
+	{$2y_1 - y_2 = -6$.}
+	{$y_1 + y_2 = 4$.}
+	\loigiai{
+		Tập xác định $D = \mathbb{R}$.\\
+		Ta có $y' = 3x^2 - 3 = 3(x^2 - 1)$. Phương trình $y' = 0 \Leftrightarrow \hoac{&x = 1 \\ &x = -1.}$\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.4, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2}
+				{$-\infty$, $-1$, $1$, $+\infty$}
+				\tkzTabLine{,+,0,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$2$, -/$-2$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, hàm số đạt cực đại tại $x = -1$ với giá trị cực đại $y_1 = y(-1) = 2$, và đạt cực tiểu tại $x = 1$ với giá trị cực tiểu $y_2 = y(1) = -2$.\\
+		Khi đó ta có $2y_1 - y_2 = 2\cdot 2 - (-2) = 6$. Vậy $2y_1 - y_2 = 6$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Điểm cực đại của đồ thị hàm số $y = \dfrac{x^2 - 4x + 5}{x - 2}$ là
+	\choice
+	{$P(2;-1)$}
+	{$Q(1;3)$}
+	{\True $M(1;-2)$}
+	{$N(3;2)$}
+	\loigiai{
+		Tập xác định: $D = \mathbb{R} \setminus \{2\}$.\\
+		Ta có $y' = \dfrac{(2x - 4)(x - 2) - (x^2 - 4x + 5)}{(x - 2)^2} = \dfrac{x^2 - 4x + 3}{(x - 2)^2}$.\\
+		Cho $y' = 0 \Leftrightarrow x^2 - 4x + 3 = 0 \Leftrightarrow \hoac{&x = 1\\ &x = 3.}$\\
+		Với $x = 1 \Rightarrow y = -2$; với $x = 3 \Rightarrow y = 2$.\\
+		Ta có bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2}
+				{$-\infty$, $1$, $2$, $3$, $+\infty$}
+				\tkzTabLine{,+,0,-,d,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$-2$, -D+/$-\infty$/$+\infty$, -/$2$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Căn cứ vào bảng biến thiên, hàm số đạt cực đại tại $x = 1$ với giá trị cực đại $y_{\text{CĐ}} = -2$.\\
+		Vậy điểm cực đại của đồ thị hàm số là $M(1;-2)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Đồ thị hàm số $y = x^3 - 3x + 2026$ có hai điểm cực trị là $A, B$. Độ dài đoạn thẳng $AB$ bằng
+	\choice
+	{\True $2\sqrt{5}$.}
+	{$2\sqrt{13}$.}
+	{$5\sqrt{2}$.}
+	{$5\sqrt{13}$.}
+	\loigiai{
+		Tập xác định $D = \mathbb{R}$.\\
+		Ta có $y' = 3x^2 - 3$; $y' = 0 \Leftrightarrow x = -1$ hoặc $x = 1$.\\
+		Lại có $y(-1) = -1 + 3 + 2026 = 2028$ và $y(1) = 1 - 3 + 2026 = 2024$.\\
+		Bảng biến thiên của hàm số như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.4, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.0}
+				{$-\infty$, $-1$, $1$, $+\infty$}
+				\tkzTabLine{,+,0,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$2028$, -/$2024$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, hai điểm cực trị của đồ thị hàm số là $A(-1; 2028)$ và $B(1; 2024)$.\\
+		Do đó
+		\[
+			AB = \sqrt{(1 - (-1))^2 + (2024 - 2028)^2} = \sqrt{4 + 16} = \sqrt{20} = 2\sqrt{5}.
+		\]
+		Vậy $AB = 2\sqrt{5}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Cho hàm số $y = \dfrac{x^2-4x+7}{x-1}$. Mệnh đề nào dưới đây đúng?
+	\choice
+	{Cực tiểu của hàm số bằng $-6$.}
+	{\True Cực tiểu của hàm số bằng $2$.}
+	{Cực tiểu của hàm số bằng $-1$.}
+	{Cực tiểu của hàm số bằng $3$.}
+	\loigiai{
+		Tập xác định: $\mathcal{D} = \mathbb{R} \setminus \{1\}$.\\
+		Đạo hàm của hàm số:
+		$$y' = \dfrac{(2x-4)(x-1) - (x^2-4x+7)\cdot 1}{(x-1)^2} = \dfrac{2x^2-6x+4-x^2+4x-7}{(x-1)^2} = \dfrac{x^2-2x-3}{(x-1)^2}.$$
+		Cho $y' = 0 \Leftrightarrow x^2-2x-3 = 0 \Leftrightarrow \hoac{&x = -1\\ &x = 3.}$\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.1, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2}
+				{$-\infty$, $-1$, $1$, $3$, $+\infty$}
+				\tkzTabLine{,+,0,-,d,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$-6$, -D+/$-\infty$/$+\infty$, -/$2$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, hàm số đạt cực tiểu tại $x = 3$ và giá trị cực tiểu là
+		$$y_{\text{CT}} = y(3) = \dfrac{3^2 - 4\cdot 3 + 7}{3-1} = \dfrac{4}{2} = 2.$$
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Cho hàm số $y = \dfrac{1}{3}x^3 - 2x^2 + 3x + 1$. Giá trị cực tiểu của hàm số đã cho bằng
+	\choice
+	{\True $1$.}
+	{$-2$.}
+	{$4$.}
+	{$3$.}
+	\loigiai{
+		Tập xác định $D = \mathbb{R}$.\\
+		Ta có $y' = x^2 - 4x + 3$.\\
+		Giải phương trình $y' = 0 \Leftrightarrow x^2 - 4x + 3 = 0 \Leftrightarrow \hoac{&x = 1 \\ &x = 3.}$\\
+		Ta có bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.4, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.1}
+				{$-\infty$, $1$, $3$, $+\infty$}
+				\tkzTabLine{,+,0,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$\dfrac{7}{3}$, -/$1$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào bảng biến thiên, hàm số đạt cực tiểu tại $x = 3$ và giá trị cực tiểu $y_{\text{CT}} = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Cho hàm số $y = x^3 + 4x^2 - 3x + 4$. Khi đó
+	\choice
+	{Hàm số không có cực đại.}
+	{\True Hàm số đạt cực đại tại $x = -3$, giá trị cực đại là $22$.}
+	{Hàm số đạt cực đại tại $x = 0$, giá trị cực đại là $4$.}
+	{Hàm số đạt cực đại tại $x = \dfrac{1}{3}$, giá trị cực đại là $\dfrac{94}{27}$.}
+	\loigiai{
+		Tập xác định: $D = \mathbb{R}$.\\
+		Ta có $y' = 3x^2 + 8x - 3$.\\
+		Phương trình $y' = 0 \Leftrightarrow (x+3)(3x-1) = 0 \Leftrightarrow \hoac{&x = -3\\ &x = \dfrac{1}{3}.}$\\
+		Ta có bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.4, deltacl=0.5]
+				{$x$/0.9, $y'$/0.7, $y$/2.2}
+				{$-\infty$, $-3$, $\dfrac{1}{3}$, $+\infty$}
+				\tkzTabLine{,+,0,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$22$, -/$\dfrac{94}{27}$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào bảng biến thiên, hàm số đạt cực đại tại $x = -3$ với giá trị cực đại $y_{\text{CĐ}} = 22$, đạt cực tiểu tại $x = \dfrac{1}{3}$ với giá trị cực tiểu $y_{\text{CT}} = \dfrac{94}{27}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Gọi $y_1, y_2$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số $y = \dfrac{x^2 + 3}{x - 1}$. Giá trị của biểu thức $y_1^2 + y_2^2$ bằng
+	\choice
+	{$32$}
+	{$10$}
+	{$16$}
+	{\True $40$}
+	\loigiai{
+		Tập xác định $D = \mathbb{R} \setminus \{1\}$. Ta có
+		\[
+			y' = \dfrac{2x(x-1) - (x^2+3)}{(x-1)^2} = \dfrac{x^2 - 2x - 3}{(x-1)^2};\quad y' = 0 \Leftrightarrow x = -1 \text{ hoặc } x = 3.
+		\]
+		Bảng biến thiên của hàm số:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.0}
+				{$-\infty$, $-1$, $1$, $3$, $+\infty$}
+				\tkzTabLine{,+,0,-,d,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$-2$, -D+/$-\infty$/$+\infty$, -/$6$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Suy ra giá trị cực đại là $y_1 = -2$ và giá trị cực tiểu là $y_2 = 6$.\\
+		Vậy $y_1^2 + y_2^2 = (-2)^2 + 6^2 = 40$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Phương trình đường thẳng đi qua hai điểm cực trị của đồ thị hàm số $y = \dfrac{x^2 + x + 2}{x + 1}$ là
+	\choice
+	{$y = x + 1$.}
+	{$y = x - 1$.}
+	{$y = 2x - 1$.}
+	{\True $y = 2x + 1$.}
+	\loigiai{
+		Tập xác định $\mathcal{D} = \mathbb{R} \setminus \{-1\}$.\\
+		Ta có đạo hàm của hàm số là
+		\[
+			y' = \dfrac{(2x+1)(x+1) - (x^2+x+2)}{(x+1)^2} = \dfrac{x^2+2x-1}{(x+1)^2}.
+		\]
+		Phương trình $y' = 0 \Leftrightarrow x^2 + 2x - 1 = 0 \Leftrightarrow \left[\begin{array}{l} x = -1 + \sqrt{2} \\ x = -1 - \sqrt{2}. \end{array}\right.$\\
+		Ta có $y(-1 - \sqrt{2}) = -1 - 2\sqrt{2}$ và $y(-1 + \sqrt{2}) = -1 + 2\sqrt{2}$.\\
+		Bảng biến thiên của hàm số như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.0, espcl=2.4, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.2}
+				{$-\infty$, $-1-\sqrt{2}$, $-1$, $-1+\sqrt{2}$, $+\infty$}
+				\tkzTabLine{,+,0,-,d,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$-1-2\sqrt{2}$, -D+/$-\infty$/$+\infty$, -/$-1+2\sqrt{2}$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Căn cứ bảng biến thiên, đồ thị hàm số có hai điểm cực trị là $P(-1-\sqrt{2}; -1-2\sqrt{2})$ và $Q(-1+\sqrt{2}; -1+2\sqrt{2})$.\\
+		Gọi đường thẳng đi qua hai điểm $P, Q$ là $y = ax + b$. Thay tọa độ của $P, Q$ vào, ta có hệ
+		\[
+			\begin{cases}
+				a(-1-\sqrt{2}) + b = -1 - 2\sqrt{2} \\
+				a(-1+\sqrt{2}) + b = -1 + 2\sqrt{2}.
+			\end{cases}
+		\]
+		Trừ vế theo vế hai phương trình, ta được $2\sqrt{2}\,a = 4\sqrt{2} \Leftrightarrow a = 2$, suy ra $b = -1 + 2\sqrt{2} - 2(-1+\sqrt{2}) = 1$.\\
+		Vậy phương trình đường thẳng đi qua hai điểm cực trị của đồ thị hàm số là $y = 2x + 1$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Biết rằng đồ thị của hàm số $y = -x^3 + 3x^2 + 5$ có điểm cực tiểu là $A$. Tính độ dài đoạn thẳng $OA$ với $O$ là gốc tọa độ.
+	\choice
+	{\True $5$}
+	{$2\sqrt{5}$}
+	{$3\sqrt{2}$}
+	{$\sqrt{85}$}
+	\loigiai{
+		Tập xác định $D = \mathbb{R}$.\\
+		Ta có $y' = -3x^2 + 6x = -3x(x-2)$, suy ra $y' = 0 \Leftrightarrow \left[\begin{array}{l}x = 0 \\ x = 2.\end{array}\right.$\\
+		Với $x = 0$ thì $y = 5$; với $x = 2$ thì $y = 9$.\\
+		Ta có bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.4, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.0}
+				{$-\infty$, $0$, $2$, $+\infty$}
+				\tkzTabLine{,-,0,+,0,-,}
+				\tkzTabVar{+/$+\infty$, -/$5$, +/$9$, -/$-\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, hàm số đạt cực tiểu tại $x = 0$ với giá trị cực tiểu $y_{\text{CT}} = 5$.\\
+		Suy ra điểm cực tiểu của đồ thị hàm số là $A(0;5)$.\\
+		Độ dài đoạn thẳng $OA$ với gốc tọa độ $O(0;0)$ là $OA = \sqrt{0^2 + 5^2} = 5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Gọi $y_{\text{CĐ}}$, $y_{\text{CT}}$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số $y = -x^3 - 3x^2 - 2$. Hệ thức nào sau đây đúng?
+	\choice
+	{$y_{\text{CĐ}} + y_{\text{CT}} = -4$.}
+	{$y_{\text{CT}} = -3y_{\text{CĐ}}$.}
+	{\True $y_{\text{CT}} = 3y_{\text{CĐ}}$.}
+	{$y_{\text{CĐ}} = 3y_{\text{CT}}$.}
+	\loigiai{
+		Ta có $y' = -3x^2 - 6x$; $y' = 0 \Leftrightarrow x = -2$ hoặc $x = 0$.
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.2, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.0}
+				{$-\infty$, $-2$, $0$, $+\infty$}
+				\tkzTabLine{,-,0,+,0,-,}
+				\tkzTabVar{+/$+\infty$, -/$-6$, +/$-2$, -/$-\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Suy ra $y_{\text{CT}} = -6$ và $y_{\text{CĐ}} = -2$.\\
+		Vậy $y_{\text{CT}} = 3y_{\text{CĐ}}$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1H1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124]
 	\textbf{(0,75 điểm)} Tìm các khoảng đơn điệu của hàm số $y = x^3 - 3x^2 + 6x - 5$.
 	\loigiai{
@@ -379,6 +653,319 @@ Cho hàm số $y = ax^3 + bx^2 + cx + d$ $(a, b, c, d \in \mathbb{R})$ có đồ
 \loigiai{
 	Dựa vào đồ thị hàm số ta có $y_{\text{CĐ}} = 3$.
 }
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Quan sát hình vẽ và chọn khẳng định đúng. Hàm số $y = f(x)$ trong hình vẽ nghịch biến trên khoảng nào?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.72, yscale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-4.6,0) -- (4.7,0) node[below]{$x$};
+			\draw[->] (0,-2.6) -- (0,3.8) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick] plot[smooth, tension=0.6] coordinates {(-4,-2) (-3,1.2) (-2,3) (-1,1.8) (0,0) (1,-1) (2,0) (3,1) (4,-1)};
+			\draw[dashed] (-4,0) node[above]{$-4$} -- (-4,-2) -- (0,-2) node[right]{$-2$};
+			\draw[dashed] (-2,0) node[below]{$-2$} -- (-2,3) -- (0,3) node[right]{$3$};
+			\draw[dashed] (1,0) node[above]{$1$} -- (1,-1) -- (0,-1) node[left]{$-1$};
+			\draw[dashed] (3,0) node[below]{$3$} -- (3,1) -- (0,1) node[left]{$1$};
+			\draw[dashed] (4,0) node[above]{$4$} -- (4,-1) -- (1,-1);
+			\node[above right] at (2.2,1.9) {$y = f(x)$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $(-2;1)$.}
+	{$(-4;-2)$.}
+	{$(1;3)$.}
+	{$(-1;3)$.}
+	\loigiai{
+		Quan sát đồ thị, trên khoảng $(-2;1)$ đồ thị đi xuống từ trái sang phải nên hàm số nghịch biến trên khoảng $(-2;1)$.\\
+		Trên các khoảng $(-4;-2)$ và $(1;3)$ đồ thị đi lên nên hàm số đồng biến, loại phương án $(-4;-2)$ và $(1;3)$.\\
+		Khoảng $(-1;3)$ chứa khoảng $(1;3)$ mà trên đó hàm số đồng biến, loại phương án $(-1;3)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Cho hàm số $y = f(x)$ có đồ thị như hình vẽ dưới đây. Phát biểu nào sau đây là đúng?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.72, yscale=0.45, >=stealth, font=\footnotesize]
+			\draw[->] (-4.6,0) -- (3.3,0) node[below]{$x$};
+			\draw[->] (0,-5.5) -- (0,7.5) node[left]{$y$};
+			\node[below right] at (0,0) {$O$};
+			% Tiệm cận đứng x = -1 và tiệm cận xiên y = -x + 1
+			\draw[thin] (-1,-5.5) -- (-1,7.3);
+			\draw[thin] (-4.5,5.5) -- (3.2,-2.2);
+			% Đồ thị y = -x + 1 - 1/(x+1)
+			\draw[thick, smooth, samples=80, domain=-4.5:-1.22] plot (\x, {-\x + 1 - 1/(\x+1)});
+			\draw[thick, smooth, samples=80, domain=-0.86:3.2] plot (\x, {-\x + 1 - 1/(\x+1)});
+			\draw[dashed] (-2,0) node[below]{$-2$} -- (-2,4) -- (0,4) node[right]{$4$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Tọa độ điểm cực đại là $(-2;4)$.}
+	{Tọa độ điểm cực tiểu là $(-2;0)$.}
+	{Tọa độ điểm cực đại là $(-2;0)$.}
+	{\True Tọa độ điểm cực tiểu là $(-2;4)$.}
+	\loigiai{
+		Quan sát đồ thị hàm số, trên nhánh bên trái đường tiệm cận đứng, đồ thị đi xuống đến điểm $(-2;4)$ rồi đi lên.\\
+		Do đó, tọa độ điểm cực tiểu của đồ thị hàm số là $(-2;4)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Đường cong ở hình bên là đồ thị của hàm số $y = \dfrac{ax+b}{cx+d}$ với $a, b, c, d$ là các số thực. Mệnh đề nào dưới đây đúng?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.62, >=stealth, font=\footnotesize]
+			\draw[->] (-3.2,0) -- (5.6,0) node[below right]{$x$};
+			\draw[->] (0,-3.5) -- (0,4.6) node[left]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[dashed] (2,-3.4) -- (2,4.4);
+			\draw[dashed] (-3.1,1) -- (5.4,1);
+			\node[below right] at (2,0) {$2$};
+			\node[above left] at (0,1) {$1$};
+			\begin{scope}
+				\clip (-3.1,-3.4) rectangle (5.4,4.4);
+				\draw[thick, smooth, samples=100, domain=-3.1:1.35] plot (\x, {1 + 3/(\x - 2)});
+				\draw[thick, smooth, samples=100, domain=2.85:5.4] plot (\x, {1 + 3/(\x - 2)});
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$y' > 0, \forall x \neq 1$.}
+	{\True $y' < 0, \forall x \neq 2$.}
+	{$y' < 0, \forall x \neq 1$.}
+	{$y' > 0, \forall x \neq 2$.}
+	\loigiai{
+		Quan sát đồ thị hàm số $y = \dfrac{ax+b}{cx+d}$, ta thấy đồ thị có đường tiệm cận đứng là $x = 2$ nên hàm số xác định với mọi $x \neq 2$, loại A và C.\\
+		Trên mỗi khoảng $(-\infty; 2)$ và $(2; +\infty)$, đồ thị hàm số đi xuống từ trái sang phải nên hàm số nghịch biến trên từng khoảng này, loại D.\\
+		Do đó, $y' < 0, \forall x \neq 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Cho hàm số $y = f(x)$ có đồ thị là đường cong trong hình dưới đây.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\footnotesize]
+			\draw[->] (-2.5,0) -- (3.5,0) node[below right]{$x$};
+			\draw[->] (0,-2.5) -- (0,2.6) node[left]{$y$};
+			\node[below left] at (0,0) {$0$};
+			\node[below, xshift=-4pt] at (-2,0) {$-2$};
+			\node[below] at (-1,0) {$-1$};
+			\node[above] at (1,0) {$1$};
+			\node[below] at (2,0) {$2$};
+			\node[below] at (3,0) {$3$};
+			\node[right] at (0,2) {$2$};
+			\node[right] at (0,1) {$1$};
+			\node[left] at (0,-1) {$-1$};
+			\node[left] at (0,-2) {$-2$};
+			\draw[dashed] (-1,0) -- (-1,2) -- (0,2);
+			\draw[dashed] (1,0) -- (1,-2) -- (0,-2);
+			\begin{scope}
+				\clip (-2.3,-2.5) rectangle (2.3,2.5);
+				\draw[thick, smooth, samples=100, domain=-2.1:2.1] plot (\x, {(\x)^3 - 3*(\x)});
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây sai?
+	\choice
+	{Hàm số có giá trị cực đại là $y = 2$.}
+	{\True Điểm cực tiểu của hàm số là $(1;-2)$.}
+	{$x = 1$ là điểm cực tiểu của hàm số.}
+	{Hàm số đạt cực đại tại $x = -1$.}
+	\loigiai{
+		Từ đồ thị, hàm số đạt cực đại tại $x = -1$, giá trị cực đại là $y = 2$; hàm số đạt cực tiểu tại $x = 1$, giá trị cực tiểu là $y = -2$.\\
+		Điểm $(1;-2)$ là điểm cực tiểu của đồ thị hàm số, còn điểm cực tiểu của hàm số là $x = 1$.\\
+		Vậy khẳng định ``Điểm cực tiểu của hàm số là $(1;-2)$'' sai.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Cho hàm số $y = f(x)$ có đồ thị như hình vẽ sau.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, >=stealth, font=\footnotesize]
+			\draw[->] (-1.3,0) -- (3.5,0) node[below right]{$x$};
+			\draw[->] (0,-2.8) -- (0,3.2) node[above left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-1.05:3.12] plot (\x, {(\x)^3 - 3*(\x)^2 + 2});
+			\draw[dashed] (2,0) node[above]{$2$} -- (2,-2) -- (0,-2) node[left]{$-2$};
+			\node[above left] at (0,2) {$2$};
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây đúng?
+	\choice
+	{\True $f'(3) > 0$.}
+	{$f'(1) > 0$.}
+	{$f'\!\left(\dfrac{1}{2}\right) > 0$.}
+	{$f'\!\left(\dfrac{3}{2}\right) > 0$.}
+	\loigiai{
+		Quan sát đồ thị hàm số $y = f(x)$, ta thấy hàm số đồng biến trên khoảng $(2;+\infty)$ và nghịch biến trên khoảng $(0;2)$.\\
+		Do đó $f'(x) > 0$ với mọi $x \in (2;+\infty)$, suy ra $f'(3) > 0$.\\
+		Mặt khác, $f'(x) < 0$ với mọi $x \in (0;2)$ nên $f'(1) < 0$, $f'\!\left(\dfrac{1}{2}\right) < 0$, $f'\!\left(\dfrac{3}{2}\right) < 0$.\\
+		Vậy khẳng định đúng là $f'(3) > 0$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Cho hàm số $y = \dfrac{ax^2+bx+c}{dx+e}$ có đồ thị như hình bên dưới:
+	\begin{center}
+		\begin{tikzpicture}[scale=0.65, >=stealth, font=\footnotesize]
+			\draw[->] (-2.8,0) -- (4.6,0) node[below right]{$x$};
+			\draw[->] (0,-3.2) -- (0,6.6) node[above left]{$y$};
+			\node[above right] at (0,0) {$0$};
+			% Tiệm cận đứng x=1 và tiệm cận xiên y=x+1
+			\draw[thin] (1,-3.1) -- (1,6.5);
+			\draw[thin] (-2.6,-1.6) -- (4.5,5.5);
+			% Đồ thị y = x^2/(x-1)
+			\draw[thick, smooth, samples=100, domain=-2.5:0.75] plot (\x, {(\x)^2/(\x - 1)});
+			\draw[thick, smooth, samples=100, domain=1.22:4.45] plot (\x, {(\x)^2/(\x - 1)});
+			% Đường gióng điểm cực tiểu (2;4)
+			\draw[dashed] (2,0) node[below]{$2$} -- (2,4) -- (0,4) node[left]{$4$};
+			\fill (0,0) circle (1.6pt) (1,2) circle (1.6pt) (2,4) circle (1.6pt);
+			\node[right] at (1.35,6.0) {$y = f(x)$};
+		\end{tikzpicture}
+	\end{center}
+	Điểm cực tiểu của hàm số là
+	\choice
+	{$(0;0)$.}
+	{$x = 0$.}
+	{$(2;4)$.}
+	{\True $x = 2$.}
+	\loigiai{
+		Dựa vào đồ thị, hàm số đạt cực tiểu tại điểm có tọa độ $(2;4)$.\\
+		Do đó, điểm cực tiểu của hàm số là $x = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	\immini{
+		Cho hàm số $f(x)$ có đồ thị như hình bên. Mệnh đề nào dưới đây đúng?
+		\choice
+		{Hàm số có giá trị cực tiểu bằng $2$.}
+		{Hàm số có ba cực trị.}
+		{\True Hàm số đạt cực đại tại $x = 0$ và đạt cực tiểu tại $x = 2$.}
+		{Hàm số có giá trị lớn nhất bằng $2$ và giá trị nhỏ nhất bằng $-2$.}
+	}{
+		\begin{tikzpicture}[xscale=0.72, yscale=0.52, >=stealth, font=\footnotesize]
+			\draw[->] (-1.4,0) -- (3.5,0) node[below]{$x$};
+			\draw[->] (0,-3.2) -- (0,4.5) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-0.92:3.16] plot (\x, {(\x)^3 - 3*(\x)^2 + 2});
+			\draw[dashed] (2,0) node[above]{$2$} -- (2,-2) -- (0,-2) node[left]{$-2$};
+			\node[above left] at (0,2) {$2$};
+			\fill (0,2) circle (1.8pt) (2,-2) circle (1.8pt);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Dựa vào đồ thị, hàm số đạt cực đại tại $x = 0$ với giá trị cực đại $y_{\text{CĐ}} = 2$ và đạt cực tiểu tại $x = 2$ với giá trị cực tiểu $y_{\text{CT}} = -2$.\\
+		Do đó hàm số có hai cực trị và giá trị cực tiểu bằng $-2$.\\
+		Đồ thị đi lên vô tận về bên phải và đi xuống vô tận về bên trái nên hàm số không có giá trị lớn nhất và giá trị nhỏ nhất.\\
+		Vậy hàm số đạt cực đại tại $x = 0$ và đạt cực tiểu tại $x = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Hàm số $y = f(x)$ có đồ thị như sau. Hàm số $y = f(x)$ đồng biến trên khoảng nào dưới đây?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.8, yscale=0.58, >=stealth, font=\footnotesize]
+			\draw[->] (-2.6,0) -- (3.0,0) node[above]{$x$};
+			\draw[->] (0,-3.8) -- (0,2.2) node[left]{$y$};
+			\node[below right] at (0,0) {$O$};
+			\draw[thick, smooth, samples=80, domain=-2.1:2.12] plot (\x, {(\x)^3 - 3*(\x) - 1});
+			\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,1) -- (0,1) node[right]{$1$};
+			\draw[dashed] (1,0) node[above]{$1$} -- (1,-3) -- (0,-3) node[left]{$-3$};
+			\draw[dashed] (-2,0) node[above]{$-2$} -- (-2,-3);
+			\node[below right] at (2,0) {$2$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $(-2;-1)$}
+	{$(-2;1)$}
+	{$(-1;1)$}
+	{$(-1;2)$}
+	\loigiai{
+		Từ đồ thị, đồ thị hàm số đi lên (từ trái sang phải) trên các khoảng $(-\infty;-1)$ và $(1;+\infty)$, đi xuống trên khoảng $(-1;1)$.\\
+		Do đó hàm số đồng biến trên các khoảng $(-\infty;-1)$ và $(1;+\infty)$, nghịch biến trên khoảng $(-1;1)$.\\
+		Các khoảng $(-2;1)$, $(-1;1)$, $(-1;2)$ đều chứa khoảng $(-1;1)$ mà trên đó hàm số nghịch biến nên không thỏa mãn.\\
+		Ta có $(-2;-1) \subset (-\infty;-1)$.\\
+		Vậy hàm số đồng biến trên khoảng $(-2;-1)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Cho hàm số bậc ba $y = f(x)$ có đồ thị là đường cong trong hình vẽ bên dưới.
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.85, yscale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-1.6,0) -- (3.2,0) node[below]{$x$};
+			\draw[->] (0,-3.0) -- (0,3.1) node[left]{$y$};
+			\draw[thick, smooth, samples=80, domain=-1.12:3.02] plot (\x, {-(\x)^3 + 3*(\x)^2 - 2});
+			\draw[dashed] (2,0) node[below]{$2$} -- (2,2) -- (0,2) node[left]{$2$};
+			\node[below left] at (0,-2) {$-2$};
+			\node[below left] at (-1,0) {$-1$};
+			\node[below right] at (1,0) {$1$};
+		\end{tikzpicture}
+	\end{center}
+	Giá trị cực tiểu của hàm số bằng
+	\choice
+	{\True $-2$}
+	{$2$}
+	{$1$}
+	{$0$}
+	\loigiai{
+		Từ đồ thị, hàm số đạt cực tiểu tại $x = 0$ và giá trị cực tiểu bằng $f(0) = -2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	\immini{
+		Cho hàm số $y = f(x)$ có đồ thị như hình vẽ bên. Khẳng định nào sau đây đúng?
+		\choice
+		{Hàm số đồng biến trên khoảng $(-\infty;-1)$ và $(1;+\infty)$.}
+		{Hàm số nghịch biến trên khoảng $(-1;1)$.}
+		{Hàm số đồng biến trên khoảng $(-1;3)$.}
+		{\True Hàm số đồng biến trên khoảng $(-1;1)$.}
+	}{
+		\begin{tikzpicture}[xscale=0.82, yscale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-2.7,0) -- (2.5,0) node[below]{$x$};
+			\draw[->] (0,-2.6) -- (0,4.2) node[left]{$y$};
+			\node[below right] at (0,0) {$0$};
+			\draw[thick, smooth, samples=100, domain=-2.15:2.15] plot (\x, {-(\x)^3 + 3*(\x) + 1});
+			\draw[dashed] (-1,0) node[above]{$-1$} -- (-1,-1) -- (0,-1) node[right]{$-1$};
+			\draw[dashed] (1,0) node[below]{$1$} -- (1,3) -- (0,3) node[left]{$3$};
+			\fill (-1,-1) circle (1.6pt) (1,3) circle (1.6pt) (0,1) circle (1.6pt);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Quan sát đồ thị hàm số $y = f(x)$, ta thấy trên khoảng $(-1;1)$ đồ thị hàm số đi lên từ trái sang phải, do đó hàm số đồng biến trên khoảng $(-1;1)$.\\
+		Trên các khoảng $(-\infty;-1)$ và $(1;+\infty)$, đồ thị hàm số đi xuống từ trái sang phải, do đó hàm số nghịch biến trên các khoảng $(-\infty;-1)$ và $(1;+\infty)$.\\
+		Vậy khẳng định đúng là ``Hàm số đồng biến trên khoảng $(-1;1)$''.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Cho hàm số $y = f(x)$ liên tục trên tập $\mathbb{R}$ và đồ thị được cho bởi hình bên dưới.
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.95, yscale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-1.8,0) -- (3.7,0) node[below]{$x$};
+			\draw[->] (0,-1.6) -- (0,3.8) node[left]{$y$};
+			\node[above left] at (0,0) {$O$};
+			\draw[thick] plot[smooth, tension=0.65] coordinates {(-1.05,3.7) (-0.85,1.6) (-0.6,0) (0,-1) (1,1.1) (2,3) (2.6,1.5) (2.9,0) (3.08,-1.5)};
+			\draw[dashed] (0,3) node[above right]{$3$} -- (2,3) -- (2,0) node[below]{$2$};
+			\draw[dashed] (-1.0,-1) -- (2.9,-1);
+			\draw[dashed] (-1,0) node[below left]{$-1$} -- (-1,3.3);
+			\node[below left] at (0,-1) {$-1$};
+			\node[above right] at (2.9,0) {$3$};
+		\end{tikzpicture}
+	\end{center}
+	Hàm số đạt cực đại tại điểm
+	\choice
+	{$x = -1$.}
+	{$x = 3$.}
+	{\True $x = 2$.}
+	{$x = 0$.}
+	\loigiai{
+		Quan sát đồ thị, trên khoảng $(0;2)$ đồ thị đi lên, trên khoảng $(2;+\infty)$ đồ thị đi xuống.\\
+		Do đó $f'(x)$ đổi dấu từ dương sang âm khi $x$ đi qua $2$, và đồ thị có điểm cao nhất cục bộ là $(2;3)$.\\
+		Tại $x = 0$ đồ thị đổi từ đi xuống sang đi lên nên đó là điểm cực tiểu; $x = -1$ và $x = 3$ không phải điểm cực trị.\\
+		Vậy hàm số đạt cực đại tại điểm $x = 2$.
+	}
 \end{ex}
 
 \begin{ex}%[2D1N1-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
@@ -725,6 +1312,216 @@ Cho hàm số $y = f(x)$ có bảng biến thiên như hình bên. Gọi $D$ là
 }
 \end{ex}
 
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Cho hàm số $y = f(x)$ liên tục trên $\mathbb{R}$ và có bảng biến thiên như sau.
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.4, deltacl=0.5]
+			{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
+			{$-\infty$, $-2$, $0$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$6$, -/$2$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Hàm số đã cho đồng biến trên khoảng nào trong các khoảng dưới đây?
+	\choice
+	{$(-\infty;6)$}
+	{$(-2;+\infty)$}
+	{\True $(0;+\infty)$}
+	{$(-2;0)$}
+	\loigiai{
+		Từ bảng biến thiên, $f'(x) > 0$ trên mỗi khoảng $(-\infty;-2)$ và $(0;+\infty)$ nên hàm số đã cho đồng biến trên khoảng $(0;+\infty)$.\\
+		Trên khoảng $(-2;0)$ thì $f'(x) < 0$ nên hàm số nghịch biến.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Cho hàm số $f(x)$ xác định trên $\mathbb{R}$ và có bảng biến thiên như sau.
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.4, deltacl=0.5]
+			{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
+			{$-\infty$, $-1$, $3$, $+\infty$}
+			\tkzTabLine{,-,0,+,0,-,}
+			\tkzTabVar{+/$+\infty$, -/$-2$, +/$5$, -/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Hàm số đã cho có bao nhiêu điểm cực trị?
+	\choice
+	{$3$}
+	{$1$}
+	{$0$}
+	{\True $2$}
+	\loigiai{
+		Quan sát bảng biến thiên, ta thấy $f'(x)$ đổi dấu khi đi qua $x = -1$ và $x = 3$.\\
+		Suy ra hàm số $f(x)$ có hai điểm cực trị (đạt cực tiểu tại $x = -1$ và cực đại tại $x = 3$).
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=3.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-\infty$, $-1$, $+\infty$}
+			\tkzTabLine{,+,d,+,}
+			\tkzTabVar{-/$1$, +D-/$+\infty$/$-\infty$, +/$1$}
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây đúng?
+	\choice
+	{Hàm số đồng biến trên $\mathbb{R} \setminus \{-1\}$.}
+	{Hàm số đồng biến trên $(-\infty;-1) \cup (-1;+\infty)$.}
+	{\True Hàm số đồng biến trên $(-\infty;-1)$ và $(-1;+\infty)$.}
+	{Hàm số đồng biến trên $\mathbb{R}$.}
+	\loigiai{
+		Từ bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $(-\infty;-1)$ và $(-1;+\infty)$.\\
+		Do đó, hàm số đồng biến trên các khoảng $(-\infty;-1)$ và $(-1;+\infty)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Hàm số $y = f(x)$ có bảng biến thiên như sau
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.8, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-\infty$, $2$, $+\infty$}
+			\tkzTabLine{,-,d,-,}
+			\tkzTabVar{+/$1$, -D+/$-\infty$/$+\infty$, -/$1$}
+		\end{tikzpicture}
+	\end{center}
+	Trong các khoảng sau, hàm số $y = f(x)$ nghịch biến trên khoảng nào?
+	\choice
+	{$(1;3)$.}
+	{\True $(-\infty;2)$.}
+	{$(-\infty;+\infty)$.}
+	{$(1;+\infty)$.}
+	\loigiai{
+		Quan sát bảng biến thiên, ta thấy $y' < 0$ với mọi $x \in (-\infty;2)$ và $x \in (2;+\infty)$.\\
+		Do đó, hàm số nghịch biến trên từng khoảng $(-\infty;2)$ và $(2;+\infty)$.\\
+		Vậy trong các khoảng đã cho, hàm số nghịch biến trên khoảng $(-\infty;2)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau.
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.3, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-\infty$, $-2$, $0$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$1$, -/$-3$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Mệnh đề nào sau đây đúng?
+	\choice
+	{Điểm cực tiểu của hàm số là $x = -2$.}
+	{\True Điểm cực tiểu của hàm số là $x = 0$.}
+	{Điểm cực tiểu của hàm số là $y = 1$.}
+	{Điểm cực tiểu của hàm số là $y = -3$.}
+	\loigiai{
+		Dựa vào bảng biến thiên, ta thấy đạo hàm $y'$ đổi dấu từ âm sang dương khi qua điểm $x = 0$.\\
+		Do đó, điểm cực tiểu của hàm số là $x = 0$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]
+			{$x$/0.7, $f'(x)$/0.7, $f(x)$/2.1}
+			{$-\infty$, $-2$, $2$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$1$, -/$-3$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Điểm cực tiểu của đồ thị hàm số đã cho là
+	\choice
+	{$x = 2$.}
+	{$(-2;1)$.}
+	{\True $(2;-3)$.}
+	{$(-3;2)$.}
+	\loigiai{
+		Từ bảng biến thiên, ta thấy đạo hàm đổi dấu từ âm sang dương khi đi qua điểm $x = 2$.\\
+		Giá trị cực tiểu của hàm số là $f(2) = -3$.\\
+		Do đó, điểm cực tiểu của đồ thị hàm số là $(2;-3)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Cho hàm số $y = f(x)$ xác định với mọi $x \ne -6$ có bảng biến thiên như hình vẽ dưới đây. Hàm số đồng biến trên khoảng nào trong các khoảng sau?
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-\infty$, $-7$, $-6$, $2$, $+\infty$}
+			\tkzTabLine{,-,0,+,d,+,0,-,}
+			\tkzTabVar{+/$+\infty$, -/$3$, +D-/$+\infty$/$-\infty$, +/$-1$, -/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(-\infty;-1)$}
+	{$(3;+\infty)$}
+	{$(-7;2)$}
+	{\True $(-6;2)$}
+	\loigiai{
+		Căn cứ bảng biến thiên, ta có $y' > 0$ trên các khoảng $(-7;-6)$ và $(-6;2)$ nên hàm số đồng biến trên mỗi khoảng đó.\\
+		Khoảng $(-7;2)$ chứa điểm $x = -6$ mà hàm số không xác định, còn các khoảng $(-\infty;-1)$ và $(3;+\infty)$ chứa khoảng mà hàm số nghịch biến nên ta loại ba phương án đó.\\
+		Vậy hàm số đồng biến trên khoảng $(-6;2)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.4, deltacl=0.5]
+			{$x$/0.7, $f'(x)$/0.7, $f(x)$/2.0}
+			{$-\infty$, $-1$, $1$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$2$, -/$-2$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Gọi $M, m$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số. Khi đó $M^2 + m^2$ bằng
+	\choice
+	{$2$}
+	{\True $8$}
+	{$4$}
+	{$0$}
+	\loigiai{
+		Dựa vào bảng biến thiên của hàm số $y = f(x)$, ta có:\\
+		Giá trị cực đại của hàm số là $M = 2$ (đạt tại $x = -1$).\\
+		Giá trị cực tiểu của hàm số là $m = -2$ (đạt tại $x = 1$).\\
+		Khi đó $M^2 + m^2 = 2^2 + (-2)^2 = 4 + 4 = 8$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau.
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.4, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-\infty$, $0$, $1$, $+\infty$}
+			\tkzTabLine{,-,d,-,0,+,}
+			\tkzTabVar{+/$+\infty$, -D+/$-\infty$/$+\infty$, -/$-2$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây sai?
+	\choice
+	{Hàm số nghịch biến trên khoảng $(0;1)$.}
+	{Hàm số nghịch biến trên khoảng $(-\infty;-1)$.}
+	{Hàm số đồng biến trên khoảng $(2;+\infty)$.}
+	{\True Hàm số đồng biến trên khoảng $(-2;+\infty)$.}
+	\loigiai{
+		Hàm số nghịch biến trên các khoảng $(-\infty;0)$, $(0;1)$ và đồng biến trên khoảng $(1;+\infty)$ nên nghịch biến trên $(-\infty;-1)$, đồng biến trên $(2;+\infty)$. Hàm số không đồng biến trên $(-2;+\infty)$ vì không xác định tại $x = 0$ và nghịch biến trên $(0;1)$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1N1-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Cho hàm số $y=f(x)$ có bảng biến thiên như hình dưới đây:
 	\begin{center}
@@ -999,7 +1796,7 @@ Cho hàm số $y = f(x)$ có bảng biến thiên như sau
 }
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (11 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (21 câu) ----------
 \begin{ex}%[2D1H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2]
 Cho hàm số $f(x)$ có đạo hàm $f'(x) = (x - 1)(x^2 - 3)(x^4 - 1)$, $\forall x \in \mathbb{R}$. Tìm số điểm cực đại của hàm số $y = f(x)$.
 \shortans{1}
@@ -1019,6 +1816,164 @@ Cho hàm số $f(x)$ có đạo hàm $f'(x) = (x - 1)(x^2 - 3)(x^4 - 1)$, $\fora
 	\end{center}
 	Vì $f'(x)$ đổi dấu từ dương sang âm $1$ lần tại $x = -1$ nên hàm số $f(x)$ có $1$ điểm cực đại.
 }
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Đồ thị hàm số $y = x^3 - 6x^2 + 2$ có hai điểm cực trị $A$ và $B$ cùng với gốc tọa độ $O$ tạo thành một tam giác có diện tích bằng bao nhiêu?
+	\shortans{4}
+	\loigiai{
+		Tập xác định $D = \mathbb{R}$.\\
+		Ta có $y' = 3x^2 - 12x = 3x(x - 4)$.\\
+		Cho $y' = 0 \Leftrightarrow \hoac{&x = 0 \Rightarrow y = 2 \\ &x = 4 \Rightarrow y = -30.}$\\
+		Tọa độ hai điểm cực trị của đồ thị hàm số là $A(0;2)$ và $B(4;-30)$.\\
+		Gốc tọa độ là $O(0;0)$. Ta có $\overrightarrow{OA} = (0;2)$ và $\overrightarrow{OB} = (4;-30)$.\\
+		Diện tích tam giác $OAB$ là
+		\[S_{\triangle OAB} = \dfrac{1}{2}\left|x_A y_B - x_B y_A\right| = \dfrac{1}{2}\left|0\cdot(-30) - 4\cdot 2\right| = 4.\]
+		Vậy diện tích tam giác $OAB$ bằng $4$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Hàm số $y = x^3 - 6x^2 + 9x + 2024$ có giá trị cực tiểu bằng $a$ và giá trị cực đại bằng $b$. Tính giá trị biểu thức $S = 2a + b$.
+	\shortans{6076}
+	\loigiai{
+		Ta có tập xác định $D = \mathbb{R}$.\\
+		Đạo hàm $y' = 3x^2 - 12x + 9$.\\
+		Xét $y' = 0 \Leftrightarrow 3x^2 - 12x + 9 = 0 \Leftrightarrow \left[\begin{array}{l} x = 1 \\ x = 3. \end{array}\right.$\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.4, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.0}
+				{$-\infty$, $1$, $3$, $+\infty$}
+				\tkzTabLine{,+,0,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$2028$, -/$2024$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, hàm số đạt cực đại tại $x = 1$, giá trị cực đại là $b = y(1) = 2028$.\\
+		Hàm số đạt cực tiểu tại $x = 3$, giá trị cực tiểu là $a = y(3) = 2024$.\\
+		Vậy $S = 2a + b = 2(2024) + 2028 = 4048 + 2028 = 6076$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Hàm số $y = -\dfrac{1}{3}x^3 - x^2 + 8x + 2007$ đạt cực tiểu tại điểm $x = x_1$ và đạt cực đại tại điểm $x = x_2$. Biểu thức $T = 2x_1 - 3x_2$ có giá trị bằng bao nhiêu?
+	\shortans{-14}
+	\loigiai{
+		Tập xác định: $\mathcal{D} = \mathbb{R}$.\\
+		Ta có đạo hàm: $y' = -x^2 - 2x + 8$.\\
+		Giải phương trình: $y' = 0 \Leftrightarrow \hoac{&x = -4\\ &x = 2.}$\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.5, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.2}
+				{$-\infty$, $-4$, $2$, $+\infty$}
+				\tkzTabLine{,-,0,+,0,-,}
+				\tkzTabVar{+/$+\infty$, -/$\dfrac{5941}{3}$, +/$\dfrac{6049}{3}$, -/$-\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào bảng biến thiên, hàm số đạt cực tiểu tại $x_1 = -4$ và đạt cực đại tại $x_2 = 2$.\\
+		Khi đó $T = 2x_1 - 3x_2 = 2\cdot(-4) - 3\cdot 2 = -14$. Vậy $T = -14$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Hàm số $y = \dfrac{3x^2 - x + 2}{x - 2}$ có giá trị cực đại $y_1$, giá trị cực tiểu $y_2$. Khi đó $2y_1 - 3y_2$ bằng bao nhiêu?
+	\shortans{-71}
+	\loigiai{
+		Tập xác định $D = \mathbb{R} \setminus \{2\}$.\\
+		Ta có $y = 3x + 5 + \dfrac{12}{x - 2}$.\\
+		Suy ra $y' = 3 - \dfrac{12}{(x - 2)^2} = \dfrac{3(x - 2)^2 - 12}{(x - 2)^2} = \dfrac{3x(x - 4)}{(x - 2)^2}$.\\
+		Khi đó $y' = 0 \Leftrightarrow 3x(x - 4) = 0 \Leftrightarrow \hoac{&x = 0 \\ &x = 4.}$\\
+		Ta có bảng biến thiên như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.0}
+				{$-\infty$, $0$, $2$, $4$, $+\infty$}
+				\tkzTabLine{,+,0,-,d,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$-1$, -D+/$-\infty$/$+\infty$, -/$23$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, giá trị cực đại của hàm số là $y_1 = y(0) = -1$, giá trị cực tiểu của hàm số là $y_2 = y(4) = 23$.\\
+		Khi đó $2y_1 - 3y_2 = 2(-1) - 3(23) = -2 - 69 = -71$.\\
+		Vậy $2y_1 - 3y_2 = -71$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Cho hàm số $y = \dfrac{1}{3}x^3 - 4x + 4$. Đường thẳng đi qua các điểm cực trị của đồ thị hàm số có phương trình $y = ax + b$. Tính $S = a + b$ (làm tròn kết quả đến hàng phần trăm).
+	\shortans{1,33}
+	\loigiai{
+		Tập xác định $D = \mathbb{R}$.\\
+		Ta có $y' = x^2 - 4$, suy ra $y' = 0 \Leftrightarrow \left[\begin{array}{l}x = 2\\x = -2.\end{array}\right.$\\
+		Thực hiện phép chia đa thức $y$ cho $y'$, ta có
+		\[
+			y = \dfrac{1}{3}x^3 - 4x + 4 = \dfrac{1}{3}x(x^2 - 4) - \dfrac{8}{3}x + 4 = \dfrac{1}{3}x \cdot y' - \dfrac{8}{3}x + 4.
+		\]
+		Tại các điểm cực trị của đồ thị hàm số thì $y' = 0$, do đó tọa độ các điểm cực trị thỏa mãn phương trình
+		\[
+			y = -\dfrac{8}{3}x + 4.
+		\]
+		Suy ra phương trình đường thẳng đi qua hai điểm cực trị là $y = -\dfrac{8}{3}x + 4$.\\
+		Theo đề bài, phương trình đường thẳng có dạng $y = ax + b$, do đó $a = -\dfrac{8}{3}$ và $b = 4$.\\
+		Khi đó $S = a + b = -\dfrac{8}{3} + 4 = \dfrac{4}{3} \approx 1{,}33$.\\
+		Vậy $S \approx 1{,}33$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Đồ thị hàm số $y = f(x) = x^3 - 3x^2 - 9x + 1$ có hai điểm cực trị là $A$; $B$. Tìm khoảng cách giữa hai điểm $A$ và $B$ (làm tròn đến hàng phần chục).
+	\shortans{32,2}
+	\loigiai{
+		Ta có đạo hàm $y' = 3x^2 - 6x - 9$.\\
+		Giải $y' = 0 \Leftrightarrow 3x^2 - 6x - 9 = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.\\
+		Với $x = -1$, ta được $y(-1) = (-1)^3 - 3(-1)^2 - 9(-1) + 1 = 6 \Rightarrow A(-1;6)$.\\
+		Với $x = 3$, ta được $y(3) = 3^3 - 3(3)^2 - 9(3) + 1 = -26 \Rightarrow B(3;-26)$.\\
+		Hai điểm cực trị là $A(-1;6)$ và $B(3;-26)$.\\
+		Khoảng cách giữa hai điểm $A$ và $B$ là
+		\[
+			AB = \sqrt{(3 - (-1))^2 + (-26 - 6)^2} = \sqrt{4^2 + (-32)^2} = \sqrt{1040} \approx 32{,}249.
+		\]
+		Làm tròn kết quả đến hàng phần chục, ta được $32{,}2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Cho hàm số $y = x^3 - 3x^2 - 3x - 1$. Gọi $x_1, x_2$ là hai điểm cực trị của hàm số đã cho. Giá trị của biểu thức $P = x_1^2 + x_2^2$ bằng bao nhiêu?
+	\shortans{6}
+	\loigiai{
+		Ta có $y' = 3x^2 - 6x - 3 = 3(x^2 - 2x - 1)$; phương trình $x^2 - 2x - 1 = 0$ có $\Delta' = 2 > 0$ nên có hai nghiệm phân biệt $x_1, x_2$ và $y'$ đổi dấu khi qua hai nghiệm này, do đó $x_1, x_2$ là hai điểm cực trị của hàm số.\\
+		Theo định lí Viète, $x_1 + x_2 = 2$, $x_1 x_2 = -1$.\\
+		Vậy $P = (x_1 + x_2)^2 - 2x_1 x_2 = 4 + 2 = 6$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Biết hàm số $y = \dfrac{x^2 + 3x + 9}{x + 3}$ có điểm cực tiểu $x = x_1$ và điểm cực đại $x = x_2$. Giá trị của biểu thức $x_1 + 3x_2$ bằng bao nhiêu?
+	\shortans{-18}
+	\loigiai{
+		Tập xác định của hàm số là $D = \mathbb{R} \setminus \{-3\}$.\\
+		Ta có
+		\[y' = \dfrac{(2x+3)(x+3) - (x^2+3x+9) \cdot 1}{(x+3)^2} = \dfrac{x^2+6x}{(x+3)^2}.\]
+		Giải $y' = 0 \Leftrightarrow x(x+6) = 0 \Leftrightarrow \hoac{&x = 0 \\ &x = -6.}$\\
+		Bảng biến thiên của hàm số:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.1, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.0}
+				{$-\infty$, $-6$, $-3$, $0$, $+\infty$}
+				\tkzTabLine{,+,0,-,d,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$-9$, -D+/$-\infty$/$+\infty$, -/$3$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, ta thấy:\\
+		Hàm số đạt cực tiểu tại $x = 0 \Rightarrow x_1 = 0$.\\
+		Hàm số đạt cực đại tại $x = -6 \Rightarrow x_2 = -6$.\\
+		Vậy giá trị của biểu thức $x_1 + 3x_2$ là
+		\[x_1 + 3x_2 = 0 + 3(-6) = -18.\]
+	}
 \end{ex}
 
 \begin{ex}%[2D1H1-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
@@ -1048,6 +2003,54 @@ Cho hàm số $f(x)$ có đạo hàm $f'(x) = (x - 1)(x^2 - 3)(x^4 - 1)$, $\fora
 	\loigiai{
 		Ta có $y' = 6x^2 - 6 = 0 \Leftrightarrow x = \pm 1$. Hai điểm cực trị là $A(-1;5)$ và $B(1;-3)$.\\
 		Độ dài $AB = \sqrt{(1-(-1))^2 + (-3-5)^2} = \sqrt{4 + 64} = 2\sqrt{17} \approx 8{,}25$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Đồ thị của hàm số $y = -x^3 - 3x^2 + x + 5$ có hai điểm cực trị là $A, B$. Gọi $I(a;b)$ là trung điểm của đoạn $AB$. Tính giá trị của biểu thức $b - 3a$.
+	\shortans{5}
+	\loigiai{
+		Tập xác định $D = \mathbb{R}$.\\
+		Ta có $y' = -3x^2 - 6x + 1$; $y' = 0 \Leftrightarrow 3x^2 + 6x - 1 = 0 \Leftrightarrow x_1 = \dfrac{-3 - 2\sqrt{3}}{3}$ hoặc $x_2 = \dfrac{-3 + 2\sqrt{3}}{3}$.\\
+		Bảng biến thiên như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.5, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2}
+				{$-\infty$, $x_1$, $x_2$, $+\infty$}
+				\tkzTabLine{,-,0,+,0,-,}
+				\tkzTabVar{+/$+\infty$, -/$y(x_1)$, +/$y(x_2)$, -/$-\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Do đó $A(x_1;y(x_1))$, $B(x_2;y(x_2))$, với $x_1 + x_2 = -2$.\\
+		Chia $y$ cho $y'$ ta được
+		\[y = \left(\dfrac{1}{3}x + \dfrac{1}{3}\right)(-3x^2 - 6x + 1) + \dfrac{8x + 14}{3}.\]
+		Vì $y'(x_1) = y'(x_2) = 0$ nên $y(x_1) = \dfrac{8x_1 + 14}{3}$, $y(x_2) = \dfrac{8x_2 + 14}{3}$.\\
+		Suy ra
+		\[a = \dfrac{x_1 + x_2}{2} = -1, \quad b = \dfrac{y(x_1) + y(x_2)}{2} = \dfrac{8(x_1 + x_2) + 28}{6} = \dfrac{-16 + 28}{6} = 2.\]
+		Vậy $b - 3a = 2 + 3 = 5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Cho hàm số $y = 2x - 1 + \dfrac{1}{x-1}$ có đồ thị $(C)$. Gọi $M(x_M;y_M)$ là điểm cực đại và $N(x_N;y_N)$ là điểm cực tiểu của đồ thị $(C)$. Khi đó tổng $x_M + x_N + y_M + y_N$ bằng bao nhiêu?
+	\shortans{4}
+	\loigiai{
+		Tập xác định $D = \mathbb{R} \setminus \{1\}$.\\
+		Ta có $y' = 2 - \dfrac{1}{(x-1)^2} = \dfrac{2(x-1)^2 - 1}{(x-1)^2}$, suy ra $y' = 0 \Leftrightarrow (x-1)^2 = \dfrac{1}{2} \Leftrightarrow x = 1 - \dfrac{\sqrt{2}}{2}$ hoặc $x = 1 + \dfrac{\sqrt{2}}{2}$.\\
+		Với $x = 1 - \dfrac{\sqrt{2}}{2}$ thì $y = 2 - \sqrt{2} - 1 - \sqrt{2} = 1 - 2\sqrt{2}$; với $x = 1 + \dfrac{\sqrt{2}}{2}$ thì $y = 2 + \sqrt{2} - 1 + \sqrt{2} = 1 + 2\sqrt{2}$.\\
+		Bảng biến thiên của hàm số như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+				{$x$/0.9, $y'$/0.7, $y$/2.2}
+				{$-\infty$, $1 - \dfrac{\sqrt{2}}{2}$, $1$, $1 + \dfrac{\sqrt{2}}{2}$, $+\infty$}
+				\tkzTabLine{,+,0,-,d,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$1-2\sqrt{2}$, -D+/$-\infty$/$+\infty$, -/$1+2\sqrt{2}$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, điểm cực đại của đồ thị là $M\left(1 - \dfrac{\sqrt{2}}{2}; 1 - 2\sqrt{2}\right)$ và điểm cực tiểu của đồ thị là $N\left(1 + \dfrac{\sqrt{2}}{2}; 1 + 2\sqrt{2}\right)$.\\
+		Vậy $x_M + x_N + y_M + y_N = 2 + 2 = 4$.
 	}
 \end{ex}
 

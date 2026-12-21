@@ -1,0 +1,812 @@
+% Đề ôn tập cuối học kì I Toán 12 năm học 2026-2027 - Bám ma trận Sở GD&ĐT TP. Hồ Chí Minh - Đề số 08 (Mã đề 1218)
+% Cấu trúc: 12 TN nhiều phương án + 4 Đúng/Sai + 6 Trả lời ngắn (Tổng 22 câu)
+
+\section*{\color{exPrimary}PHẦN I. Câu hỏi trắc nghiệm nhiều phương án lựa chọn}
+\textit{Học sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi học sinh chỉ chọn một phương án.}
+\Opensolutionfile{ans}[ans/hcm-de08-1218-P1]
+
+% ==================== CÂU 1 ====================
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	\immini{
+		Cho hàm số $y = f(x)$ có đồ thị như hình vẽ bên. Khẳng định nào sau đây đúng?
+		\choice
+		{Hàm số đồng biến trên khoảng $(-\infty;-1)$ và $(1;+\infty)$.}
+		{Hàm số nghịch biến trên khoảng $(-1;1)$.}
+		{Hàm số đồng biến trên khoảng $(-1;3)$.}
+		{\True Hàm số đồng biến trên khoảng $(-1;1)$.}
+	}{
+		\begin{tikzpicture}[xscale=0.82, yscale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-2.7,0) -- (2.5,0) node[below]{$x$};
+			\draw[->] (0,-2.6) -- (0,4.2) node[left]{$y$};
+			\node[below right] at (0,0) {$0$};
+			\draw[thick, smooth, samples=100, domain=-2.15:2.15] plot (\x, {-(\x)^3 + 3*(\x) + 1});
+			\draw[dashed] (-1,0) node[above]{$-1$} -- (-1,-1) -- (0,-1) node[right]{$-1$};
+			\draw[dashed] (1,0) node[below]{$1$} -- (1,3) -- (0,3) node[left]{$3$};
+			\fill (-1,-1) circle (1.6pt) (1,3) circle (1.6pt) (0,1) circle (1.6pt);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Quan sát đồ thị hàm số $y = f(x)$, ta thấy trên khoảng $(-1;1)$ đồ thị hàm số đi lên từ trái sang phải, do đó hàm số đồng biến trên khoảng $(-1;1)$.\\
+		Trên các khoảng $(-\infty;-1)$ và $(1;+\infty)$, đồ thị hàm số đi xuống từ trái sang phải, do đó hàm số nghịch biến trên các khoảng $(-\infty;-1)$ và $(1;+\infty)$.\\
+		Vậy khẳng định đúng là ``Hàm số đồng biến trên khoảng $(-1;1)$''.
+	}
+\end{ex}
+
+% ==================== CÂU 2 ====================
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]
+			{$x$/0.7, $f'(x)$/0.7, $f(x)$/2.1}
+			{$-\infty$, $-2$, $2$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$1$, -/$-3$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Điểm cực tiểu của đồ thị hàm số đã cho là
+	\choice
+	{$x = 2$.}
+	{$(-2;1)$.}
+	{\True $(2;-3)$.}
+	{$(-3;2)$.}
+	\loigiai{
+		Từ bảng biến thiên, ta thấy đạo hàm đổi dấu từ âm sang dương khi đi qua điểm $x = 2$.\\
+		Giá trị cực tiểu của hàm số là $f(2) = -3$.\\
+		Do đó, điểm cực tiểu của đồ thị hàm số là $(2;-3)$.
+	}
+\end{ex}
+
+% ==================== CÂU 3 ====================
+\begin{ex}%[2D1N2-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	\immini{
+		Cho hàm số $y = f(x)$ có đồ thị như hình vẽ bên. Hàm số $y = f(x)$ đạt giá trị nhỏ nhất trên đoạn $[-1;1]$ tại
+		\choice
+		{$x = 1$.}
+		{\True $x = -1$.}
+		{$x = 0$.}
+		{$x = -4$.}
+	}{
+		\begin{tikzpicture}[xscale=0.85, yscale=0.62, >=stealth, font=\footnotesize]
+			\draw[->] (-2.6,0) -- (2.2,0) node[below]{$x$};
+			\draw[->] (0,-4.7) -- (0,1.8) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-2.18:2.05] plot (\x, {-(\x)^3 + 3*(\x) - 2});
+			\draw[dashed] (-1,0) node[below left]{$-1$} -- (-1,-4) -- (0,-4) node[below left]{$-4$};
+			\foreach \x in {-2,-1,1} \draw (\x,0.08) -- (\x,-0.08);
+			\foreach \y in {-4,-2,-1,1} \draw (0.08,\y) -- (-0.08,\y);
+			\node[below left] at (-2,0) {$-2$};
+			\node[above] at (1,0) {$1$};
+			\node[left] at (0,1) {$1$};
+			\node[left] at (0,-2) {$-2$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Dựa vào đồ thị hàm số, trên đoạn $[-1;1]$ ta có $\min\limits_{[-1;1]} f(x) = -4$, đạt được tại $x = -1$.\\
+		Vậy hàm số đạt giá trị nhỏ nhất trên đoạn $[-1;1]$ tại $x = -1$.
+	}
+\end{ex}
+
+% ==================== CÂU 4 ====================
+\begin{ex}%[2D1N3-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Cho hàm số $y = f(x)$ liên tục trên từng khoảng xác định và có bảng biến thiên như hình vẽ
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.8, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.1}
+			{$-\infty$, $2$, $+\infty$}
+			\tkzTabLine{,-,d,-,}
+			\tkzTabVar{+/$1$, -D+/$-\infty$/$+\infty$, -/$1$}
+		\end{tikzpicture}
+	\end{center}
+	Đường tiệm cận đứng của đồ thị có phương trình nào sau đây?
+	\choice
+	{$x = 1$.}
+	{\True $x = 2$.}
+	{$y = 2$.}
+	{$y = 1$.}
+	\loigiai{
+		Căn cứ vào bảng biến thiên của hàm số, ta có:
+		\[
+			\lim\limits_{x \to 2^-} f(x) = -\infty \quad \text{và} \quad \lim\limits_{x \to 2^+} f(x) = +\infty.
+		\]
+		Do đó, đường thẳng $x = 2$ là đường tiệm cận đứng của đồ thị hàm số.
+	}
+\end{ex}
+
+% ==================== CÂU 5 ====================
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Cho hàm số $y = f(x) = ax^3 + bx^2 + cx + d$ có bảng biến thiên sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.5, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.1}
+			{$-\infty$, $-1$, $1$, $+\infty$}
+			\tkzTabLine{,+,0,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$2$, -/$-2$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Đồ thị nào thể hiện hàm số $y = f(x)$?
+	\begin{center}
+		\begin{tikzpicture}[xscale=0.62, yscale=0.45, >=stealth, font=\scriptsize]
+			% Đồ thị I: y = x^3 - 3x
+			\begin{scope}[shift={(0,0)}]
+				\draw[->] (-2.4,0) -- (2.4,0) node[above]{$x$};
+				\draw[->] (0,-3.2) -- (0,3.4) node[left]{$y$};
+				\node[below left] at (0,0) {$O$};
+				\draw[thick, smooth, samples=80, domain=-2.08:2.08] plot (\x, {(\x)^3 - 3*(\x)});
+				\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,2) -- (0,2) node[right]{$2$};
+				\draw[dashed] (1,0) node[above]{$1$} -- (1,-2) -- (0,-2) node[left]{$-2$};
+				\fill (-1,2) circle (1.6pt) (1,-2) circle (1.6pt);
+				\node at (0,-4.2) {\textit{I}};
+			\end{scope}
+			% Đồ thị II: y = x^3 - 3x + 2
+			\begin{scope}[shift={(5.8,0)}]
+				\draw[->] (-2.4,0) -- (2.4,0) node[above]{$x$};
+				\draw[->] (0,-1.5) -- (0,5.2) node[left]{$y$};
+				\node[below left] at (0,0) {$O$};
+				\draw[thick, smooth, samples=80, domain=-2.1:2.05] plot (\x, {(\x)^3 - 3*(\x) + 2});
+				\draw[dashed] (-1,0) node[below]{$-1$} -- (-1,4) -- (0,4) node[right]{$4$};
+				\node[below] at (1,0) {$1$};
+				\node[right] at (0,2) {$2$};
+				\fill (-1,4) circle (1.6pt) (1,0) circle (1.6pt);
+				\node at (0,-2.6) {\textit{II}};
+			\end{scope}
+			% Đồ thị III: y = -x^3 + 3x - 2
+			\begin{scope}[shift={(11.6,1.2)}]
+				\draw[->] (-2.4,0) -- (2.4,0) node[above]{$x$};
+				\draw[->] (0,-5.0) -- (0,1.7) node[left]{$y$};
+				\node[below left] at (0,0) {$O$};
+				\draw[thick, smooth, samples=80, domain=-2.1:2.05] plot (\x, {-(\x)^3 + 3*(\x) - 2});
+				\draw[dashed] (-1,0) node[above]{$-1$} -- (-1,-4) -- (0,-4) node[right]{$-4$};
+				\node[above] at (1,0) {$1$};
+				\node[right] at (0,-2) {$-2$};
+				\fill (-1,-4) circle (1.6pt) (1,0) circle (1.6pt);
+				\node at (0,-5.8) {\textit{III}};
+			\end{scope}
+			% Đồ thị IV: y = -x^3 + 3x
+			\begin{scope}[shift={(17.4,0)}]
+				\draw[->] (-2.4,0) -- (2.4,0) node[above]{$x$};
+				\draw[->] (0,-3.2) -- (0,3.4) node[left]{$y$};
+				\node[below right] at (0,0) {$O$};
+				\draw[thick, smooth, samples=80, domain=-2.08:2.08] plot (\x, {-(\x)^3 + 3*(\x)});
+				\draw[dashed] (-1,0) node[above]{$-1$} -- (-1,-2) -- (0,-2) node[right]{$-2$};
+				\draw[dashed] (1,0) node[below]{$1$} -- (1,2) -- (0,2) node[left]{$2$};
+				\fill (-1,-2) circle (1.6pt) (1,2) circle (1.6pt);
+				\node at (0,-4.2) {\textit{IV}};
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True I.}
+	{II.}
+	{III.}
+	{IV.}
+	\loigiai{
+		Từ bảng biến thiên, ta thấy đồ thị hàm số có điểm cực đại là $(-1;2)$ và điểm cực tiểu là $(1;-2)$.\\
+		Giới hạn $\lim\limits_{x \to +\infty} y = +\infty$ chứng tỏ hệ số $a > 0$.\\
+		Xét đồ thị hàm số ở các phương án, chỉ có đồ thị I thỏa mãn đầy đủ các điều kiện:
+		\begin{itemize}
+			\item Đồ thị có hình dạng của hàm bậc ba với hệ số $a > 0$.
+			\item Đồ thị đi qua điểm cực đại $(-1;2)$ và điểm cực tiểu $(1;-2)$.
+		\end{itemize}
+	}
+\end{ex}
+
+% ==================== CÂU 6 ====================
+\begin{ex}%[2H2N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Trong không gian với hệ tọa độ $Oxyz$, cho hai vectơ $\overrightarrow{u}$, $\overrightarrow{v}$ tạo với nhau một góc $30^\circ$, $|\overrightarrow{u}| = 3$ và $|\overrightarrow{v}| = 2$. Tích vô hướng $\overrightarrow{u} \cdot \overrightarrow{v}$ bằng
+	\choice
+	{$1$.}
+	{\True $3\sqrt{3}$.}
+	{$2$.}
+	{$3$.}
+	\loigiai{
+		Tích vô hướng của hai vectơ $\overrightarrow{u}$ và $\overrightarrow{v}$ là
+		\[
+			\overrightarrow{u} \cdot \overrightarrow{v} = |\overrightarrow{u}| \cdot |\overrightarrow{v}| \cdot \cos(\overrightarrow{u}, \overrightarrow{v}) = 3 \cdot 2 \cdot \cos 30^\circ = 6 \cdot \dfrac{\sqrt{3}}{2} = 3\sqrt{3}.
+		\]
+		Vậy $\overrightarrow{u} \cdot \overrightarrow{v} = 3\sqrt{3}$.
+	}
+\end{ex}
+
+% ==================== CÂU 7 ====================
+\begin{ex}%[2H2N2-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Trong không gian $Oxyz$, cho điểm $M(1;2;3)$. Hình chiếu vuông góc của điểm $M$ trên trục $Ox$ có tọa độ là
+	\choice
+	{$(2;0;0)$.}
+	{\True $(1;0;0)$.}
+	{$(3;0;0)$.}
+	{$(0;2;3)$.}
+	\loigiai{
+		Hình chiếu vuông góc của điểm $M(1;2;3)$ trên trục $Ox$ có hoành độ bằng $1$, tung độ và cao độ bằng $0$.\\
+		Vậy hình chiếu vuông góc của điểm $M$ trên trục $Ox$ có tọa độ là $(1;0;0)$.
+	}
+\end{ex}
+
+% ==================== CÂU 8 ====================
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Thời gian chờ khám bệnh (đơn vị: phút) của các bệnh nhân tại một phòng khám trong một ngày được thống kê ở bảng sau, trong đó $b$ là số thực lớn hơn $42$.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[18;24)$ & $[24;30)$ & $[30;36)$ & $[36;42)$ & $[42;b)$ \\
+			\hline
+			Số bệnh nhân & $6$ & $11$ & $14$ & $8$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Biết khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng $26$ phút. Giá trị của $b$ bằng
+	\choice
+	{$68$.}
+	{\True $44$.}
+	{$50$.}
+	{$48$.}
+	\loigiai{
+		Khoảng biến thiên của mẫu số liệu ghép nhóm là $R = b - 18$.\\
+		Theo giả thiết, $b - 18 = 26 \Leftrightarrow b = 44$.
+	}
+\end{ex}
+
+% ==================== CÂU 9 ====================
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Thời gian sử dụng Internet hằng ngày của $28$ học sinh được cho ở bảng sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ & $[150;180)$ \\
+			\hline
+			Số học sinh & $3$ & $7$ & $10$ & $5$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Giá trị đại diện của nhóm chứa tứ phân vị thứ nhất của mẫu số liệu ghép nhóm trên bằng
+	\choice
+	{$45$.}
+	{$105$.}
+	{\True $75$.}
+	{$135$.}
+	\loigiai{
+		Cỡ mẫu $n = 28$ nên $\dfrac{n}{4} = 7$. Vì $3 < 7 \le 10$ nên nhóm chứa tứ phân vị thứ nhất là $[60;90)$.\\
+		Giá trị đại diện của nhóm này là $\dfrac{60+90}{2} = 75$.
+	}
+\end{ex}
+
+% ==================== CÂU 10 ====================
+\begin{ex}%[2D3N2-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Cho mẫu số liệu ghép nhóm có cỡ mẫu $n$ và số trung bình $\overline{x}$, trong đó các nhóm có giá trị đại diện là $x_1, x_2, \dots, x_k$ với tần số tương ứng là $n_1, n_2, \dots, n_k$. Phương sai $s^2$ của mẫu số liệu được tính bằng công thức nào sau đây?
+	\choice
+	{$s^2 = \dfrac{1}{n}\left(n_1 x_1^2 + n_2 x_2^2 + \cdots + n_k x_k^2\right) - \overline{x}$.}
+	{$s^2 = \dfrac{1}{n}\left(n_1 x_1^2 + n_2 x_2^2 + \cdots + n_k x_k^2\right) + \overline{x}^2$.}
+	{\True $s^2 = \dfrac{1}{n}\left(n_1 x_1^2 + n_2 x_2^2 + \cdots + n_k x_k^2\right) - \overline{x}^2$.}
+	{$s^2 = \dfrac{1}{n}\left(n_1 x_1 + n_2 x_2 + \cdots + n_k x_k\right) - \overline{x}^2$.}
+	\loigiai{
+		Phương sai của mẫu số liệu ghép nhóm là
+		\[
+			s^2 = \dfrac{n_1(x_1 - \overline{x})^2 + \cdots + n_k(x_k - \overline{x})^2}{n}.
+		\]
+		Khai triển các bình phương và dùng $n_1 x_1 + \cdots + n_k x_k = n\overline{x}$, ta được
+		\[
+			s^2 = \dfrac{1}{n}\left(n_1 x_1^2 + n_2 x_2^2 + \cdots + n_k x_k^2\right) - \overline{x}^2.
+		\]
+	}
+\end{ex}
+
+% ==================== CÂU 11 ====================
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Phương trình đường thẳng đi qua hai điểm cực trị của đồ thị hàm số $y = \dfrac{x^2 + x + 2}{x + 1}$ là
+	\choice
+	{$y = x + 1$.}
+	{$y = x - 1$.}
+	{$y = 2x - 1$.}
+	{\True $y = 2x + 1$.}
+	\loigiai{
+		Tập xác định $\mathcal{D} = \mathbb{R} \setminus \{-1\}$.\\
+		Ta có đạo hàm của hàm số là
+		\[
+			y' = \dfrac{(2x+1)(x+1) - (x^2+x+2)}{(x+1)^2} = \dfrac{x^2+2x-1}{(x+1)^2}.
+		\]
+		Phương trình $y' = 0 \Leftrightarrow x^2 + 2x - 1 = 0 \Leftrightarrow \left[\begin{array}{l} x = -1 + \sqrt{2} \\ x = -1 - \sqrt{2}. \end{array}\right.$\\
+		Ta có $y(-1 - \sqrt{2}) = -1 - 2\sqrt{2}$ và $y(-1 + \sqrt{2}) = -1 + 2\sqrt{2}$.\\
+		Bảng biến thiên của hàm số như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.0, espcl=2.4, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.2}
+				{$-\infty$, $-1-\sqrt{2}$, $-1$, $-1+\sqrt{2}$, $+\infty$}
+				\tkzTabLine{,+,0,-,d,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$-1-2\sqrt{2}$, -D+/$-\infty$/$+\infty$, -/$-1+2\sqrt{2}$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Căn cứ bảng biến thiên, đồ thị hàm số có hai điểm cực trị là $P(-1-\sqrt{2}; -1-2\sqrt{2})$ và $Q(-1+\sqrt{2}; -1+2\sqrt{2})$.\\
+		Gọi đường thẳng đi qua hai điểm $P, Q$ là $y = ax + b$. Thay tọa độ của $P, Q$ vào, ta có hệ
+		\[
+			\begin{cases}
+				a(-1-\sqrt{2}) + b = -1 - 2\sqrt{2} \\
+				a(-1+\sqrt{2}) + b = -1 + 2\sqrt{2}.
+			\end{cases}
+		\]
+		Trừ vế theo vế hai phương trình, ta được $2\sqrt{2}\,a = 4\sqrt{2} \Leftrightarrow a = 2$, suy ra $b = -1 + 2\sqrt{2} - 2(-1+\sqrt{2}) = 1$.\\
+		Vậy phương trình đường thẳng đi qua hai điểm cực trị của đồ thị hàm số là $y = 2x + 1$.
+	}
+\end{ex}
+
+% ==================== CÂU 12 ====================
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Trong không gian $Oxyz$, cho điểm $M(1;-2;3)$. Khoảng cách từ điểm $M$ đến trục $Oy$ là
+	\choice
+	{$2$.}
+	{$\sqrt{7}$.}
+	{\True $\sqrt{10}$.}
+	{$3$.}
+	\loigiai{
+		Hình chiếu vuông góc của $M(1;-2;3)$ lên trục $Oy$ là $H(0;-2;0)$.\\
+		Ta có $\overrightarrow{HM} = (1;0;3)$, nên
+		\[
+			\mathrm{d}(M, Oy) = HM = \sqrt{1^2 + 0^2 + 3^2} = \sqrt{10}.
+		\]
+		Vậy khoảng cách từ $M$ đến trục $Oy$ là $\sqrt{10}$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\section*{\color{exPrimary}PHẦN II. Câu hỏi trắc nghiệm đúng sai}
+\textit{Học sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, học sinh chọn đúng hoặc sai.}
+\Opensolutionfile{ans}[ans/hcm-de08-1218-P2]
+
+% ==================== CÂU 1 (Đ/S) ====================
+\begin{ex}%[2D1V3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Cho hàm số $y = f(x) = \dfrac{x-2}{x-1}$. Xét tính đúng sai của các mệnh đề sau.
+	\choiceTF
+	{Đường thẳng $y = 2$ là tiệm cận ngang của đồ thị hàm số đã cho.}
+	{\True Hàm số đã cho không có cực trị.}
+	{\True Hai đường tiệm cận của đồ thị hàm số $y = \dfrac{mx-2}{x-1}$ cùng với hai trục tọa độ tạo thành một hình chữ nhật có diện tích bằng $3$ khi và chỉ khi $m \in \{-3;3\}$.}
+	{\True Giá trị lớn nhất của hàm số đã cho trên đoạn $[2;5]$ bằng $\dfrac{3}{4}$.}
+	\loigiai{
+		Tập xác định của hàm số là $\mathbb{R} \setminus \{1\}$.\\
+		Ta có $y' = \dfrac{1}{(x-1)^2} > 0$ với mọi $x \neq 1$.
+		\begin{itemchoice}
+			\itemch Sai. Vì $\lim\limits_{x \to \pm\infty} \dfrac{x-2}{x-1} = 1$ nên tiệm cận ngang của đồ thị hàm số là đường thẳng $y = 1$.
+			\itemch Đúng. Vì $y' > 0$ với mọi $x \neq 1$ nên $y'$ không đổi dấu, hàm số không có cực trị.
+			\itemch Đúng. Nếu $m = 2$ thì $y = \dfrac{2x-2}{x-1} = 2$ với $x \neq 1$, đồ thị không có tiệm cận đứng (không thỏa mãn).\\
+			Nếu $m \neq 2$ thì tử số khác $0$ tại $x = 1$ nên đồ thị có tiệm cận đứng $x = 1$; $\lim\limits_{x \to \pm\infty} y = m$ nên đồ thị có tiệm cận ngang $y = m$.\\
+			Hình chữ nhật tạo bởi hai tiệm cận và hai trục tọa độ có hai kích thước là $1$ và $|m|$, nên có diện tích $|m|$.\\
+			$|m| = 3 \Leftrightarrow m = \pm 3$ (đều thỏa $m \neq 2$). Vậy mệnh đề đúng.
+			\itemch Đúng. Hàm số đồng biến trên đoạn $[2;5]$ nên $\max\limits_{[2;5]} y = y(5) = \dfrac{3}{4}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% ==================== CÂU 2 (Đ/S) ====================
+\begin{ex}%[2D1V5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Theo báo cáo của một cơ sở sản xuất nước tinh khiết, nếu mỗi ngày cơ sở này sản xuất $x\text{ m}^3$ nước tinh khiết thì phải chi phí các khoản sau: $3$ triệu đồng chi phí cố định; $0{,}15$ triệu đồng cho mỗi mét khối sản phẩm; $0{,}0003x^2$ chi phí bảo dưỡng máy móc. Biết công suất tối đa mỗi ngày của cơ sở này là $200\text{ m}^3$. Gọi $C(x)$ là chi phí sản xuất $x\text{ m}^3$ sản phẩm mỗi ngày và $\overline{C}(x)$ là chi phí trung bình mỗi mét khối sản phẩm. Khi đó:
+	\choiceTF
+	{$C(x) = 0{,}0003x^2 + 0{,}15x + 5$ (triệu đồng).}
+	{Chi phí sản xuất $100\text{ m}^3$ nước tinh khiết là $18$ triệu đồng.}
+	{\True $\overline{C}(x) = 0{,}0003x + 0{,}15 + \dfrac{3}{x}$.}
+	{\True Chi phí trung bình mỗi mét khối sản phẩm thấp nhất khi sản lượng nước tinh khiết trong ngày là $100\text{ m}^3$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Tổng chi phí sản xuất $x\text{ m}^3$ nước tinh khiết mỗi ngày là:
+			\[
+				C(x) = 0{,}0003x^2 + 0{,}15x + 3 \text{ (triệu đồng)}.
+			\]
+			\itemch Sai. Chi phí sản xuất $100\text{ m}^3$ nước tinh khiết là:
+			\[
+				C(100) = 0{,}0003 \cdot 100^2 + 0{,}15 \cdot 100 + 3 = 21 \text{ triệu đồng}.
+			\]
+			\itemch Đúng. Chi phí trung bình mỗi mét khối sản phẩm là:
+			\[
+				\overline{C}(x) = \dfrac{C(x)}{x} = \dfrac{0{,}0003x^2 + 0{,}15x + 3}{x} = 0{,}0003x + 0{,}15 + \dfrac{3}{x} \text{ (triệu đồng)}.
+			\]
+			\itemch Đúng. Xét hàm số $\overline{C}(x) = 0{,}0003x + 0{,}15 + \dfrac{3}{x}$ trên nửa khoảng $(0;200]$.\\
+			Ta có $\overline{C}'(x) = 0{,}0003 - \dfrac{3}{x^2}$; $\overline{C}'(x) = 0 \Leftrightarrow \dfrac{3}{x^2} = 0{,}0003 \Leftrightarrow x^2 = 10000 \Leftrightarrow x = 100$ (do $x > 0$).\\
+			Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.75]
+					{$x$/0.7, $\overline{C}'(x)$/0.8, $\overline{C}(x)$/2.1}
+					{$0$, $100$, $200$}
+					\tkzTabLine{,-,0,+,}
+					\tkzTabVar{+/$+\infty$, -/$0{,}21$, +/$0{,}225$}
+				\end{tikzpicture}
+			\end{center}
+			Vậy chi phí trung bình mỗi mét khối sản phẩm thấp nhất khi sản lượng trong ngày là $100\text{ m}^3$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% ==================== CÂU 3 (Đ/S) ====================
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Một tòa nhà $6$ tầng có dạng hình hộp chữ nhật $ABCD.MNPQ$. Trong đó, mặt sàn của tòa nhà là hình chữ nhật có kích thước $18\text{ m} \times 12\text{ m}$, mỗi tầng của tòa nhà cao bằng nhau và bằng $5\text{ m}$. Để định vị các vị trí trong tòa nhà, người ta đặt một hệ trục tọa độ $Oxyz$ như hình vẽ, với $A \equiv O$, mặt sàn tầng $1$ là mặt phẳng $(Oxy)$ và $1$ đơn vị trên mỗi trục ứng với $1$ mét. Thang máy ở sàn tầng $1$ ở vị trí $T(2;2;0)$ (giả sử bề dày của các mặt sàn, mặt tường là không đáng kể). Cô Đào làm việc tại tòa nhà này.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.72, >=stealth, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (-2.1,-1.5);
+			\coordinate (D) at (4.2,0);
+			\coordinate (C) at (2.1,-1.5);
+			\coordinate (M) at (0,5.0);
+			\coordinate (N) at (-2.1,3.5);
+			\coordinate (Q) at (4.2,5.0);
+			\coordinate (P) at (2.1,3.5);
+			\coordinate (T) at (0.8,-0.35);
+			% Nét khuất
+			\draw[dashed] (A) -- (B) (A) -- (D) (A) -- (M);
+			% Nét thấy
+			\draw[thick] (B) -- (C) -- (D) -- (Q) -- (P) -- (N) -- cycle;
+			\draw[thick] (N) -- (M) -- (Q) (C) -- (P);
+			% Trục tọa độ kéo dài
+			\draw[->] (B) -- (-2.75,-1.96) node[below]{$x$};
+			\draw[->] (D) -- (5.4,0) node[below]{$y$};
+			\draw[->] (M) -- (0,6.0) node[left]{$z$};
+			% Điểm và nhãn
+			\fill (A) circle (1.6pt) (B) circle (1.6pt) (C) circle (1.6pt) (D) circle (1.6pt)
+			      (M) circle (1.6pt) (N) circle (1.6pt) (P) circle (1.6pt) (Q) circle (1.6pt)
+			      (T) circle (1.6pt);
+			\node[left] at (A) {$A$};
+			\node[above left] at (B) {$B$};
+			\node[below] at (C) {$C$};
+			\node[below] at (D) {$D$};
+			\node[left] at (M) {$M$};
+			\node[left] at (N) {$N$};
+			\node[right] at (P) {$P$};
+			\node[right] at (Q) {$Q$};
+			\node[below right] at (T) {$T$};
+			\node[below] at (0,-1.5) {$18\text{ m}$};
+			\node[below right] at (3.2,-0.8) {$12\text{ m}$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True $\overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AM} = \overrightarrow{AP}$.}
+	{Khi thang máy lên đến sàn tầng $2$ thì vị trí thang máy ở tọa độ $(2;2;10)$.}
+	{Giao điểm $I$ các đường chéo của hình hộp $ABCD.MNPQ$ có tọa độ là $(6;9;15)$ và nằm trên mặt sàn tầng $3$.}
+	{\True Bộ phát wifi của tòa nhà được đặt ở tầng $3$ tại vị trí có hoành độ $x = 10{,}5$, tung độ $y = 10{,}5$ và cách mặt sàn tầng $3$ là $3$ mét. Nếu cô Đào uống cà phê ở tòa nhà bên cạnh tại vị trí $(5;20;5)$ thì điện thoại của cô vẫn bắt được sóng wifi từ tòa nhà mà cô làm việc, biết rằng vùng phủ sóng bộ phát wifi đó có bán kính $20\text{ m}$ (giả sử không gặp vấn đề về đường truyền).}
+	\loigiai{
+		Các đỉnh của tòa nhà có tọa độ $A(0;0;0)$, $B(12;0;0)$, $D(0;18;0)$, $M(0;0;30)$, $P(12;18;30)$. Mặt sàn tầng $k$ ($1 \le k \le 6$) có cao độ $z = 5(k-1)$.
+		\begin{itemchoice}
+			\itemch Đúng. $ABCD.MNPQ$ là hình hộp nên theo quy tắc hình hộp, $\overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AM} = \overrightarrow{AP}$.
+			\itemch Sai. Sàn tầng $2$ tương ứng với độ cao $z = 5$.\\
+			Do đó, khi thang máy ở sàn tầng $2$, vị trí thang máy là $(2;2;5)$ chứ không phải $(2;2;10)$.
+			\itemch Sai. $I$ là trung điểm của $AP$ với $A(0;0;0)$, $P(12;18;30)$ nên $I(6;9;15)$.\\
+			Mặt sàn tầng $4$ có cao độ $z = 3 \cdot 5 = 15$ nên $I$ nằm trên mặt sàn tầng $4$, không phải tầng $3$.
+			\itemch Đúng. Sàn tầng $3$ tương ứng với độ cao $z = 10$.\\
+			Bộ phát wifi cách mặt sàn tầng $3$ là $3\text{ m}$ nên có cao độ $z = 10 + 3 = 13$.\\
+			Tọa độ bộ phát wifi là $W(10{,}5; 10{,}5; 13)$.\\
+			Vị trí cô Đào uống cà phê là $K(5;20;5)$.\\
+			Khoảng cách từ cô Đào đến bộ phát wifi là
+			\begin{align*}
+				\mathrm{d}(W,K) &= \sqrt{(5 - 10{,}5)^2 + (20 - 10{,}5)^2 + (5 - 13)^2} \\
+				&= \sqrt{(-5{,}5)^2 + 9{,}5^2 + (-8)^2} = \sqrt{184{,}5} \approx 13{,}58\text{ (m)}.
+			\end{align*}
+			Vì $\mathrm{d}(W,K) \approx 13{,}58 \le 20$ (bán kính phủ sóng), nên điện thoại của cô vẫn bắt được sóng wifi.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% ==================== CÂU 4 (Đ/S) ====================
+\begin{ex}%[2D3V2-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Một nhà máy sản xuất đường tiến hành kiểm tra khối lượng các gói đường được đóng gói bởi máy đóng gói tự động. Máy được coi là hoạt động tốt theo tiêu chuẩn của nhà máy nếu khối lượng trung bình (tính bằng gam) của các gói đường nằm trong khoảng $(500;504)$ và độ lệch chuẩn nhỏ hơn $3$ gam. Kết quả kiểm tra được thống kê trong bảng dưới đây.
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|c|}
+			\hline
+			\textbf{Khối lượng (gam)} & $[496;498)$ & $[498;500)$ & $[500;502)$ & $[502;504)$ & $[504;506)$ & $[506;508)$ & $[508;510)$ \\
+			\hline
+			\textbf{Số gói} & $6$ & $10$ & $32$ & $28$ & $15$ & $7$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Cỡ mẫu là $n = 100$.}
+	{\True Độ lệch chuẩn của mẫu số liệu cho biết mức độ phân tán của khối lượng các gói đường quanh khối lượng trung bình.}
+	{Phương sai của mẫu số liệu ghép nhóm trên bằng $9$.}
+	{\True Máy hoạt động tốt theo tiêu chuẩn của nhà máy.}
+	\loigiai{
+		Giá trị đại diện và các cột tính toán của mẫu số liệu như sau:
+		\begin{center}
+			\resizebox{\textwidth}{!}{%
+			\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+				\hline
+				Nhóm & $[496;498)$ & $[498;500)$ & $[500;502)$ & $[502;504)$ & $[504;506)$ & $[506;508)$ & $[508;510)$ & Tổng \\
+				\hline
+				$n_i$ & $6$ & $10$ & $32$ & $28$ & $15$ & $7$ & $2$ & $100$ \\
+				\hline
+				$c_i$ & $497$ & $499$ & $501$ & $503$ & $505$ & $507$ & $509$ & \\
+				\hline
+				$n_i c_i$ & $2982$ & $4990$ & $16032$ & $14084$ & $7575$ & $3549$ & $1018$ & $50230$ \\
+				\hline
+				$n_i c_i^2$ & $1482054$ & $2490010$ & $8032032$ & $7084252$ & $3825375$ & $1799343$ & $518162$ & $25231228$ \\
+				\hline
+			\end{tabular}%
+			}
+		\end{center}
+		\begin{itemchoice}
+			\itemch Đúng. Cỡ mẫu là $n = 6 + 10 + 32 + 28 + 15 + 7 + 2 = 100$.
+			\itemch Đúng. Độ lệch chuẩn dùng để đo mức độ phân tán của mẫu số liệu quanh số trung bình: độ lệch chuẩn càng nhỏ thì khối lượng các gói đường càng gần khối lượng trung bình.
+			\itemch Sai. Khối lượng trung bình của các gói đường là $\overline{x} = \dfrac{1}{n}\sum n_i c_i = \dfrac{50230}{100} = 502{,}3$ (gam).\\
+			Phương sai của mẫu số liệu ghép nhóm là
+			\[
+				s^2 = \dfrac{1}{n}\sum n_i c_i^2 - \overline{x}^2 = \dfrac{25231228}{100} - 502{,}3^2 = 6{,}99 \neq 9.
+			\]
+			\itemch Đúng. Độ lệch chuẩn của mẫu số liệu là $s = \sqrt{6{,}99} \approx 2{,}64$ (gam).\\
+			Ta thấy khối lượng trung bình $\overline{x} = 502{,}3 \in (500;504)$ và độ lệch chuẩn $s \approx 2{,}64 < 3$.\\
+			Do đó, máy hoạt động tốt theo tiêu chuẩn của nhà máy.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\section*{\color{exPrimary}PHẦN III. Câu hỏi trắc nghiệm trả lời ngắn}
+\textit{Học sinh trả lời từ câu 1 đến câu 6.}
+\Opensolutionfile{ans}[ans/hcm-de08-1218-P3]
+
+% ==================== CÂU 1 (TLN) ====================
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Đồ thị hàm số $y = f(x) = x^3 - 3x^2 - 9x + 1$ có hai điểm cực trị là $A$; $B$. Tìm khoảng cách giữa hai điểm $A$ và $B$ (làm tròn đến hàng phần chục).
+	\shortans{32,2}
+	\loigiai{
+		Ta có đạo hàm $y' = 3x^2 - 6x - 9$.\\
+		Giải $y' = 0 \Leftrightarrow 3x^2 - 6x - 9 = 0 \Leftrightarrow x = -1$ hoặc $x = 3$.\\
+		Với $x = -1$, ta được $y(-1) = (-1)^3 - 3(-1)^2 - 9(-1) + 1 = 6 \Rightarrow A(-1;6)$.\\
+		Với $x = 3$, ta được $y(3) = 3^3 - 3(3)^2 - 9(3) + 1 = -26 \Rightarrow B(3;-26)$.\\
+		Hai điểm cực trị là $A(-1;6)$ và $B(3;-26)$.\\
+		Khoảng cách giữa hai điểm $A$ và $B$ là
+		\[
+			AB = \sqrt{(3 - (-1))^2 + (-26 - 6)^2} = \sqrt{4^2 + (-32)^2} = \sqrt{1040} \approx 32{,}249.
+		\]
+		Làm tròn kết quả đến hàng phần chục, ta được $32{,}2$.
+	}
+\end{ex}
+
+% ==================== CÂU 2 (TLN) ====================
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	\immini{
+		Bạn Minh dùng hết một thanh thép dài $540\text{ cm}$, cắt thành $9$ đoạn rồi hàn lại thành khung của một chiếc đèn trang trí có dạng hình lăng trụ tam giác đều (như hình vẽ). Thể tích lớn nhất của khối lăng trụ tạo bởi khung đèn là bao nhiêu đềximét khối? (Bỏ qua độ dày của thanh thép và các mối hàn, làm tròn kết quả đến hàng phần mười.)
+		\shortans{93,5}
+	}{
+		\begin{tikzpicture}[scale=0.68, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (1.5,-1.05);
+			\coordinate (C) at (3.6,0);
+			\coordinate (A1) at (0,2.8);
+			\coordinate (B1) at (1.5,1.75);
+			\coordinate (C1) at (3.6,2.8);
+			\draw[dashed] (A) -- (C);
+			\draw[thick] (A) -- (B) -- (C) -- (C1) -- (B1) -- (A1) -- cycle;
+			\draw[thick] (A1) -- (C1) (B) -- (B1);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi $x$ (cm) là cạnh đáy và $h$ (cm) là chiều cao của lăng trụ.\\
+		Khung đèn gồm $6$ cạnh đáy và $3$ cạnh bên nên $6x + 3h = 540 \Leftrightarrow h = 180 - 2x$ với $0 < x < 90$.\\
+		Thể tích của khối lăng trụ là
+		\[
+			V(x) = \dfrac{x^2\sqrt{3}}{4} \cdot (180 - 2x) = \dfrac{\sqrt{3}}{2}\left(90x^2 - x^3\right) \text{ (cm}^3\text{)}.
+		\]
+		Ta có $V'(x) = \dfrac{\sqrt{3}}{2}\left(180x - 3x^2\right)$; $V'(x) = 0 \Leftrightarrow x = 60$ (do $x > 0$).\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$x$/0.7, $V'(x)$/0.7, $V(x)$/2.1}
+				{$0$, $60$, $90$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$0$, +/$54000\sqrt{3}$, -/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy thể tích lớn nhất là $54000\sqrt{3} \approx 93531\text{ (cm}^3\text{)}$, tức là khoảng $93{,}5\text{ dm}^3$.
+	}
+\end{ex}
+
+% ==================== CÂU 3 (TLN) ====================
+\begin{ex}%[2D1C5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	\immini{
+		Từ một tấm bìa mỏng hình vuông cạnh $6\text{ dm}$, bạn Hoa cắt bỏ bốn tam giác cân bằng nhau có cạnh đáy là cạnh của hình vuông ban đầu và đỉnh là đỉnh của một hình vuông nhỏ phía trong rồi gập lên, ghép lại tạo thành một khối chóp tứ giác đều (như hình vẽ). Thể tích của khối chóp có giá trị lớn nhất bằng bao nhiêu đềximét khối? (Làm tròn kết quả đến hàng phần mười.)
+		\shortans{7,3}
+	}{
+		\begin{tikzpicture}[scale=0.58, font=\footnotesize]
+			\coordinate (A) at (-3,-3);
+			\coordinate (B) at (3,-3);
+			\coordinate (C) at (3,3);
+			\coordinate (D) at (-3,3);
+			\coordinate (P) at (0,1.3);
+			\coordinate (Q) at (1.3,0);
+			\coordinate (R) at (0,-1.3);
+			\coordinate (S) at (-1.3,0);
+			\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+			\draw[thick] (P) -- (Q) -- (R) -- (S) -- cycle;
+			\draw[thick] (D) -- (P) -- (C) -- (Q) -- (B) -- (R) -- (A) -- (S) -- (D);
+			\node[above] at (0,3) {$6\text{ dm}$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi $O$ là tâm tấm bìa và $x$ (dm) là khoảng cách từ $O$ đến mỗi đỉnh của hình vuông nhỏ, $0 < x < 3$.\\
+		Hình vuông nhỏ là đáy của khối chóp, có đường chéo bằng $2x$ nên có diện tích $\dfrac{(2x)^2}{2} = 2x^2$.\\
+		Mỗi đỉnh của hình vuông nhỏ nằm trên đoạn nối $O$ với trung điểm một cạnh của tấm bìa và cách trung điểm đó $3 - x$, nên cạnh bên $l$ của khối chóp thỏa mãn $l^2 = 3^2 + (3 - x)^2 = x^2 - 6x + 18$.\\
+		Nửa đường chéo đáy bằng $x$ nên chiều cao khối chóp là $h = \sqrt{l^2 - x^2} = \sqrt{18 - 6x}$.\\
+		Thể tích khối chóp (đơn vị: $\text{dm}^3$) là
+		\[
+			V(x) = \dfrac{1}{3} \cdot 2x^2 \cdot \sqrt{18 - 6x} = \dfrac{2}{3}x^2\sqrt{18 - 6x}.
+		\]
+		Xét $f(x) = V^2(x) = \dfrac{8}{3}\left(3x^4 - x^5\right)$ trên khoảng $(0;3)$, ta có $f'(x) = \dfrac{8}{3}x^3(12 - 5x)$, $f'(x) = 0 \Leftrightarrow x = 2{,}4$.\\
+		Vì $f'(x) > 0$ trên khoảng $(0; 2{,}4)$ và $f'(x) < 0$ trên khoảng $(2{,}4; 3)$ nên $V$ lớn nhất khi $x = 2{,}4$.\\
+		Vậy $V_{\max} = V(2{,}4) = \dfrac{2}{3} \cdot (2{,}4)^2 \cdot \sqrt{3{,}6} \approx 7{,}3\text{ (dm}^3\text{)}$.
+	}
+\end{ex}
+
+% ==================== CÂU 4 (TLN) ====================
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Một phòng học có dạng hình hộp chữ nhật $OABC.O'A'B'C'$ với chiều dài $OA = 8\text{ m}$, chiều rộng $OC = 6\text{ m}$ và chiều cao $OO' = 3{,}6\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ như hình vẽ (điểm $A$ thuộc tia $Ox$, điểm $C$ thuộc tia $Oy$, điểm $O'$ thuộc tia $Oz$, đơn vị trên mỗi trục là mét). Một bóng đèn $L$ được treo bằng một sợi dây thẳng đứng dài $0{,}6\text{ m}$ có đầu dây gắn tại tâm $I$ của trần nhà $O'A'B'C'$. Một camera an ninh được gắn tại góc trần $B'$. Gọi $\overrightarrow{u} = (a;b;c)$ là tọa độ của vectơ $\overrightarrow{B'L}$ (vectơ có điểm đầu là camera, điểm cuối là bóng đèn). Tính $a + b + c$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.72, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			\coordinate (A) at (-2.4,-2.1);
+			\coordinate (C) at (4.4,0);
+			\coordinate (B) at (2.0,-2.1);
+			\coordinate (O1) at (0,2.5);
+			\coordinate (A1) at (-2.4,0.4);
+			\coordinate (C1) at (4.4,2.5);
+			\coordinate (B1) at (2.0,0.4);
+			\coordinate (I) at (1.0,1.45);
+			\coordinate (L) at (1.0,0.9);
+			% Nét khuất
+			\draw[dashed] (O) -- (A) (O) -- (C) (O) -- (O1);
+			% Nét thấy
+			\draw[thick] (A) -- (B) -- (C) -- (C1) -- (B1) -- (A1) -- cycle;
+			\draw[thick] (A1) -- (O1) -- (C1) (B) -- (B1);
+			% Đường chéo trần nhà
+			\draw[thin] (O1) -- (B1) (A1) -- (C1);
+			% Dây treo bóng đèn và vectơ B'L
+			\draw[thin] (I) -- (L);
+			\draw[thick, ->] (B1) -- (L);
+			\draw[fill=white] (L) circle (2.2pt);
+			% Trục tọa độ kéo dài
+			\draw[->] (A) -- (-3.1,-2.7) node[below left]{$x$};
+			\draw[->] (C) -- (5.8,0) node[below]{$y$};
+			\draw[->] (O1) -- (0,3.6) node[left]{$z$};
+			% Nhãn điểm và kích thước
+			\node[below right] at (O) {$O$};
+			\node[above left] at (A) {$A$};
+			\node[below right] at (B) {$B$};
+			\node[below right] at (C) {$C$};
+			\node[above left] at (O1) {$O'$};
+			\node[left] at (A1) {$A'$};
+			\node[right] at (B1) {$B'$};
+			\node[above right] at (C1) {$C'$};
+			\node[above] at (I) {$I$};
+			\node[left] at (L) {$L$};
+			\node[below] at (-0.2,-2.1) {$6\text{ m}$};
+			\node[below right, rotate=41] at (3.2,-1.15) {$8\text{ m}$};
+			\node[right, rotate=90] at (4.7,0.7) {$3{,}6\text{ m}$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{-7,6}
+	\loigiai{
+		Theo hệ trục đã chọn, $A(8;0;0)$, $C(0;6;0)$, $O'(0;0;3{,}6)$, suy ra $B'(8;6;3{,}6)$.\\
+		Tâm $I$ của trần nhà $O'A'B'C'$ là trung điểm của $O'B'$, nên $I(4;3;3{,}6)$.\\
+		Bóng đèn $L$ treo bằng sợi dây thẳng đứng dài $0{,}6\text{ m}$ dưới $I$, nên $L$ có cùng hoành độ, tung độ với $I$ và cao độ $3{,}6 - 0{,}6 = 3$.\\
+		Do đó $L(4;3;3)$.\\
+		Suy ra
+		\[
+			\overrightarrow{u} = \overrightarrow{B'L} = (4 - 8;\, 3 - 6;\, 3 - 3{,}6) = (-4;\, -3;\, -0{,}6).
+		\]
+		Vậy $a + b + c = -4 - 3 - 0{,}6 = -7{,}6$.
+	}
+\end{ex}
+
+% ==================== CÂU 5 (TLN) ====================
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Một chiếc điện thoại được đặt trên một giá đỡ có ba chân với điểm đặt $S(0;0;20)$ và các điểm chạm mặt đất của ba chân lần lượt là $A(0;-6;0)$, $B(3\sqrt{3};3;0)$, $C(-3\sqrt{3};3;0)$ (đơn vị cm). Cho biết điện thoại có trọng lượng là $2\text{ N}$ và ba lực tác dụng lên giá đỡ được phân bố như hình vẽ bên dưới là ba lực $\overrightarrow{F}_1$, $\overrightarrow{F}_2$, $\overrightarrow{F}_3$ có độ lớn bằng nhau. Biết tọa độ của lực $\overrightarrow{F}_1 = (a;b;c)$. Khi đó giá trị $T = 2a + 5b + 6c$ bằng bao nhiêu?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			\coordinate (S) at (0,4.2);
+			\coordinate (A) at (-2.4,0);
+			\coordinate (B) at (0.65,-1.05);
+			\coordinate (C) at (1.75,0.65);
+			% Elip đáy
+			\draw[dashed, gray] (O) ellipse [x radius=2.55, y radius=1.15];
+			% Tam giác ABC nét đứt
+			\draw[dashed, gray] (A) -- (B) -- (C) -- cycle;
+			% Các trục tọa độ
+			\draw[->] (-3.3,0) -- (3.3,0) node[below]{$y$};
+			\draw[->] (1.2,1.65) -- (-1.9,-2.2) node[below]{$x$};
+			\draw[dashed] (O) -- (S);
+			\draw[->] (0,5.25) -- (0,5.95) node[right]{$z$};
+			% Ba chân giá đỡ
+			\draw[line width=2pt, gray!65] (S) -- (A) (S) -- (B) (S) -- (C);
+			\draw[thin] (S) -- (A) (S) -- (B) (S) -- (C);
+			% Ba vectơ lực
+			\draw[very thick, ->] (S) -- (-1.01,2.44) node[above left]{$\overrightarrow{F}_1$};
+			\draw[very thick, ->] (S) -- (0.31,1.68) node[right=2pt]{$\overrightarrow{F}_2$};
+			\draw[very thick, ->] (S) -- (0.74,2.71) node[above right]{$\overrightarrow{F}_3$};
+			% Khung điện thoại trên đỉnh S
+			\draw[rounded corners=2.5pt, fill=gray!20, thick] (-0.85,4.35) rectangle (0.85,5.25);
+			\draw[fill=black!80] (-0.68,4.45) rectangle (0.62,5.15);
+			\draw[fill=white] (0.74,4.8) circle (1.5pt);
+			\draw[thick] (-0.25,4.2) -- (0.25,4.2) (0,4.2) -- (0,4.35);
+			% Điểm và nhãn
+			\fill (O) circle (1.5pt) (S) circle (1.5pt) (A) circle (1.5pt) (B) circle (1.5pt) (C) circle (1.5pt);
+			\node[below right] at (O) {$O$};
+			\node[below right] at (S) {$S$};
+			\node[below left] at (A) {$A$};
+			\node[below] at (B) {$B$};
+			\node[right] at (C) {$C$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{-5}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.82, >=stealth, font=\footnotesize]
+				\coordinate (O) at (0,0);
+				\coordinate (S) at (0,3.8);
+				\coordinate (A) at (-2.4,0);
+				\coordinate (B) at (0.3,-1.05);
+				\coordinate (C) at (1.75,0.65);
+				\draw[dashed, gray] (O) ellipse [x radius=2.55, y radius=1.15];
+				\draw[dashed, gray] (A) -- (B) -- (C) -- cycle;
+				\draw[->] (-3.3,0) -- (3.3,0) node[below]{$y$};
+				\draw[->] (1.2,1.65) -- (-1.9,-2.2) node[below]{$x$};
+				\draw[->] (O) -- (0,4.9) node[right]{$z$};
+				\draw[thick] (S) -- (A) (S) -- (B) (S) -- (C);
+				\draw[very thick, ->] (S) -- (-1.08,2.09) node[above left]{$\overrightarrow{F}_1$};
+				\draw[very thick, ->] (S) -- (0.13,1.68) node[right=2pt]{$\overrightarrow{F}_2$};
+				\draw[very thick, ->] (S) -- (0.79,2.38) node[above right]{$\overrightarrow{F}_3$};
+				\fill[white] (O) circle (1.8pt) (S) circle (1.8pt) (A) circle (1.8pt) (B) circle (1.8pt) (C) circle (1.8pt);
+				\draw (O) circle (1.8pt) (S) circle (1.8pt) (A) circle (1.8pt) (B) circle (1.8pt) (C) circle (1.8pt);
+				\node[below right] at (O) {$O$};
+				\node[right] at (S) {$S$};
+				\node[below left] at (A) {$A$};
+				\node[below] at (B) {$B$};
+				\node[right] at (C) {$C$};
+			\end{tikzpicture}
+		\end{center}
+		Điện thoại có trọng lượng $2\text{ N}$, tác dụng một lực nén hướng thẳng đứng xuống dưới.\\
+		Biểu diễn qua tọa độ, vectơ lực nén do điện thoại tác dụng lên giá đỡ là $\overrightarrow{P} = (0;0;-2)$.\\
+		Lực này được phân tán đều trên ba chân của giá đỡ thành ba lực $\overrightarrow{F}_1$, $\overrightarrow{F}_2$, $\overrightarrow{F}_3$ có độ lớn bằng nhau và hướng từ $S$ đến các điểm $A$, $B$, $C$.\\
+		Theo điều kiện cân bằng và sự truyền lực, tổng hợp ba lực này chính là $\overrightarrow{P}$, tức là:
+		\[
+			\overrightarrow{F}_1 + \overrightarrow{F}_2 + \overrightarrow{F}_3 = \overrightarrow{P} = (0;0;-2).
+		\]
+		Do ba lực có cùng bản chất dọc theo các nhánh $SA$, $SB$, $SC$, ta có $\overrightarrow{F}_1 = k\overrightarrow{SA}$, $\overrightarrow{F}_2 = k\overrightarrow{SB}$, $\overrightarrow{F}_3 = k\overrightarrow{SC}$ với $k$ là một hằng số dương.\\
+		Ta tính các vectơ:
+		\begin{itemize}
+			\item $\overrightarrow{SA} = (0;-6;-20)$
+			\item $\overrightarrow{SB} = (3\sqrt{3};3;-20)$
+			\item $\overrightarrow{SC} = (-3\sqrt{3};3;-20)$
+		\end{itemize}
+		Tổng ba vectơ này là $\overrightarrow{SA} + \overrightarrow{SB} + \overrightarrow{SC} = (0;0;-60)$.\\
+		Do đó $\overrightarrow{F}_1 + \overrightarrow{F}_2 + \overrightarrow{F}_3 = k(0;0;-60) = (0;0;-60k)$.\\
+		Suy ra $-60k = -2 \Leftrightarrow k = \dfrac{1}{30}$.\\
+		Vậy $\overrightarrow{F}_1 = \dfrac{1}{30}(0;-6;-20) = \left(0; -\dfrac{1}{5}; -\dfrac{2}{3}\right)$.\\
+		Đồng nhất tọa độ, ta có $a = 0$, $b = -\dfrac{1}{5}$, $c = -\dfrac{2}{3}$.\\
+		Giá trị của biểu thức $T = 2a + 5b + 6c = 2(0) + 5\left(-\dfrac{1}{5}\right) + 6\left(-\dfrac{2}{3}\right) = -1 - 4 = -5$.
+	}
+\end{ex}
+
+% ==================== CÂU 6 (TLN) ====================
+\begin{ex}%[2D3V1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Một siêu thị thống kê số tiền (đơn vị: chục nghìn đồng) mà $44$ khách hàng đã chi khi mua hàng ở siêu thị đó trong một ngày và thu được bảng sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|c|}
+			\hline
+			Nhóm & $[40;45)$ & $[45;50)$ & $[50;55)$ & $[55;60)$ & $[60;65)$ & $[65;70)$ & \\
+			\hline
+			Tần số & $4$ & $14$ & $8$ & $10$ & $6$ & $2$ & $n = 44$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Hiệu giữa khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng bao nhiêu?
+	\shortans{19}
+	\loigiai{
+		Khoảng biến thiên là $R = 70 - 40 = 30$. Tần số tích lũy của các nhóm lần lượt là $4$; $18$; $26$; $36$; $42$; $44$.\\
+		Ta có $\dfrac{n}{4} = 11$, $\dfrac{3n}{4} = 33$ nên $Q_1$ thuộc nhóm $[45;50)$, $Q_3$ thuộc nhóm $[55;60)$ và
+		\[
+			Q_1 = 45 + \dfrac{11-4}{14} \cdot 5 = 47{,}5, \qquad Q_3 = 55 + \dfrac{33-26}{10} \cdot 5 = 58{,}5.
+		\]
+		Vậy $R - \Delta_Q = 30 - (58{,}5 - 47{,}5) = 19$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

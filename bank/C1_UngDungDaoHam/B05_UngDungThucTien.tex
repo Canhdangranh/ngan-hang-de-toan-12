@@ -1,6 +1,6 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn
-% Tổng số câu: 42 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 72 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
 %---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (11 câu) ----------
@@ -248,7 +248,7 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (8 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (18 câu) ----------
 \begin{ex}%[2D1H5-1][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
 	Một cơ sở X chuyên lắp ráp một loại sản phẩm và bán ra thị trường với giá $40$ triệu đồng cho mỗi sản phẩm. Chi phí mỗi tháng của cơ sở X là $C(x) = 0{,}0005x^3 + 0{,}015x^2 + 22x + 600$ (triệu đồng), với $x$ là số sản phẩm lắp ráp được trong tháng đó. Biết rằng, mỗi tháng cơ sở X lắp ráp được không quá $150$ sản phẩm và số sản phẩm lắp ráp đều được bán hết trong tháng đó. Gọi $P(x)$ là lợi nhuận trong một tháng của cơ sở X (đơn vị: triệu đồng).
 	\choiceTF
@@ -266,6 +266,155 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 			$P'(x) = 0 \Leftrightarrow -0{,}0015x^2 - 0{,}03x + 18 = 0 \Leftrightarrow x^2 + 20x - 12000 = 0 \Leftrightarrow \hoac{&x = 100 \text{ (nhận)}\\ &x = -120 \text{ (loại).}}$\\
 			Ta có $P(0) = -600$, $P(100) = -500 - 150 + 1800 - 600 = 550$, $P(150) = -1687{,}5 - 337{,}5 + 2700 - 600 = 75$.\\
 			Suy ra $\max\limits_{[0;150]} P(x) = P(100) = 550$. Lợi nhuận lớn nhất trong một tháng là $550$ triệu đồng, không thể lớn hơn $550$ triệu đồng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Tại một khu du lịch, một đoàn khách tham quan gồm $25$ người muốn thuê xe ô tô điện để trở về khách sạn. Biết rằng một xe ô tô điện có thể chở tối đa $16$ hành khách và nếu một chuyến xe chở $x$ hành khách ($x \in \mathbb{N}^*$, $x \le 16$) thì mỗi hành khách phải trả $\dfrac{(40-x)^2}{18}$ nghìn đồng cho tài xế. Xét tính đúng sai của các khẳng định sau.
+	\choiceTF
+	{Nếu một chuyến xe chở $10$ hành khách thì tổng số tiền tài xế thu được là $450$ nghìn đồng.}
+	{\True Nếu một chuyến xe chở $x$ hành khách thì tài xế thu được là $\dfrac{x \cdot (40-x)^2}{18}$ nghìn đồng.}
+	{\True Trong một chuyến xe, số tiền mà tài xế có thể nhận được lớn nhất là $527$ nghìn đồng (kết quả làm tròn đến hàng đơn vị).}
+	{Để chở hết $25$ người về lại khách sạn, đoàn khách tham quan thuê một xe ô tô điện và chia thành hai chuyến. Khi đó, tổng chi phí thấp nhất mà đoàn khách phải trả là $992$ nghìn đồng (kết quả làm tròn đến hàng đơn vị).}
+	\loigiai{
+		Gọi $T(x)$ (nghìn đồng) là số tiền tài xế thu được khi một chuyến xe chở $x$ hành khách, với $x \in \mathbb{N}^*$, $x \le 16$.
+		\begin{itemchoice}
+			\itemch Sai. Với $x = 10$, mỗi hành khách trả $\dfrac{(40-10)^2}{18} = \dfrac{900}{18} = 50$ nghìn đồng.\\
+			Tổng số tiền tài xế thu được là $10 \cdot 50 = 500$ nghìn đồng, khác $450$ nghìn đồng.
+			\itemch Đúng. Mỗi hành khách trả $\dfrac{(40-x)^2}{18}$ nghìn đồng nên với $x$ hành khách, tài xế thu được
+			\[T(x) = x \cdot \dfrac{(40-x)^2}{18} = \dfrac{x \cdot (40-x)^2}{18} \text{ (nghìn đồng)}.\]
+			\itemch Đúng. Xét hàm số $T(x) = \dfrac{x(40-x)^2}{18}$ trên đoạn $[1;16]$. Ta có
+			\[T'(x) = \dfrac{(40-x)^2 - 2x(40-x)}{18} = \dfrac{(40-x)(40-3x)}{18}.\]
+			Trên đoạn $[1;16]$ thì $40 - x > 0$ nên $T'(x) = 0 \Leftrightarrow x = \dfrac{40}{3}$.\\
+			Ta có $T(1) = \dfrac{1521}{18} = \dfrac{169}{2}$, $T\left(\dfrac{40}{3}\right) = \dfrac{128000}{243} \approx 526{,}75$, $T(16) = \dfrac{16 \cdot 576}{18} = 512$.\\
+			Bảng biến thiên của $T(x)$ trên đoạn $[1;16]$:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.0, deltacl=0.5]
+					{$x$/1.0, $T'(x)$/0.7, $T(x)$/2.4}
+					{$1$, $\dfrac{40}{3}$, $16$}
+					\tkzTabLine{,+,0,-,}
+					\tkzTabVar{-/$\dfrac{169}{2}$, +/$\dfrac{128000}{243}$, -/$512$}
+				\end{tikzpicture}
+			\end{center}
+			Hàm số $T(x)$ đồng biến trên $\left[1;\dfrac{40}{3}\right]$ và nghịch biến trên $\left[\dfrac{40}{3};16\right]$, mà $x$ là số tự nhiên nên giá trị lớn nhất của $T(x)$ đạt tại $x = 13$ hoặc $x = 14$.\\
+			Ta có $T(13) = \dfrac{13 \cdot 27^2}{18} = 526{,}5$, $T(14) = \dfrac{14 \cdot 26^2}{18} = \dfrac{4732}{9} \approx 525{,}78$.\\
+			Do đó số tiền lớn nhất tài xế nhận được trong một chuyến là $526{,}5$ nghìn đồng. Làm tròn đến hàng đơn vị ta được $527$ nghìn đồng.
+			\itemch Sai. Gọi số khách ở chuyến thứ nhất là $x$, chuyến thứ hai là $25 - x$ với $x \in \mathbb{N}^*$.\\
+			Mỗi chuyến chở tối đa $16$ người nên $x \le 16$ và $25 - x \le 16$, suy ra $9 \le x \le 16$.\\
+			Tổng chi phí đoàn khách phải trả (nghìn đồng) là
+			\[g(x) = T(x) + T(25-x) = \dfrac{x(40-x)^2 + (25-x)(15+x)^2}{18}.\]
+			Vì $g(x) = g(25-x)$ nên chỉ cần xét $x \in \{9; 10; 11; 12\}$. Ta có:
+			\begin{align*}
+				g(9) &= \dfrac{9 \cdot 31^2 + 16 \cdot 24^2}{18} = 992{,}5, & g(10) &= \dfrac{10 \cdot 30^2 + 15 \cdot 25^2}{18} \approx 1020{,}83, \\
+				g(11) &= \dfrac{11 \cdot 29^2 + 14 \cdot 26^2}{18} \approx 1039{,}72, & g(12) &= \dfrac{12 \cdot 28^2 + 13 \cdot 27^2}{18} \approx 1049{,}17.
+			\end{align*}
+			Tổng chi phí thấp nhất là $992{,}5$ nghìn đồng (khi hai chuyến chở $9$ người và $16$ người). Làm tròn đến hàng đơn vị ta được $993$ nghìn đồng, khác $992$ nghìn đồng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Một hộ làm nghề dệt vải lụa tơ tằm sản xuất mỗi ngày được $x$ mét vải lụa ($1 \le x \le 18$). Tổng chi phí sản xuất $x$ mét vải lụa, tính bằng nghìn đồng, cho bởi hàm chi phí $C(x) = x^3 - 3x^2 - 20x + 500$. Giả sử hộ làm nghề dệt này bán hết sản phẩm mỗi ngày với giá $220$ nghìn đồng/mét. Gọi $B(x)$ là số tiền bán được và $L(x)$ là lợi nhuận thu được khi bán $x$ mét vải lụa.
+	\choiceTF
+	{Biểu thức tính $L(x)$ theo $x$ là $L(x) = -x^3 + 3x^2 + 220x - 500$ (nghìn đồng).}
+	{\True Biểu thức tính $B(x)$ theo $x$ là $B(x) = 220x$ (nghìn đồng).}
+	{\True Hộ làm nghề dệt này cần sản xuất và bán ra mỗi ngày $10$ mét vải lụa để thu được lợi nhuận tối đa.}
+	{\True Lợi nhuận tối đa của hộ làm nghề dệt vải lụa tơ tằm có thể đạt được là $1200$ nghìn đồng.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Số tiền bán được khi bán $x$ mét vải lụa là $B(x) = 220x$ (nghìn đồng).\\
+			Lợi nhuận thu được là
+			$$L(x) = B(x) - C(x) = 220x - (x^3 - 3x^2 - 20x + 500) = -x^3 + 3x^2 + 240x - 500 \text{ (nghìn đồng)}.$$
+			\itemch Đúng. Vì giá bán mỗi mét vải lụa là $220$ nghìn đồng nên số tiền bán được khi bán $x$ mét vải lụa là $B(x) = 220x$ (nghìn đồng).
+			\itemch Đúng. Xét hàm số $L(x) = -x^3 + 3x^2 + 240x - 500$ trên đoạn $[1;18]$.\\
+			Ta có $L'(x) = -3x^2 + 6x + 240$.\\
+			Cho $L'(x) = 0 \Leftrightarrow -3(x^2 - 2x - 80) = 0 \Leftrightarrow \hoac{&x = 10 \in [1;18]\\ &x = -8 \notin [1;18] \text{ (loại)}.}$\\
+			Ta có bảng biến thiên trên đoạn $[1;18]$ như sau:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.2, espcl=3.0, deltacl=0.75]
+					{$x$/0.7, $L'(x)$/0.7, $L(x)$/2}
+					{$1$, $10$, $18$}
+					\tkzTabLine{,+,0,-,}
+					\tkzTabVar{-/$-258$, +/$1200$, -/$-1040$}
+				\end{tikzpicture}
+			\end{center}
+			Căn cứ vào bảng biến thiên, lợi nhuận đạt giá trị lớn nhất khi $x = 10$. Vậy hộ làm nghề dệt cần sản xuất và bán ra mỗi ngày $10$ mét vải lụa để thu được lợi nhuận tối đa.
+			\itemch Đúng. Từ bảng biến thiên ở ý c), lợi nhuận tối đa mà hộ làm nghề dệt có thể đạt được là $L(10) = 1200$ (nghìn đồng).
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Một nhà sản xuất trung bình bán được $1500$ chiếc sạc dự phòng mỗi tháng với giá $320$ nghìn đồng một chiếc. Một cuộc khảo sát thị trường chỉ ra rằng nếu cứ giảm giá bán $10$ nghìn đồng, số lượng sạc dự phòng bán ra sẽ tăng thêm khoảng $100$ sạc dự phòng mỗi tháng. Hàm chi phí hàng tháng là $C(x) = 20\,000 - 10x$ (nghìn đồng) trong đó $x$ là số sạc dự phòng bán ra trong một tháng. Xét tính đúng sai của các mệnh đề sau.
+	\choiceTF
+	{\True Nếu nhà sản xuất bán mỗi sản phẩm với giá $270$ nghìn đồng thì sẽ bán được trung bình $2000$ chiếc sạc dự phòng mỗi tháng}
+	{\True Doanh thu của nhà sản xuất khi bán được $x$ sản phẩm là $R(x) = -0{,}1x^2 + 470x$ (nghìn đồng)}
+	{Hàm lợi nhuận của nhà sản xuất khi bán được $x$ sản phẩm là $P(x) = -0{,}1x^2 + 460x - 20\,000$ (nghìn đồng)}
+	{\True Để lợi nhuận là lớn nhất thì nhà sản xuất phải bán được $2400$ sản phẩm mỗi tháng}
+	\loigiai{
+		Gọi $p(x)$ (nghìn đồng) là giá bán mỗi chiếc sạc dự phòng khi bán được $x$ chiếc trong một tháng ($x > 0$). Theo giả thiết, cứ giảm $10$ nghìn đồng thì số lượng bán tăng $100$ chiếc, tức là tỉ lệ thay đổi là $10$ chiếc trên mỗi nghìn đồng giảm giá.\\
+		Do đó
+		\[
+			x - 1500 = 10(320 - p) \Leftrightarrow 320 - p = \dfrac{x - 1500}{10} = 0{,}1x - 150 \Leftrightarrow p(x) = 470 - 0{,}1x.
+		\]
+		\begin{itemchoice}
+			\itemch Đúng. Khi giá bán mỗi sản phẩm là $p = 270$ nghìn đồng, số lượng sạc dự phòng bán được trung bình mỗi tháng là
+			\[
+				x = \dfrac{470 - 270}{0{,}1} = 2000.
+			\]
+			\itemch Đúng. Doanh thu của nhà sản xuất khi bán được $x$ sản phẩm là
+			\[
+				R(x) = x \cdot p(x) = x(470 - 0{,}1x) = -0{,}1x^2 + 470x.
+			\]
+			\itemch Sai. Hàm lợi nhuận của nhà sản xuất là
+			\[
+				P(x) = R(x) - C(x) = (-0{,}1x^2 + 470x) - (20\,000 - 10x) = -0{,}1x^2 + 480x - 20\,000.
+			\]
+			Biểu thức ở mệnh đề là $-0{,}1x^2 + 460x - 20\,000$ nên mệnh đề này sai.
+			\itemch Đúng. Xét hàm lợi nhuận $P(x) = -0{,}1x^2 + 480x - 20\,000$ với $x > 0$.\\
+			Ta có $P'(x) = -0{,}2x + 480$. Cho $P'(x) = 0 \Leftrightarrow -0{,}2x + 480 = 0 \Leftrightarrow x = 2400$.\\
+			Vì hàm số $P(x)$ là hàm bậc hai có hệ số $a = -0{,}1 < 0$ nên lợi nhuận lớn nhất khi $x = 2400$, tức là nhà sản xuất phải bán được $2400$ sản phẩm mỗi tháng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	Theo báo cáo của một cơ sở sản xuất nước tinh khiết, nếu mỗi ngày cơ sở này sản xuất $x\text{ m}^3$ nước tinh khiết thì phải chi phí các khoản sau: $3$ triệu đồng chi phí cố định; $0{,}15$ triệu đồng cho mỗi mét khối sản phẩm; $0{,}0003x^2$ chi phí bảo dưỡng máy móc. Biết công suất tối đa mỗi ngày của cơ sở này là $200\text{ m}^3$. Gọi $C(x)$ là chi phí sản xuất $x\text{ m}^3$ sản phẩm mỗi ngày và $\overline{C}(x)$ là chi phí trung bình mỗi mét khối sản phẩm. Khi đó:
+	\choiceTF
+	{$C(x) = 0{,}0003x^2 + 0{,}15x + 5$ (triệu đồng).}
+	{Chi phí sản xuất $100\text{ m}^3$ nước tinh khiết là $18$ triệu đồng.}
+	{\True $\overline{C}(x) = 0{,}0003x + 0{,}15 + \dfrac{3}{x}$.}
+	{\True Chi phí trung bình mỗi mét khối sản phẩm thấp nhất khi sản lượng nước tinh khiết trong ngày là $100\text{ m}^3$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Tổng chi phí sản xuất $x\text{ m}^3$ nước tinh khiết mỗi ngày là:
+			\[
+				C(x) = 0{,}0003x^2 + 0{,}15x + 3 \text{ (triệu đồng)}.
+			\]
+			\itemch Sai. Chi phí sản xuất $100\text{ m}^3$ nước tinh khiết là:
+			\[
+				C(100) = 0{,}0003 \cdot 100^2 + 0{,}15 \cdot 100 + 3 = 21 \text{ triệu đồng}.
+			\]
+			\itemch Đúng. Chi phí trung bình mỗi mét khối sản phẩm là:
+			\[
+				\overline{C}(x) = \dfrac{C(x)}{x} = \dfrac{0{,}0003x^2 + 0{,}15x + 3}{x} = 0{,}0003x + 0{,}15 + \dfrac{3}{x} \text{ (triệu đồng)}.
+			\]
+			\itemch Đúng. Xét hàm số $\overline{C}(x) = 0{,}0003x + 0{,}15 + \dfrac{3}{x}$ trên nửa khoảng $(0;200]$.\\
+			Ta có $\overline{C}'(x) = 0{,}0003 - \dfrac{3}{x^2}$; $\overline{C}'(x) = 0 \Leftrightarrow \dfrac{3}{x^2} = 0{,}0003 \Leftrightarrow x^2 = 10000 \Leftrightarrow x = 100$ (do $x > 0$).\\
+			Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.75]
+					{$x$/0.7, $\overline{C}'(x)$/0.8, $\overline{C}(x)$/2.1}
+					{$0$, $100$, $200$}
+					\tkzTabLine{,-,0,+,}
+					\tkzTabVar{+/$+\infty$, -/$0{,}21$, +/$0{,}225$}
+				\end{tikzpicture}
+			\end{center}
+			Vậy chi phí trung bình mỗi mét khối sản phẩm thấp nhất khi sản lượng trong ngày là $100\text{ m}^3$.
 		\end{itemchoice}
 	}
 \end{ex}
@@ -301,6 +450,277 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 			\itemch Đúng. $S(x) = x(40 - 2x) = 40x - 2x^2$ với $0 < x < 20$.
 			\itemch Đúng. $S'(x) = 40 - 4x = 0 \Leftrightarrow x = 10$.
 			\itemch Sai. Diện tích lớn nhất là $S(10) = 40\cdot 10 - 2\cdot 10^2 = 200\text{ m}^2$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Một đường dây điện được nối từ một nhà máy điện ở $A$ (nằm tại bờ biển là đường thẳng $AB$) đến một hòn đảo $C$, khoảng cách ngắn nhất từ đảo về bờ biển là đoạn $BC$ dài $6\text{ km}$, khoảng cách từ $B$ đến $A$ là $8\text{ km}$ được minh họa bằng hình vẽ dưới đây. Để kéo đường dây điện ra ngoài đảo, người ta đặt một trụ điện ở vị trí $S$ trên bờ biển (như hình vẽ). Biết rằng mỗi km dây điện kéo trên biển chi phí hết $5\,000\text{ USD}$, còn kéo trên đất liền chi phí hết $3\,000\text{ USD}$. Chi phí lắp đặt trụ $S$ hết $600\text{ USD}$. Xét tính đúng sai của các khẳng định sau.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.62, >=stealth, font=\footnotesize]
+			% Vùng biển
+			\fill[cyan!25] (-1.0,0) rectangle (4.2,4.4);
+			% Vùng bãi cát và đất liền
+			\fill[yellow!25!brown!35] (-1.0,-0.8) rectangle (7.2,0);
+			\fill[yellow!30!brown!25] (4.2,0) .. controls (4.6,1.5) and (4.1,3.0) .. (4.4,4.4) -- (4.8,4.4) .. controls (4.6,3.0) and (5.0,1.5) .. (4.8,0) -- cycle;
+			\fill[green!35!olive!55] (4.8,0) .. controls (5.0,1.5) and (4.6,3.0) .. (4.8,4.4) -- (7.2,4.4) -- (7.2,0) -- cycle;
+			% Sóng biển nhỏ
+			\foreach \x in {-0.5, 0.7, 1.9, 3.1} {
+				\foreach \y in {0.6, 1.5, 2.4, 3.3} {
+					\draw[blue!55!cyan, thin] (\x,\y) sin (\x+0.12,\y+0.06) cos (\x+0.24,\y) sin (\x+0.36,\y-0.06) cos (\x+0.48,\y);
+				}
+			}
+			% Hòn đảo tại C
+			\fill[yellow!40!brown!40] (0,3.6) ellipse (0.85 and 0.25);
+			\fill[green!45!black!65] (-0.65,3.65) .. controls (-0.3,4.25) and (0.3,4.25) .. (0.65,3.65) -- cycle;
+			% Nhà máy điện tại A
+			\fill[gray!25, draw=black] (5.6,0) rectangle (6.9,0.95);
+			\fill[gray!50, draw=black] (5.8,0.95) -- (5.88,2.2) -- (6.02,2.2) -- (6.1,0.95) -- cycle;
+			\draw[fill=white] (5.8,0) rectangle (6.1,0.5);
+			\draw[fill=blue!40] (6.3,0.45) rectangle (6.5,0.65);
+			\draw[fill=blue!40] (6.6,0.45) rectangle (6.8,0.65);
+			% Bờ biển và đường dây
+			\draw[thick] (-1.0,0) -- (7.2,0);
+			\draw[thick] (0,3.6) -- (0,0);
+			\draw[thick] (0,3.6) -- (2.7,0);
+			% Góc vuông tại B
+			\draw (0,0.3) -- (0.3,0.3) -- (0.3,0);
+			% Nhãn điểm
+			\fill (0,3.6) circle (1.8pt) node[below left]{$C$};
+			\fill (0,0) circle (1.8pt) node[below]{$B$};
+			\fill (2.7,0) circle (1.8pt) node[below]{$S$};
+			\fill (5.5,0) circle (1.8pt) node[below]{$A$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Khoảng cách từ hòn đảo $C$ đến nhà máy điện $A$ bằng $10\text{ km}$}
+	{\True Nếu trụ điện $S$ được đặt tại điểm $B$ thì tổng chi phí lắp đặt là $54\,600\text{ USD}$}
+	{\True Nếu đặt $BS = x$ (với $0 < x < 8$) thì chi phí lắp đặt dây trên biển là $5\,000\sqrt{x^2 + 36}\text{ USD}$}
+	{Tổng chi phí ít nhất để hoàn thành lắp đặt công trình trên là $45\,000\text{ USD}$}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.65, font=\footnotesize]
+				\draw[thick] (0,3.2) node[above left]{$C$} -- (0,0) node[below left]{$B$} -- (6.0,0) node[below right]{$A$};
+				\draw[thick] (0,3.2) -- (2.2,0) node[below]{$S$};
+				\draw (0,0.3) -- (0.3,0.3) -- (0.3,0);
+				\node[left] at (0,1.6) {$6$};
+				\node[below] at (1.1,0) {$x$};
+				\node[below] at (4.1,0) {$8 - x$};
+				\node[above right] at (1.1,1.6) {$\sqrt{x^2 + 36}$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{itemchoice}
+			\itemch Đúng. Tam giác $ABC$ vuông tại $B$ nên
+			\[AC = \sqrt{AB^2 + BC^2} = \sqrt{8^2 + 6^2} = 10\text{ (km)}.\]
+			\itemch Đúng. Nếu $S$ trùng $B$ thì phải kéo $6\text{ km}$ dây trên biển (đoạn $CB$) và $8\text{ km}$ dây trên đất liền (đoạn $BA$).\\
+			Tổng chi phí lắp đặt là $6 \cdot 5\,000 + 8 \cdot 3\,000 + 600 = 54\,600\text{ (USD)}$.
+			\itemch Đúng. Tam giác $SBC$ vuông tại $B$ nên $CS = \sqrt{BS^2 + BC^2} = \sqrt{x^2 + 36}\text{ (km)}$.\\
+			Do đó chi phí lắp đặt dây trên biển là $5\,000\sqrt{x^2 + 36}\text{ USD}$.
+			\itemch Sai. Với $BS = x$ ($0 \le x \le 8$) thì $SA = 8 - x\text{ (km)}$, tổng chi phí lắp đặt là
+			\[T(x) = 5\,000\sqrt{x^2 + 36} + 3\,000(8 - x) + 600\text{ (USD)}.\]
+			Ta có $T'(x) = \dfrac{5\,000x}{\sqrt{x^2 + 36}} - 3\,000$.\\
+			Suy ra $T'(x) = 0 \Leftrightarrow 5x = 3\sqrt{x^2 + 36} \Leftrightarrow \heva{&x \ge 0\\ &25x^2 = 9x^2 + 324} \Leftrightarrow x = \dfrac{9}{2}$.\\
+			Ta có $T(0) = 54\,600$, $T\left(\dfrac{9}{2}\right) = 5\,000 \cdot \dfrac{15}{2} + 3\,000 \cdot \dfrac{7}{2} + 600 = 48\,600$, $T(8) = 50\,600$.\\
+			Bảng biến thiên như sau:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.2, deltacl=0.85]
+					{$x$/1.0, $T'(x)$/0.7, $T(x)$/2}
+					{$0$, $\dfrac{9}{2}$, $8$}
+					\tkzTabLine{,-,0,+,}
+					\tkzTabVar{+/$54\,600$, -/$48\,600$, +/$50\,600$}
+				\end{tikzpicture}
+			\end{center}
+			Do đó tổng chi phí ít nhất là $48\,600\text{ USD}$ (khi $BS = 4{,}5\text{ km}$), không phải $45\,000\text{ USD}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Từ một tấm bìa hình chữ nhật có chiều rộng $30\text{ cm}$ và chiều dài $80\text{ cm}$, người ta cắt ở bốn góc bốn hình vuông có cạnh $x$ ($\text{cm}$) với $5 \le x \le 10$ và gấp lại để tạo thành chiếc hộp có dạng hình hộp chữ nhật không nắp như hình. Gọi $V(x)$ là thể tích được biểu diễn theo $x$ của chiếc hộp.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.65, >=stealth, font=\footnotesize]
+			% Tấm bìa chữ nhật
+			\draw (0,0) rectangle (6.4,2.4);
+			\draw (0,0.6) -- (0.6,0.6) -- (0.6,0);
+			\draw (5.8,0) -- (5.8,0.6) -- (6.4,0.6);
+			\draw (0,1.8) -- (0.6,1.8) -- (0.6,2.4);
+			\draw (5.8,2.4) -- (5.8,1.8) -- (6.4,1.8);
+			\draw[dashed] (0.6,0.6) rectangle (5.8,1.8);
+			\node[above] at (0.3,2.4) {$x$};
+			\node[above] at (6.1,2.4) {$x$};
+			\node[below] at (0.3,0) {$x$};
+			\node[below] at (6.1,0) {$x$};
+			\node[left] at (0,2.1) {$x$};
+			\node[left] at (0,0.3) {$x$};
+			\node[right] at (6.4,2.1) {$x$};
+			\node[right] at (6.4,0.3) {$x$};
+			\draw[<->] (-0.9,0) -- (-0.9,2.4) node[midway, left]{$30\text{ cm}$};
+			\draw[<->] (0,-0.65) -- (6.4,-0.65) node[midway, below]{$80\text{ cm}$};
+			% Chiếc hộp không nắp
+			\begin{scope}[shift={(8.2,0.1)}]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (2.8,0);
+				\coordinate (C) at (3.9,1.0);
+				\coordinate (D) at (1.1,1.0);
+				\coordinate (A1) at (0,1.3);
+				\coordinate (B1) at (2.8,1.3);
+				\coordinate (C1) at (3.9,2.3);
+				\coordinate (D1) at (1.1,2.3);
+				\draw[dashed] (A) -- (D) -- (C) (D) -- (D1);
+				\draw (A) -- (B) -- (C) -- (C1) -- (B1) -- (A1) -- cycle;
+				\draw (A1) -- (D1) -- (C1) (B) -- (B1);
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	Xét tính đúng sai của các khẳng định sau.
+	\choiceTF
+	{Đáy chiếc hộp có kích thước được biểu diễn theo $x$ lần lượt là $80 - x$ và $30 - x$.}
+	{\True Thể tích chiếc hộp là $V(x) = x(30 - 2x)(80 - 2x)$.}
+	{\True Để thể tích khối hộp tạo thành lớn nhất thì diện tích hình vuông bị cắt bỏ ở mỗi góc bằng $44{,}4\text{ cm}^2$ (\textit{làm tròn kết quả đến hàng phần mười}).}
+	{\True Thể tích lớn nhất của chiếc hộp là $7407\text{ cm}^3$ (\textit{làm tròn kết quả đến hàng đơn vị}).}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Mỗi cạnh của tấm bìa bị cắt đi hai đoạn bằng $x$ ở hai đầu nên đáy hộp là hình chữ nhật có kích thước $80 - 2x$ và $30 - 2x$ ($\text{cm}$), không phải $80 - x$ và $30 - x$.
+			\itemch Đúng. Chiều cao của hộp bằng cạnh hình vuông bị cắt, tức là $x$.\\
+			Do đó $V(x) = x(30 - 2x)(80 - 2x)$ với $5 \le x \le 10$.
+			\itemch Đúng. Ta có $V(x) = 4x^3 - 220x^2 + 2400x$, suy ra $V'(x) = 12x^2 - 440x + 2400 = 4(3x^2 - 110x + 600)$.\\
+			Khi đó $V'(x) = 0 \Leftrightarrow x = \dfrac{20}{3}$ hoặc $x = 30$; loại $x = 30$ vì $30 \notin [5;10]$.\\
+			Ta có $V(5) = 7000$, $V\left(\dfrac{20}{3}\right) = \dfrac{20}{3} \cdot \dfrac{50}{3} \cdot \dfrac{200}{3} = \dfrac{200000}{27} \approx 7407{,}4$, $V(10) = 6000$.\\
+			Bảng biến thiên của hàm số $V(x)$ trên đoạn $[5;10]$ như sau:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.2, deltacl=0.5]
+					{$x$/0.9, $V'(x)$/0.7, $V(x)$/2.2}
+					{$5$, $\dfrac{20}{3}$, $10$}
+					\tkzTabLine{,+,0,-,}
+					\tkzTabVar{-/$7000$, +/$\dfrac{200000}{27}$, -/$6000$}
+				\end{tikzpicture}
+			\end{center}
+			Thể tích lớn nhất khi $x = \dfrac{20}{3}$, khi đó diện tích mỗi hình vuông bị cắt bỏ là
+			\[x^2 = \dfrac{400}{9} \approx 44{,}44\text{ (cm}^2\text{)}.\]
+			Vậy diện tích hình vuông bị cắt bỏ ở mỗi góc làm tròn đến hàng phần mười là $44{,}4\text{ cm}^2$.
+			\itemch Đúng. Từ bảng biến thiên, thể tích lớn nhất của chiếc hộp là
+			\[\max_{[5;10]} V(x) = \dfrac{200000}{27} \approx 7407{,}4\text{ (cm}^3\text{)}.\]
+			Vậy thể tích lớn nhất của chiếc hộp làm tròn đến hàng đơn vị là $7407\text{ cm}^3$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Từ một tấm tôn hình chữ nhật có chiều rộng $40\text{ cm}$, bác Hải gấp hai bên mép lên vuông góc với phần giữa để làm một máng dẫn nước có mặt cắt ngang là hình chữ nhật hở phía trên. Gọi $x\text{ (cm)}$ là chiều sâu của máng ($0 < x < 20$) và $S(x)\text{ (cm}^2\text{)}$ là diện tích mặt cắt ngang của máng (phần gạch chéo trong hình vẽ).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			% Thanh ngang 40 cm
+			\draw[thick] (0,0) -- (6,0);
+			\draw (0,-0.12) -- (0,0.12) (1.5,-0.12) -- (1.5,0.12) (4.5,-0.12) -- (4.5,0.12) (6,-0.12) -- (6,0.12);
+			\draw[<->] (0,0.35) -- (1.5,0.35) node[midway, above]{$x$};
+			\draw[<->] (4.5,0.35) -- (6,0.35) node[midway, above]{$x$};
+			\draw[<->] (0,-0.45) -- (6,-0.45) node[midway, below]{$40\text{ cm}$};
+			% Mũi tên chuyển tiếp
+			\draw[->] (6.5,0) -- (7.4,0);
+			% Mặt cắt ngang hình chữ nhật
+			\begin{scope}[shift={(8.0,-0.65)}]
+				\begin{scope}
+					\clip (0,0) rectangle (3.0,1.5);
+					\foreach \k in {-2.0,-1.85,...,3.5} {
+						\draw[thin, gray!70] (\k,0) -- (\k+1.6,1.6);
+					}
+				\end{scope}
+				\draw[dashed] (0,1.5) -- (3.0,1.5);
+				\draw[thick] (0,1.5) -- (0,0) -- (3.0,0) -- (3.0,1.5);
+				\node[right] at (3.05,0.75) {$x$};
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	Xét tính đúng sai của các khẳng định sau.
+	\choiceTF
+	{\True Chiều rộng đáy máng là $40 - 2x\text{ (cm)}$.}
+	{Diện tích mặt cắt ngang của máng là $S(x) = x(40 - x)$.}
+	{\True Diện tích mặt cắt ngang của máng lớn nhất khi máng sâu $10\text{ cm}$.}
+	{Nếu thay vào đó bác Hải gấp đôi tấm tôn theo đường chính giữa để được máng có mặt cắt ngang là một tam giác cân (hai cạnh bên cùng bằng $20\text{ cm}$, hở ở cạnh đáy phía trên) thì diện tích mặt cắt ngang lớn nhất của máng này nhỏ hơn diện tích mặt cắt ngang lớn nhất của máng hình chữ nhật.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Tấm tôn rộng $40\text{ cm}$, hai bên mép gấp lên mỗi bên $x\text{ (cm)}$ nên phần đáy còn lại rộng $40 - 2x\text{ (cm)}$.
+			\itemch Sai. Mặt cắt ngang là hình chữ nhật có hai kích thước $x$ và $40 - 2x$ nên $S(x) = x(40 - 2x) = -2x^2 + 40x$.
+			\itemch Đúng. Ta có $S'(x) = -4x + 40$; $S'(x) = 0 \Leftrightarrow x = 10$.
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+					{$x$/0.7, $S'(x)$/0.7, $S(x)$/2.0}
+					{$0$, $10$, $20$}
+					\tkzTabLine{,+,0,-,}
+					\tkzTabVar{-/$0$, +/$200$, -/$0$}
+				\end{tikzpicture}
+			\end{center}
+			Vậy $S(x)$ lớn nhất bằng $200\text{ cm}^2$ khi $x = 10$.
+			\itemch Sai. Gọi $2y\text{ (cm)}$ là độ rộng miệng máng ($0 < y < 20$). Chiều sâu của máng là $\sqrt{20^2 - y^2} = \sqrt{400 - y^2}\text{ (cm)}$.
+			\begin{center}
+				\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+					\coordinate (A) at (-1.8,1.5);
+					\coordinate (B) at (1.8,1.5);
+					\coordinate (C) at (0,0);
+					\coordinate (H) at (0,1.5);
+					\begin{scope}
+						\clip (A) -- (B) -- (C) -- cycle;
+						\foreach \k in {-3.0,-2.82,...,3.0} {
+							\draw[thin, gray!70] (\k,0) -- (\k+1.6,1.6);
+						}
+					\end{scope}
+					\draw[dashed] (A) -- (B);
+					\draw[thick] (A) -- (C) -- (B);
+					\draw[thick] (C) -- (H);
+					\node[above] at (-0.9,1.5) {$y$};
+					\node[above] at (0.9,1.5) {$y$};
+					\node[below left] at (-0.9,0.75) {$20$};
+					\node[below right] at (0.9,0.75) {$20$};
+				\end{tikzpicture}
+			\end{center}
+			Diện tích mặt cắt ngang là $T(y) = \dfrac{1}{2} \cdot 2y \cdot \sqrt{400 - y^2} = y\sqrt{400 - y^2}$.\\
+			Ta có $T'(y) = \dfrac{400 - 2y^2}{\sqrt{400 - y^2}}$; $T'(y) = 0 \Leftrightarrow y = 10\sqrt{2}$ (do $y > 0$).
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+					{$y$/0.7, $T'(y)$/0.7, $T(y)$/2.0}
+					{$0$, $10\sqrt{2}$, $20$}
+					\tkzTabLine{,+,0,-,}
+					\tkzTabVar{-/$0$, +/$200$, -/$0$}
+				\end{tikzpicture}
+			\end{center}
+			Suy ra diện tích lớn nhất của máng này cũng bằng $200\text{ cm}^2$, bằng diện tích lớn nhất của máng hình chữ nhật.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Ông Nam cần xây dựng một bể chứa nước có dạng hình hộp chữ nhật thể tích là $36\text{ m}^3$, không có nắp đậy để phục vụ cho việc tưới cây trong trang trại. Do các điều kiện về diện tích trang trại, đáy bể có chiều dài gấp hai lần chiều rộng và chiều rộng không quá $4\text{ m}$, biết rằng chi phí vật liệu xây dựng mỗi mét vuông diện tích bề mặt là như nhau. Gọi $x\text{ (m)}$ là chiều rộng của bể, ta có $0 < x \le 4$. Xét tính đúng sai của các khẳng định sau.
+	\choiceTF
+	{\True Chiều dài của bể là $2x$}
+	{\True Chiều cao của bể là $\dfrac{18}{x^2}$}
+	{\True Tổng diện tích các mặt cần xây là $2x^2 + \dfrac{108}{x}$}
+	{Tổng chi phí vật liệu xây dựng nhỏ nhất khi chiều cao của bể bằng $3\text{ m}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Đáy bể có chiều dài gấp hai lần chiều rộng $x$ nên chiều dài của bể là $2x\text{ (m)}$.
+			\itemch Đúng. Gọi $h\text{ (m)}$ là chiều cao của bể. Thể tích bể là $V = x\cdot 2x\cdot h = 2x^2 h = 36$.\\
+			Suy ra $h = \dfrac{36}{2x^2} = \dfrac{18}{x^2}\text{ (m)}$.
+			\itemch Đúng. Bể không có nắp nên gồm một mặt đáy và bốn mặt bên. Tổng diện tích các mặt cần xây là
+			\[S = 2x\cdot x + 2\cdot x\cdot h + 2\cdot 2x\cdot h = 2x^2 + 6xh = 2x^2 + 6x\cdot\dfrac{18}{x^2} = 2x^2 + \dfrac{108}{x}\text{ (m}^2\text{)}.\]
+			\itemch Sai. Chi phí mỗi mét vuông như nhau nên chi phí nhỏ nhất khi $S(x) = 2x^2 + \dfrac{108}{x}$ nhỏ nhất trên $(0;4]$.\\
+			Ta có $S'(x) = 4x - \dfrac{108}{x^2} = \dfrac{4(x^3 - 27)}{x^2}$, suy ra $S'(x) = 0 \Leftrightarrow x = 3 \in (0;4]$.\\
+			Ta có $S(3) = 18 + 36 = 54$ và $S(4) = 32 + 27 = 59$.\\
+			Bảng biến thiên của hàm số như sau:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.8, deltacl=0.5]
+					{$x$/0.7, $S'(x)$/0.7, $S(x)$/2.0}
+					{$0$, $3$, $4$}
+					\tkzTabLine{,-,0,+,}
+					\tkzTabVar{+/$+\infty$, -/$54$, +/$59$}
+				\end{tikzpicture}
+			\end{center}
+			Từ bảng biến thiên, $S(x)$ nhỏ nhất bằng $54\text{ m}^2$ khi $x = 3$.\\
+			Khi đó chiều cao của bể là $h = \dfrac{18}{3^2} = 2\text{ (m)}$, không phải $3\text{ m}$.
 		\end{itemchoice}
 	}
 \end{ex}
@@ -414,6 +834,71 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 	}
 \end{ex}
 
+\begin{ex}%[2D1V5-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Thể tích nước của một bể bơi sau $t$ phút bơm được tính theo công thức $V(t) = \dfrac{1}{100}(-0{,}5t^3 + 90t^2)$ ($\text{m}^3$) với $0 \le t \le 120$. Tốc độ bơm nước tại thời điểm $t$ được tính bởi $v(t) = V'(t)$. Xét tính đúng sai của các mệnh đề sau.
+	\choiceTF
+	{Thể tích nước sau $10$ phút là $80\text{ m}^3$.}
+	{\True Tốc độ bơm nước tại thời điểm $t = 20$ phút là $30$ ($\text{m}^3/\text{phút}$).}
+	{\True Trong $30$ phút đầu thể tích nước lớn nhất trong bể là $675\text{ m}^3$.}
+	{Tốc độ bơm nước cao nhất là $60$ ($\text{m}^3/\text{phút}$).}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Thể tích nước sau $10$ phút là $V(10) = \dfrac{1}{100}(-0{,}5\cdot 10^3 + 90\cdot 10^2) = 85$ ($\text{m}^3$).
+			\itemch Đúng. Ta có $v(t) = V'(t) = \dfrac{1}{100}(-1{,}5t^2 + 180t)$ nên $v(20) = \dfrac{1}{100}(-1{,}5\cdot 20^2 + 180\cdot 20) = 30$ ($\text{m}^3/\text{phút}$).
+			\itemch Đúng. Trên đoạn $[0; 30]$, $V'(t) = \dfrac{1{,}5t(120 - t)}{100} \ge 0$ nên $V(t)$ đồng biến.\\
+			Do đó thể tích nước lớn nhất trong $30$ phút đầu là $V(30) = \dfrac{1}{100}(-0{,}5\cdot 30^3 + 90\cdot 30^2) = 675$ ($\text{m}^3$).
+			\itemch Sai. Hàm số $v(t) = \dfrac{1}{100}(-1{,}5t^2 + 180t)$ là hàm bậc hai có hệ số của $t^2$ âm, đạt giá trị lớn nhất tại $t = \dfrac{180}{2\cdot 1{,}5} = 60 \in [0; 120]$.\\
+			Tốc độ bơm nước cao nhất là $v(60) = 54$ ($\text{m}^3/\text{phút}$).
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Sự phân huỷ của rác thải hữu cơ có trong nước sẽ làm tiêu hao oxygen hoà tan trong nước. Nồng độ oxygen ($\text{mg/l}$) trong một hồ nước sau $t$ giờ ($t \ge 0$) khi một lượng rác thải hữu cơ bị xả vào hồ được tính xấp xỉ bởi hàm số (có đồ thị như đường cong ở hình bên)
+	\[y(t) = 5 - \dfrac{15t}{9t^2+1}.\]
+	\begin{center}
+		\begin{tikzpicture}[xscale=1.35, yscale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-0.4,0) -- (4.3,0) node[below]{$t$};
+			\draw[->] (0,-0.4) -- (0,6.2) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[dashed] (0,5) -- (4.0,5);
+			\draw (-0.06,5) -- (0.06,5);
+			\node[left] at (-0.06,5) {$5$};
+			\foreach \x in {1,2,3}{
+				\draw (\x,-0.12) -- (\x,0.12);
+				\node[below] at (\x,-0.12) {$\x$};
+			}
+			\draw[thick, smooth, samples=120, domain=0:4.0] plot (\x, {5 - 15*(\x)/(9*(\x)^2 + 1)});
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Vào thời điểm $t = 0$ thì nồng độ oxygen trong nước cao nhất.}
+	{\True Vào thời điểm $t = 1$ thì nồng độ oxygen trong nước là $3{,}5\ (\text{mg/l})$.}
+	{\True Nồng độ oxygen ($\text{mg/l}$) trong một hồ nước không vượt quá $5\ (\text{mg/l})$.}
+	{Nồng độ oxygen ($\text{mg/l}$) trong một hồ nước thấp nhất là $3{,}5\ (\text{mg/l})$.}
+	\loigiai{
+		Xét hàm số $y(t) = 5 - \dfrac{15t}{9t^2+1}$ trên nửa khoảng $[0;+\infty)$.\\
+		Ta có $y'(t) = -\dfrac{15(9t^2+1) - 15t \cdot 18t}{(9t^2+1)^2} = \dfrac{15(9t^2-1)}{(9t^2+1)^2}$.\\
+		Cho $y'(t) = 0 \Leftrightarrow 9t^2 - 1 = 0 \Leftrightarrow t = \dfrac{1}{3}$ (do $t \ge 0$).\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$t$/1.15, $y'(t)$/0.7, $y(t)$/2.0}
+				{$0$, $\dfrac{1}{3}$, $+\infty$}
+				\tkzTabLine{,-,0,+,}
+				\tkzTabVar{+/$5$, -/$2{,}5$, +/$5$}
+			\end{tikzpicture}
+		\end{center}
+		\begin{itemchoice}
+			\itemch Đúng. Từ bảng biến thiên, $\max\limits_{[0;+\infty)} y(t) = y(0) = 5$ nên tại thời điểm $t = 0$ nồng độ oxygen trong nước cao nhất.
+			\itemch Đúng. Tại $t = 1$, nồng độ oxygen trong nước là $y(1) = 5 - \dfrac{15 \cdot 1}{9 \cdot 1^2 + 1} = 5 - 1{,}5 = 3{,}5\ (\text{mg/l})$.
+			\itemch Đúng. Từ bảng biến thiên, ta có $y(t) \le 5$ với mọi $t \ge 0$, do đó nồng độ oxygen trong hồ nước không vượt quá $5\ (\text{mg/l})$.
+			\itemch Sai. Từ bảng biến thiên, giá trị nhỏ nhất của nồng độ oxygen trong hồ nước là $\min\limits_{[0;+\infty)} y(t) = y\left(\dfrac{1}{3}\right) = 2{,}5\ (\text{mg/l})$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[2D1V5-3][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
 	Một xe robot đồ chơi chuyển động trên một đường ray thẳng với phương trình $s(t) = t^3 - 9t^2 + 24t$, trong đó $s$ (mét) là tọa độ của xe trên đường ray và $t$ (giây) là thời gian, $t \ge 0$.
 	\choiceTF
@@ -449,7 +934,7 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (23 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (43 câu) ----------
 \begin{ex}%[2D1H5-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
 	Một hộ làm nghề dệt vải lụa tơ tằm sản xuất mỗi ngày được $x$ mét vải lụa ($1 \le x \le 20$). Tổng chi phí sản xuất $x$ mét vải lụa cho bởi hàm chi phí $C(x) = \dfrac{23}{36}x^3 + x^2 + 200$ (tính bằng nghìn đồng). Giá của vải lụa tơ tằm là $300$ nghìn đồng/mét và giả sử hộ luôn bán hết số sản phẩm làm ra trong một ngày. Để đạt lợi nhuận tối đa thì mỗi ngày hộ cần sản xuất bao nhiêu mét vải lụa?
 	\shortans{12}
@@ -469,6 +954,96 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 			\end{tikzpicture}
 		\end{center}
 		Vậy lợi nhuận đạt lớn nhất khi mỗi ngày sản xuất $12$ mét vải.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Một cửa hàng mỗi năm bán được $2500$ chiếc nồi cơm điện với số lượng bán đều nhau theo thời gian. Cửa hàng nhập hàng thành nhiều lần trong năm, mỗi lần nhập $x$ chiếc và chỉ nhập lô mới khi lô cũ đã bán hết. Chi phí cố định cho mỗi lần nhập hàng là $100$ nghìn đồng. Chi phí lưu kho mỗi chiếc trong một năm là $8$ nghìn đồng, tính trên số hàng tồn kho trung bình là $\dfrac{x}{2}$ chiếc. Để tổng chi phí nhập hàng và lưu kho trong một năm là nhỏ nhất, mỗi lần cửa hàng cần nhập bao nhiêu chiếc nồi?
+	\shortans{250}
+	\loigiai{
+		Mỗi lần nhập $x$ chiếc ($0 < x \le 2500$) nên số lần nhập hàng trong một năm là $\dfrac{2500}{x}$.\\
+		Chi phí nhập hàng trong một năm là $100 \cdot \dfrac{2500}{x} = \dfrac{250000}{x}$ (nghìn đồng).\\
+		Chi phí lưu kho trong một năm là $8 \cdot \dfrac{x}{2} = 4x$ (nghìn đồng).\\
+		Tổng chi phí trong một năm là $C(x) = \dfrac{250000}{x} + 4x$ (nghìn đồng).\\
+		Ta có $C'(x) = -\dfrac{250000}{x^2} + 4$; $C'(x) = 0 \Leftrightarrow x^2 = 62500 \Leftrightarrow x = 250$ (do $x > 0$).\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$x$/0.7, $C'(x)$/0.7, $C(x)$/2}
+				{$0$, $250$, $2500$}
+				\tkzTabLine{d,-,0,+,}
+				\tkzTabVar{D+/$+\infty$, -/$2000$, +/$10100$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy mỗi lần cửa hàng cần nhập $250$ chiếc nồi.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Một công ty có $50$ căn hộ cho thuê. Nếu giá cho thuê mỗi căn hộ là $4$ triệu đồng một tháng thì tất cả các căn hộ đều có người thuê. Cứ mỗi lần tăng giá cho thuê mỗi căn hộ thêm $200$ nghìn đồng một tháng thì có thêm $2$ căn hộ bị bỏ trống. Với mỗi căn hộ có người thuê, công ty phải chi $600$ nghìn đồng một tháng tiền dịch vụ. Để lợi nhuận hằng tháng là lớn nhất, công ty cần cho thuê mỗi căn hộ với giá bao nhiêu triệu đồng một tháng?
+	\shortans{4,8}
+	\loigiai{
+		Gọi $x$ là số lần tăng giá ($0 \le x \le 25$).\\
+		Giá cho thuê mỗi căn hộ là $4000 + 200x$ (nghìn đồng), số căn hộ có người thuê là $50 - 2x$.\\
+		Lợi nhuận công ty thu được từ mỗi căn hộ có người thuê là $4000 + 200x - 600 = 3400 + 200x$ (nghìn đồng).\\
+		Lợi nhuận hằng tháng là
+		\[L(x) = (3400 + 200x)(50 - 2x) = -400x^2 + 3200x + 170000\text{ (nghìn đồng)}.\]
+		Ta có $L'(x) = -800x + 3200$; $L'(x) = 0 \Leftrightarrow x = 4$.
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.0, deltacl=0.9]
+				{$x$/0.7, $L'(x)$/0.7, $L(x)$/2}
+				{$0$, $4$, $25$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$170000$, +/$176400$, -/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Lợi nhuận lớn nhất khi $x = 4$, tức là giá cho thuê mỗi căn hộ là $4000 + 200 \cdot 4 = 4800\text{ (nghìn đồng)} = 4{,}8\text{ (triệu đồng)}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Một trại cá có $8$ tấn cá đến kì thu hoạch. Nếu bán ngay thì giá bán là $30$ triệu đồng một tấn. Nếu nuôi thêm thì cứ sau mỗi tuần, lượng cá trong trại tăng thêm $0{,}8$ tấn nhưng giá bán giảm $1$ triệu đồng một tấn, đồng thời trại phải chi $8$ triệu đồng tiền thức ăn và chăm sóc. Trại bán toàn bộ số cá trong một lần và có thể nuôi thêm nhiều nhất $10$ tuần. Số tiền lớn nhất trại cá thu được sau khi trừ chi phí nuôi thêm là bao nhiêu triệu đồng?
+	\shortans{260}
+	\loigiai{
+		Gọi $x$ (tuần) là thời gian nuôi thêm ($0 \le x \le 10$).\\
+		Khi đó lượng cá là $8 + 0{,}8x$ (tấn), giá bán là $30 - x$ (triệu đồng/tấn), chi phí nuôi thêm là $8x$ (triệu đồng).\\
+		Số tiền thu được sau khi trừ chi phí nuôi thêm là
+		\[T(x) = (8 + 0{,}8x)(30 - x) - 8x = -0{,}8x^2 + 8x + 240\text{ (triệu đồng)}.\]
+		Ta có $T'(x) = -1{,}6x + 8$; $T'(x) = 0 \Leftrightarrow x = 5$.
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$x$/0.7, $T'(x)$/0.7, $T(x)$/2.0}
+				{$0$, $5$, $10$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$240$, +/$260$, -/$240$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy số tiền lớn nhất trại cá thu được là $260$ triệu đồng (khi nuôi thêm $5$ tuần).
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	Một xưởng in nhận in $48\,000$ tờ quảng cáo. Xưởng có $10$ máy in, mỗi máy in được $2\,000$ tờ trong một giờ. Chi phí chuẩn bị cho mỗi máy được sử dụng là $60$ nghìn đồng. Trong thời gian in, mỗi máy tốn $20$ nghìn đồng tiền điện một giờ và xưởng trả $160$ nghìn đồng một giờ cho một người giám sát tất cả các máy. Các máy được sử dụng cùng chạy từ đầu đến khi in xong. Để tổng chi phí là thấp nhất, xưởng cần sử dụng bao nhiêu máy in?
+	\shortans{8}
+	\loigiai{
+		Gọi $x$ là số máy in được sử dụng ($x \in \mathbb{N}^*$, $x \le 10$).\\
+		Thời gian in xong là $\dfrac{48000}{2000x} = \dfrac{24}{x}$ (giờ).\\
+		Chi phí chuẩn bị máy là $60x$ (nghìn đồng); chi phí điện và giám sát là $\dfrac{24}{x}(20x + 160) = 480 + \dfrac{3840}{x}$ (nghìn đồng).\\
+		Tổng chi phí là $C(x) = 60x + \dfrac{3840}{x} + 480$ (nghìn đồng).\\
+		Xét hàm số $C(x)$ trên đoạn $[1;10]$, ta có $C'(x) = 60 - \dfrac{3840}{x^2}$; $C'(x) = 0 \Leftrightarrow x^2 = 64 \Leftrightarrow x = 8$ (do $x > 0$).
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$x$/0.7, $C'(x)$/0.7, $C(x)$/2.0}
+				{$1$, $8$, $10$}
+				\tkzTabLine{,-,0,+,}
+				\tkzTabVar{+/$4380$, -/$1440$, +/$1464$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy xưởng cần sử dụng $8$ máy in.
 	}
 \end{ex}
 
@@ -495,6 +1070,245 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 		Trên $(-2;5)$ chỉ nhận nghiệm $x_0 = \dfrac{43 - \sqrt{1\,519}}{3} \approx 1{,}342$.\\
 		Vì $f'(x) > 0$ trên $(-2;x_0)$ và $f'(x) < 0$ trên $(x_0;5)$ nên lợi nhuận đạt lớn nhất tại $x_0$.\\
 		Mức giá cần áp dụng là $3 + 0{,}5x_0 \approx 3{,}67$ (triệu đồng/người/ngày).
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Một doanh nghiệp sản xuất và phân phối độc quyền một loại sản phẩm. Trung bình mỗi ngày bán được $50$ sản phẩm với giá bán $950$ nghìn đồng/sản phẩm. Qua nghiên cứu thị trường, người ta thấy rằng nếu giảm giá bán $1$ nghìn đồng/sản phẩm thì bán được thêm $1$ sản phẩm mỗi ngày. Giả sử khi sản xuất và bán hết $x$ sản phẩm đó ($0 < x \le 280$), tổng số tiền doanh nghiệp thu được (đơn vị: chục nghìn đồng) là $R(x)$ và tổng chi phí (đơn vị: chục nghìn đồng) là $C(x) = 0{,}1x^2 + 44x + 50$. Mức thuế thu phụ trên một đơn vị sản phẩm bán được là $t$ (chục nghìn đồng) ($0 < t < 50$). Với mức thuế thu phụ trên một đơn vị sản phẩm sao cho nhà nước nhận được tổng tiền thuế thu phụ lớn nhất và doanh nghiệp cũng được lợi nhuận lớn nhất theo mức thuế thu phụ đó, tính tổng tiền thuế thu phụ lớn nhất đó (đơn vị: triệu đồng).
+	\shortans{19,6}
+	\loigiai{
+		Gọi $x$ là số sản phẩm sản xuất và bán ra mỗi ngày ($0 < x \le 280$).\\
+		Giá bán mỗi sản phẩm để bán được $x$ sản phẩm là $p = 950 - (x - 50) = 1000 - x$ (nghìn đồng).\\
+		Tổng số tiền doanh nghiệp thu được là $R(x) = x(1000 - x)$ (nghìn đồng) hay $R(x) = 100x - 0{,}1x^2$ (chục nghìn đồng).\\
+		Tổng chi phí sản xuất là $C(x) = 0{,}1x^2 + 44x + 50$ (chục nghìn đồng).\\
+		Mức thuế thu phụ cho $x$ sản phẩm là $tx$ (chục nghìn đồng).\\
+		Lợi nhuận doanh nghiệp đạt được là:
+		\[L(x) = R(x) - C(x) - tx = -0{,}2x^2 + (56 - t)x - 50.\]
+		Doanh nghiệp đạt lợi nhuận lớn nhất khi $L'(x) = 0 \Leftrightarrow -0{,}4x + 56 - t = 0 \Leftrightarrow x = \dfrac{56-t}{0{,}4} = 140 - 2{,}5t$.\\
+		Với số lượng $x$ đó, tổng tiền thuế thu phụ nhà nước nhận được là hàm số theo biến $t \in (0;50)$:
+		\[T(t) = tx = t(140 - 2{,}5t) = -2{,}5t^2 + 140t.\]
+		Ta có $T'(t) = -5t + 140$; $T'(t) = 0 \Leftrightarrow t = 28 \in (0;50)$.\\
+		Bảng biến thiên của hàm số $T(t)$ trên khoảng $(0;50)$:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$t$/0.7, $T'(t)$/0.7, $T(t)$/2.0}
+				{$0$, $28$, $50$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$0$, +/$1960$, -/$750$}
+			\end{tikzpicture}
+		\end{center}
+		Căn cứ bảng biến thiên, hàm số $T(t)$ đạt giá trị lớn nhất trên khoảng $(0;50)$ tại $t = 28$ với giá trị lớn nhất là:
+		\[\max_{t \in (0;50)} T(t) = T(28) = 1960\ \text{(chục nghìn đồng)}.\]
+		Đổi sang đơn vị triệu đồng, ta có $1960\ \text{chục nghìn đồng} = 19{,}6\ \text{triệu đồng}$.\\
+		Vậy tổng số tiền thuế thu phụ lớn nhất mà nhà nước nhận được là $19{,}6$ triệu đồng.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Một hãng vận chuyển quy định: với bưu kiện hình hộp chữ nhật, tổng của chiều dài và chu vi mặt cắt ngang (mặt cắt vuông góc với chiều dài) không được vượt quá $240\text{ cm}$. Người ta muốn đóng một bưu kiện có mặt cắt ngang là hình vuông theo đúng quy định này. Thể tích lớn nhất của bưu kiện là bao nhiêu đềximét khối?
+	\shortans{128}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.75, font=\footnotesize]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (1.5,0);
+				\coordinate (C) at (1.5,1.5);
+				\coordinate (D) at (0,1.5);
+				\coordinate (A') at (3.2,1.3);
+				\coordinate (B') at (4.7,1.3);
+				\coordinate (C') at (4.7,2.8);
+				\coordinate (D') at (3.2,2.8);
+				\draw (A) -- (B) -- (C) -- (D) -- cycle;
+				\draw (B) -- (B') -- (C') -- (C) (D) -- (D') -- (C');
+				\draw[dashed] (A) -- (A') -- (B') (A') -- (D');
+				\node[below] at (0.75,0) {$x$};
+				\node[left] at (0,0.75) {$x$};
+				\node[below right] at (3.1,0.65) {$h$};
+			\end{tikzpicture}
+		\end{center}
+		Gọi $x$ (cm) là cạnh của mặt cắt ngang hình vuông và $h$ (cm) là chiều dài của bưu kiện.\\
+		Thể tích lớn nhất khi tổng chiều dài và chu vi mặt cắt ngang đúng bằng $240\text{ cm}$, tức là $h + 4x = 240 \Leftrightarrow h = 240 - 4x$ với $0 < x < 60$.\\
+		Thể tích của bưu kiện là $V(x) = x^2 h = x^2(240 - 4x) = 240x^2 - 4x^3$ ($\text{cm}^3$).\\
+		Ta có $V'(x) = 480x - 12x^2$; $V'(x) = 0 \Leftrightarrow x = 40$ (do $x > 0$).
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.0, deltacl=0.5]
+				{$x$/0.7, $V'(x)$/0.7, $V(x)$/2.0}
+				{$0$, $40$, $60$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$0$, +/$128000$, -/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy thể tích lớn nhất của bưu kiện là $128000\text{ cm}^3 = 128\text{ dm}^3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Bác Tư muốn rào một khu đất hình chữ nhật có diện tích $1800\text{ m}^2$ nằm sát một bờ sông thẳng để chăn nuôi. Cạnh giáp bờ sông không cần rào. Bác làm thêm một hàng rào ngăn khu đất thành hai phần, song song với hai cạnh vuông góc với bờ sông (như hình vẽ). Chi phí làm mỗi mét hàng rào song song với bờ sông là $150$ nghìn đồng, mỗi mét hàng rào vuông góc với bờ sông là $100$ nghìn đồng.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.9, font=\footnotesize]
+			\fill[gray!30] (-0.6,1.8) rectangle (4.6,2.25);
+			\draw (-0.6,1.8) -- (4.6,1.8);
+			\node at (2.0,2.03) {Bờ sông};
+			\draw[thick] (0,1.8) -- (0,0) -- (4,0) -- (4,1.8);
+			\draw[thick] (1.8,1.8) -- (1.8,0);
+		\end{tikzpicture}
+	\end{center}
+	Chi phí làm hàng rào ít nhất là bao nhiêu triệu đồng?
+	\shortans{18}
+	\loigiai{
+		Gọi $x\text{ (m)}$ là độ dài mỗi hàng rào vuông góc với bờ sông và $y\text{ (m)}$ là độ dài hàng rào song song với bờ sông ($x > 0$, $y > 0$).\\
+		Diện tích khu đất là $xy = 1800 \Leftrightarrow y = \dfrac{1800}{x}$.\\
+		Có ba đoạn hàng rào vuông góc với bờ sông nên chi phí làm hàng rào là
+		$$C(x) = 3x\cdot 100 + y\cdot 150 = 300x + \dfrac{270000}{x} \text{ (nghìn đồng)}.$$
+		Ta có $C'(x) = 300 - \dfrac{270000}{x^2}$; $C'(x) = 0 \Leftrightarrow x^2 = 900 \Leftrightarrow x = 30$ (do $x > 0$).\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.8, deltacl=0.5]
+				{$x$/0.7, $C'(x)$/0.7, $C(x)$/2}
+				{$0$, $30$, $+\infty$}
+				\tkzTabLine{d,-,0,+,}
+				\tkzTabVar{D+/$+\infty$, -/$18000$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy chi phí ít nhất là $18000$ nghìn đồng, tức là $18$ triệu đồng.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Một công ty sản xuất hộp sữa hình trụ có nắp, thể tích $256\pi\text{ cm}^3$. Giá mỗi xentimét vuông vật liệu làm hai mặt đáy gấp đôi giá mỗi xentimét vuông vật liệu làm mặt xung quanh. Để chi phí vật liệu làm mỗi hộp là thấp nhất, chiều cao của hộp sữa bằng bao nhiêu xentimét? (Bỏ qua độ dày của vỏ hộp và các mép nối.)
+	\shortans{16}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+				\draw[thick] (-1.1,2.4) -- (-1.1,0) (1.1,2.4) -- (1.1,0);
+				\draw[thick] (0,2.4) ellipse (1.1 and 0.3);
+				\draw[thick] (-1.1,0) arc (180:360:1.1 and 0.3);
+				\draw[dashed] (1.1,0) arc (0:180:1.1 and 0.3);
+				\draw[dashed] (0,2.4) -- (0,0);
+				\draw (0,2.4) -- (1.1,2.4);
+				\node[above=4pt] at (0.55,2.4) {$r$};
+				\fill (0,2.4) circle (1.5pt) (0,0) circle (1.5pt);
+				\node[right] at (1.15,1.2) {$h$};
+			\end{tikzpicture}
+		\end{center}
+		Gọi $r\text{ (cm)}$ là bán kính đáy, $h\text{ (cm)}$ là chiều cao của hộp ($r > 0$, $h > 0$).\\
+		Thể tích của hộp là $\pi r^2 h = 256\pi \Leftrightarrow h = \dfrac{256}{r^2}$.\\
+		Gọi $a$ (đồng) là giá mỗi $\text{cm}^2$ vật liệu làm mặt xung quanh thì giá mỗi $\text{cm}^2$ vật liệu làm đáy là $2a$ (đồng).\\
+		Chi phí vật liệu làm một hộp là
+		\[
+			a \cdot 2\pi r h + 2a \cdot 2\pi r^2 = 2\pi a\left(\dfrac{256}{r} + 2r^2\right) \text{ (đồng)}.
+		\]
+		Chi phí thấp nhất khi hàm số $f(r) = \dfrac{256}{r} + 2r^2$ đạt giá trị nhỏ nhất trên khoảng $(0;+\infty)$.\\
+		Ta có $f'(r) = -\dfrac{256}{r^2} + 4r$; $f'(r) = 0 \Leftrightarrow r^3 = 64 \Leftrightarrow r = 4$.
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$r$/0.7, $f'(r)$/0.7, $f(r)$/2.0}
+				{$0$, $4$, $+\infty$}
+				\tkzTabLine{d,-,0,+,}
+				\tkzTabVar{D+/$+\infty$, -/$96$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy chi phí thấp nhất khi $r = 4$ và chiều cao của hộp là $h = \dfrac{256}{4^2} = 16\text{ (cm)}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	\immini{
+		Bạn Minh dùng hết một thanh thép dài $540\text{ cm}$, cắt thành $9$ đoạn rồi hàn lại thành khung của một chiếc đèn trang trí có dạng hình lăng trụ tam giác đều (như hình vẽ). Thể tích lớn nhất của khối lăng trụ tạo bởi khung đèn là bao nhiêu đềximét khối? (Bỏ qua độ dày của thanh thép và các mối hàn, làm tròn kết quả đến hàng phần mười.)
+		\shortans{93,5}
+	}{
+		\begin{tikzpicture}[scale=0.68, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (1.5,-1.05);
+			\coordinate (C) at (3.6,0);
+			\coordinate (A1) at (0,2.8);
+			\coordinate (B1) at (1.5,1.75);
+			\coordinate (C1) at (3.6,2.8);
+			\draw[dashed] (A) -- (C);
+			\draw[thick] (A) -- (B) -- (C) -- (C1) -- (B1) -- (A1) -- cycle;
+			\draw[thick] (A1) -- (C1) (B) -- (B1);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi $x$ (cm) là cạnh đáy và $h$ (cm) là chiều cao của lăng trụ.\\
+		Khung đèn gồm $6$ cạnh đáy và $3$ cạnh bên nên $6x + 3h = 540 \Leftrightarrow h = 180 - 2x$ với $0 < x < 90$.\\
+		Thể tích của khối lăng trụ là
+		\[
+			V(x) = \dfrac{x^2\sqrt{3}}{4} \cdot (180 - 2x) = \dfrac{\sqrt{3}}{2}\left(90x^2 - x^3\right) \text{ (cm}^3\text{)}.
+		\]
+		Ta có $V'(x) = \dfrac{\sqrt{3}}{2}\left(180x - 3x^2\right)$; $V'(x) = 0 \Leftrightarrow x = 60$ (do $x > 0$).\\
+		Bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$x$/0.7, $V'(x)$/0.7, $V(x)$/2.1}
+				{$0$, $60$, $90$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$0$, +/$54000\sqrt{3}$, -/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy thể tích lớn nhất là $54000\sqrt{3} \approx 93531\text{ (cm}^3\text{)}$, tức là khoảng $93{,}5\text{ dm}^3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 10 (Mã 1220)]
+	Từ một miếng bìa hình tròn bán kính $30\text{ cm}$, bạn Lan cắt bỏ một hình quạt tròn rồi cuộn phần còn lại sao cho hai bán kính $OA$ và $OB$ trùng khít nhau để được một chiếc phễu hình nón (như hình vẽ).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			% Hình tròn đã cắt bỏ quạt AOB
+			\fill[gray!22] (0,0) -- (140:1.6) arc (140:400:1.6) -- cycle;
+			\draw (0,0) -- (140:1.6) arc (140:400:1.6) -- cycle;
+			\draw[dashed] (40:1.6) arc (40:140:1.6);
+			\fill (0,0) circle (1.2pt);
+			\node[above] at (0,0.08) {$O$};
+			\node[above left] at (140:1.6) {$A$};
+			\node[above right] at (40:1.6) {$B$};
+			% Mũi tên chuyển đổi
+			\draw[->] (2.2,0) -- (3.3,0);
+			% Hình nón úp ngược
+			\coordinate (O2) at (5.1,-1.4);
+			\draw (5.1,1.0) ellipse (1.2 and 0.32);
+			\draw (3.9,1.0) -- (O2) -- (6.3,1.0);
+			\fill (O2) circle (1.2pt);
+			\node[below] at (O2) {$O$};
+		\end{tikzpicture}
+	\end{center}
+	Thể tích lớn nhất của chiếc phễu là bao nhiêu lít? (Bỏ qua độ dày của bìa, làm tròn kết quả đến hàng phần mười.)
+	\shortans{10,9}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+				\coordinate (O) at (0,-1.4);
+				\coordinate (C) at (0,1.0);
+				\draw (C) ellipse (1.2 and 0.32);
+				\draw (-1.2,1.0) -- (O) -- (1.2,1.0);
+				\draw[dashed] (C) -- (O);
+				\draw (C) -- (1.2,1.0);
+				\fill (C) circle (1.3pt) (O) circle (1.3pt);
+				\node[below] at (O) {$O$};
+				\node[left] at (0,-0.2) {$h$};
+				\node[above] at (0.55,1.28) {$r$};
+				\node[below right] at (0.65,-0.2) {$30$};
+			\end{tikzpicture}
+		\end{center}
+		Phễu hình nón có đường sinh bằng bán kính của miếng bìa, tức là $30\text{ cm}$.\\
+		Gọi $h\ (\text{cm})$ là chiều cao và $r\ (\text{cm})$ là bán kính đáy của hình nón thì $r^2 = 900 - h^2$ với $0 < h < 30$.\\
+		Thể tích của phễu là $V(h) = \dfrac{1}{3}\pi r^2 h = \dfrac{\pi}{3}(900h - h^3)\ (\text{cm}^3)$.\\
+		Ta có $V'(h) = \dfrac{\pi}{3}(900 - 3h^2)$; $V'(h) = 0 \Leftrightarrow h = 10\sqrt{3}$ (do $h > 0$).
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$h$/0.7, $V'(h)$/0.7, $V(h)$/2.0}
+				{$0$, $10\sqrt{3}$, $30$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$0$, +/$2000\pi\sqrt{3}$, -/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy thể tích lớn nhất của phễu là $2000\pi\sqrt{3} \approx 10883\ (\text{cm}^3)$, tức là khoảng $10{,}9$ lít.
 	}
 \end{ex}
 
@@ -709,6 +1523,441 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 	}
 \end{ex}
 
+\begin{ex}%[2D1C5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 01 (Mã 1211)]
+	Bác Phát muốn làm một chiếc thùng hình trụ, thân thùng được làm từ một mảnh tôn hình tam giác đều $ABC$ có cạnh bằng $90\text{ cm}$. Bác cắt ra một tấm tôn hình chữ nhật $MNPQ$ (với $M, N$ thuộc cạnh $BC$; $P, Q$ lần lượt thuộc các cạnh $AC, AB$) rồi cuộn lại sao cho hai mép $MQ$ và $NP$ trùng khít nhau để tạo thành thân thùng hình trụ có chiều cao bằng $MQ$ (như hình vẽ).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\footnotesize]
+			% Tam giác đều ABC
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (4.4,0);
+			\coordinate (A) at (2.2,3.81);
+			\coordinate (M) at (0.75,0);
+			\coordinate (N) at (3.65,0);
+			\coordinate (Q) at (0.75,1.3);
+			\coordinate (P) at (3.65,1.3);
+			\fill[gray!30] (M) rectangle (P);
+			\draw[thick] (B) -- (C) -- (A) -- cycle;
+			\draw[thick] (M) rectangle (P);
+			\draw[thin] (A) -- (2.2,0);
+			\node[above] at (A) {$A$};
+			\node[below left] at (B) {$B$};
+			\node[below right] at (C) {$C$};
+			\node[below] at (M) {$M$};
+			\node[below] at (N) {$N$};
+			\node[left] at (Q) {$Q$};
+			\node[right] at (P) {$P$};
+			% Mũi tên sang hình trụ
+			\draw[->, thick] (4.9,1.0) -- (5.9,1.0);
+			% Hình trụ bên phải
+			\draw[thick] (6.5,0.4) -- (6.5,1.65);
+			\draw[thick] (7.5,0.4) -- (7.5,1.65);
+			\draw[thick, fill=gray!20] (7.0,1.65) ellipse (0.5 and 0.16);
+			\draw[thick] (6.5,0.4) arc (180:360:0.5 and 0.16);
+			\draw[dashed] (6.5,0.4) arc (180:0:0.5 and 0.16);
+		\end{tikzpicture}
+	\end{center}
+	Thể tích lớn nhất của chiếc thùng mà bác Phát có thể làm được bằng bao nhiêu centimét khối (\textit{làm tròn kết quả đến hàng đơn vị})?
+	\shortans{7443}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+				\coordinate (B) at (0,0);
+				\coordinate (C) at (4.6,0);
+				\coordinate (A) at (2.3,3.98);
+				\coordinate (M) at (0.85,0);
+				\coordinate (N) at (3.75,0);
+				\coordinate (Q) at (0.85,1.47);
+				\coordinate (P) at (3.75,1.47);
+				\fill[gray!15] (M) rectangle (P);
+				\draw[thick] (B) -- (C) -- (A) -- cycle;
+				\draw[thick] (M) rectangle (P);
+				% Ký hiệu góc vuông tại M và N
+				\draw (M) ++(0,0.22) -- ++(0.22,0) -- ++(0,-0.22);
+				\draw (N) ++(0,0.22) -- ++(-0.22,0) -- ++(0,-0.22);
+				% Ký hiệu góc 60 độ tại B
+				\draw (0.45,0) arc (0:60:0.45);
+				\node at (0.62,0.34) {\scriptsize $60^\circ$};
+				\node[above] at (A) {$A$};
+				\node[below left] at (B) {$B$};
+				\node[below right] at (C) {$C$};
+				\node[below] at (M) {$M$};
+				\node[below] at (N) {$N$};
+				\node[left] at (Q) {$Q$};
+				\node[right] at (P) {$P$};
+				\node[right] at (0.88,0.8) {$h$};
+				% Đường gióng kích thước
+				\draw[<->] (0,-0.55) -- (0.85,-0.55) node[midway, below]{$\dfrac{90-x}{2}$};
+				\draw[<->] (0.85,-0.55) -- (3.75,-0.55) node[midway, below]{$x$};
+			\end{tikzpicture}
+		\end{center}
+		Đặt $MN = x$ (cm), điều kiện $0 < x < 90$.\\
+		Do $MNPQ$ là hình chữ nhật và tam giác $ABC$ đều nên $BM = NC = \dfrac{90 - x}{2}$ (cm).\\
+		Tam giác $BMQ$ vuông tại $M$ có $\widehat{QBM} = 60^\circ$ nên chiều cao thùng là
+		\[h = MQ = BM \cdot \tan 60^\circ = \dfrac{\sqrt{3}(90 - x)}{2} \text{ (cm)}.\]
+		Cuộn tấm tôn cho $MQ$ trùng $NP$ thì chu vi đáy của hình trụ bằng $MN = x$, nên bán kính đáy là $r = \dfrac{x}{2\pi}$.\\
+		Thể tích chiếc thùng là
+		\[V(x) = \pi r^2 h = \pi \cdot \dfrac{x^2}{4\pi^2} \cdot \dfrac{\sqrt{3}(90 - x)}{2} = \dfrac{\sqrt{3}}{8\pi}\left(90x^2 - x^3\right), \quad 0 < x < 90.\]
+		Ta có $V'(x) = \dfrac{\sqrt{3}}{8\pi}\left(180x - 3x^2\right) = \dfrac{3\sqrt{3}}{8\pi}x(60 - x)$, suy ra $V'(x) = 0 \Leftrightarrow x = 60$ (loại $x = 0 \notin (0;90)$).\\
+		Ta có $V(60) = \dfrac{\sqrt{3}}{8\pi} \cdot 3600 \cdot 30 = \dfrac{13500\sqrt{3}}{\pi}$.\\
+		Bảng biến thiên của hàm số $V(x)$ trên $(0;90)$:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.0, deltacl=0.5]
+				{$x$/0.7, $V'(x)$/0.7, $V(x)$/2.4}
+				{$0$, $60$, $90$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$0$, +/$\dfrac{13500\sqrt{3}}{\pi}$, -/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, thể tích lớn nhất của thùng là $V(60) = \dfrac{13500\sqrt{3}}{\pi} \approx 7442{,}9\text{ cm}^3$.\\
+		Vậy thể tích lớn nhất của chiếc thùng làm tròn đến hàng đơn vị là $7443\text{ cm}^3$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 02 (Mã 1212)]
+	Một bể chứa dầu được thiết kế với hai đầu là hai nửa hình cầu có bán kính $r\text{ (m)}$ và phần thân ở giữa là một hình trụ có bán kính đáy $r\text{ (m)}$ và chiều cao $h\text{ (m)}$ (tham khảo hình vẽ dưới đây). Toàn bộ bể chứa được yêu cầu có thể tích là $9\pi\text{ (m}^3\text{)}$ và để đảm bảo tính ổn định trong quá trình vận chuyển, chiều cao $h$ của phần hình trụ phải thỏa mãn điều kiện $h \ge 2\text{ (m)}$. Chi phí để làm bể phụ thuộc vào diện tích toàn bộ bề mặt ngoài của bể (bao gồm mặt xung quanh của phần hình trụ và bề mặt của hai nửa hình cầu). Bán kính $r\text{ (m)}$ để chi phí làm bể là nhỏ nhất bằng bao nhiêu? (Viết kết quả ở dạng số thập phân)
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			% Phần thân hình trụ
+			\draw[thick] (-1.6,1.1) -- (1.6,1.1);
+			\draw[thick] (-1.6,-1.1) -- (1.6,-1.1);
+			% Hai nửa hình cầu hai đầu
+			\draw[thick] (-1.6,1.1) arc (90:270:1.1);
+			\draw[thick] (1.6,1.1) arc (90:-90:1.1);
+			% Hai đáy hình trụ (elip)
+			\draw[dashed] (-1.6,1.1) arc (90:270:0.32 and 1.1);
+			\draw (-1.6,1.1) arc (90:-90:0.32 and 1.1);
+			\draw[dashed] (1.6,1.1) arc (90:-90:0.32 and 1.1);
+			\draw (1.6,1.1) arc (90:270:0.32 and 1.1);
+			% Mũi tên bán kính r
+			\draw[dashed, <->] (1.6,0) -- (1.6,1.1) node[midway, right]{$r$};
+			% Nhãn Bể dầu
+			\node at (0,0.2) {Bể dầu};
+			% Mũi tên chiều cao h
+			\draw[<->] (-1.6,-1.5) -- (1.6,-1.5) node[midway, below]{$h$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{1,5}
+	\loigiai{
+		Thể tích của bể là $V = \dfrac{4}{3}\pi r^3 + \pi r^2 h\text{ (m}^3\text{)}$.\\
+		Vì $V = 9\pi$ nên $\dfrac{4}{3}\pi r^3 + \pi r^2 h = 9\pi \Leftrightarrow h = \dfrac{9}{r^2} - \dfrac{4}{3}r$.\\
+		Vì $h \ge 2$, $r > 0$ và $2r^2 + 6r + 9 > 0$ nên
+		\[\dfrac{9}{r^2} - \dfrac{4}{3}r \ge 2 \Leftrightarrow 4r^3 + 6r^2 - 27 \le 0 \Leftrightarrow (2r - 3)(2r^2 + 6r + 9) \le 0 \Leftrightarrow 0 < r \le 1{,}5.\]
+		Diện tích bề mặt ngoài của bể (đơn vị: $\text{m}^2$) là
+		\[S(r) = 4\pi r^2 + 2\pi r h = 4\pi r^2 + 2\pi r\left(\dfrac{9}{r^2} - \dfrac{4}{3}r\right) = \dfrac{4}{3}\pi r^2 + \dfrac{18\pi}{r}.\]
+		Ta có $S'(r) = \dfrac{8}{3}\pi r - \dfrac{18\pi}{r^2} = \dfrac{2\pi(4r^3 - 27)}{3r^2}$.\\
+		Với mọi $r \in (0;1{,}5]$, ta có $4r^3 \le 13{,}5 < 27$ nên $S'(r) < 0$.\\
+		Ta có bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=4.2, deltacl=0.5]
+				{$r$/0.7, $S'(r)$/0.7, $S(r)$/2}
+				{$0$, $1{,}5$}
+				\tkzTabLine{,-,}
+				\tkzTabVar{+/$+\infty$, -/$15\pi$}
+			\end{tikzpicture}
+		\end{center}
+		Căn cứ vào bảng biến thiên, $S(r)$ nhỏ nhất khi $r = 1{,}5$.\\
+		Vậy bán kính cần tìm là $r = 1{,}5\text{ m}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 04 (Mã 1214)]
+	Cho một hình chữ nhật có hai điểm nằm trên đồ thị hàm số $y = \dfrac{1}{4}x^2$ và hai điểm còn lại nằm trên đồ thị hàm số $y = 5 - x^2$ trên khoảng $(-2;2)$ như hình vẽ bên. Hình chữ nhật đó có diện tích lớn nhất là bao nhiêu (kết quả làm tròn đến hàng phần mười)?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-4.6,0) -- (4.6,0) node[below right]{$x$};
+			\draw[->] (0,-1.4) -- (0,6.2) node[above left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			% Hình chữ nhật nội tiếp tại t = 1.15
+			\fill[gray!30] (-1.15,0.3306) rectangle (1.15,3.6775);
+			\draw[semithick] (-1.15,0.3306) rectangle (1.15,3.6775);
+			% Parabol y = (1/4)x^2
+			\draw[thick, smooth, samples=100, domain=-4.4:4.4] plot (\x, {0.25*(\x)^2});
+			% Parabol y = 5 - x^2
+			\draw[thick, smooth, samples=100, domain=-2.45:2.45] plot (\x, {5 - (\x)^2});
+			% Các đỉnh hình chữ nhật
+			\fill (-1.15,0.3306) circle (1.6pt) (1.15,0.3306) circle (1.6pt)
+			      (-1.15,3.6775) circle (1.6pt) (1.15,3.6775) circle (1.6pt);
+		\end{tikzpicture}
+	\end{center}
+	\shortans{7,7}
+	\loigiai{
+		Do tính đối xứng của hai đồ thị hàm số $y = \dfrac{1}{4}x^2$ và $y = 5 - x^2$ qua trục tung $Oy$, hình chữ nhật có các cạnh song song với các trục tọa độ.\\
+		Gọi tọa độ hai đỉnh phía trên thuộc đồ thị $y = 5 - x^2$ là $A(-t; 5-t^2)$, $B(t; 5-t^2)$ và hai đỉnh phía dưới thuộc đồ thị $y = \dfrac{1}{4}x^2$ là $D\!\left(-t; \dfrac{1}{4}t^2\right)$, $C\!\left(t; \dfrac{1}{4}t^2\right)$ với $t \in (0;2)$.\\
+		Khi đó, độ dài các cạnh của hình chữ nhật là $AB = 2t$ và $BC = (5 - t^2) - \dfrac{1}{4}t^2 = 5 - \dfrac{5}{4}t^2$.\\
+		Diện tích của hình chữ nhật là hàm số:
+		$$S(t) = AB\cdot BC = 2t\left(5 - \dfrac{5}{4}t^2\right) = 10t - \dfrac{5}{2}t^3 \quad \text{với } t \in (0;2).$$
+		Đạo hàm: $S'(t) = 10 - \dfrac{15}{2}t^2$.\\
+		Xét phương trình $S'(t) = 0 \Leftrightarrow 10 - \dfrac{15}{2}t^2 = 0 \Leftrightarrow t^2 = \dfrac{4}{3} \Rightarrow t = \dfrac{2\sqrt{3}}{3} \in (0;2)$ (do $t > 0$).\\
+		Bảng biến thiên của hàm số $S(t)$ trên khoảng $(0;2)$:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.8, deltacl=0.5]
+				{$t$/1.0, $S'(t)$/0.7, $S(t)$/2.2}
+				{$0$, $\dfrac{2\sqrt{3}}{3}$, $2$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$0$, +/$\dfrac{40\sqrt{3}}{9}$, -/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Căn cứ vào bảng biến thiên, diện tích lớn nhất của hình chữ nhật là
+		$$S_{\max} = S\!\left(\dfrac{2\sqrt{3}}{3}\right) = \dfrac{40\sqrt{3}}{9} \approx 7{,}698.$$
+		Làm tròn đến hàng phần mười, diện tích lớn nhất của hình chữ nhật xấp xỉ $7{,}7$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	\immini{
+		Trong một phòng triển lãm, một bức tranh cao $2\text{ m}$ được treo thẳng đứng trên tường, mép dưới của bức tranh cách sàn nhà $3{,}2\text{ m}$. Một người có mắt cách sàn nhà $1{,}6\text{ m}$ đứng trước bức tranh. Góc nhìn bức tranh của người đó là góc $\widehat{AMB}$, trong đó $M$ là vị trí mắt, $A$ và $B$ lần lượt là điểm thấp nhất và điểm cao nhất của bức tranh (như hình vẽ). Người đó cần đứng cách bức tường bao nhiêu mét để góc nhìn bức tranh là lớn nhất?
+		\shortans{2,4}
+	}{
+		\begin{tikzpicture}[scale=0.68, >=stealth, font=\footnotesize]
+			% Sàn nhà và tường
+			\draw (-1.0,0) -- (4.2,0);
+			\draw (3.2,0) -- (3.2,5.6);
+			% Bức tranh AB
+			\draw[line width=2.2pt] (3.2,3.2) -- (3.2,5.2);
+			\node[below left] at (3.2,3.2) {$A$};
+			\node[above left] at (3.2,5.2) {$B$};
+			% Mắt người M
+			\draw (0,0) -- (0,1.6);
+			\fill (0,1.6) circle (1.6pt) node[above left]{$M$};
+			\node[left] at (0,0.8) {$1{,}6\text{ m}$};
+			% Tia nhìn
+			\draw (0,1.6) -- (3.2,3.2);
+			\draw (0,1.6) -- (3.2,5.2);
+			\draw (0,1.6) ++(26.57:0.65) arc (26.57:48.37:0.65);
+			% Kích thước
+			\node[right] at (3.3,4.2) {$2\text{ m}$};
+			\draw[<->] (3.6,0) -- (3.6,3.2) node[midway, right]{$3{,}2\text{ m}$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.72, font=\footnotesize]
+				\coordinate (M) at (0,0);
+				\coordinate (H) at (3.4,0);
+				\coordinate (A) at (3.4,1.6);
+				\coordinate (B) at (3.4,3.6);
+				\draw[dashed] (M) -- (H) -- (A);
+				\draw[line width=2.0pt] (A) -- (B);
+				\draw (M) -- (A) (M) -- (B);
+				\draw (3.18,0) -- (3.18,0.22) -- (3.4,0.22);
+				\fill (M) circle (1.5pt) node[left]{$M$};
+				\fill (H) circle (1.5pt) node[right]{$H$};
+				\fill (A) circle (1.5pt) node[right]{$A$};
+				\fill (B) circle (1.5pt) node[right]{$B$};
+				\node[below] at (1.7,0) {$x$};
+				\node[right] at (3.45,0.8) {$1{,}6$};
+				\node[right] at (3.45,2.6) {$2$};
+			\end{tikzpicture}
+		\end{center}
+		Gọi $H$ là hình chiếu vuông góc của $M$ trên tường và $x = MH$ ($\text{m}$) là khoảng cách từ người đó đến tường ($x > 0$).\\
+		Ta có $HA = 3{,}2 - 1{,}6 = 1{,}6$ và $HB = 1{,}6 + 2 = 3{,}6$ nên $\tan\widehat{HMA} = \dfrac{1{,}6}{x}$, $\tan\widehat{HMB} = \dfrac{3{,}6}{x}$.\\
+		Do đó
+		\[\tan\widehat{AMB} = \tan\left(\widehat{HMB} - \widehat{HMA}\right) = \dfrac{\dfrac{3{,}6}{x} - \dfrac{1{,}6}{x}}{1 + \dfrac{3{,}6}{x} \cdot \dfrac{1{,}6}{x}} = \dfrac{2x}{x^2 + 5{,}76}.\]
+		Vì $0^\circ < \widehat{AMB} < 90^\circ$ nên góc $\widehat{AMB}$ lớn nhất khi $\tan\widehat{AMB}$ lớn nhất.\\
+		Xét hàm số $f(x) = \dfrac{2x}{x^2 + 5{,}76}$ trên khoảng $(0;+\infty)$, ta có
+		\[f'(x) = \dfrac{2(5{,}76 - x^2)}{(x^2 + 5{,}76)^2}; \quad f'(x) = 0 \Leftrightarrow x = 2{,}4.\]
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=3.0, deltacl=0.5]
+				{$x$/0.7, $f'(x)$/0.7, $f(x)$/2.1}
+				{$0$, $2{,}4$, $+\infty$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$0$, +/$\dfrac{5}{12}$, -/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy người đó cần đứng cách bức tường $2{,}4\text{ m}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 06 (Mã 1216)]
+	Một bức tường cao $3\text{ m}$ nằm song song với tòa nhà và cách tòa nhà $3\text{ m}$. Người ta muốn chế tạo một chiếc thang bắc từ mặt đất bên ngoài bức tường, gác qua bức tường và chạm vào tòa nhà (xem hình vẽ). Chiều dài tối thiểu của thang là $a\sqrt{2}\text{ m}$. Hỏi $a$ bằng bao nhiêu?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+			% Tòa nhà
+			\draw[fill=gray!20, thick] (4.5,0) rectangle (6.2,4.3);
+			\node[above] at (5.35,4.3) {Tòa nhà};
+			% Mặt đất
+			\draw[thick] (0,0) -- (6.2,0);
+			% Bức tường cao 3m cách tòa nhà 3m
+			\draw[thick] (2.8,0) -- (2.8,1.7);
+			\node[left] at (2.75,0.85) {$3\text{ m}$};
+			\node[above] at (3.65,0.05) {$3\text{ m}$};
+			% Chiếc thang
+			\draw[thick] (0,0) -- (4.5,2.732);
+		\end{tikzpicture}
+	\end{center}
+	\shortans{6}
+	\loigiai{
+		Gọi góc nghiêng của chiếc thang so với mặt đất là $\alpha$ với $0 < \alpha < \dfrac{\pi}{2}$.\\
+		Chiếc thang được chia làm hai phần bởi đỉnh của bức tường:
+		\begin{itemize}
+			\item Đoạn từ chân thang trên mặt đất đến đỉnh tường có độ dài là $L_1 = \dfrac{3}{\sin\alpha}\text{ (m)}$.
+			\item Đoạn từ đỉnh tường đến điểm chạm vào tòa nhà có độ dài là $L_2 = \dfrac{3}{\cos\alpha}\text{ (m)}$.
+		\end{itemize}
+		Tổng chiều dài của chiếc thang là:
+		\[
+			L(\alpha) = L_1 + L_2 = \dfrac{3}{\sin\alpha} + \dfrac{3}{\cos\alpha}\text{ (m)}.
+		\]
+		Xét hàm số $L(\alpha) = \dfrac{3}{\sin\alpha} + \dfrac{3}{\cos\alpha}$ với $\alpha \in \left(0;\dfrac{\pi}{2}\right)$:\\
+		Đạo hàm:
+		\[
+			L'(\alpha) = -\dfrac{3\cos\alpha}{\sin^2\alpha} + \dfrac{3\sin\alpha}{\cos^2\alpha} = \dfrac{3(\sin^3\alpha - \cos^3\alpha)}{\sin^2\alpha\cos^2\alpha}.
+		\]
+		Cho $L'(\alpha) = 0 \Leftrightarrow \sin^3\alpha - \cos^3\alpha = 0 \Leftrightarrow \tan\alpha = 1 \Leftrightarrow \alpha = \dfrac{\pi}{4}$.\\
+		Bảng biến thiên của hàm số $L(\alpha)$ trên khoảng $\left(0;\dfrac{\pi}{2}\right)$:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$\alpha$/0.9, $L'(\alpha)$/0.7, $L(\alpha)$/2.0}
+				{$0$, $\dfrac{\pi}{4}$, $\dfrac{\pi}{2}$}
+				\tkzTabLine{d,-,0,+,d}
+				\tkzTabVar{D+/$+\infty$, -/$6\sqrt{2}$, +D/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Căn cứ vào bảng biến thiên, chiều dài nhỏ nhất của chiếc thang đạt được khi $\alpha = \dfrac{\pi}{4}$ là:
+		\[
+			L_{\min} = L\left(\dfrac{\pi}{4}\right) = \dfrac{3}{\sin\dfrac{\pi}{4}} + \dfrac{3}{\cos\dfrac{\pi}{4}} = 3\sqrt{2} + 3\sqrt{2} = 6\sqrt{2}\text{ (m)}.
+		\]
+		Theo giả thiết, chiều dài tối thiểu của thang là $a\sqrt{2}\text{ m}$, suy ra $a = 6$.\\
+		Vậy $a = 6$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Một thanh dầm hình hộp chữ nhật được cắt từ một khúc gỗ hình trụ có bán kính đáy bằng $19\text{ cm}$ sao cho thanh dầm có diện tích mặt cắt ngang lớn nhất, tức là thanh dầm có mặt cắt ngang là hình vuông. Sau khi cắt thanh dầm đó, người ta lại cắt bốn tấm ván hình hộp chữ nhật từ bốn phần còn lại của khúc gỗ (tham khảo hình vẽ dưới đây). Xác định diện tích phần gỗ bỏ đi của mặt cắt ngang khúc gỗ hình trụ khi diện tích mặt cắt ngang của mỗi tấm ván đạt tối đa (theo đơn vị $\text{cm}^2$ và kết quả làm tròn đến hàng đơn vị).
+	\begin{center}
+		\begin{tikzpicture}[scale=1.1]
+			\def\R{1.8}
+			\pgfmathsetmacro{\a}{\R*0.7071}
+			% Optimal plank: cos(theta) = (sqrt(2)+sqrt(34))/8 ~ 0.9056, sin(theta) ~ 0.4241
+			\pgfmathsetmacro{\px}{\R*0.9056}
+			\pgfmathsetmacro{\py}{\R*0.4241}
+			\draw[thick] (0,0) circle (\R);
+			% Hình vuông nội tiếp (thanh dầm)
+			\filldraw[fill=gray!65, draw=black, thick] (-\a,-\a) rectangle (\a,\a);
+			% 4 tấm ván hình chữ nhật ở 4 hình viên phân
+			\filldraw[fill=gray!25, draw=black, semithick] (\a,-\py) rectangle (\px,\py);
+			\filldraw[fill=gray!25, draw=black, semithick] (-\px,-\py) rectangle (-\a,\py);
+			\filldraw[fill=gray!25, draw=black, semithick] (-\py,\a) rectangle (\py,\px);
+			\filldraw[fill=gray!25, draw=black, semithick] (-\py,-\px) rectangle (\py,-\a);
+		\end{tikzpicture}
+	\end{center}
+	\shortans{169}
+	\loigiai{
+		Mặt cắt ngang của khúc gỗ là hình tròn bán kính $R = 19$ ($\text{cm}$).\\
+		Thanh dầm có diện tích lớn nhất nên mặt cắt ngang là hình vuông nội tiếp đường tròn.\\
+		Diện tích mặt cắt của thanh dầm là $S_1 = 2R^2 = 2 \cdot 19^2 = 722$ ($\text{cm}^2$).\\
+		Phần dư ra gồm $4$ hình viên phân bằng nhau. Xét một hình viên phân giới hạn bởi dây cung và cung tròn.\\
+		Chọn hệ trục tọa độ sao cho đường tròn là $x^2 + y^2 = R^2$. Hình chữ nhật (mặt cắt tấm ván) nằm ở nửa mặt phẳng $x > 0$ có một cạnh thuộc đường thẳng $x = \dfrac{R\sqrt{2}}{2}$.\\
+		Gọi kích thước của hình chữ nhật là chiều rộng (theo trục $Ox$) và chiều cao $2y$, với một đỉnh là $(x;y)$ thuộc đường tròn. Diện tích một hình chữ nhật là
+		\[
+			S(y) = 2y\left(\sqrt{R^2 - y^2} - \dfrac{R\sqrt{2}}{2}\right) \quad \text{với } 0 < y < \dfrac{R\sqrt{2}}{2}.
+		\]
+		Đặt $y = R\sin\theta$ với $0 < \theta < \dfrac{\pi}{4}$. Khi đó
+		\[
+			S(\theta) = 2R\sin\theta\left(R\cos\theta - \dfrac{R\sqrt{2}}{2}\right) = R^2\left(2\sin\theta\cos\theta - \sqrt{2}\sin\theta\right) = R^2\left(\sin 2\theta - \sqrt{2}\sin\theta\right).
+		\]
+		Đạo hàm $S'(\theta) = R^2\left(2\cos 2\theta - \sqrt{2}\cos\theta\right) = R^2\left(4\cos^2\theta - \sqrt{2}\cos\theta - 2\right)$.\\
+		Trên khoảng $\left(0;\dfrac{\pi}{4}\right)$, cho $S'(\theta) = 0 \Leftrightarrow 4\cos^2\theta - \sqrt{2}\cos\theta - 2 = 0 \Leftrightarrow \cos\theta = \dfrac{\sqrt{2} + \sqrt{34}}{8}$.\\
+		Gọi $\theta_0 \in \left(0;\dfrac{\pi}{4}\right)$ là góc thỏa mãn $\cos\theta_0 = \dfrac{\sqrt{2} + \sqrt{34}}{8}$.\\
+		Bảng biến thiên của hàm số $S(\theta)$ trên khoảng $\left(0;\dfrac{\pi}{4}\right)$:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.0, deltacl=0.5]
+				{$\theta$/0.8, $S'(\theta)$/0.7, $S(\theta)$/2.0}
+				{$0$, $\theta_0$, $\frac{\pi}{4}$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$0$, +/$S(\theta_0)$, -/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Căn cứ vào bảng biến thiên, hàm số $S(\theta)$ đạt giá trị lớn nhất tại $\theta = \theta_0$.\\
+		Khi đó, $\cos\theta_0 = \dfrac{\sqrt{2} + \sqrt{34}}{8} \Rightarrow \sin^2\theta_0 = 1 - \cos^2\theta_0 = \dfrac{7 - \sqrt{17}}{16} \Rightarrow \sin\theta_0 = \dfrac{\sqrt{7 - \sqrt{17}}}{4}$.\\
+		Diện tích lớn nhất của $4$ tấm ván là
+		\[
+			S_2 = 4S(\theta_0) = 4R^2\left(2\cos\theta_0\sin\theta_0 - \sqrt{2}\sin\theta_0\right) = 8R^2\sin\theta_0\left(\cos\theta_0 - \dfrac{\sqrt{2}}{2}\right).
+		\]
+		Thay $\cos\theta_0$ và $\sin\theta_0$ vào, ta tính được $S_2 \approx 243{,}13$ ($\text{cm}^2$).\\
+		Diện tích phần gỗ bỏ đi là $S_3 = \pi R^2 - S_1 - S_2 \approx 361\pi - 722 - 243{,}13 \approx 168{,}98$ ($\text{cm}^2$).\\
+		Làm tròn đến hàng đơn vị, diện tích phần gỗ bỏ đi là $169$ ($\text{cm}^2$).
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 08 (Mã 1218)]
+	\immini{
+		Từ một tấm bìa mỏng hình vuông cạnh $6\text{ dm}$, bạn Hoa cắt bỏ bốn tam giác cân bằng nhau có cạnh đáy là cạnh của hình vuông ban đầu và đỉnh là đỉnh của một hình vuông nhỏ phía trong rồi gập lên, ghép lại tạo thành một khối chóp tứ giác đều (như hình vẽ). Thể tích của khối chóp có giá trị lớn nhất bằng bao nhiêu đềximét khối? (Làm tròn kết quả đến hàng phần mười.)
+		\shortans{7,3}
+	}{
+		\begin{tikzpicture}[scale=0.58, font=\footnotesize]
+			\coordinate (A) at (-3,-3);
+			\coordinate (B) at (3,-3);
+			\coordinate (C) at (3,3);
+			\coordinate (D) at (-3,3);
+			\coordinate (P) at (0,1.3);
+			\coordinate (Q) at (1.3,0);
+			\coordinate (R) at (0,-1.3);
+			\coordinate (S) at (-1.3,0);
+			\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+			\draw[thick] (P) -- (Q) -- (R) -- (S) -- cycle;
+			\draw[thick] (D) -- (P) -- (C) -- (Q) -- (B) -- (R) -- (A) -- (S) -- (D);
+			\node[above] at (0,3) {$6\text{ dm}$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi $O$ là tâm tấm bìa và $x$ (dm) là khoảng cách từ $O$ đến mỗi đỉnh của hình vuông nhỏ, $0 < x < 3$.\\
+		Hình vuông nhỏ là đáy của khối chóp, có đường chéo bằng $2x$ nên có diện tích $\dfrac{(2x)^2}{2} = 2x^2$.\\
+		Mỗi đỉnh của hình vuông nhỏ nằm trên đoạn nối $O$ với trung điểm một cạnh của tấm bìa và cách trung điểm đó $3 - x$, nên cạnh bên $l$ của khối chóp thỏa mãn $l^2 = 3^2 + (3 - x)^2 = x^2 - 6x + 18$.\\
+		Nửa đường chéo đáy bằng $x$ nên chiều cao khối chóp là $h = \sqrt{l^2 - x^2} = \sqrt{18 - 6x}$.\\
+		Thể tích khối chóp (đơn vị: $\text{dm}^3$) là
+		\[
+			V(x) = \dfrac{1}{3} \cdot 2x^2 \cdot \sqrt{18 - 6x} = \dfrac{2}{3}x^2\sqrt{18 - 6x}.
+		\]
+		Xét $f(x) = V^2(x) = \dfrac{8}{3}\left(3x^4 - x^5\right)$ trên khoảng $(0;3)$, ta có $f'(x) = \dfrac{8}{3}x^3(12 - 5x)$, $f'(x) = 0 \Leftrightarrow x = 2{,}4$.\\
+		Vì $f'(x) > 0$ trên khoảng $(0; 2{,}4)$ và $f'(x) < 0$ trên khoảng $(2{,}4; 3)$ nên $V$ lớn nhất khi $x = 2{,}4$.\\
+		Vậy $V_{\max} = V(2{,}4) = \dfrac{2}{3} \cdot (2{,}4)^2 \cdot \sqrt{3{,}6} \approx 7{,}3\text{ (dm}^3\text{)}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 09 (Mã 1219)]
+	\immini{
+		Trên bản đồ quy hoạch với hệ trục tọa độ $Oxy$ (đơn vị trên mỗi trục là kilômét), một đoạn bờ sông có dạng một phần của parabol $y = x^2$. Một nhà máy đặt tại điểm $A(3;0)$. Người ta muốn làm một đường ống dẫn nước thẳng nối nhà máy với một điểm $M$ trên bờ sông (như hình vẽ). Độ dài ngắn nhất của đường ống là bao nhiêu kilômét? (Làm tròn kết quả đến hàng phần trăm.)
+		\shortans{2,24}
+	}{
+		\begin{tikzpicture}[scale=0.68, >=stealth, font=\footnotesize]
+			\draw[->] (-1.9,0) -- (4.2,0) node[below]{$x$};
+			\draw[->] (0,-0.6) -- (0,3.8) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=80, domain=-1.55:1.75] plot (\x, {\x*\x});
+			\node[left] at (-1.45,2.2) {$y = x^2$};
+			\coordinate (M) at (1.35,1.8225);
+			\coordinate (A) at (3,0);
+			\draw[dashed] (M) -- (A);
+			\fill (M) circle (1.6pt) node[right]{$M$};
+			\fill (A) circle (1.6pt) node[below]{$A$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi $M(x; x^2)$ là điểm nối ống trên bờ sông. Ta có
+		\[AM^2 = (x - 3)^2 + (x^2)^2 = x^4 + x^2 - 6x + 9.\]
+		Độ dài $AM$ nhỏ nhất khi $AM^2$ nhỏ nhất. Xét hàm số $f(x) = x^4 + x^2 - 6x + 9$ trên $\mathbb{R}$, ta có
+		\[f'(x) = 4x^3 + 2x - 6 = 2(x - 1)(2x^2 + 2x + 3).\]
+		Vì $2x^2 + 2x + 3 > 0$ với mọi $x$ nên $f'(x) = 0 \Leftrightarrow x = 1$.
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.8, deltacl=0.5]
+				{$x$/0.7, $f'(x)$/0.7, $f(x)$/2.0}
+				{$-\infty$, $1$, $+\infty$}
+				\tkzTabLine{,-,0,+,}
+				\tkzTabVar{+/$+\infty$, -/$5$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Suy ra $AM^2$ nhỏ nhất bằng $5$ khi $M(1;1)$.\\
+		Vậy độ dài ngắn nhất của đường ống là $\sqrt{5} \approx 2{,}24$ (km).
+	}
+\end{ex}
+
 \begin{ex}%[2D1C5-2][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Một khung kim loại có dạng tứ diện $ABCD$ với $AB = CD = 40\text{ cm}$, $AC = BD = 50\text{ cm}$ và $AD = BC = 60\text{ cm}$. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $MA, MB, MC, MD$ để gia cố khung. Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?
 	\shortans{124}
@@ -841,6 +2090,39 @@ Khi loại thuốc $A$ được tiêm vào bệnh nhân, nồng độ $\text{mg/
 	}
 \end{ex}
 
+\begin{ex}%[2D1V5-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 07 (Mã 1217)]
+	Một xe điện giao hàng đi quãng đường bằng phẳng dài $120\text{ km}$ với vận tốc không đổi $v$ ($\text{km/h}$). Công suất tiêu thụ điện khi xe chạy ở vận tốc này được mô hình hóa bởi hàm số $P(v) = 12 + \dfrac{v^2}{300}$ ($\text{kW}$). Bỏ qua điện năng lúc khởi hành và dừng xe. Để điện năng tiêu thụ trên cả quãng đường là nhỏ nhất, xe cần chạy với vận tốc bao nhiêu kilômét trên giờ? (Biết công thức tính điện năng tiêu thụ ($\text{kWh}$) là: $\text{điện năng} = \text{công suất tiêu thụ điện} \times \text{thời gian}$).
+	\shortans{60}
+	\loigiai{
+		Thời gian để xe điện đi hết quãng đường $120\text{ km}$ với vận tốc $v$ ($\text{km/h}$) ($v > 0$) là
+		\[
+			t = \dfrac{120}{v}\ (\text{h}).
+		\]
+		Điện năng tiêu thụ trên cả quãng đường là
+		\[
+			E(v) = P(v) \cdot t = \left(12 + \dfrac{v^2}{300}\right) \cdot \dfrac{120}{v} = \dfrac{1440}{v} + \dfrac{2}{5}v\ (\text{kWh}).
+		\]
+		Xét hàm số $E(v) = \dfrac{1440}{v} + \dfrac{2}{5}v$ với $v > 0$.\\
+		Ta có đạo hàm
+		\[
+			E'(v) = -\dfrac{1440}{v^2} + \dfrac{2}{5} = \dfrac{2v^2 - 7200}{5v^2}.
+		\]
+		Cho $E'(v) = 0 \Leftrightarrow 2v^2 - 7200 = 0 \Leftrightarrow v^2 = 3600 \Leftrightarrow v = 60$ (do $v > 0$).\\
+		Bảng biến thiên của hàm số $E(v)$ trên $(0;+\infty)$ như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.0, deltacl=0.5]
+				{$v$/0.7, $E'(v)$/0.7, $E(v)$/2.0}
+				{$0$, $60$, $+\infty$}
+				\tkzTabLine{d,-,0,+,}
+				\tkzTabVar{D+/$+\infty$, -/$48$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Căn cứ bảng biến thiên, điện năng tiêu thụ nhỏ nhất bằng $48$ ($\text{kWh}$) khi xe chạy với vận tốc $v = 60$ ($\text{km/h}$).\\
+		Vậy vận tốc xe cần chạy để điện năng tiêu thụ nhỏ nhất là $60\text{ km/h}$.
+	}
+\end{ex}
+
 \begin{ex}%[2D1V5-3][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101]
 	Tại một cảng biển, trong khoảng thời gian từ $0$ giờ đến $12$ giờ của một ngày, độ cao mực nước (tính bằng mét) so với mực nước chuẩn được mô hình hóa bởi hàm số
 	$$h(t) = -\dfrac{t^3}{432} + \dfrac{t^2}{24} + \dfrac{1}{2}, \quad 0 \le t \le 12,$$
@@ -883,5 +2165,48 @@ Khi loại thuốc $A$ được tiêm vào bệnh nhân, nồng độ $\text{mg/
 		Vận tốc của vật là $v(t) = s'(t) = -3t^2 + 18t + 12$.\\
 		Ta có $v'(t) = -6t + 18 = 0 \Leftrightarrow t = 3 \in [0;6]$.\\
 		Vận tốc lớn nhất là $v(3) = -27 + 54 + 12 = 39\text{ m/s}$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 03 (Mã 1213)]
+	Một hồ nước hình bán nguyệt có đường kính $AB = 200\text{ m}$. Một người chèo thuyền theo một đường thẳng với vận tốc $3\text{ km/h}$ từ vị trí $A$ đến vị trí $C$ bất kì trên cung $AB$. Tại vị trí $C$, người đó nghỉ $5$ phút rồi tiếp tục chạy bộ dọc theo cung nhỏ $CB$ đến $B$, sau đó chạy theo đường thẳng $BA$ để quay về $A$ với vận tốc $6\text{ km/h}$ (tham khảo hình vẽ). Thời gian nhiều nhất để người đó về đến vị trí $A$ bằng bao nhiêu phút? (Làm tròn kết quả đến hàng phần chục)
+	\begin{center}
+		\begin{tikzpicture}[scale=1.1, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			\coordinate (A) at (-2,0);
+			\coordinate (B) at (2,0);
+			\coordinate (C) at (60:2);
+			\draw[thick] (B) arc (0:180:2);
+			\draw[thick, ->] (A) -- (C);
+			\draw[thick, ->] (C) arc (60:0:2);
+			\draw[thick, ->] (B) -- (A);
+			\node[below left] at (A) {$A$};
+			\node[below right] at (B) {$B$};
+			\node[above right] at (C) {$C$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{11,5}
+	\loigiai{
+		Đổi $3\text{ km/h} = 50\text{ m/phút}$ và $6\text{ km/h} = 100\text{ m/phút}$. Bán kính của hồ nước là $R = \dfrac{AB}{2} = 100\text{ m}$.\\
+		Gọi $\alpha = \widehat{CAB}$ (tính theo radian) với $0 \le \alpha \le \dfrac{\pi}{2}$.\\
+		Tam giác $ABC$ nội tiếp nửa đường tròn đường kính $AB$ nên vuông tại $C$, suy ra $AC = AB\cos\alpha = 200\cos\alpha\text{ m}$. Thời gian chèo thuyền từ $A$ đến $C$ là $\dfrac{200\cos\alpha}{50} = 4\cos\alpha\text{ phút}$.\\
+		Góc ở tâm chắn cung nhỏ $CB$ là $\widehat{COB} = 2\widehat{CAB} = 2\alpha$ nên cung nhỏ $CB$ có độ dài $R\cdot 2\alpha = 200\alpha\text{ m}$.\\
+		Thời gian chạy dọc theo cung $CB$ là $\dfrac{200\alpha}{100} = 2\alpha\text{ phút}$.\\
+		Thời gian chạy từ $B$ về $A$ là $\dfrac{200}{100} = 2\text{ phút}$.\\
+		Tính cả $5$ phút nghỉ tại $C$, tổng thời gian (tính theo phút) là
+		\[
+			T(\alpha) = 4\cos\alpha + 5 + 2\alpha + 2 = 4\cos\alpha + 2\alpha + 7,\quad \alpha \in \left[0; \dfrac{\pi}{2}\right].
+		\]
+		Ta có $T'(\alpha) = -4\sin\alpha + 2$, suy ra $T'(\alpha) = 0 \Leftrightarrow \sin\alpha = \dfrac{1}{2} \Leftrightarrow \alpha = \dfrac{\pi}{6}$ (vì $\alpha \in \left[0; \dfrac{\pi}{2}\right]$). Ta có bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.5, deltacl=0.8]
+				{$\alpha$/1.1, $T'(\alpha)$/0.7, $T(\alpha)$/2.4}
+				{$0$, $\dfrac{\pi}{6}$, $\dfrac{\pi}{2}$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$11$, +/$2\sqrt{3} + \dfrac{\pi}{3} + 7$, -/$\pi + 7$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy thời gian nhiều nhất là $T\left(\dfrac{\pi}{6}\right) = 2\sqrt{3} + \dfrac{\pi}{3} + 7 \approx 11{,}5\text{ phút}$.
 	}
 \end{ex}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="78.159pt" height="82.978pt" viewBox="0 0 78.159 82.978">
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 0 0 L 78.160156 0 L 78.160156 82.976562 L 0 82.976562 Z M 0 0 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.98883 2.98883" stroke-miterlimit="10" d="M -0.0011875 -0.00046875 L 69.393344 -0.00046875 " transform="matrix(1, 0, 0, -1, 4.384, 58.355)"/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.0011875 -0.00046875 L 28.912875 -20.23875 L 69.393344 -0.00046875 L 69.393344 53.972187 L 28.912875 33.733906 L -0.0011875 53.972187 Z M -0.0011875 -0.00046875 " transform="matrix(1, 0, 0, -1, 4.384, 58.355)"/>
+</g>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.0011875 53.972187 L 69.393344 53.972187 M 28.912875 -20.23875 L 28.912875 33.733906 " transform="matrix(1, 0, 0, -1, 4.384, 58.355)"/>
+</svg>

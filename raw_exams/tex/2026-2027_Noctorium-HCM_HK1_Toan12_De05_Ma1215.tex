@@ -1,0 +1,714 @@
+% Đề ôn tập cuối học kì I Toán 12 năm học 2026-2027 - Ma trận TP.HCM - Đề số 05 (Mã đề 1215)
+% Cấu trúc: 12 TN (PHẦN I) + 4 Đ/S (PHẦN II) + 6 TLN (PHẦN III) = 22 câu
+
+\section*{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn}
+\textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\resetex
+
+\begin{ex}%[2D1N1-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=3.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-\infty$, $-1$, $+\infty$}
+			\tkzTabLine{,+,d,+,}
+			\tkzTabVar{-/$1$, +D-/$+\infty$/$-\infty$, +/$1$}
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây đúng?
+	\choice
+	{Hàm số đồng biến trên $\mathbb{R} \setminus \{-1\}$.}
+	{Hàm số đồng biến trên $(-\infty;-1) \cup (-1;+\infty)$.}
+	{\True Hàm số đồng biến trên $(-\infty;-1)$ và $(-1;+\infty)$.}
+	{Hàm số đồng biến trên $\mathbb{R}$.}
+	\loigiai{
+		Từ bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $(-\infty;-1)$ và $(-1;+\infty)$.\\
+		Do đó, hàm số đồng biến trên các khoảng $(-\infty;-1)$ và $(-1;+\infty)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	\immini{
+		Cho hàm số $f(x)$ có đồ thị như hình bên. Mệnh đề nào dưới đây đúng?
+		\choice
+		{Hàm số có giá trị cực tiểu bằng $2$.}
+		{Hàm số có ba cực trị.}
+		{\True Hàm số đạt cực đại tại $x = 0$ và đạt cực tiểu tại $x = 2$.}
+		{Hàm số có giá trị lớn nhất bằng $2$ và giá trị nhỏ nhất bằng $-2$.}
+	}{
+		\begin{tikzpicture}[xscale=0.72, yscale=0.52, >=stealth, font=\footnotesize]
+			\draw[->] (-1.4,0) -- (3.5,0) node[below]{$x$};
+			\draw[->] (0,-3.2) -- (0,4.5) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=100, domain=-0.92:3.16] plot (\x, {(\x)^3 - 3*(\x)^2 + 2});
+			\draw[dashed] (2,0) node[above]{$2$} -- (2,-2) -- (0,-2) node[left]{$-2$};
+			\node[above left] at (0,2) {$2$};
+			\fill (0,2) circle (1.8pt) (2,-2) circle (1.8pt);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Dựa vào đồ thị, hàm số đạt cực đại tại $x = 0$ với giá trị cực đại $y_{\text{CĐ}} = 2$ và đạt cực tiểu tại $x = 2$ với giá trị cực tiểu $y_{\text{CT}} = -2$.\\
+		Do đó hàm số có hai cực trị và giá trị cực tiểu bằng $-2$.\\
+		Đồ thị đi lên vô tận về bên phải và đi xuống vô tận về bên trái nên hàm số không có giá trị lớn nhất và giá trị nhỏ nhất.\\
+		Vậy hàm số đạt cực đại tại $x = 0$ và đạt cực tiểu tại $x = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N2-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Hàm số $y = f(x)$ liên tục trên đoạn $[-3;2]$ và có bảng biến thiên như hình dưới đây. Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = f(x)$ trên đoạn $[-3;2]$. Giá trị $5M - 2m$ bằng bao nhiêu?
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-3$, $-1$, $0$, $1$, $2$}
+			\tkzTabLine{,+,0,-,0,+,0,-,}
+			\tkzTabVar{-/$2$, +/$3$, -/$0$, +/$2$, -/$1$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$-15$.}
+	{\True $15$.}
+	{$3$.}
+	{$17$.}
+	\loigiai{
+		Căn cứ vào bảng biến thiên của hàm số trên đoạn $[-3;2]$, ta có:
+		\begin{itemize}
+			\item Giá trị lớn nhất của hàm số là $M = \max\limits_{[-3;2]} f(x) = 3$ (đạt tại $x = -1$).
+			\item Giá trị nhỏ nhất của hàm số là $m = \min\limits_{[-3;2]} f(x) = 0$ (đạt tại $x = 0$).
+		\end{itemize}
+		Do đó $5M - 2m = 5 \cdot 3 - 2 \cdot 0 = 15$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N3-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Trong các hàm số sau, đồ thị hàm số nào có đường tiệm cận xiên?
+	\choice
+	{\True $y = \dfrac{x^2 - 2x + 3}{x - 1}$.}
+	{$y = x^2 + 3$.}
+	{$y = \dfrac{2x - 1}{x + 1}$.}
+	{$y = \dfrac{1}{x}$.}
+	\loigiai{
+		Xét hàm số $y = \dfrac{x^2 - 2x + 3}{x - 1}$, ta có
+		\[y = x - 1 + \dfrac{2}{x - 1}.\]
+		Vì $\lim\limits_{x \to \pm\infty} \left[y - (x - 1)\right] = \lim\limits_{x \to \pm\infty} \dfrac{2}{x - 1} = 0$ nên đường thẳng $y = x - 1$ là tiệm cận xiên của đồ thị hàm số.\\
+		Các đồ thị hàm số còn lại không có tiệm cận xiên: $y = x^2 + 3$ không có tiệm cận; $y = \dfrac{2x - 1}{x + 1}$ và $y = \dfrac{1}{x}$ chỉ có tiệm cận đứng và tiệm cận ngang.
+	}
+\end{ex}
+
+\begin{ex}%[2D1N4-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Bảng biến thiên dưới đây là của hàm số nào sau đây?
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+			{$x$/0.7, $y'$/0.7, $y$/2.0}
+			{$-\infty$, $1$, $2$, $3$, $+\infty$}
+			\tkzTabLine{,+,0,-,d,-,0,+,}
+			\tkzTabVar{-/$-\infty$, +/$1$, -D+/$-\infty$/$+\infty$, -/$5$, +/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $y = \dfrac{x^2 - x - 1}{x - 2}$.}
+	{$y = \dfrac{x^2 - 2x + 9}{x - 2}$.}
+	{$y = \dfrac{-x^2 + 2x - 5}{x - 2}$.}
+	{$y = \dfrac{x^2 - 2x + 1}{x - 2}$.}
+	\loigiai{
+		Hàm số đạt cực đại tại $x = 1$ với giá trị cực đại bằng $1$. Thay $x = 1$ vào bốn hàm số, ta được các giá trị lần lượt là $1$; $-8$; $4$; $0$ nên chỉ hàm số $y = \dfrac{x^2 - x - 1}{x - 2}$ có thể thoả mãn.\\
+		Với hàm số này, $y' = \dfrac{x^2 - 4x + 3}{(x - 2)^2}$ bằng $0$ tại $x = 1$, $x = 3$ và $y(3) = 5$, khớp với bảng biến thiên.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Cho lăng trụ đều $ABC.A'B'C'$. Khi đó góc giữa vectơ $\overrightarrow{B'A'}$ và vectơ $\overrightarrow{BC}$ bằng bao nhiêu?
+	\choice
+	{$90^\circ$.}
+	{$30^\circ$.}
+	{\True $60^\circ$.}
+	{$120^\circ$.}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (1.1,-1.1);
+				\coordinate (C) at (3.3,0);
+				\coordinate (A') at (0,2.7);
+				\coordinate (B') at (1.1,1.6);
+				\coordinate (C') at (3.3,2.7);
+				\draw[dashed] (A) -- (C);
+				\draw (A) -- (B) -- (C) -- (C') -- (B') -- (A') -- cycle;
+				\draw (A') -- (C') (B) -- (B');
+				\node[below left] at (A) {$A$};
+				\node[below] at (B) {$B$};
+				\node[below right] at (C) {$C$};
+				\node[above left] at (A') {$A'$};
+				\node[above] at (B') {$B'$};
+				\node[above right] at (C') {$C'$};
+			\end{tikzpicture}
+		\end{center}
+		Vì $ABC.A'B'C'$ là hình lăng trụ đều nên đáy $ABC$ là tam giác đều, do đó $\widehat{ABC} = 60^\circ$.\\
+		Các mặt bên là hình chữ nhật nên $\overrightarrow{B'A'} = \overrightarrow{BA}$.\\
+		Suy ra góc giữa hai vectơ $\overrightarrow{B'A'}$ và $\overrightarrow{BC}$ chính là góc giữa hai vectơ $\overrightarrow{BA}$ và $\overrightarrow{BC}$.\\
+		Mặt khác, góc giữa hai vectơ $\overrightarrow{BA}$ và $\overrightarrow{BC}$ bằng $\widehat{ABC} = 60^\circ$.\\
+		Vậy góc giữa $\overrightarrow{B'A'}$ và $\overrightarrow{BC}$ bằng $60^\circ$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2N2-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	\immini{
+		Cho hình hộp chữ nhật $OABC.O'A'B'C'$ có cạnh $OA = 4$, $OC = 6$, $OO' = 3$. Chọn hệ trục tọa độ $Oxyz$ có gốc tọa độ $O$; các điểm $A, C, O'$ lần lượt nằm trên các tia $Ox, Oy, Oz$. Xác định tọa độ điểm $B$?
+		\choice
+		{\True $B(4;6;0)$.}
+		{$B(6;4;3)$.}
+		{$B(6;4;0)$.}
+		{$B(4;6;3)$.}
+	}{
+		\begin{tikzpicture}[scale=0.68, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			\coordinate (A) at (-1.5,-1.5);
+			\coordinate (C) at (3.8,0);
+			\coordinate (B) at (2.3,-1.5);
+			\coordinate (O') at (0,2.5);
+			\coordinate (A') at (-1.5,1.0);
+			\coordinate (C') at (3.8,2.5);
+			\coordinate (B') at (2.3,1.0);
+			\draw[dashed] (O) -- (A) (O) -- (C) (O) -- (O');
+			\draw (A) -- (B) -- (C) -- (C') -- (B') -- (A') -- cycle;
+			\draw (A') -- (O') -- (C') (B) -- (B');
+			\draw[->] (A) -- (-2.4,-2.4) node[below]{$x$};
+			\draw[->] (C) -- (5.0,0) node[right]{$y$};
+			\draw[->] (O') -- (0,3.6) node[above]{$z$};
+			\draw[->, thick] (O) -- (-0.6,-0.6) node[below right]{$\vec{i}$};
+			\draw[->, thick] (O) -- (1.2,0) node[below]{$\vec{j}$};
+			\draw[->, thick] (O) -- (0,0.75) node[left]{$\vec{k}$};
+			\node[below] at (O) {$O$};
+			\node[left] at (A) {$A$};
+			\node[below] at (B) {$B$};
+			\node[below right] at (C) {$C$};
+			\node[above right] at (O') {$O'$};
+			\node[left] at (A') {$A'$};
+			\node[above left] at (B') {$B'$};
+			\node[above] at (C') {$C'$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Điểm $B$ nằm trong mặt phẳng $(Oxy)$ nên cao độ bằng $0$.\\
+		Hình chiếu vuông góc của $B$ lên $Ox$ là $A$ nên hoành độ của $B$ bằng $x_A = OA = 4$.\\
+		Hình chiếu vuông góc của $B$ lên $Oy$ là $C$ nên tung độ của $B$ bằng $y_C = OC = 6$.\\
+		Vậy tọa độ điểm $B$ là $B(4;6;0)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Mức thưởng Tết cho các nhân viên của $2$ tổ tại một công ty được thống kê trong bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Mức thưởng Tết (triệu đồng) & $[5;10)$ & $[10;15)$ & $[15;20)$ & $[20;25)$ & $[25;30)$ \\
+			\hline
+			Số nhân viên tổ A & $40$ & $25$ & $20$ & $10$ & $5$ \\
+			\hline
+			Số nhân viên tổ B & $50$ & $30$ & $20$ & $10$ & $0$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Gọi $R_1; R_2$ tương ứng là khoảng biến thiên của mẫu số liệu ghép nhóm về mức thưởng Tết của các nhân viên Tổ A và Tổ B. Chọn phương án đúng.
+	\choice
+	{$R_1 = 20$.}
+	{$R_1 = R_2$.}
+	{$R_1 < R_2$.}
+	{\True $R_1 > R_2$.}
+	\loigiai{
+		Đối với mẫu số liệu của tổ A:\\
+		Nhóm chứa dữ liệu nhỏ nhất là $[5;10)$ với tần số là $40$. Suy ra giới hạn dưới của mẫu số liệu là $5$.\\
+		Nhóm chứa dữ liệu lớn nhất là $[25;30)$ với tần số là $5$. Suy ra giới hạn trên của mẫu số liệu là $30$.\\
+		Khoảng biến thiên của mẫu số liệu tổ A là $R_1 = 30 - 5 = 25$.\\
+		Đối với mẫu số liệu của tổ B:\\
+		Nhóm chứa dữ liệu nhỏ nhất là $[5;10)$ với tần số là $50$. Suy ra giới hạn dưới của mẫu số liệu là $5$.\\
+		Do nhóm $[25;30)$ có tần số bằng $0$ nên nhóm chứa dữ liệu lớn nhất là $[20;25)$ với tần số là $10$. Suy ra giới hạn trên của mẫu số liệu là $25$.\\
+		Khoảng biến thiên của mẫu số liệu tổ B là $R_2 = 25 - 5 = 20$.\\
+		Vì $25 > 20$ nên $R_1 > R_2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Khối lượng (đơn vị: gam) của $40$ quả cam được chọn ngẫu nhiên trong một vườn được biểu diễn ở biểu đồ sau.
+	\begin{center}
+		\begin{tikzpicture}[xscale=1.65, yscale=0.18, >=stealth, font=\footnotesize]
+			\draw[->] (0,0) -- (5.8,0) node[right]{Gam};
+			\draw[->] (0,0) -- (0,18) node[above]{Số quả};
+			\foreach \y in {5,10,15}{
+				\draw (-0.06,\y) -- (0.06,\y);
+				\node[left] at (-0.06,\y) {$\y$};
+			}
+			\node[left] at (-0.06,0) {$0$};
+			\draw[fill=gray!20] (0.3,0) rectangle (1.3,5);
+			\draw[fill=gray!20] (1.3,0) rectangle (2.3,9);
+			\draw[fill=gray!20] (2.3,0) rectangle (3.3,14);
+			\draw[fill=gray!20] (3.3,0) rectangle (4.3,8);
+			\draw[fill=gray!20] (4.3,0) rectangle (5.3,4);
+			\node[above] at (0.8,5) {$5$};
+			\node[above] at (1.8,9) {$9$};
+			\node[above] at (2.8,14) {$14$};
+			\node[above] at (3.8,8) {$8$};
+			\node[above] at (4.8,4) {$4$};
+			\node[below] at (0.8,0) {$[150;170)$};
+			\node[below] at (1.8,0) {$[170;190)$};
+			\node[below] at (2.8,0) {$[190;210)$};
+			\node[below] at (3.8,0) {$[210;230)$};
+			\node[below] at (4.8,0) {$[230;250)$};
+		\end{tikzpicture}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ nhất của mẫu số liệu ghép nhóm trên là
+	\choice
+	{$[190;210)$.}
+	{$[150;170)$.}
+	{$[210;230)$.}
+	{\True $[170;190)$.}
+	\loigiai{
+		Cỡ mẫu $n = 40$ nên $\dfrac{n}{4} = 10$.\\
+		Tần số tích luỹ của hai nhóm đầu lần lượt là $5$ và $14$. Vì $5 < 10 \le 14$ nên nhóm chứa tứ phân vị thứ nhất là $[170;190)$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3N2-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Trong các mệnh đề sau mệnh đề nào sai?
+	\choice
+	{Độ lệch chuẩn có cùng đơn vị với đơn vị của mẫu số liệu.}
+	{Khi hai mẫu số liệu ghép nhóm có cùng đơn vị đo và có số trung bình cộng bằng nhau (hoặc xấp xỉ nhau), mẫu số liệu nào có độ lệch chuẩn nhỏ hơn thì mức độ phân tán của các số liệu trong mẫu đó sẽ thấp hơn.}
+	{Phương sai của mẫu số liệu ghép nhóm xấp xỉ phương sai của mẫu số liệu gốc và được dùng để đo mức độ phân tán của mẫu số liệu ghép nhóm đó.}
+	{\True Độ lệch chuẩn của mẫu số liệu ghép nhóm luôn bằng độ lệch chuẩn của mẫu số liệu gốc và được dùng để đo mức độ phân tán của mẫu số liệu ghép nhóm đó.}
+	\loigiai{
+		Các mệnh đề A, B, C đều là các tính chất và ý nghĩa đúng của các số đặc trưng đo mức độ phân tán.\\
+		Đối với mệnh đề D, độ lệch chuẩn của mẫu số liệu ghép nhóm chỉ là giá trị xấp xỉ độ lệch chuẩn của mẫu số liệu gốc, không phải lúc nào cũng bằng độ lệch chuẩn của mẫu số liệu gốc.\\
+		Vậy mệnh đề sai là mệnh đề cuối cùng.
+	}
+\end{ex}
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Cho hàm số $y = \dfrac{1}{3}x^3 - 2x^2 + 3x + 1$. Giá trị cực tiểu của hàm số đã cho bằng
+	\choice
+	{\True $1$.}
+	{$-2$.}
+	{$4$.}
+	{$3$.}
+	\loigiai{
+		Tập xác định $D = \mathbb{R}$.\\
+		Ta có $y' = x^2 - 4x + 3$.\\
+		Giải phương trình $y' = 0 \Leftrightarrow x^2 - 4x + 3 = 0 \Leftrightarrow \hoac{&x = 1 \\ &x = 3.}$\\
+		Ta có bảng biến thiên:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.4, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.1}
+				{$-\infty$, $1$, $3$, $+\infty$}
+				\tkzTabLine{,+,0,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$\dfrac{7}{3}$, -/$1$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào bảng biến thiên, hàm số đạt cực tiểu tại $x = 3$ và giá trị cực tiểu $y_{\text{CT}} = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Trong không gian $Oxyz$, số đo góc giữa hai vectơ $\vec{a} = (-2;-1;2)$ và $\vec{b} = (0;1;-1)$ là
+	\choice
+	{$45^\circ$.}
+	{$60^\circ$.}
+	{\True $135^\circ$.}
+	{$90^\circ$.}
+	\loigiai{
+		Ta có $\cos(\vec{a}, \vec{b}) = \dfrac{\vec{a} \cdot \vec{b}}{|\vec{a}| \cdot |\vec{b}|} = \dfrac{-2 \cdot 0 + (-1) \cdot 1 + 2 \cdot (-1)}{\sqrt{(-2)^2 + (-1)^2 + 2^2} \cdot \sqrt{0^2 + 1^2 + (-1)^2}} = \dfrac{-3}{\sqrt{9} \cdot \sqrt{2}} = -\dfrac{1}{\sqrt{2}}$.\\
+		Suy ra $(\vec{a}, \vec{b}) = 135^\circ$.
+	}
+\end{ex}
+
+\section*{PHẦN II. Câu trắc nghiệm đúng sai}
+\textit{Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\resetex
+
+\begin{ex}%[2D1V3-3][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Cho hàm số $y = f(x) = \dfrac{x^2 + x - 1}{x - 1}$.
+	\choiceTF
+	{Tiệm cận đứng của đồ thị hàm số là $x = -1$.}
+	{\True $f'(x) = \dfrac{x(x - 2)}{(x - 1)^2}$, $x \neq 1$.}
+	{\True Giá trị lớn nhất của hàm số $f(x)$ trên khoảng $(-1;1)$ bằng $1$.}
+	{Có hai giá trị của tham số $m$ để tiệm cận xiên của đồ thị hàm số $y = \dfrac{x^2 + mx - 1}{x - 1}$ tạo với hai trục tọa độ một tam giác có diện tích bằng $\dfrac{1}{2}$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Ta có $\lim\limits_{x \to 1^+} \dfrac{x^2 + x - 1}{x - 1} = +\infty$ và $\lim\limits_{x \to 1^-} \dfrac{x^2 + x - 1}{x - 1} = -\infty$.\\
+			Do đó, tiệm cận đứng của đồ thị hàm số là đường thẳng $x = 1$, không phải $x = -1$.
+			\itemch Đúng. Với mọi $x \neq 1$, ta có:
+			\[f'(x) = \dfrac{(x^2 + x - 1)'(x - 1) - (x^2 + x - 1)(x - 1)'}{(x - 1)^2} = \dfrac{(2x + 1)(x - 1) - (x^2 + x - 1)}{(x - 1)^2} = \dfrac{x^2 - 2x}{(x - 1)^2} = \dfrac{x(x - 2)}{(x - 1)^2}.\]
+			\itemch Đúng. Tập xác định của hàm số là $D = \mathbb{R} \setminus \{1\}$.\\
+			Ta có $f'(x) = \dfrac{x(x - 2)}{(x - 1)^2}$. Trên khoảng $(-1;1)$, $f'(x) = 0 \Leftrightarrow x = 0$ (do $x = 2 \notin (-1;1)$).\\
+			Với $x \in (-1;0)$ thì $f'(x) > 0$; với $x \in (0;1)$ thì $f'(x) < 0$.\\
+			Do đó hàm số đạt cực đại tại $x = 0$ với $f(0) = 1$.\\
+			Mặt khác, $\lim\limits_{x \to -1^+} f(x) = \dfrac{1}{2}$ và $\lim\limits_{x \to 1^-} f(x) = -\infty$.\\
+			Vậy giá trị lớn nhất của hàm số trên khoảng $(-1;1)$ bằng $1$.
+			\itemch Sai. Ta có $\dfrac{x^2 + mx - 1}{x - 1} = x + m + 1 + \dfrac{m}{x - 1}$.\\
+			Nếu $m = 0$ thì $y = \dfrac{x^2 - 1}{x - 1} = x + 1$ với $x \neq 1$; đồ thị là đường thẳng bỏ đi một điểm nên không có tiệm cận xiên.\\
+			Nếu $m \neq 0$ thì $\lim\limits_{x \to \pm\infty} \left[y - (x + m + 1)\right] = \lim\limits_{x \to \pm\infty} \dfrac{m}{x - 1} = 0$ nên tiệm cận xiên là $y = x + m + 1$.\\
+			Đường thẳng này cắt $Oy$ tại $(0; m + 1)$ và cắt $Ox$ tại $(-m - 1; 0)$. Để tạo thành tam giác cần $m \neq -1$, khi đó diện tích tam giác là $\dfrac{1}{2}(m + 1)^2$.\\
+			$\dfrac{1}{2}(m + 1)^2 = \dfrac{1}{2} \Leftrightarrow m = 0$ hoặc $m = -2$. Loại $m = 0$, chỉ còn $m = -2$.\\
+			Vậy chỉ có một giá trị của $m$, mệnh đề sai.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Từ một tấm bìa hình chữ nhật có chiều rộng $30\text{ cm}$ và chiều dài $80\text{ cm}$, người ta cắt ở bốn góc bốn hình vuông có cạnh $x$ ($\text{cm}$) với $5 \le x \le 10$ và gấp lại để tạo thành chiếc hộp có dạng hình hộp chữ nhật không nắp như hình. Gọi $V(x)$ là thể tích được biểu diễn theo $x$ của chiếc hộp.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.65, >=stealth, font=\footnotesize]
+			% Tấm bìa chữ nhật
+			\draw (0,0) rectangle (6.4,2.4);
+			\draw (0,0.6) -- (0.6,0.6) -- (0.6,0);
+			\draw (5.8,0) -- (5.8,0.6) -- (6.4,0.6);
+			\draw (0,1.8) -- (0.6,1.8) -- (0.6,2.4);
+			\draw (5.8,2.4) -- (5.8,1.8) -- (6.4,1.8);
+			\draw[dashed] (0.6,0.6) rectangle (5.8,1.8);
+			\node[above] at (0.3,2.4) {$x$};
+			\node[above] at (6.1,2.4) {$x$};
+			\node[below] at (0.3,0) {$x$};
+			\node[below] at (6.1,0) {$x$};
+			\node[left] at (0,2.1) {$x$};
+			\node[left] at (0,0.3) {$x$};
+			\node[right] at (6.4,2.1) {$x$};
+			\node[right] at (6.4,0.3) {$x$};
+			\draw[<->] (-0.9,0) -- (-0.9,2.4) node[midway, left]{$30\text{ cm}$};
+			\draw[<->] (0,-0.65) -- (6.4,-0.65) node[midway, below]{$80\text{ cm}$};
+			% Chiếc hộp không nắp
+			\begin{scope}[shift={(8.2,0.1)}]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (2.8,0);
+				\coordinate (C) at (3.9,1.0);
+				\coordinate (D) at (1.1,1.0);
+				\coordinate (A1) at (0,1.3);
+				\coordinate (B1) at (2.8,1.3);
+				\coordinate (C1) at (3.9,2.3);
+				\coordinate (D1) at (1.1,2.3);
+				\draw[dashed] (A) -- (D) -- (C) (D) -- (D1);
+				\draw (A) -- (B) -- (C) -- (C1) -- (B1) -- (A1) -- cycle;
+				\draw (A1) -- (D1) -- (C1) (B) -- (B1);
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	Xét tính đúng sai của các khẳng định sau.
+	\choiceTF
+	{Đáy chiếc hộp có kích thước được biểu diễn theo $x$ lần lượt là $80 - x$ và $30 - x$.}
+	{\True Thể tích chiếc hộp là $V(x) = x(30 - 2x)(80 - 2x)$.}
+	{\True Để thể tích khối hộp tạo thành lớn nhất thì diện tích hình vuông bị cắt bỏ ở mỗi góc bằng $44{,}4\text{ cm}^2$ (\textit{làm tròn kết quả đến hàng phần mười}).}
+	{\True Thể tích lớn nhất của chiếc hộp là $7407\text{ cm}^3$ (\textit{làm tròn kết quả đến hàng đơn vị}).}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai. Mỗi cạnh của tấm bìa bị cắt đi hai đoạn bằng $x$ ở hai đầu nên đáy hộp là hình chữ nhật có kích thước $80 - 2x$ và $30 - 2x$ ($\text{cm}$), không phải $80 - x$ và $30 - x$.
+			\itemch Đúng. Chiều cao của hộp bằng cạnh hình vuông bị cắt, tức là $x$.\\
+			Do đó $V(x) = x(30 - 2x)(80 - 2x)$ với $5 \le x \le 10$.
+			\itemch Đúng. Ta có $V(x) = 4x^3 - 220x^2 + 2400x$, suy ra $V'(x) = 12x^2 - 440x + 2400 = 4(3x^2 - 110x + 600)$.\\
+			Khi đó $V'(x) = 0 \Leftrightarrow x = \dfrac{20}{3}$ hoặc $x = 30$; loại $x = 30$ vì $30 \notin [5;10]$.\\
+			Ta có $V(5) = 7000$, $V\left(\dfrac{20}{3}\right) = \dfrac{20}{3} \cdot \dfrac{50}{3} \cdot \dfrac{200}{3} = \dfrac{200000}{27} \approx 7407{,}4$, $V(10) = 6000$.\\
+			Bảng biến thiên của hàm số $V(x)$ trên đoạn $[5;10]$ như sau:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.3, espcl=3.2, deltacl=0.5]
+					{$x$/0.9, $V'(x)$/0.7, $V(x)$/2.2}
+					{$5$, $\dfrac{20}{3}$, $10$}
+					\tkzTabLine{,+,0,-,}
+					\tkzTabVar{-/$7000$, +/$\dfrac{200000}{27}$, -/$6000$}
+				\end{tikzpicture}
+			\end{center}
+			Thể tích lớn nhất khi $x = \dfrac{20}{3}$, khi đó diện tích mỗi hình vuông bị cắt bỏ là
+			\[x^2 = \dfrac{400}{9} \approx 44{,}44\text{ (cm}^2\text{)}.\]
+			Vậy diện tích hình vuông bị cắt bỏ ở mỗi góc làm tròn đến hàng phần mười là $44{,}4\text{ cm}^2$.
+			\itemch Đúng. Từ bảng biến thiên, thể tích lớn nhất của chiếc hộp là
+			\[\max_{[5;10]} V(x) = \dfrac{200000}{27} \approx 7407{,}4\text{ (cm}^3\text{)}.\]
+			Vậy thể tích lớn nhất của chiếc hộp làm tròn đến hàng đơn vị là $7407\text{ cm}^3$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Với hệ trục tọa độ $Oxyz$ (đơn vị: mét) sao cho $O$ nằm trên mặt nước, mặt phẳng $(Oxy)$ là mặt nước, trục $Oz$ hướng lên trên, một con chim bói cá đang ở vị trí cách mặt nước $2\text{ m}$, cách mặt phẳng $(Oxz)$, $(Oyz)$ lần lượt là $3\text{ m}$ và $1\text{ m}$ phóng thẳng xuống vị trí con cá, biết con cá cách mặt nước $50\text{ cm}$, cách mặt phẳng $(Oxz)$, $(Oyz)$ lần lượt là $1\text{ m}$ và $1{,}5\text{ m}$. Gọi $A$ là vị trí con cá, $C$ là vị trí con chim bói cá, điểm $B$ là điểm lúc chim bói cá vừa tiếp xúc với mặt nước như hình vẽ.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			\coordinate (O) at (0,0);
+			\draw[->] (O) -- (-2.1,-2.1) node[left]{$x$};
+			\draw[->] (O) -- (3.3,0) node[right]{$y$};
+			\draw[->] (O) -- (0,3.3) node[left]{$z$};
+			\node[above left] at (O) {$O$};
+			\coordinate (C) at (2.6,2.8);
+			\coordinate (B) at (1.2,-0.65);
+			\coordinate (A) at (0.65,-2.0);
+			% Gợn sóng trên mặt nước tại B
+			\draw[cyan!70!blue] (B) ellipse (0.32 and 0.09);
+			\draw[cyan!55!blue] (B) ellipse (0.58 and 0.16);
+			\draw[cyan!40!blue] (B) ellipse (0.85 and 0.23);
+			% Đường bay CA
+			\draw[thick] (C) -- (B);
+			\draw[dashed] (B) -- (A);
+			\fill (C) circle (1.6pt) node[right]{$C$};
+			\fill (B) circle (1.6pt) node[left]{$B$};
+			\fill (A) circle (1.6pt) node[left]{$A$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Hai vectơ $\overrightarrow{BA}$ và $\overrightarrow{BC}$ ngược hướng.}
+	{$A(1{,}5; 1; 0{,}5)$.}
+	{\True Toạ độ của điểm $B$ là $(1{,}4; 1{,}4; 0)$.}
+	{\True Góc giữa đường bay $CA$ của chim bói cá và phương thẳng đứng (làm tròn đến hàng phần mười của độ) bằng $39{,}5^\circ$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng. Chim bay thẳng từ $C$ đến $A$ và tiếp xúc mặt nước tại $B$ nên $B$ nằm giữa $A$ và $C$. Do đó hai vectơ $\overrightarrow{BA}$ và $\overrightarrow{BC}$ ngược hướng.
+			\itemch Sai. Khoảng cách từ con cá đến mặt phẳng $(Oyz)$ bằng $1{,}5$ nên $x_A = 1{,}5$.\\
+			Khoảng cách từ con cá đến mặt phẳng $(Oxz)$ bằng $1$ nên $y_A = 1$.\\
+			Khoảng cách từ con cá đến mặt nước bằng $0{,}5$ và cá ở dưới mặt nước nên $z_A = -0{,}5$.\\
+			Vậy $A(1{,}5; 1; -0{,}5)$.
+			\itemch Đúng. Ta có $A(1{,}5; 1; -0{,}5)$, $C(1; 3; 2)$ nên $\overrightarrow{AC} = (-0{,}5; 2; 2{,}5)$.\\
+			Vì $B$ thuộc đoạn $AC$ nên $\overrightarrow{AB} = k\overrightarrow{AC}$ với $0 < k < 1$. Vì $B$ nằm trên mặt nước nên $z_B = 0$, suy ra
+			\[0 - (-0{,}5) = 2{,}5k \Leftrightarrow k = \dfrac{1}{5}.\]
+			Do đó $\overrightarrow{AB} = (-0{,}1; 0{,}4; 0{,}5)$ và $B(1{,}4; 1{,}4; 0)$.
+			\itemch Đúng. Ta có $\overrightarrow{CA} = (0{,}5; -2; -2{,}5)$ và vectơ $\vec{v} = (0; 0; -1)$ hướng thẳng đứng xuống dưới.\\
+			Gọi $\alpha$ là góc giữa đường bay và phương thẳng đứng thì
+			\[\cos\alpha = \cos(\overrightarrow{CA}, \vec{v}) = \dfrac{2{,}5}{\sqrt{0{,}5^2 + (-2)^2 + (-2{,}5)^2} \cdot 1} = \dfrac{2{,}5}{\sqrt{10{,}5}} \approx 0{,}772.\]
+			Suy ra $\alpha \approx 39{,}5^\circ$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[2D3H2-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Kết quả kiểm tra cân nặng của $25$ học sinh nam lớp $12\text{A}$ được cho bởi bảng dưới đây:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|c|c|}
+			\hline
+			Nhóm & Tần số \\
+			\hline
+			$[60;64)$ & $9$ \\
+			$[64;68)$ & $11$ \\
+			$[68;72)$ & $1$ \\
+			$[72;76)$ & $3$ \\
+			$[76;80)$ & $1$ \\
+			\hline
+			& $n = 25$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Các mệnh đề sau là đúng hay sai? (các kết quả được làm tròn đến hàng phần trăm)
+	\choiceTF
+	{Khoảng biến thiên của mẫu số liệu ghép nhóm đã cho là $80$.}
+	{\True Độ lệch chuẩn của mẫu số liệu ghép nhóm đã cho bằng căn bậc hai số học của phương sai của mẫu số liệu đó.}
+	{Phương sai của mẫu số liệu ghép nhóm đã cho là $s^2 = 20{,}64$.}
+	{\True Độ lệch chuẩn của mẫu số liệu ghép nhóm đã cho là $S = 4{,}45$.}
+	\loigiai{
+		Mẫu số liệu ghép nhóm có $5$ nhóm với các giá trị đại diện lần lượt là $x_1 = 62$, $x_2 = 66$, $x_3 = 70$, $x_4 = 74$, $x_5 = 78$.
+		\begin{itemchoice}
+			\itemch Sai. Khoảng biến thiên của mẫu số liệu là $R = 80 - 60 = 20$.
+			\itemch Đúng. Theo định nghĩa, độ lệch chuẩn của mẫu số liệu ghép nhóm là căn bậc hai số học của phương sai.
+			\itemch Sai. Số trung bình của mẫu số liệu là $\overline{x} = \dfrac{9 \cdot 62 + 11 \cdot 66 + 1 \cdot 70 + 3 \cdot 74 + 1 \cdot 78}{25} = 66{,}16$.\\
+			Phương sai của mẫu số liệu là
+			\begin{align*}
+				s^2 &= \dfrac{1}{25}\Big[9(62 - 66{,}16)^2 + 11(66 - 66{,}16)^2 + 1(70 - 66{,}16)^2 \\
+				&\qquad\quad + 3(74 - 66{,}16)^2 + 1(78 - 66{,}16)^2\Big].
+			\end{align*}
+			Tính toán ta được $s^2 = \dfrac{495{,}36}{25} = 19{,}8144 \approx 19{,}81$.
+			\itemch Đúng. Độ lệch chuẩn của mẫu số liệu là $s = \sqrt{19{,}8144} \approx 4{,}45$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\section*{PHẦN III. Câu trắc nghiệm trả lời ngắn}
+\textit{Thí sinh trả lời từ câu 1 đến câu 6.}
+\resetex
+
+\begin{ex}%[2D1H1-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Hàm số $y = \dfrac{3x^2 - x + 2}{x - 2}$ có giá trị cực đại $y_1$, giá trị cực tiểu $y_2$. Khi đó $2y_1 - 3y_2$ bằng bao nhiêu?
+	\shortans{-71}
+	\loigiai{
+		Tập xác định $D = \mathbb{R} \setminus \{2\}$.\\
+		Ta có $y = 3x + 5 + \dfrac{12}{x - 2}$.\\
+		Suy ra $y' = 3 - \dfrac{12}{(x - 2)^2} = \dfrac{3(x - 2)^2 - 12}{(x - 2)^2} = \dfrac{3x(x - 4)}{(x - 2)^2}$.\\
+		Khi đó $y' = 0 \Leftrightarrow 3x(x - 4) = 0 \Leftrightarrow \hoac{&x = 0 \\ &x = 4.}$\\
+		Ta có bảng biến thiên như sau:
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.1, espcl=2.2, deltacl=0.5]
+				{$x$/0.7, $y'$/0.7, $y$/2.0}
+				{$-\infty$, $0$, $2$, $4$, $+\infty$}
+				\tkzTabLine{,+,0,-,d,-,0,+,}
+				\tkzTabVar{-/$-\infty$, +/$-1$, -D+/$-\infty$/$+\infty$, -/$23$, +/$+\infty$}
+			\end{tikzpicture}
+		\end{center}
+		Từ bảng biến thiên, giá trị cực đại của hàm số là $y_1 = y(0) = -1$, giá trị cực tiểu của hàm số là $y_2 = y(4) = 23$.\\
+		Khi đó $2y_1 - 3y_2 = 2(-1) - 3(23) = -2 - 69 = -71$.\\
+		Vậy $2y_1 - 3y_2 = -71$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1V5-1][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Một trại cá có $8$ tấn cá đến kì thu hoạch. Nếu bán ngay thì giá bán là $30$ triệu đồng một tấn. Nếu nuôi thêm thì cứ sau mỗi tuần, lượng cá trong trại tăng thêm $0{,}8$ tấn nhưng giá bán giảm $1$ triệu đồng một tấn, đồng thời trại phải chi $8$ triệu đồng tiền thức ăn và chăm sóc. Trại bán toàn bộ số cá trong một lần và có thể nuôi thêm nhiều nhất $10$ tuần. Số tiền lớn nhất trại cá thu được sau khi trừ chi phí nuôi thêm là bao nhiêu triệu đồng?
+	\shortans{260}
+	\loigiai{
+		Gọi $x$ (tuần) là thời gian nuôi thêm ($0 \le x \le 10$).\\
+		Khi đó lượng cá là $8 + 0{,}8x$ (tấn), giá bán là $30 - x$ (triệu đồng/tấn), chi phí nuôi thêm là $8x$ (triệu đồng).\\
+		Số tiền thu được sau khi trừ chi phí nuôi thêm là
+		\[T(x) = (8 + 0{,}8x)(30 - x) - 8x = -0{,}8x^2 + 8x + 240\text{ (triệu đồng)}.\]
+		Ta có $T'(x) = -1{,}6x + 8$; $T'(x) = 0 \Leftrightarrow x = 5$.
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.3, espcl=2.8, deltacl=0.5]
+				{$x$/0.7, $T'(x)$/0.7, $T(x)$/2.0}
+				{$0$, $5$, $10$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$240$, +/$260$, -/$240$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy số tiền lớn nhất trại cá thu được là $260$ triệu đồng (khi nuôi thêm $5$ tuần).
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	\immini{
+		Trong một phòng triển lãm, một bức tranh cao $2\text{ m}$ được treo thẳng đứng trên tường, mép dưới của bức tranh cách sàn nhà $3{,}2\text{ m}$. Một người có mắt cách sàn nhà $1{,}6\text{ m}$ đứng trước bức tranh. Góc nhìn bức tranh của người đó là góc $\widehat{AMB}$, trong đó $M$ là vị trí mắt, $A$ và $B$ lần lượt là điểm thấp nhất và điểm cao nhất của bức tranh (như hình vẽ). Người đó cần đứng cách bức tường bao nhiêu mét để góc nhìn bức tranh là lớn nhất?
+		\shortans{2,4}
+	}{
+		\begin{tikzpicture}[scale=0.68, >=stealth, font=\footnotesize]
+			% Sàn nhà và tường
+			\draw (-1.0,0) -- (4.2,0);
+			\draw (3.2,0) -- (3.2,5.6);
+			% Bức tranh AB
+			\draw[line width=2.2pt] (3.2,3.2) -- (3.2,5.2);
+			\node[below left] at (3.2,3.2) {$A$};
+			\node[above left] at (3.2,5.2) {$B$};
+			% Mắt người M
+			\draw (0,0) -- (0,1.6);
+			\fill (0,1.6) circle (1.6pt) node[above left]{$M$};
+			\node[left] at (0,0.8) {$1{,}6\text{ m}$};
+			% Tia nhìn
+			\draw (0,1.6) -- (3.2,3.2);
+			\draw (0,1.6) -- (3.2,5.2);
+			\draw (0,1.6) ++(26.57:0.65) arc (26.57:48.37:0.65);
+			% Kích thước
+			\node[right] at (3.3,4.2) {$2\text{ m}$};
+			\draw[<->] (3.6,0) -- (3.6,3.2) node[midway, right]{$3{,}2\text{ m}$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.72, font=\footnotesize]
+				\coordinate (M) at (0,0);
+				\coordinate (H) at (3.4,0);
+				\coordinate (A) at (3.4,1.6);
+				\coordinate (B) at (3.4,3.6);
+				\draw[dashed] (M) -- (H) -- (A);
+				\draw[line width=2.0pt] (A) -- (B);
+				\draw (M) -- (A) (M) -- (B);
+				\draw (3.18,0) -- (3.18,0.22) -- (3.4,0.22);
+				\fill (M) circle (1.5pt) node[left]{$M$};
+				\fill (H) circle (1.5pt) node[right]{$H$};
+				\fill (A) circle (1.5pt) node[right]{$A$};
+				\fill (B) circle (1.5pt) node[right]{$B$};
+				\node[below] at (1.7,0) {$x$};
+				\node[right] at (3.45,0.8) {$1{,}6$};
+				\node[right] at (3.45,2.6) {$2$};
+			\end{tikzpicture}
+		\end{center}
+		Gọi $H$ là hình chiếu vuông góc của $M$ trên tường và $x = MH$ ($\text{m}$) là khoảng cách từ người đó đến tường ($x > 0$).\\
+		Ta có $HA = 3{,}2 - 1{,}6 = 1{,}6$ và $HB = 1{,}6 + 2 = 3{,}6$ nên $\tan\widehat{HMA} = \dfrac{1{,}6}{x}$, $\tan\widehat{HMB} = \dfrac{3{,}6}{x}$.\\
+		Do đó
+		\[\tan\widehat{AMB} = \tan\left(\widehat{HMB} - \widehat{HMA}\right) = \dfrac{\dfrac{3{,}6}{x} - \dfrac{1{,}6}{x}}{1 + \dfrac{3{,}6}{x} \cdot \dfrac{1{,}6}{x}} = \dfrac{2x}{x^2 + 5{,}76}.\]
+		Vì $0^\circ < \widehat{AMB} < 90^\circ$ nên góc $\widehat{AMB}$ lớn nhất khi $\tan\widehat{AMB}$ lớn nhất.\\
+		Xét hàm số $f(x) = \dfrac{2x}{x^2 + 5{,}76}$ trên khoảng $(0;+\infty)$, ta có
+		\[f'(x) = \dfrac{2(5{,}76 - x^2)}{(x^2 + 5{,}76)^2}; \quad f'(x) = 0 \Leftrightarrow x = 2{,}4.\]
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false, lgt=1.2, espcl=3.0, deltacl=0.5]
+				{$x$/0.7, $f'(x)$/0.7, $f(x)$/2.1}
+				{$0$, $2{,}4$, $+\infty$}
+				\tkzTabLine{,+,0,-,}
+				\tkzTabVar{-/$0$, +/$\dfrac{5}{12}$, -/$0$}
+			\end{tikzpicture}
+		\end{center}
+		Vậy người đó cần đứng cách bức tường $2{,}4\text{ m}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2H3-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Trong không gian $Oxyz$, cho hình hộp $ABCD.A'B'C'D'$ có $A(1;0;1)$, $B(2;1;2)$, $D(1;-1;1)$, $C'(4;5;-5)$. Gọi $I(a;b;c)$ là tâm của hình hộp. Giá trị của $c$ bằng bao nhiêu?
+	\shortans{-2}
+	\loigiai{
+		Tâm $I$ của hình hộp là trung điểm của đường chéo $AC'$ nên $c = \dfrac{1 + (-5)}{2} = -2$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Hai chiếc flycam được điều khiển cùng bay lên tại một địa điểm. Sau một thời gian bay, chiếc flycam $A$ cách mặt đất $5\text{ m}$, cách điểm xuất phát $3\text{ m}$ về phía Nam và $2\text{ m}$ về phía Đông. Chiếc flycam $B$ cách mặt đất $5\text{ m}$, cách điểm xuất phát $6\text{ m}$ về phía Bắc và $6\text{ m}$ về phía Tây. Chọn hệ trục tọa độ $Oxyz$ với gốc $O$ đặt tại điểm xuất phát của hai chiếc flycam, mặt phẳng $(Oxy)$ trùng với mặt đất có trục $Ox$ hướng về phía Nam, trục $Oy$ hướng về phía Đông và trục $Oz$ hướng thẳng đứng lên trời, đơn vị đo lấy theo mét (xem hình vẽ).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.68, >=stealth, font=\footnotesize]
+			% Mặt đất (Oxy) dạng hình bình hành
+			\fill[green!18!gray!22] (-4.8,-1.6) -- (2.8,-1.6) -- (4.8,1.8) -- (-2.8,1.8) -- cycle;
+			\draw[green!40!black!45] (-4.8,-1.6) -- (2.8,-1.6) -- (4.8,1.8) -- (-2.8,1.8) -- cycle;
+			% Trục tọa độ Oxyz
+			\coordinate (O) at (0,0);
+			\draw[->] (1.3,2.2) -- (-1.6,-2.4) node[left]{$x$};
+			\draw[->] (-3.8,0) -- (4.2,0) node[below]{$y$};
+			\draw[->] (O) -- (0,4.2) node[right]{$z$};
+			\node[above left] at (O) {$O$};
+			% Hình chiếu và điểm A(3;2;5)
+			\coordinate (HA) at (1.1,-0.9);
+			\coordinate (A) at (1.1,1.6);
+			\draw[dashed] (HA) -- (A);
+			\draw[dashed] (HA) -- (-0.54,-0.9) (HA) -- (1.64,0);
+			\fill (HA) circle (1.3pt);
+			\fill (A) circle (2.0pt) node[right]{$A$};
+			% Hình chiếu và điểm B(-6;-6;5)
+			\coordinate (HB) at (-2.1,1.3);
+			\coordinate (B) at (-2.1,3.8);
+			\draw[dashed] (HB) -- (B);
+			\draw[dashed] (HB) -- (0.78,1.3) (HB) -- (-2.88,0);
+			\fill (HB) circle (1.3pt);
+			\fill (B) circle (2.0pt) node[below right]{$B$};
+		\end{tikzpicture}
+	\end{center}
+	Trên mặt đất người ta xác định một vị trí $M(a;b;c)$ sao cho tổng khoảng cách từ $M$ đến hai chiếc flycam ngắn nhất. Tính $a + b - c$.
+	\shortans{-3,5}
+	\loigiai{
+		Chọn hệ trục tọa độ $Oxyz$ như đề bài, điểm xuất phát là gốc tọa độ $O(0;0;0)$.\\
+		Chiếc flycam $A$ cách mặt đất $5\text{ m}$, cách điểm xuất phát $3\text{ m}$ về phía Nam (chiều dương $Ox$), $2\text{ m}$ về phía Đông (chiều dương $Oy$) nên $A(3;2;5)$.\\
+		Chiếc flycam $B$ cách mặt đất $5\text{ m}$, cách điểm xuất phát $6\text{ m}$ về phía Bắc (ngược chiều $Ox$), $6\text{ m}$ về phía Tây (ngược chiều $Oy$) nên $B(-6;-6;5)$.\\
+		Vị trí $M(a;b;c)$ nằm trên mặt đất nên $c = 0$, tức là $M(a;b;0)$.\\
+		Gọi $A'$ là điểm đối xứng với $A$ qua mặt phẳng $(Oxy)$, ta có $A'(3;2;-5)$ và $MA = MA'$.\\
+		Vì $A$ và $B$ cùng nằm về một phía so với mặt phẳng $(Oxy)$ (do $z_A = z_B = 5 > 0$) nên $A'$ và $B$ nằm về hai phía khác nhau của $(Oxy)$.\\
+		Ta có $MA + MB = MA' + MB \ge A'B$. Dấu ``$=$'' xảy ra khi $M$ thuộc đoạn thẳng $A'B$, tức là $A', M, B$ thẳng hàng.\\
+		Ta có $\overrightarrow{A'B} = (-9;-8;10)$ và $\overrightarrow{A'M} = (a - 3; b - 2; 5)$.\\
+		Từ $\overrightarrow{A'M} = t\overrightarrow{A'B}$ ta có
+		\[\heva{&a - 3 = -9t \\ &b - 2 = -8t \\ &5 = 10t} \Leftrightarrow \heva{&t = \dfrac{1}{2} \\ &a = -1{,}5 \\ &b = -2.}\]
+		Vậy $M(-1{,}5;-2;0)$ và $a + b - c = -1{,}5 + (-2) - 0 = -3{,}5$.
+	}
+\end{ex}
+
+\begin{ex}%[2D3H1-2][Nguồn: Đề ôn tập HK1 Toán 12 2026-2027 - Ma trận TP.HCM - Đề 05 (Mã 1215)]
+	Bạn An là học sinh rất giỏi chơi Rubic, bạn có thể giải nhiều loại Rubic khác nhau. Trong một lần luyện tập giải khối Rubic $3\times 3$, bạn An đã tự thống kê lại thời gian giải Rubic trong $25$ lần giải liên tiếp ở bảng sau:
+	\begin{center}
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian giải rubik (giây) & $[8;10)$ & $[10;12)$ & $[12;14)$ & $[14;16)$ & $[16;18)$ \\
+			\hline
+			Số lần & $4$ & $6$ & $8$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Khoảng tứ phân vị của mẫu số liệu ghép nhóm bằng bao nhiêu? (Kết quả được làm tròn đến chữ số hàng phần chục)
+	\shortans{3,6}
+	\loigiai{
+		Số lần giải rubik (cỡ mẫu) là $n = 4 + 6 + 8 + 4 + 3 = 25$.\\
+		Vị trí của tứ phân vị thứ nhất là $\dfrac{n}{4} = 6{,}25$.\\
+		Tần số tích lũy đến nhóm $[10;12)$ là $10$, nên $Q_1$ thuộc nhóm $[10;12)$.\\
+		Ta có $Q_1 = 10 + \dfrac{6{,}25 - 4}{6} \cdot 2 = 10{,}75$.\\
+		Vị trí của tứ phân vị thứ ba là $\dfrac{3n}{4} = 18{,}75$.\\
+		Tần số tích lũy đến nhóm $[14;16)$ là $22$, nên $Q_3$ thuộc nhóm $[14;16)$.\\
+		Ta có $Q_3 = 14 + \dfrac{18{,}75 - 18}{4} \cdot 2 = 14{,}375$.\\
+		Khoảng tứ phân vị của mẫu số liệu ghép nhóm là $\Delta_Q = Q_3 - Q_1 = 14{,}375 - 10{,}75 = 3{,}625$.\\
+		Làm tròn đến chữ số hàng phần chục, ta được $3{,}6$.
+	}
+\end{ex}
