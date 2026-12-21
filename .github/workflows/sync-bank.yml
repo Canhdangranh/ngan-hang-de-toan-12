@@ -1,0 +1,45 @@
+name: Sync Question Bank & Render TikZ
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'raw_exams/tex/**'
+      - 'matrix_KNTT_HK1.json'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Install TeX Live (TikZ) & pdf2svg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            texlive-latex-base \
+            texlive-latex-recommended \
+            texlive-latex-extra \
+            texlive-pictures \
+            texlive-lang-other \
+            texlive-fonts-recommended \
+            pdf2svg
+
+      - name: Sync bank & render updated TikZ SVGs
+        run: python3 scripts/bank_manager.py sync
+
+      - name: Commit & push updated bank_data.js and SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bank/ web/ docs/ BANK_STATS.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-sync bank_data.js & TikZ SVGs"
+            git push
+          fi

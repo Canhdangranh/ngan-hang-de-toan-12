@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-  <script src="./bank_data.js"></script>
+  <script src="./bank_data.js?v=1797835123"></script>
   <style>
     :root {
       --bg: #f1f5f9;
@@ -1349,6 +1349,18 @@
       // Clean layout/spacing LaTeX commands that KaTeX doesn't handle in text mode
       s = s.replace(/\\renewcommand\{\\arraystretch\}\{[^}]*\}/g, "");
       s = s.replace(/\\setlength\{[^}]*\}\{[^}]*\}/g, "");
+      s = s.replace(/\\begin\{minipage\}(?:\[[^\]]*\])?\{[^}]*\}/g, "");
+      s = s.replace(/\\end\{minipage\}/g, "");
+      s = s.replace(/\\lq\\lq/g, "“").replace(/\\rq\\rq/g, "”").replace(/\\lq\b/g, "‘").replace(/\\rq\b/g, "’");
+      let imGuard = 0;
+      while (s.includes("\\immini") && imGuard++ < 20) {
+        const idx = s.indexOf("\\immini");
+        const a1 = extractBraceArg(s, idx + 7);
+        if (!a1) break;
+        const a2 = extractBraceArg(s, a1.next);
+        if (!a2) break;
+        s = s.slice(0, idx) + a1.content + "\n" + a2.content + s.slice(a2.next);
+      }
       s = s.replace(/\\(centering|noindent|medskip|smallskip|bigskip|hfill|small|footnotesize|scriptsize|tiny|normalsize|large|Large|LARGE)\b/g, "");
       s = s.replace(/\\vspace\*?\{[^}]*\}/g, "");
       s = s.replace(/\\hspace\*?\{[^}]*\}/g, " ");
@@ -1360,6 +1372,9 @@
         if (bbt) return bbt;
         return '<div class="fig-note">📐 Hình minh họa (xem bản PDF lời giải chi tiết)</div>';
       });
+      s = s.replace(/\[\[SOL_FIG:([^\]]+)\]\]/g, (_, src) =>
+        `<div class="q-figures"><img src="./${src}" alt="Hình lời giải" loading="lazy" /></div>`
+      );
 
       // Wrap standalone align/align*/gather/gather* environments in $$...$$ for KaTeX
       s = s.replace(/\\begin\{(align\*?|gather\*?)\}([\s\S]*?)\\end\{\1\}/g, (_, env, body) => {
@@ -1389,12 +1404,11 @@
       s = expandBalancedMacro(s, "\\hoac", "\\left[\\begin{aligned}", "\\end{aligned}\\right.");
       s = expandBalancedMacro(s, "\\heva", "\\left\\{\\begin{aligned}", "\\end{aligned}\\right.");
 
-      // Stash $$...$$, \[...\], and \begin{aligned|cases|matrix|pmatrix|bmatrix|array}...
+      // Stash $$...$$, \[...\], and inline $...$ (including multiline cases/aligned inside $...$) BEFORE standalone environments
       s = s.replace(/\$\$[\s\S]*?\$\$/g, stash);
       s = s.replace(/\\\[[\s\S]*?\\\]/g, stash);
+      s = s.replace(/\$(?!\$)([\s\S]+?)\$/g, stash);
       s = s.replace(/\\begin\{(aligned|gathered|cases|pmatrix|bmatrix|vmatrix|matrix|array)\}[\s\S]*?\\end\{\1\}/g, (m) => stash(`$$${m}$$`));
-      // Stash inline $...$ so text-formatting regexes don't break math
-      s = s.replace(/\$(?!\$)([^$\n]+?)\$/g, stash);
 
       // Text formatting macros outside math
       s = s.replace(/\\textbf\{([^{}]*)\}/g, "<strong>$1</strong>");
@@ -1403,11 +1417,13 @@
       s = s.replace(/\\underline\{([^{}]*)\}/g, "<u>$1</u>");
       s = s.replace(/\\qquad\b/g, "&emsp;&emsp;");
       s = s.replace(/\\quad\b/g, "&emsp;");
+      s = s.replace(/---/g, "—").replace(/--/g, "–");
+      s = s.replace(/``/g, "“").replace(/''/g, "”");
 
       // Convert nested & outer \begin{tabular}{...}...\end{tabular} cleanly
       s = convertTabulars(s);
 
-      // Convert itemchoice, itemize, enumerate
+      // Convert itemchoice, itemize, enumerate (including \item[a)] custom labels)
       s = s.replace(/\\begin\{itemchoice\}([\s\S]*?)\\end\{itemchoice\}/g, (_, body) => {
         const items = body.split(/\\itemch\b/).map(x => x.trim()).filter(Boolean);
         const lbls = ["a)", "b)", "c)", "d)"];
@@ -1415,11 +1431,21 @@
           items.map((it, i) => `<div><strong>${lbls[i] || ""}</strong> ${it}</div>`).join("") + "</div>";
       });
       s = s.replace(/\\begin\{itemize\}([\s\S]*?)\\end\{itemize\}/g, (_, body) => {
-        const items = body.split(/\\item\b/).map(x => x.trim()).filter(Boolean);
-        return '<ul style="margin:6px 0 6px 20px">' + items.map(it => `<li>${it}</li>`).join("") + "</ul>";
+        const items = body.split(/\\item(?=\s|\[)/).map(x => x.trim()).filter(Boolean);
+        return '<ul style="margin:6px 0 6px 20px">' + items.map(it => {
+          const m = it.match(/^\[([^\]]+)\]\s*([\s\S]*)$/);
+          return m ? `<li><strong>${m[1]}</strong> ${m[2]}</li>` : `<li>${it}</li>`;
+        }).join("") + "</ul>";
       });
       s = s.replace(/\\begin\{enumerate\}(?:\[[^\]]*\])?([\s\S]*?)\\end\{enumerate\}/g, (_, body) => {
-        const items = body.split(/\\item\b/).map(x => x.trim()).filter(Boolean);
+        const items = body.split(/\\item(?=\s|\[)/).map(x => x.trim()).filter(Boolean);
+        if (items.some(it => /^\[[^\]]+\]/.test(it))) {
+          return '<div style="margin:6px 0 6px 8px;display:flex;flex-direction:column;gap:4px;">' +
+            items.map(it => {
+              const m = it.match(/^\[([^\]]+)\]\s*([\s\S]*)$/);
+              return m ? `<div><strong>${m[1]}</strong> ${m[2]}</div>` : `<div>${it}</div>`;
+            }).join("") + "</div>";
+        }
         return '<ol style="margin:6px 0 6px 20px">' + items.map(it => `<li>${it}</li>`).join("") + "</ol>";
       });
 
@@ -1430,8 +1456,11 @@
       s = s.replace(/\\\\/g, "<br/>");
       s = s.replace(/\\par\b/g, "<br/>");
 
-      // Restore math blocks
-      s = s.replace(/@@MATHBLOCK_(\d+)@@/g, (_, idx) => mathBlocks[Number(idx)]);
+      // Restore math blocks (loop in case of nested stashes)
+      let restoreGuard = 0;
+      while (/@@MATHBLOCK_\d+@@/.test(s) && restoreGuard++ < 10) {
+        s = s.replace(/@@MATHBLOCK_(\d+)@@/g, (_, idx) => mathBlocks[Number(idx)]);
+      }
       return s;
     }
 

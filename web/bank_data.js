@@ -141,7 +141,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Hàm số nào sau đây nghịch biến trên $\\mathbb{R}$?",
       "options": [
         {
@@ -180,7 +182,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\dfrac{x^2 - 2x + 1}{x - 2}$. Khi đó",
       "options": [
         {
@@ -219,7 +223,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khẳng định nào sau đây đúng về tính đơn điệu của hàm số $y = \\dfrac{2x + 4}{1 - x}$?",
       "options": [
         {
@@ -258,9 +264,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [
         "figures/fig_bc2c0f417c21.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có bảng xét dấu đạo hàm như sau:\n\t\n\t\t\n\t\n\tKhẳng định nào dưới đây là đúng?",
       "options": [
         {
@@ -299,9 +307,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [
         "figures/fig_8c640dbbf5f4.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau:\n\t\n\t\t\n\t\n\tHàm số đã cho đồng biến trên khoảng nào dưới đây?",
       "options": [
         {
@@ -340,9 +350,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [
         "figures/fig_a26a44d4377e.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và có bảng biến thiên như sau:\n\t\n\t\t\n\t\n\tHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
       "options": [
         {
@@ -381,9 +393,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [
         "figures/fig_dc1f24fbc0e8.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $f(x)$ có tập xác định $D = \\mathbb{R} \\setminus \\{1\\}$ và có bảng xét dấu đạo hàm như sau:\n\t\n\t\t\n\t\n\tMệnh đề nào dưới đây đúng?",
       "options": [
         {
@@ -422,7 +436,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Có bao nhiêu giá trị nguyên của tham số $m$ thuộc đoạn $[-10; 10]$ để hàm số $y = x^3 - 3x^2 + mx + 1$ đồng biến trên $\\mathbb{R}$?",
       "options": [
         {
@@ -461,7 +477,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $\\sqrt{x} + \\sqrt{x + 5} = m$ có nghiệm thuộc đoạn $[4; 20]$?",
       "options": [
         {
@@ -500,7 +518,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một công ty sản xuất và bán một loại sản phẩm với lợi nhuận biểu diễn bởi hàm số $P(x) = 50x - x^2$ (với $x$ là số lượng sản phẩm). Khẳng định nào sau đây là đúng về sự biến thiên của hàm số?",
       "options": [
         {
@@ -539,7 +559,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thể tích nước trong một bể (đơn vị: lít) sau $t$ phút kể từ lúc bắt đầu theo dõi được cho bởi $V(t) = t^3 - 15t^2 + 48t + 200$ với $0 \\le t \\le 10$. Trong $10$ phút đó, tổng thời gian mà thể tích nước trong bể giảm là",
       "options": [
         {
@@ -578,7 +600,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Xét một chất điểm chuyển động trên một trục số nằm ngang, chiều dương từ trái sang phải. Giả sử tọa độ $x(t)$ (mét) của chất điểm trên trục số đã chọn tại thời điểm $t \\ge 0$ (giây) được cho bởi công thức $x(t) = t^3 - 7t^2 + 11t + 5$. Vận tốc của chất điểm tại thời điểm $t = 4$ (giây) là bao nhiêu mét/giây?",
       "options": [
         {
@@ -617,7 +641,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một hạt chuyển động trên một trục thẳng đứng chiều dương hướng lên trên sao cho tọa độ của hạt (đơn vị mét) tại thời điểm $t$ giây là $s = \\dfrac{2}{3}t^3 - 18t + 5$, $t \\ge 0$.",
       "options": [
         {
@@ -656,7 +682,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Số dân của một thị trấn sau $t$ năm kể từ năm $1970$ được ước tính bởi công thức $f(t) = \\dfrac{26t + 10}{t + 5}$ ($f(t)$ được tính bằng nghìn người).",
       "options": [
         {
@@ -695,9 +723,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [
         "figures/fig_5387c95ba354.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có đạo hàm trên $\\mathbb{R}$ và bảng xét dấu của $f'(x)$ như sau:\n\t\n\t\t\n\t\n\tBiết hàm số đồng biến trên khoảng $(-\\infty; a)$, nghịch biến trên khoảng $(a; b)$ và đồng biến trên khoảng $(b; +\\infty)$. Tính $a + 2b$.",
       "options": [],
       "answer": "-1",
@@ -715,7 +745,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Có bao nhiêu giá trị nguyên của tham số $m$ để hàm số $y = \\dfrac{x + 4}{x + m}$ đồng biến trên $(-\\infty; -7)$?",
       "options": [],
       "answer": "3",
@@ -733,7 +765,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Xét các cấp số cộng $(a_n)$ có số hạng đầu tiên $a_1$ và công sai $d$ đều là các số nguyên dương và thỏa mãn $2^{a_8} = 2^{27} a_8$. Tìm giá trị nhỏ nhất của $a_3$.",
       "options": [],
       "answer": "12",
@@ -751,7 +785,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Sự ảnh hưởng khi sử dụng một loại độc tố đối với vi khuẩn HP được các bác sĩ mô tả bằng hàm số $P(t) = \\dfrac{2t + 1}{4t^2 + 2t + 4}$, trong đó $P(t)$ là số lượng vi khuẩn HP sau thời gian $t$ (giờ) sử dụng độc tố. Sau khi sử dụng độc tố bao lâu thì số lượng vi khuẩn HP bắt đầu giảm (\\textit{kết quả được làm tròn đến hàng phần chục})?",
       "options": [],
       "answer": "0,5",
@@ -769,7 +805,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $f(x) = (x^2 - 3x - 3)\\mathrm{e}^x$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tính $f'(x)$.\n\t\t\\item Giải phương trình $f'(x) = 0$.\n\t\t\\item Tìm các khoảng đồng biến, nghịch biến của hàm số.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -787,7 +825,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một chất điểm chuyển động dọc theo trục $Ox$. Tọa độ của chất điểm tại thời điểm $t$ (giây) là $x(t) = t^3 - 6t^2 + 9t$ với $t \\ge 0$. Biết $v(t) = x'(t)$ là vận tốc và $a(t) = v'(t)$ là gia tốc của chất điểm tại thời điểm $t$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tìm các hàm $v(t)$ và $a(t)$.\n\t\t\\item Trong khoảng thời gian nào vận tốc của chất điểm tăng, trong khoảng thời gian nào vận tốc của chất điểm giảm?\n\t\t\\item Trong khoảng thời gian nào chất điểm chuyển động theo chiều dương của trục $Ox$, trong khoảng thời gian nào chất điểm chuyển động theo chiều âm?\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -805,7 +845,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 1",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giả sử dân số của một thị trấn sau $t$ năm kể từ năm $2000$ được mô tả bởi hàm số $N(t) = \\dfrac{25t + 10}{t + 5}$, $t \\ge 0$, trong đó $N(t)$ được tính bằng nghìn người.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tính số dân của thị trấn đó vào các năm $2000$ và $2015$.\n\t\t\\item Tính đạo hàm $N'(t)$ và $\\lim\\limits_{t \\to +\\infty} N(t)$. Từ đó giải thích tại sao dân số của thị trấn đó luôn tăng nhưng sẽ không vượt quá một ngưỡng nào đó.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -823,7 +865,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Hàm số $f(x) = x^3 - 3x^2 - 9x + 1$ đạt cực đại tại điểm",
       "options": [
         {
@@ -862,7 +906,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Hàm số $y = -x^3 + 3x^2 + 1$ đạt cực tiểu tại điểm",
       "options": [
         {
@@ -901,7 +947,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giá trị cực đại của hàm số $f(x) = 2x^3 - 9x^2 - 24x + 1$ là",
       "options": [
         {
@@ -940,9 +988,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [
         "figures/fig_3ca6ebf0663e.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $f(x)$ có bảng biến thiên như sau\n\n\t\n\nĐiểm cực đại của hàm số đã cho là",
       "options": [
         {
@@ -981,9 +1031,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [
         "figures/fig_f9e1113965e4.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ liên tục trên $[-3; 3]$ có bảng xét dấu như hình vẽ sau\n\n\t\n\nHàm số đã cho đạt cực đại tại điểm",
       "options": [
         {
@@ -1022,9 +1074,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [
         "figures/fig_58a341fe675b.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = ax^3 + bx^2 + cx + d$ $(a, b, c, d \\in \\mathbb{R})$ có đồ thị là đường cong trong hình bên. Giá trị cực đại của hàm số đã cho bằng",
       "options": [
         {
@@ -1063,9 +1117,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [
         "figures/fig_454aecb6815d.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau\n\n\t\n\nGiá trị cực đại của hàm số đã cho bằng",
       "options": [
         {
@@ -1104,9 +1160,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [
         "figures/fig_14ffe121a0f1.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có bảng biến thiên như hình bên. Gọi $D$ là giá trị cực đại và $d$ là giá trị cực tiểu của hàm số $y = f(x)$. Tính giá trị $D - d$.",
       "options": [
         {
@@ -1145,7 +1203,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Biết đồ thị hàm số $f(x) = ax^3 + bx^2 + cx + d$ $(a, b, c, d \\in \\mathbb{R})$ có $2$ điểm cực trị là $M(-2; 0)$ và $N(0; 4)$. Tính giá trị biểu thức $T = 10a + 5b + 100c - 7d$.",
       "options": [
         {
@@ -1184,7 +1244,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tập hợp tất cả các giá trị của tham số $m$ để hàm số $y = mx^4 + (m^2 - 9)x^2 + 10$ có ba điểm cực trị là",
       "options": [
         {
@@ -1223,7 +1285,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Có bao nhiêu giá trị nguyên của tham số $m$ thuộc đoạn $[-10; 10]$ để hàm số $y = (x^2 + m)\\mathrm{e}^x$ có hai điểm cực trị?",
       "options": [
         {
@@ -1262,7 +1326,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 + 9t^2 + 5$ (mét), với $t$ (giây) là thời gian tính từ lúc bắt đầu chuyển động, $0 \\le t \\le 6$. Giá trị cực đại của vận tốc tức thời của chất điểm là",
       "options": [
         {
@@ -1301,7 +1367,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $f(x) = \\mathrm{e}^{x^3 - 3x^2 - 9x + 2026}$.",
       "options": [
         {
@@ -1340,9 +1408,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [
         "figures/fig_ef0a0672b0be.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau",
       "options": [
         {
@@ -1381,7 +1451,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $f(x)$ có đạo hàm $f'(x) = (x - 1)(x^2 - 3)(x^4 - 1)$, $\\forall x \\in \\mathbb{R}$. Tìm số điểm cực đại của hàm số $y = f(x)$.",
       "options": [],
       "answer": "1",
@@ -1399,9 +1471,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [
         "figures/fig_ec0ec9da1af6.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $f(x) = x^3 + bx^2 + cx + d$ có đồ thị như hình vẽ dưới. Tính giá trị của biểu thức $T = f(20) - f(0)$.",
       "options": [],
       "answer": "7280",
@@ -1419,7 +1493,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = 2x^3 - 6x^2 - m$, với $m$ là tham số. Hỏi giá trị $m$ bằng bao nhiêu thì điểm cực tiểu của đồ thị hàm số thuộc vào trục $Ox$?",
       "options": [],
       "answer": "-8",
@@ -1437,7 +1513,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khi loại thuốc $A$ được tiêm vào bệnh nhân, nồng độ $\\text{mg/l}$ của thuốc trong máu sau $x$ phút (kể từ khi bắt đầu tiêm) được xác định bởi công thức $C(x) = \\dfrac{30x}{x^2 + 2}$. Để đưa ra những lời khuyên và cách xử lí phù hợp cho bệnh nhân, ta cần tìm khoảng thời gian mà nồng độ của thuốc trong máu đang tăng. Em hãy cho biết hàm nồng độ thuốc trong máu $C(x)$ đạt giá trị cực đại là bao nhiêu trong khoảng thời gian $6$ phút sau khi tiêm (kết quả làm tròn đến hàng phần mười)?",
       "options": [],
       "answer": "10,6",
@@ -1455,7 +1533,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $f(x)$ có đạo hàm $f'(x) = (x - 1)^2(x^2 - 3x + 2)$ với mọi $x \\in \\mathbb{R}$.\n\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\\item Giải phương trình $f'(x) = 0$.\n\t\\item Lập bảng xét dấu $f'(x)$, từ đó tìm các điểm cực trị của $f(x)$.\n\t\\item Hàm số $y = f(x^2 - 6x + 1)$ có bao nhiêu điểm cực đại?\n\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -1473,7 +1553,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\dfrac{x^2 + 3x + 3}{x + 2}$ có đồ thị $(C)$.\n\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\\item Tính $y'$.\n\t\\item Tìm tọa độ hai điểm cực trị $A, B$ của $(C)$ (với $x_A < x_B$). Hai điểm này nằm cùng phía hay khác phía đối với trục tung?\n\t\\item Viết phương trình đường thẳng $AB$ và chứng minh $A, B$ đối xứng nhau qua đường thẳng $\\Delta\\colon x + 2y + 4 = 0$.\n\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -1491,7 +1573,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 2",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = x^4 - 6x^2 + 8x + 1$.\n\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\\item Tính $y'$ và phân tích thành nhân tử.\n\t\\item Tìm điểm cực trị của hàm số. Vì sao $x = 1$ không phải điểm cực trị?\n\t\\item Tìm $m$ để phương trình $x^4 - 6x^2 + 8x + 1 = m$ có đúng hai nghiệm phân biệt.\n\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -1509,7 +1593,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = x^3 - 12x + 6$. Giá trị lớn nhất của hàm số trên đoạn $[-3;3]$ là",
       "options": [
         {
@@ -1548,9 +1634,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [
         "figures/fig_b3bb8a9e3a4b.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $f(x)$ liên tục trên đoạn $[-1;3]$ và có đồ thị như hình vẽ bên. Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số đã cho trên $[-1;3]$. Giá trị của $M - m$ bằng",
       "options": [
         {
@@ -1589,7 +1677,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giá trị nhỏ nhất của hàm số $y = x^2 - 2x + 3$ trên đoạn $[2;4]$ là",
       "options": [
         {
@@ -1628,9 +1718,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [
         "figures/fig_c1395579906d.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ liên tục và có bảng biến thiên trên đoạn $[-1;3]$ như sau. Khẳng định nào sau đây là đúng?",
       "options": [
         {
@@ -1669,7 +1761,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giá trị nhỏ nhất của hàm số $y = x + \\dfrac{9}{x}$ trên đoạn $[2;4]$ là",
       "options": [
         {
@@ -1708,7 +1802,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giá trị nhỏ nhất của hàm số $y = \\dfrac{2x-1}{x+1}$ trên đoạn $[1;2]$ là",
       "options": [
         {
@@ -1747,9 +1843,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [
         "figures/fig_8f579bdb5123.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ xác định, liên tục trên $\\left[-1;\\dfrac{5}{2}\\right]$ và có đồ thị là đường cong như hình vẽ bên. Giá trị lớn nhất $M$ và giá trị nhỏ nhất $m$ của hàm số $f(x)$ trên $\\left[-1;\\dfrac{5}{2}\\right]$ là",
       "options": [
         {
@@ -1788,7 +1886,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giá trị lớn nhất của hàm số $f(x) = \\dfrac{2x-3}{x+1}$ trên đoạn $[0;2]$ là",
       "options": [
         {
@@ -1827,9 +1927,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [
         "figures/fig_2a9c50c12409.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[1;5]$ và có đồ thị như hình vẽ bên. Trên đoạn $[1;5]$, hàm số đã cho đạt giá trị lớn nhất tại điểm",
       "options": [
         {
@@ -1868,9 +1970,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [
         "figures/fig_adcefabcb58a.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau:\n\t\n\t\t\n\t\n\tHàm số đã cho đạt giá trị lớn nhất trên khoảng $(-\\infty;2)$ tại điểm",
       "options": [
         {
@@ -1909,7 +2013,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một chất điểm chuyển động theo quy luật $s(t) = 6t^2 - t^3$ (trong đó $t$ tính bằng giây và $s(t)$ tính bằng $\\text{m}$). Trong khoảng từ $0$ giây đến $4$ giây vận tốc $v(t)$ của chất điểm đạt giá trị lớn nhất bằng",
       "options": [
         {
@@ -1948,9 +2054,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [
         "figures/fig_8098d12f9048.svg"
       ],
+      "solFigures": [],
       "stem": "Một vật chuyển động với vận tốc biểu thị qua biểu thức $v = f(t)$ có bảng biến thiên như hình vẽ (với $t$ là khoảng thời gian tính từ lúc bắt đầu chuyển động). Hỏi trong khoảng thời gian $10$ giây kể từ lúc bắt đầu chuyển động, vật có vận tốc nhỏ nhất khi $t$ bằng bao nhiêu?",
       "options": [
         {
@@ -1989,7 +2097,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = x + \\sqrt{9 - x^2}$ có đồ thị $(C)$.",
       "options": [
         {
@@ -2028,7 +2138,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Để kỷ niệm $70$ năm ngày thành lập trường THPT Việt Đức, các cựu học sinh tổ chức phát hành áo kỷ niệm gây quỹ học bổng. Giả sử doanh số (tính bằng số áo bán được) tuân theo quy luật logistic được mô hình hóa bằng hàm số $f(t) = \\dfrac{7\\,000}{1 + 69\\mathrm{e}^{-t}}$, $t \\ge 0$, trong đó thời gian $t$ được tính theo đơn vị ngày, kể từ thời điểm ngày phát hành đầu tiên (ngày $11/8/2025$).",
       "options": [
         {
@@ -2067,7 +2179,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = ax^3 + bx^2 + cx + d$ có đồ thị cắt trục hoành tại ba điểm phân biệt có hoành độ lần lượt là $-1$; $1$; $2$. Biết rằng giá trị nhỏ nhất của hàm số $f(x)$ trên đoạn $\\left[0;\\dfrac{1}{2}\\right]$ bằng $\\dfrac{45}{8}$. Tính tổng $a^2 + b^2 + c^2 + d^2$.",
       "options": [],
       "answer": "250",
@@ -2085,7 +2199,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Gọi $m$ là giá trị nhỏ nhất của hàm số $y = \\dfrac{x^2 - 2x + 5}{x - 1}$ trên khoảng $(1;+\\infty)$. Giá trị của $m$ bằng bao nhiêu?",
       "options": [],
       "answer": "4",
@@ -2103,9 +2219,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [
         "figures/fig_5bb02dc5f1de.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và thoả mãn $f(-2) = m + 1$, $f(1) = m - 2$. Hàm số $y = f'(x)$ có bảng biến thiên như sau:\n\t\n\t\t\n\t\n\tCó tất cả bao nhiêu giá trị nguyên của tham số $m$ thuộc khoảng $(-2024; 2024)$ để bất phương trình $\\dfrac{1}{2}f(x) - \\dfrac{2x+1}{x+3} \\le m$ có nghiệm trên $[-2;1]$?",
       "options": [],
       "answer": "2027",
@@ -2123,7 +2241,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một hộ làm nghề dệt vải lụa tơ tằm sản xuất mỗi ngày được $x$ mét vải lụa ($1 \\le x \\le 20$). Tổng chi phí sản xuất $x$ mét vải lụa cho bởi hàm chi phí $C(x) = \\dfrac{23}{36}x^3 + x^2 + 200$ (tính bằng nghìn đồng). Giá của vải lụa tơ tằm là $300$ nghìn đồng/mét và giả sử hộ luôn bán hết số sản phẩm làm ra trong một ngày. Để đạt lợi nhuận tối đa thì mỗi ngày hộ cần sản xuất bao nhiêu mét vải lụa?",
       "options": [],
       "answer": "12",
@@ -2141,7 +2261,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\ln(2x - 1) - x^2$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tìm tập xác định của hàm số.\n\t\t\\item Tính $y'$ và giải phương trình $y' = 0$.\n\t\t\\item Tìm giá trị lớn nhất của hàm số.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -2159,7 +2281,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một villa nghỉ dưỡng thống kê: với giá $3$ triệu đồng/người/ngày, mỗi tháng có $160$ khách, mỗi khách ở $10$ ngày. Cứ tăng giá $500$ nghìn đồng/người/ngày thì mỗi tháng giảm $4$ khách và thời gian lưu trú mỗi khách giảm $2$ ngày; cứ giảm giá $500$ nghìn đồng thì tăng $4$ khách và tăng $2$ ngày. Chi phí cho một ngày lưu trú của mỗi khách là $2$ triệu đồng. Villa nên áp dụng mức giá bao nhiêu để lợi nhuận hằng tháng lớn nhất (làm tròn đến hàng phần trăm, đơn vị triệu đồng)?",
       "options": [],
       "answer": "3,67",
@@ -2177,13 +2301,17 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD03.tex",
       "figures": [
         "figures/fig_07e7d062f94f.svg"
+      ],
+      "solFigures": [
+        "figures/fig_b4b5cbccfb3f.svg"
       ],
       "stem": "Một hành lang giữa hai nhà có hình dạng của một lăng trụ đứng $ABC.A'B'C'$ (xem hình). Hai mặt bên $ABB'A'$ và $ACC'A'$ là hai tấm kính hình chữ nhật dài $20\\text{ m}$ (theo cạnh bên $AA'$), rộng $5\\text{ m}$ (theo cạnh $AB, AC$). Thể tích lớn nhất của hành lang hình lăng trụ bằng bao nhiêu mét khối?",
       "options": [],
       "answer": "250",
-      "solution": "\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Ta có $AB = AC = 5\\text{ m}$, $AA' = 20\\text{ m}$, $BC = x\\text{ m}$ với $0 < x < 10$.\\\\\n\t\t\tGọi $H$ là trung điểm $BC$; tam giác $ABC$ cân tại $A$ nên $AH \\perp BC$.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[scale=0.85, font=\\footnotesize]\n\t\t\t\t\t\\coordinate (C) at (-1.8,0);\n\t\t\t\t\t\\coordinate (B) at (1.8,0);\n\t\t\t\t\t\\coordinate (H) at (0,0);\n\t\t\t\t\t\\coordinate (A) at (0,2.3);\n\t\t\t\t\t\\draw[thick] (C) -- (B) -- (A) -- cycle;\n\t\t\t\t\t\\draw (A) -- (H);\n\t\t\t\t\t\\draw (0,0.28) -| (0.28,0);\n\t\t\t\t\t\\node[above] at (A) {$A$};\n\t\t\t\t\t\\node[below left] at (C) {$C$};\n\t\t\t\t\t\\node[below right] at (B) {$B$};\n\t\t\t\t\t\\node[below] at (H) {$H$};\n\t\t\t\t\t\\node[above left] at (-0.9,1.15) {$5$};\n\t\t\t\t\t\\node[above right] at (0.9,1.15) {$5$};\n\t\t\t\t\t\\node[below] at (-0.9,-0.05) {$\\dfrac{x}{2}$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tTa có $AH = \\sqrt{25 - \\left(\\dfrac{x}{2}\\right)^2} = \\dfrac{1}{2}\\sqrt{100 - x^2}$.\\\\\n\t\t\tDiện tích đáy là $S_{ABC} = \\dfrac{1}{2}BC \\cdot AH = \\dfrac{1}{4}x\\sqrt{100 - x^2}$.\\\\\n\t\t\tThể tích hình lăng trụ là $V = S_{ABC} \\cdot AA' = 5x\\sqrt{100 - x^2}\\text{ (m}^3\\text{)}$, với $0 < x < 10$.\n\t\t\t\\item Xét hàm số $f(x) = 5x\\sqrt{100 - x^2}$ trên khoảng $(0;10)$.\\\\\n\t\t\tTa có $f'(x) = 5\\sqrt{100 - x^2} - \\dfrac{5x^2}{\\sqrt{100 - x^2}} = \\dfrac{500 - 10x^2}{\\sqrt{100 - x^2}}$.\\\\\n\t\t\t$f'(x) = 0 \\Leftrightarrow 500 - 10x^2 = 0 \\Leftrightarrow x = 5\\sqrt{2}$ (vì $x > 0$).\\\\\n\t\t\tTa có $f\\left(5\\sqrt{2}\\right) = 5 \\cdot 5\\sqrt{2} \\cdot 5\\sqrt{2} = 250$ và $\\lim\\limits_{x \\to 0^+} f(x) = \\lim\\limits_{x \\to 10^-} f(x) = 0$.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]\n\t\t\t\t\t{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}\n\t\t\t\t\t{$0$, $5\\sqrt{2}$, $10$}\n\t\t\t\t\t\\tkzTabLine{,+,0,-,}\n\t\t\t\t\t\\tkzTabVar{-/$0$, +/$250$, -/$0$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tVậy hình lăng trụ có thể tích lớn nhất bằng $250\\text{ m}^3$ khi $x = 5\\sqrt{2}\\text{ m}$.\n\t\t\\end{enumerate}",
+      "solution": "\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Ta có $AB = AC = 5\\text{ m}$, $AA' = 20\\text{ m}$, $BC = x\\text{ m}$ với $0 < x < 10$.\\\\\n\t\t\tGọi $H$ là trung điểm $BC$; tam giác $ABC$ cân tại $A$ nên $AH \\perp BC$.\n\t\t\t\\begin{center}\n\t\t\t\t\n[[SOL_FIG:figures/fig_b4b5cbccfb3f.svg]]\n\n\t\t\t\\end{center}\n\t\t\tTa có $AH = \\sqrt{25 - \\left(\\dfrac{x}{2}\\right)^2} = \\dfrac{1}{2}\\sqrt{100 - x^2}$.\\\\\n\t\t\tDiện tích đáy là $S_{ABC} = \\dfrac{1}{2}BC \\cdot AH = \\dfrac{1}{4}x\\sqrt{100 - x^2}$.\\\\\n\t\t\tThể tích hình lăng trụ là $V = S_{ABC} \\cdot AA' = 5x\\sqrt{100 - x^2}\\text{ (m}^3\\text{)}$, với $0 < x < 10$.\n\t\t\t\\item Xét hàm số $f(x) = 5x\\sqrt{100 - x^2}$ trên khoảng $(0;10)$.\\\\\n\t\t\tTa có $f'(x) = 5\\sqrt{100 - x^2} - \\dfrac{5x^2}{\\sqrt{100 - x^2}} = \\dfrac{500 - 10x^2}{\\sqrt{100 - x^2}}$.\\\\\n\t\t\t$f'(x) = 0 \\Leftrightarrow 500 - 10x^2 = 0 \\Leftrightarrow x = 5\\sqrt{2}$ (vì $x > 0$).\\\\\n\t\t\tTa có $f\\left(5\\sqrt{2}\\right) = 5 \\cdot 5\\sqrt{2} \\cdot 5\\sqrt{2} = 250$ và $\\lim\\limits_{x \\to 0^+} f(x) = \\lim\\limits_{x \\to 10^-} f(x) = 0$.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]\n\t\t\t\t\t{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}\n\t\t\t\t\t{$0$, $5\\sqrt{2}$, $10$}\n\t\t\t\t\t\\tkzTabLine{,+,0,-,}\n\t\t\t\t\t\\tkzTabVar{-/$0$, +/$250$, -/$0$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tVậy hình lăng trụ có thể tích lớn nhất bằng $250\\text{ m}^3$ khi $x = 5\\sqrt{2}\\text{ m}$.\n\t\t\\end{enumerate}",
       "rawLatex": "\\begin{ex}%[2D1C5-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]\n\t\\immini{\n\t\tMột hành lang giữa hai nhà có hình dạng của một lăng trụ đứng $ABC.A'B'C'$ (xem hình). Hai mặt bên $ABB'A'$ và $ACC'A'$ là hai tấm kính hình chữ nhật dài $20\\text{ m}$ (theo cạnh bên $AA'$), rộng $5\\text{ m}$ (theo cạnh $AB, AC$). Thể tích lớn nhất của hành lang hình lăng trụ bằng bao nhiêu mét khối?\n\t\t\\shortans{250}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.72, font=\\footnotesize]\n\t\t\t\\coordinate (C) at (0,0);\n\t\t\t\\coordinate (B) at (2.8,0);\n\t\t\t\\coordinate (A) at (1.4,1.9);\n\t\t\t\\coordinate (C1) at (2.6,1.5);\n\t\t\t\\coordinate (B1) at (5.4,1.5);\n\t\t\t\\coordinate (A1) at (4.0,3.4);\n\t\t\t\\draw[dashed] (C) -- (C1) -- (A1) (C1) -- (B1);\n\t\t\t\\draw[thick] (C) -- (B) -- (A) -- cycle;\n\t\t\t\\draw[thick] (A) -- (A1) -- (B1) -- (B);\n\t\t\t\\node[below left] at (C) {$C$};\n\t\t\t\\node[below] at (B) {$B$};\n\t\t\t\\node[above left] at (A) {$A$};\n\t\t\t\\node[below right] at (C1) {$C'$};\n\t\t\t\\node[right] at (B1) {$B'$};\n\t\t\t\\node[above right] at (A1) {$A'$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Ta có $AB = AC = 5\\text{ m}$, $AA' = 20\\text{ m}$, $BC = x\\text{ m}$ với $0 < x < 10$.\\\\\n\t\t\tGọi $H$ là trung điểm $BC$; tam giác $ABC$ cân tại $A$ nên $AH \\perp BC$.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[scale=0.85, font=\\footnotesize]\n\t\t\t\t\t\\coordinate (C) at (-1.8,0);\n\t\t\t\t\t\\coordinate (B) at (1.8,0);\n\t\t\t\t\t\\coordinate (H) at (0,0);\n\t\t\t\t\t\\coordinate (A) at (0,2.3);\n\t\t\t\t\t\\draw[thick] (C) -- (B) -- (A) -- cycle;\n\t\t\t\t\t\\draw (A) -- (H);\n\t\t\t\t\t\\draw (0,0.28) -| (0.28,0);\n\t\t\t\t\t\\node[above] at (A) {$A$};\n\t\t\t\t\t\\node[below left] at (C) {$C$};\n\t\t\t\t\t\\node[below right] at (B) {$B$};\n\t\t\t\t\t\\node[below] at (H) {$H$};\n\t\t\t\t\t\\node[above left] at (-0.9,1.15) {$5$};\n\t\t\t\t\t\\node[above right] at (0.9,1.15) {$5$};\n\t\t\t\t\t\\node[below] at (-0.9,-0.05) {$\\dfrac{x}{2}$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tTa có $AH = \\sqrt{25 - \\left(\\dfrac{x}{2}\\right)^2} = \\dfrac{1}{2}\\sqrt{100 - x^2}$.\\\\\n\t\t\tDiện tích đáy là $S_{ABC} = \\dfrac{1}{2}BC \\cdot AH = \\dfrac{1}{4}x\\sqrt{100 - x^2}$.\\\\\n\t\t\tThể tích hình lăng trụ là $V = S_{ABC} \\cdot AA' = 5x\\sqrt{100 - x^2}\\text{ (m}^3\\text{)}$, với $0 < x < 10$.\n\t\t\t\\item Xét hàm số $f(x) = 5x\\sqrt{100 - x^2}$ trên khoảng $(0;10)$.\\\\\n\t\t\tTa có $f'(x) = 5\\sqrt{100 - x^2} - \\dfrac{5x^2}{\\sqrt{100 - x^2}} = \\dfrac{500 - 10x^2}{\\sqrt{100 - x^2}}$.\\\\\n\t\t\t$f'(x) = 0 \\Leftrightarrow 500 - 10x^2 = 0 \\Leftrightarrow x = 5\\sqrt{2}$ (vì $x > 0$).\\\\\n\t\t\tTa có $f\\left(5\\sqrt{2}\\right) = 5 \\cdot 5\\sqrt{2} \\cdot 5\\sqrt{2} = 250$ và $\\lim\\limits_{x \\to 0^+} f(x) = \\lim\\limits_{x \\to 10^-} f(x) = 0$.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]\n\t\t\t\t\t{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}\n\t\t\t\t\t{$0$, $5\\sqrt{2}$, $10$}\n\t\t\t\t\t\\tkzTabLine{,+,0,-,}\n\t\t\t\t\t\\tkzTabVar{-/$0$, +/$250$, -/$0$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tVậy hình lăng trụ có thể tích lớn nhất bằng $250\\text{ m}^3$ khi $x = 5\\sqrt{2}\\text{ m}$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
     },
     {
@@ -2197,9 +2325,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [
         "figures/fig_89cd95f74972.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau\n\t\n\t\t\n\t\n\tĐồ thị của hàm số đã cho có mấy đường tiệm cận?",
       "options": [
         {
@@ -2238,7 +2368,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Đồ thị hàm số $y = \\dfrac{1 - 3x}{x + 2}$ có các đường tiệm cận đứng và tiệm cận ngang lần lượt là",
       "options": [
         {
@@ -2277,7 +2409,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = 2x - 3 + \\dfrac{1}{x - 1}$, tiệm cận xiên của đồ thị hàm số có phương trình",
       "options": [
         {
@@ -2316,7 +2450,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tổng số lượng đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = \\dfrac{2}{x^2 - x}$ bằng",
       "options": [
         {
@@ -2355,7 +2491,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Đường tiệm cận xiên của đồ thị hàm số $y = \\dfrac{2x^2 + x - 3}{x + 1}$ có phương trình là",
       "options": [
         {
@@ -2394,7 +2532,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Đường tiệm cận xiên của đồ thị hàm số $y = \\dfrac{2x^2 - x + 2}{x + 1}$ có phương trình là",
       "options": [
         {
@@ -2433,7 +2573,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tiệm cận đứng của đồ thị hàm số $y = \\dfrac{5}{x - 1}$ là đường thẳng có phương trình",
       "options": [
         {
@@ -2472,7 +2614,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Đường tiệm cận xiên của đồ thị hàm số $y = \\dfrac{x^2 + 2x - 2}{x - 2}$ là",
       "options": [
         {
@@ -2511,9 +2655,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [
         "figures/fig_00589648a487.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có bảng biến thiên như hình vẽ sau.\n\t\n\t\t\n\t\n\tTổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số đã cho là",
       "options": [
         {
@@ -2552,7 +2698,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\dfrac{2x - m}{mx + 1}$ với $m \\ne 0$. Tìm $m$ để hai đường tiệm cận của đồ thị hàm số cùng với hai trục tọa độ tạo thành một hình chữ nhật có diện tích bằng $2$.",
       "options": [
         {
@@ -2591,7 +2739,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tâm đối xứng của đồ thị hàm số $y = \\dfrac{ax + b}{cx + d}$ ($c \\ne 0$, $ad - bc \\ne 0$) là giao điểm của hai đường thẳng nào sau đây?",
       "options": [
         {
@@ -2630,7 +2780,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một mảnh vườn hình chữ nhật có diện tích bằng $150\\text{ m}^2$. Biết độ dài một cạnh của mảnh vườn là $(x - 2)\\text{ m}$. Biểu thức tính chu vi của mảnh vườn là $P(x)\\text{ m}$. Phương trình đường tiệm cận xiên của đồ thị hàm số $P(x)$ là",
       "options": [
         {
@@ -2669,7 +2821,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\dfrac{x^2 - 3x + 6}{x - 1}$ có đồ thị $(C)$.",
       "options": [
         {
@@ -2708,9 +2862,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [
         "figures/fig_49db9f2eb2be.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = g(x)$ có bảng biến thiên như hình vẽ sau",
       "options": [
         {
@@ -2749,7 +2905,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\dfrac{x^2 + 3x + 2}{x - 3}$ có đường tiệm cận xiên của đồ thị là $y = g(x) = ax + b$. Tính $g(-2)$?",
       "options": [],
       "answer": "4",
@@ -2767,7 +2925,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Hàm số $y = f(x) = \\dfrac{x + 1}{(3 - x) \\cdot \\sqrt{x - m}}$, $m$ là tham số. Có tất cả bao nhiêu giá trị nguyên của $m \\in [-50; 50]$ để đồ thị hàm số có đúng $2$ đường tiệm cận?",
       "options": [],
       "answer": "49",
@@ -2785,7 +2945,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Đường tiệm cận đứng và đường tiệm cận ngang của đồ thị hàm số $y = \\dfrac{5x + 2026}{x - 2025}$ cùng với hai trục tọa độ tạo thành hình chữ nhật có chu vi bằng bao nhiêu?",
       "options": [],
       "answer": "4060",
@@ -2803,7 +2965,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một quần thể vi khuẩn được nuôi cấy trong phòng thí nghiệm. Nồng độ dinh dưỡng $S$ (đơn vị $\\text{mg/l}$) thay đổi theo thời gian $t$ giờ ($t \\ge 0$) được mô hình hóa bởi hàm số $S(t) = \\dfrac{10t + 5}{t + 1}$. Biết rằng tốc độ sinh trưởng $V$ của vi khuẩn phụ thuộc vào nồng độ dinh dưỡng theo hàm số $V(S) = \\dfrac{5S}{S + 2}$. Khi thời gian $t$ kéo dài, tốc độ sinh trưởng $V$ tăng dần và ổn định quanh một ngưỡng $K$ nhất định. Hỏi sau bao nhiêu \\textbf{phút} thì tốc độ sinh trưởng của vi khuẩn đạt $90\\%$ của ngưỡng $K$ đó?",
       "options": [],
       "answer": "15",
@@ -2821,7 +2985,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một doanh nghiệp mua một chiếc máy giá $5\\,000$ USD để sản xuất $x$ (kg) sản phẩm loại A; mỗi kg sản phẩm cần nguyên liệu giá $4$ USD.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Viết công thức tổng chi phí $C(x)$ và chi phí trung bình $T(x)$ cho mỗi kg sản phẩm.\n\t\t\\item Chứng minh chi phí trung bình cho mỗi kg giảm khi số lượng sản xuất tăng.\n\t\t\\item Tìm tiệm cận ngang của đồ thị hàm số $y = T(x)$ và nêu ý nghĩa. Có thể nói chi phí trung bình nhỏ nhất là $4{,}1\\text{ USD/kg}$ hay không?\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -2839,7 +3005,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $f(x) = \\dfrac{x^2 - x - 1}{x + 1}$ có đồ thị $(C)$ và gọi $A(-1; -3)$ là giao điểm của hai đường tiệm cận của $(C)$. Xét điểm $M$ thuộc $(C)$, giá trị nhỏ nhất của độ dài đoạn $AM$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?",
       "options": [],
       "answer": "2,20",
@@ -2857,7 +3025,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD04.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tìm tiệm cận đứng và tiệm cận xiên của đồ thị các hàm số sau:\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item $y = \\dfrac{x^2 - x - 5}{x - 2}$;\n\t\t\\item $y = \\dfrac{3x^2 + 8x - 2}{x + 3}$.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -2875,9 +3045,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_282cb5077678.svg"
       ],
+      "solFigures": [],
       "stem": "Bảng biến thiên dưới đây là của hàm số nào trong bốn hàm số được liệt kê ở bốn phương án A, B, C, D?",
       "options": [
         {
@@ -2916,9 +3088,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_eb9fe73a7890.svg"
       ],
+      "solFigures": [],
       "stem": "Đường cong trong hình vẽ bên là của đồ thị hàm số nào sau đây?",
       "options": [
         {
@@ -2957,9 +3131,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_1779aa4b4baa.svg"
       ],
+      "solFigures": [],
       "stem": "Đồ thị của hàm số nào dưới đây có dạng đường cong như hình bên?",
       "options": [
         {
@@ -2998,9 +3174,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_0f728c22365f.svg"
       ],
+      "solFigures": [],
       "stem": "Hình vẽ bên là đồ thị của hàm số nào sau đây?",
       "options": [
         {
@@ -3039,9 +3217,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_7398c34350ac.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ có đồ thị như hình vẽ bên dưới. Số điểm cực trị của hàm số $y = |f(x)|$ là",
       "options": [
         {
@@ -3080,8 +3260,12 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_1e36c299c5b0.svg"
+      ],
+      "solFigures": [
+        "figures/fig_c90210c4af8e.svg"
       ],
       "stem": "Cho hàm số bậc ba $y = f(x)$ có đồ thị là đường cong trong hình bên. Số nghiệm thực của phương trình $f(x) = -1$ là",
       "options": [
@@ -3107,7 +3291,7 @@ window.BANK_DATA = {
         }
       ],
       "answer": "D",
-      "solution": "Vẽ đường thẳng $y = -1$.\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[xscale=0.85,yscale=0.7,>=stealth]\n\t\t\t\t\\draw[->] (-2.5,0) -- (2.7,0) node[below] {$x$};\n\t\t\t\t\\draw[->] (0,-2.9) -- (0,3.1) node[left] {$y$};\n\t\t\t\t\\draw[thick,smooth,samples=100,domain=-2.05:2.05] plot (\\x,{(\\x)^3 - 3*\\x});\n\t\t\t\t\\draw[dashed] (-1,0) -- (-1,2) -- (0,2);\n\t\t\t\t\\draw[dashed] (1,0) -- (1,-2) -- (0,-2);\n\t\t\t\t\\draw[thick,blue] (-2.3,-1) -- (2.4,-1) node[right,black,font=\\footnotesize] {$y = -1$};\n\t\t\t\t\\foreach \\x in {-2,-1,1,2}{\\draw (\\x,0.08)--(\\x,-0.08);}\n\t\t\t\t\\foreach \\y in {-2,-1,1,2}{\\draw (0.08,\\y)--(-0.08,\\y);}\n\t\t\t\t\\node[above right,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\\node[below left,font=\\footnotesize] at (-2,0) {$-2$};\n\t\t\t\t\\node[below,font=\\footnotesize] at (-1,0) {$-1$};\n\t\t\t\t\\node[above,font=\\footnotesize] at (1,0) {$1$};\n\t\t\t\t\\node[below right,font=\\footnotesize] at (2,0) {$2$};\n\t\t\t\t\\node[right,font=\\footnotesize] at (0,2) {$2$};\n\t\t\t\t\\node[right,font=\\footnotesize] at (0,1) {$1$};\n\t\t\t\t\\node[below left,font=\\footnotesize] at (0,-1) {$-1$};\n\t\t\t\t\\node[left,font=\\footnotesize] at (0,-2) {$-2$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tĐường thẳng $y = -1$ cắt đồ thị hàm số tại $3$ điểm nên phương trình $f(x) = -1$ có $3$ nghiệm.",
+      "solution": "Vẽ đường thẳng $y = -1$.\n\t\t\\begin{center}\n\t\t\t\n[[SOL_FIG:figures/fig_c90210c4af8e.svg]]\n\n\t\t\\end{center}\n\t\tĐường thẳng $y = -1$ cắt đồ thị hàm số tại $3$ điểm nên phương trình $f(x) = -1$ có $3$ nghiệm.",
       "rawLatex": "\\begin{ex}%[2D1N4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]\n\tCho hàm số bậc ba $y = f(x)$ có đồ thị là đường cong trong hình bên. Số nghiệm thực của phương trình $f(x) = -1$ là\n\t\\begin{center}\n\t\t\\begin{tikzpicture}[xscale=0.8,yscale=0.68,>=stealth]\n\t\t\t\\draw[->] (-2.4,0) -- (2.8,0) node[below] {$x$};\n\t\t\t\\draw[->] (0,-2.9) -- (0,3.1) node[left] {$y$};\n\t\t\t\\draw[thick,smooth,samples=100,domain=-2.05:2.05] plot (\\x,{(\\x)^3 - 3*\\x});\n\t\t\t\\draw[dashed] (-1,0) -- (-1,2) -- (0,2);\n\t\t\t\\draw[dashed] (1,0) -- (1,-2) -- (0,-2);\n\t\t\t\\foreach \\x in {-2,-1,1,2}{\\draw (\\x,0.08)--(\\x,-0.08);}\n\t\t\t\\foreach \\y in {-2,-1,1,2}{\\draw (0.08,\\y)--(-0.08,\\y);}\n\t\t\t\\node[below left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\\node[below left,font=\\footnotesize] at (-2,0) {$-2$};\n\t\t\t\\node[below,font=\\footnotesize] at (-1,0) {$-1$};\n\t\t\t\\node[above,font=\\footnotesize] at (1,0) {$1$};\n\t\t\t\\node[below,font=\\footnotesize] at (2,0) {$2$};\n\t\t\t\\node[right,font=\\footnotesize] at (0,2) {$2$};\n\t\t\t\\node[right,font=\\footnotesize] at (0,1) {$1$};\n\t\t\t\\node[left,font=\\footnotesize] at (0,-1) {$-1$};\n\t\t\t\\node[left,font=\\footnotesize] at (0,-2) {$-2$};\n\t\t\\end{tikzpicture}\n\t\\end{center}\n\t\\choice\n\t{$2$.}\n\t{$1$.}\n\t{$0$.}\n\t{\\True $3$.}\n\t\\loigiai{\n\t\tVẽ đường thẳng $y = -1$.\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[xscale=0.85,yscale=0.7,>=stealth]\n\t\t\t\t\\draw[->] (-2.5,0) -- (2.7,0) node[below] {$x$};\n\t\t\t\t\\draw[->] (0,-2.9) -- (0,3.1) node[left] {$y$};\n\t\t\t\t\\draw[thick,smooth,samples=100,domain=-2.05:2.05] plot (\\x,{(\\x)^3 - 3*\\x});\n\t\t\t\t\\draw[dashed] (-1,0) -- (-1,2) -- (0,2);\n\t\t\t\t\\draw[dashed] (1,0) -- (1,-2) -- (0,-2);\n\t\t\t\t\\draw[thick,blue] (-2.3,-1) -- (2.4,-1) node[right,black,font=\\footnotesize] {$y = -1$};\n\t\t\t\t\\foreach \\x in {-2,-1,1,2}{\\draw (\\x,0.08)--(\\x,-0.08);}\n\t\t\t\t\\foreach \\y in {-2,-1,1,2}{\\draw (0.08,\\y)--(-0.08,\\y);}\n\t\t\t\t\\node[above right,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\\node[below left,font=\\footnotesize] at (-2,0) {$-2$};\n\t\t\t\t\\node[below,font=\\footnotesize] at (-1,0) {$-1$};\n\t\t\t\t\\node[above,font=\\footnotesize] at (1,0) {$1$};\n\t\t\t\t\\node[below right,font=\\footnotesize] at (2,0) {$2$};\n\t\t\t\t\\node[right,font=\\footnotesize] at (0,2) {$2$};\n\t\t\t\t\\node[right,font=\\footnotesize] at (0,1) {$1$};\n\t\t\t\t\\node[below left,font=\\footnotesize] at (0,-1) {$-1$};\n\t\t\t\t\\node[left,font=\\footnotesize] at (0,-2) {$-2$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tĐường thẳng $y = -1$ cắt đồ thị hàm số tại $3$ điểm nên phương trình $f(x) = -1$ có $3$ nghiệm.\n\t}\n\\end{ex}"
     },
     {
@@ -3121,7 +3305,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Số giao điểm của đồ thị hàm số $y = x^3 - 3x^2 + 2x$ với trục $Ox$ là",
       "options": [
         {
@@ -3160,9 +3346,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_f0309961b325.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và đồ thị hàm số $y = f'(x)$ như hình vẽ bên. Phát biểu nào sau đây đúng?",
       "options": [
         {
@@ -3201,9 +3389,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_2170742f921d.svg"
       ],
+      "solFigures": [],
       "stem": "Cho đồ thị của ba hàm số $y = f(x)$, $y = f'(x)$, $y = f''(x)$ được vẽ mô tả ở hình dưới đây. Hỏi đồ thị các hàm số $y = f(x)$, $y = f'(x)$ và $y = f''(x)$ theo thứ tự, lần lượt tương ứng với đường cong nào?",
       "options": [
         {
@@ -3242,7 +3432,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Đường thẳng $x + y = 2m$ là tiếp tuyến của đường cong $y = -x^3 + 2x + 4$ khi $m$ bằng",
       "options": [
         {
@@ -3281,9 +3473,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_286083e38249.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\dfrac{ax + b}{cx + d}$ có đồ thị như đường cong trong hình bên. Tâm đối xứng của đồ thị hàm số có tọa độ là",
       "options": [
         {
@@ -3322,7 +3516,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một vật được ném theo phương thẳng đứng từ điểm cách mặt đất $3\\text{ m}$ với vận tốc ban đầu $20\\text{ m/s}$ thì có phương trình là $h(t) = 3 + 20t - 4{,}9t^2$ với $t$ (s) là khoảng thời gian tính từ lúc ném vật đó theo phương thẳng đứng. Vận tốc của vật đó sau $2\\text{ s}$ là",
       "options": [
         {
@@ -3361,9 +3557,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_1cf3254451c2.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = \\dfrac{ax + b}{cx + 1}$ với $a$, $b$, $c \\in \\mathbb{R}$ có đồ thị như hình vẽ:",
       "options": [
         {
@@ -3402,7 +3600,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = \\dfrac{x^2 - x + 2}{x - 2}$ có đồ thị $(C)$.",
       "options": [
         {
@@ -3441,9 +3641,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_fe3c1afc54c5.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau:\n\t\n\t\t\n\t\n\tCó bao nhiêu giá trị nguyên của tham số $m$ thuộc đoạn $[-10; 10]$ để phương trình $f(x) = m$ có đúng hai nghiệm thực phân biệt?",
       "options": [],
       "answer": "9",
@@ -3461,7 +3663,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tính tổng hoành độ các giao điểm của đồ thị hàm số $y = x^3 - 2x^2 + x$ và đường thẳng $y = 4x$.",
       "options": [],
       "answer": "2",
@@ -3479,7 +3683,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong các tiếp tuyến của đồ thị hàm số $y = x^3 + 3x^2 - 1$, tiếp tuyến có hệ số góc nhỏ nhất cắt trục tung tại điểm có tung độ bằng bao nhiêu?",
       "options": [],
       "answer": "-2",
@@ -3497,9 +3703,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [
         "figures/fig_60716d94b9be.svg"
       ],
+      "solFigures": [],
       "stem": "Trong hệ trục tọa độ $Oxy$, đơn vị mỗi trục là mét, một đường trượt mới sẽ được xây dựng theo bản thiết kế đã trình bày như hình vẽ. Thanh trượt bắt đầu từ $A$ và kết thúc tại $C$, đường cong của thanh trượt là một phần của đồ thị hàm số $f(x) = \\dfrac{ax^2 + bx + c}{x + d}$, biết đồ thị hàm số $f(x)$ tiếp xúc với trục $Ox$ tại điểm $B$. Bạn Nam bắt đầu trượt từ điểm $A$, hỏi khi Nam cách vị trí ban đầu theo phương ngang một khoảng $5\\text{ mét}$ thì Nam cách mặt đất bao nhiêu mét, biết trục $Ox$ nằm trên mặt đất (\\textit{kết quả làm tròn đến hàng phần trăm}).",
       "options": [],
       "answer": "1,67",
@@ -3517,7 +3725,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\dfrac{2x + 1}{x - 1}$ có đồ thị $(C)$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tìm các đường tiệm cận và tọa độ tâm đối xứng $I$ của $(C)$.\n\t\t\\item Gọi $A$ là giao điểm của $(C)$ với trục $Oy$. Tìm điểm $B$ đối xứng với $A$ qua $I$ và chứng minh rằng $B$ cũng thuộc $(C)$.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -3535,11 +3745,17 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [],
+      "solFigures": [
+        "figures/fig_4ac81c1004f4.svg",
+        "figures/fig_2cbeed10fba4.svg",
+        "figures/fig_b4e96620ee7a.svg"
+      ],
       "stem": "Khảo sát sự biến thiên và vẽ đồ thị của các hàm số sau:\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item $y = -x^3 + 6x^2 - 9x + 12$;\n\t\t\\item $y = \\dfrac{2x - 1}{x + 1}$;\n\t\t\\item $y = \\dfrac{x^2 - 2x}{x - 1}$.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
-      "solution": "\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Tập xác định: $\\mathbb{R}$.\\\\\n\t\t\tSự biến thiên: $y' = -3x^2 + 12x - 9 = -3(x - 1)(x - 3)$; $y' = 0 \\Leftrightarrow x = 1$ hoặc $x = 3$.\\\\\n\t\t\t$\\lim\\limits_{x \\to -\\infty} y = +\\infty$, $\\lim\\limits_{x \\to +\\infty} y = -\\infty$; $y(1) = 8$, $y(3) = 12$.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.2,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$1$,$3$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,-,0,+,0,-, }\n\t\t\t\t\t\\tkzTabVar{+/$+\\infty$,-/$8$,+/$12$,-/$-\\infty$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số đồng biến trên khoảng $(1; 3)$; nghịch biến trên các khoảng $(-\\infty; 1)$, $(3; +\\infty)$.\\\\\n\t\t\tHàm số đạt cực tiểu tại $x = 1$, $y_{\\text{CT}} = 8$; đạt cực đại tại $x = 3$, $y_{\\text{CĐ}} = 12$.\\\\\n\t\t\tĐồ thị: cắt trục tung tại điểm $(0; 12)$, đi qua các điểm $(1; 8)$, $(3; 12)$, $(4; 8)$ và nhận điểm $(2; 10)$ làm tâm đối xứng.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[xscale=0.85,yscale=0.3,>=stealth]\n\t\t\t\t\t\\draw[->] (-0.8,0) -- (5.2,0) node[below] {$x$};\n\t\t\t\t\t\\draw[->] (0,-1.5) -- (0,15.2) node[left] {$y$};\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-0.12:4.3] plot (\\x,{-(\\x)^3 + 6*(\\x)^2 - 9*\\x + 12});\n\t\t\t\t\t\\draw[dashed] (1,0) -- (1,8) -- (0,8);\n\t\t\t\t\t\\draw[dashed] (2,0) -- (2,10) -- (0,10);\n\t\t\t\t\t\\draw[dashed] (3,0) -- (3,12);\n\t\t\t\t\t\\draw[dashed] (4,0) -- (4,8);\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\t\\foreach \\x in {1,2,3,4}{\\node[below,font=\\footnotesize] at (\\x,0) {$\\x$};}\n\t\t\t\t\t\\node[left,font=\\footnotesize] at (0,8) {$8$};\n\t\t\t\t\t\\node[left,font=\\footnotesize] at (0,10) {$10$};\n\t\t\t\t\t\\node[left,font=\\footnotesize] at (0,12) {$12$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\n\t\t\t\\item Tập xác định: $D = \\mathbb{R} \\setminus \\{-1\\}$.\\\\\n\t\t\tSự biến thiên: $y' = \\dfrac{3}{(x + 1)^2} > 0$ với mọi $x \\ne -1$.\\\\\n\t\t\t$\\lim\\limits_{x \\to \\pm\\infty} y = 2$ nên đường thẳng $y = 2$ là tiệm cận ngang; $\\lim\\limits_{x \\to -1^-} y = +\\infty$, $\\lim\\limits_{x \\to -1^+} y = -\\infty$ nên đường thẳng $x = -1$ là tiệm cận đứng.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$-1$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,+,d,+, }\n\t\t\t\t\t\\tkzTabVar{-/$2$,+D-/$+\\infty$/$-\\infty$,+/$2$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số đồng biến trên các khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$, không có cực trị.\\\\\n\t\t\tĐồ thị: cắt trục tung tại điểm $(0; -1)$, cắt trục hoành tại điểm $\\left(\\dfrac{1}{2}; 0\\right)$, nhận giao điểm $I(-1; 2)$ của hai tiệm cận làm tâm đối xứng.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[scale=0.68,>=stealth]\n\t\t\t\t\t\\draw[->] (-4.6,0) -- (3.2,0) node[below] {$x$};\n\t\t\t\t\t\\draw[->] (0,-3.2) -- (0,5.8) node[left] {$y$};\n\t\t\t\t\t\\draw[dashed] (-1,-3.0) -- (-1,5.5);\n\t\t\t\t\t\\draw[dashed] (-4.4,2) -- (3.0,2);\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-4.4:-1.85] plot (\\x,{(2*\\x-1)/(\\x+1)});\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-0.4:3.0] plot (\\x,{(2*\\x-1)/(\\x+1)});\n\t\t\t\t\t\\node[above left,font=\\footnotesize] at (-1,2) {$I$};\n\t\t\t\t\t\\node[above right,font=\\footnotesize] at (0,2) {$2$};\n\t\t\t\t\t\\node[above left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (-1,0) {$-1$};\n\t\t\t\t\t\\node[below right,font=\\footnotesize] at (0.5,0) {$\\frac{1}{2}$};\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (0,-1) {$-1$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\n\t\t\t\\item Tập xác định: $D = \\mathbb{R} \\setminus \\{1\\}$.\\\\\n\t\t\tSự biến thiên: $y = x - 1 - \\dfrac{1}{x - 1}$; $y' = 1 + \\dfrac{1}{(x - 1)^2} > 0$ với mọi $x \\ne 1$.\\\\\n\t\t\t$\\lim\\limits_{x \\to 1^-} y = +\\infty$, $\\lim\\limits_{x \\to 1^+} y = -\\infty$ nên đường thẳng $x = 1$ là tiệm cận đứng.\\\\\n\t\t\t$\\lim\\limits_{x \\to \\pm\\infty} [y - (x - 1)] = \\lim\\limits_{x \\to \\pm\\infty} \\dfrac{-1}{x - 1} = 0$ nên đường thẳng $y = x - 1$ là tiệm cận xiên; $\\lim\\limits_{x \\to -\\infty} y = -\\infty$, $\\lim\\limits_{x \\to +\\infty} y = +\\infty$.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$1$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,+,d,+, }\n\t\t\t\t\t\\tkzTabVar{-/$-\\infty$,+D-/$+\\infty$/$-\\infty$,+/$+\\infty$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số đồng biến trên các khoảng $(-\\infty; 1)$ và $(1; +\\infty)$, không có cực trị.\\\\\n\t\t\tĐồ thị: cắt trục hoành tại các điểm $(0; 0)$, $(2; 0)$, nhận giao điểm $I(1; 0)$ của hai tiệm cận làm tâm đối xứng.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[scale=0.72,>=stealth]\n\t\t\t\t\t\\draw[->] (-2.8,0) -- (4.8,0) node[below] {$x$};\n\t\t\t\t\t\\draw[->] (0,-3.8) -- (0,4.2) node[left] {$y$};\n\t\t\t\t\t\\draw[dashed] (1,-3.6) -- (1,3.9);\n\t\t\t\t\t\\draw[dashed] (-2.4,-3.4) -- (4.6,3.6) node[below right,font=\\footnotesize] {$y = x - 1$};\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-2.3:0.74] plot (\\x,{\\x - 1 - 1/(\\x-1)});\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=1.27:4.5] plot (\\x,{\\x - 1 - 1/(\\x-1)});\n\t\t\t\t\t\\node[above left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\t\\node[below right,font=\\footnotesize] at (1,0) {$I$};\n\t\t\t\t\t\\node[below right,font=\\footnotesize] at (2,0) {$2$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\\end{enumerate}",
+      "solution": "\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Tập xác định: $\\mathbb{R}$.\\\\\n\t\t\tSự biến thiên: $y' = -3x^2 + 12x - 9 = -3(x - 1)(x - 3)$; $y' = 0 \\Leftrightarrow x = 1$ hoặc $x = 3$.\\\\\n\t\t\t$\\lim\\limits_{x \\to -\\infty} y = +\\infty$, $\\lim\\limits_{x \\to +\\infty} y = -\\infty$; $y(1) = 8$, $y(3) = 12$.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.2,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$1$,$3$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,-,0,+,0,-, }\n\t\t\t\t\t\\tkzTabVar{+/$+\\infty$,-/$8$,+/$12$,-/$-\\infty$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số đồng biến trên khoảng $(1; 3)$; nghịch biến trên các khoảng $(-\\infty; 1)$, $(3; +\\infty)$.\\\\\n\t\t\tHàm số đạt cực tiểu tại $x = 1$, $y_{\\text{CT}} = 8$; đạt cực đại tại $x = 3$, $y_{\\text{CĐ}} = 12$.\\\\\n\t\t\tĐồ thị: cắt trục tung tại điểm $(0; 12)$, đi qua các điểm $(1; 8)$, $(3; 12)$, $(4; 8)$ và nhận điểm $(2; 10)$ làm tâm đối xứng.\n\t\t\t\\begin{center}\n\t\t\t\t\n[[SOL_FIG:figures/fig_4ac81c1004f4.svg]]\n\n\t\t\t\\end{center}\n\n\t\t\t\\item Tập xác định: $D = \\mathbb{R} \\setminus \\{-1\\}$.\\\\\n\t\t\tSự biến thiên: $y' = \\dfrac{3}{(x + 1)^2} > 0$ với mọi $x \\ne -1$.\\\\\n\t\t\t$\\lim\\limits_{x \\to \\pm\\infty} y = 2$ nên đường thẳng $y = 2$ là tiệm cận ngang; $\\lim\\limits_{x \\to -1^-} y = +\\infty$, $\\lim\\limits_{x \\to -1^+} y = -\\infty$ nên đường thẳng $x = -1$ là tiệm cận đứng.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$-1$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,+,d,+, }\n\t\t\t\t\t\\tkzTabVar{-/$2$,+D-/$+\\infty$/$-\\infty$,+/$2$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số đồng biến trên các khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$, không có cực trị.\\\\\n\t\t\tĐồ thị: cắt trục tung tại điểm $(0; -1)$, cắt trục hoành tại điểm $\\left(\\dfrac{1}{2}; 0\\right)$, nhận giao điểm $I(-1; 2)$ của hai tiệm cận làm tâm đối xứng.\n\t\t\t\\begin{center}\n\t\t\t\t\n[[SOL_FIG:figures/fig_2cbeed10fba4.svg]]\n\n\t\t\t\\end{center}\n\n\t\t\t\\item Tập xác định: $D = \\mathbb{R} \\setminus \\{1\\}$.\\\\\n\t\t\tSự biến thiên: $y = x - 1 - \\dfrac{1}{x - 1}$; $y' = 1 + \\dfrac{1}{(x - 1)^2} > 0$ với mọi $x \\ne 1$.\\\\\n\t\t\t$\\lim\\limits_{x \\to 1^-} y = +\\infty$, $\\lim\\limits_{x \\to 1^+} y = -\\infty$ nên đường thẳng $x = 1$ là tiệm cận đứng.\\\\\n\t\t\t$\\lim\\limits_{x \\to \\pm\\infty} [y - (x - 1)] = \\lim\\limits_{x \\to \\pm\\infty} \\dfrac{-1}{x - 1} = 0$ nên đường thẳng $y = x - 1$ là tiệm cận xiên; $\\lim\\limits_{x \\to -\\infty} y = -\\infty$, $\\lim\\limits_{x \\to +\\infty} y = +\\infty$.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$1$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,+,d,+, }\n\t\t\t\t\t\\tkzTabVar{-/$-\\infty$,+D-/$+\\infty$/$-\\infty$,+/$+\\infty$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số đồng biến trên các khoảng $(-\\infty; 1)$ và $(1; +\\infty)$, không có cực trị.\\\\\n\t\t\tĐồ thị: cắt trục hoành tại các điểm $(0; 0)$, $(2; 0)$, nhận giao điểm $I(1; 0)$ của hai tiệm cận làm tâm đối xứng.\n\t\t\t\\begin{center}\n\t\t\t\t\n[[SOL_FIG:figures/fig_b4e96620ee7a.svg]]\n\n\t\t\t\\end{center}\n\t\t\\end{enumerate}",
       "rawLatex": "\\begin{ex}%[2D1H4-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]\n\tKhảo sát sự biến thiên và vẽ đồ thị của các hàm số sau:\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item $y = -x^3 + 6x^2 - 9x + 12$;\n\t\t\\item $y = \\dfrac{2x - 1}{x + 1}$;\n\t\t\\item $y = \\dfrac{x^2 - 2x}{x - 1}$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Tập xác định: $\\mathbb{R}$.\\\\\n\t\t\tSự biến thiên: $y' = -3x^2 + 12x - 9 = -3(x - 1)(x - 3)$; $y' = 0 \\Leftrightarrow x = 1$ hoặc $x = 3$.\\\\\n\t\t\t$\\lim\\limits_{x \\to -\\infty} y = +\\infty$, $\\lim\\limits_{x \\to +\\infty} y = -\\infty$; $y(1) = 8$, $y(3) = 12$.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.2,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$1$,$3$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,-,0,+,0,-, }\n\t\t\t\t\t\\tkzTabVar{+/$+\\infty$,-/$8$,+/$12$,-/$-\\infty$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số đồng biến trên khoảng $(1; 3)$; nghịch biến trên các khoảng $(-\\infty; 1)$, $(3; +\\infty)$.\\\\\n\t\t\tHàm số đạt cực tiểu tại $x = 1$, $y_{\\text{CT}} = 8$; đạt cực đại tại $x = 3$, $y_{\\text{CĐ}} = 12$.\\\\\n\t\t\tĐồ thị: cắt trục tung tại điểm $(0; 12)$, đi qua các điểm $(1; 8)$, $(3; 12)$, $(4; 8)$ và nhận điểm $(2; 10)$ làm tâm đối xứng.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[xscale=0.85,yscale=0.3,>=stealth]\n\t\t\t\t\t\\draw[->] (-0.8,0) -- (5.2,0) node[below] {$x$};\n\t\t\t\t\t\\draw[->] (0,-1.5) -- (0,15.2) node[left] {$y$};\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-0.12:4.3] plot (\\x,{-(\\x)^3 + 6*(\\x)^2 - 9*\\x + 12});\n\t\t\t\t\t\\draw[dashed] (1,0) -- (1,8) -- (0,8);\n\t\t\t\t\t\\draw[dashed] (2,0) -- (2,10) -- (0,10);\n\t\t\t\t\t\\draw[dashed] (3,0) -- (3,12);\n\t\t\t\t\t\\draw[dashed] (4,0) -- (4,8);\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\t\\foreach \\x in {1,2,3,4}{\\node[below,font=\\footnotesize] at (\\x,0) {$\\x$};}\n\t\t\t\t\t\\node[left,font=\\footnotesize] at (0,8) {$8$};\n\t\t\t\t\t\\node[left,font=\\footnotesize] at (0,10) {$10$};\n\t\t\t\t\t\\node[left,font=\\footnotesize] at (0,12) {$12$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\n\t\t\t\\item Tập xác định: $D = \\mathbb{R} \\setminus \\{-1\\}$.\\\\\n\t\t\tSự biến thiên: $y' = \\dfrac{3}{(x + 1)^2} > 0$ với mọi $x \\ne -1$.\\\\\n\t\t\t$\\lim\\limits_{x \\to \\pm\\infty} y = 2$ nên đường thẳng $y = 2$ là tiệm cận ngang; $\\lim\\limits_{x \\to -1^-} y = +\\infty$, $\\lim\\limits_{x \\to -1^+} y = -\\infty$ nên đường thẳng $x = -1$ là tiệm cận đứng.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$-1$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,+,d,+, }\n\t\t\t\t\t\\tkzTabVar{-/$2$,+D-/$+\\infty$/$-\\infty$,+/$2$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số đồng biến trên các khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$, không có cực trị.\\\\\n\t\t\tĐồ thị: cắt trục tung tại điểm $(0; -1)$, cắt trục hoành tại điểm $\\left(\\dfrac{1}{2}; 0\\right)$, nhận giao điểm $I(-1; 2)$ của hai tiệm cận làm tâm đối xứng.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[scale=0.68,>=stealth]\n\t\t\t\t\t\\draw[->] (-4.6,0) -- (3.2,0) node[below] {$x$};\n\t\t\t\t\t\\draw[->] (0,-3.2) -- (0,5.8) node[left] {$y$};\n\t\t\t\t\t\\draw[dashed] (-1,-3.0) -- (-1,5.5);\n\t\t\t\t\t\\draw[dashed] (-4.4,2) -- (3.0,2);\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-4.4:-1.85] plot (\\x,{(2*\\x-1)/(\\x+1)});\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-0.4:3.0] plot (\\x,{(2*\\x-1)/(\\x+1)});\n\t\t\t\t\t\\node[above left,font=\\footnotesize] at (-1,2) {$I$};\n\t\t\t\t\t\\node[above right,font=\\footnotesize] at (0,2) {$2$};\n\t\t\t\t\t\\node[above left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (-1,0) {$-1$};\n\t\t\t\t\t\\node[below right,font=\\footnotesize] at (0.5,0) {$\\frac{1}{2}$};\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (0,-1) {$-1$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\n\t\t\t\\item Tập xác định: $D = \\mathbb{R} \\setminus \\{1\\}$.\\\\\n\t\t\tSự biến thiên: $y = x - 1 - \\dfrac{1}{x - 1}$; $y' = 1 + \\dfrac{1}{(x - 1)^2} > 0$ với mọi $x \\ne 1$.\\\\\n\t\t\t$\\lim\\limits_{x \\to 1^-} y = +\\infty$, $\\lim\\limits_{x \\to 1^+} y = -\\infty$ nên đường thẳng $x = 1$ là tiệm cận đứng.\\\\\n\t\t\t$\\lim\\limits_{x \\to \\pm\\infty} [y - (x - 1)] = \\lim\\limits_{x \\to \\pm\\infty} \\dfrac{-1}{x - 1} = 0$ nên đường thẳng $y = x - 1$ là tiệm cận xiên; $\\lim\\limits_{x \\to -\\infty} y = -\\infty$, $\\lim\\limits_{x \\to +\\infty} y = +\\infty$.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$1$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,+,d,+, }\n\t\t\t\t\t\\tkzTabVar{-/$-\\infty$,+D-/$+\\infty$/$-\\infty$,+/$+\\infty$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số đồng biến trên các khoảng $(-\\infty; 1)$ và $(1; +\\infty)$, không có cực trị.\\\\\n\t\t\tĐồ thị: cắt trục hoành tại các điểm $(0; 0)$, $(2; 0)$, nhận giao điểm $I(1; 0)$ của hai tiệm cận làm tâm đối xứng.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[scale=0.72,>=stealth]\n\t\t\t\t\t\\draw[->] (-2.8,0) -- (4.8,0) node[below] {$x$};\n\t\t\t\t\t\\draw[->] (0,-3.8) -- (0,4.2) node[left] {$y$};\n\t\t\t\t\t\\draw[dashed] (1,-3.6) -- (1,3.9);\n\t\t\t\t\t\\draw[dashed] (-2.4,-3.4) -- (4.6,3.6) node[below right,font=\\footnotesize] {$y = x - 1$};\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-2.3:0.74] plot (\\x,{\\x - 1 - 1/(\\x-1)});\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=1.27:4.5] plot (\\x,{\\x - 1 - 1/(\\x-1)});\n\t\t\t\t\t\\node[above left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\t\\node[below right,font=\\footnotesize] at (1,0) {$I$};\n\t\t\t\t\t\\node[below right,font=\\footnotesize] at (2,0) {$2$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
     },
     {
@@ -3553,11 +3769,16 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD05.tex",
       "figures": [],
+      "solFigures": [
+        "figures/fig_b416935f9cd0.svg",
+        "figures/fig_ec21baa55c0c.svg"
+      ],
       "stem": "Cho hàm số $y = \\dfrac{2x - 1}{x - 1}$ có đồ thị $(H)$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Khảo sát sự biến thiên và vẽ đồ thị $(H)$ của hàm số. Tìm tọa độ tâm đối xứng $I$ của đồ thị.\n\t\t\\item Tìm điều kiện của tham số $m$ để đường thẳng $d\\colon y = -x + m$ cắt đồ thị $(H)$ tại hai điểm phân biệt.\n\t\t\\item Chứng minh rằng tiếp tuyến của đồ thị $(H)$ tại mọi điểm $M$ thuộc $(H)$ luôn cắt hai tiệm cận của $(H)$ tại hai điểm $A$ và $B$ và diện tích tam giác $IAB$ không đổi.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
-      "solution": "\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Tập xác định: $D = \\mathbb{R} \\setminus \\{1\\}$.\\\\\n\t\t\tSự biến thiên: $y' = \\dfrac{-1}{(x - 1)^2} < 0$ với mọi $x \\ne 1$.\\\\\n\t\t\tTiệm cận: $\\lim\\limits_{x \\to \\pm\\infty} y = 2$ nên $y = 2$ là tiệm cận ngang; $\\lim\\limits_{x \\to 1^-} y = -\\infty$, $\\lim\\limits_{x \\to 1^+} y = +\\infty$ nên $x = 1$ là tiệm cận đứng.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$1$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,-,d,-, }\n\t\t\t\t\t\\tkzTabVar{+/$2$,-D+/$-\\infty$/$+\\infty$,-/$2$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số nghịch biến trên mỗi khoảng $(-\\infty; 1)$ và $(1; +\\infty)$, không có cực trị.\\\\\n\t\t\tĐồ thị: cắt trục tung tại $(0; 1)$, cắt trục hoành tại $\\left(\\dfrac{1}{2}; 0\\right)$.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[scale=0.68,>=stealth]\n\t\t\t\t\t\\draw[->] (-3.2,0) -- (5.2,0) node[below] {$x$};\n\t\t\t\t\t\\draw[->] (0,-2.4) -- (0,6.2) node[left] {$y$};\n\t\t\t\t\t\\draw[dashed] (1,-2.2) -- (1,5.9);\n\t\t\t\t\t\\draw[dashed] (-3.0,2) -- (5.0,2);\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-3.0:0.76] plot (\\x,{(2*\\x-1)/(\\x-1)});\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=1.27:5.0] plot (\\x,{(2*\\x-1)/(\\x-1)});\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\t\\node[below right,font=\\footnotesize] at (1,0) {$1$};\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (0,1) {$1$};\n\t\t\t\t\t\\node[above left,font=\\footnotesize] at (0,2) {$2$};\n\t\t\t\t\t\\node[above right,font=\\footnotesize] at (1,2) {$I$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tĐồ thị nhận giao điểm $I(1; 2)$ của hai đường tiệm cận làm tâm đối xứng.\n\n\t\t\t\\item Phương trình hoành độ giao điểm:\n\t\t\t\\[\\dfrac{2x - 1}{x - 1} = -x + m \\Leftrightarrow x^2 + (1 - m)x + m - 1 = 0 \\quad (1) \\text{ với } x \\ne 1.\\]\n\t\t\t$d$ cắt $(H)$ tại hai điểm phân biệt khi và chỉ khi $(1)$ có hai nghiệm phân biệt khác $1$:\n\t\t\t\\[\\begin{cases}\n\t\t\t\t\\Delta = (1 - m)^2 - 4(m - 1) > 0 \\\\\n\t\t\t\t1^2 + (1 - m)\\cdot 1 + m - 1 \\ne 0\n\t\t\t\\end{cases}\n\t\t\t\\Leftrightarrow \\begin{cases}\n\t\t\t\tm^2 - 6m + 5 > 0 \\\\\n\t\t\t\t1 \\ne 0\n\t\t\t\\end{cases}\n\t\t\t\\Leftrightarrow m < 1 \\text{ hoặc } m > 5.\\]\n\t\t\tVậy $m \\in (-\\infty; 1) \\cup (5; +\\infty)$.\n\n\t\t\t\\item Lấy $M\\left(t; \\dfrac{2t - 1}{t - 1}\\right) \\in (H)$ với $t \\ne 1$.\\\\\n\t\t\tTiếp tuyến $\\Delta$ của $(H)$ tại $M$:\n\t\t\t\\[y = -\\dfrac{1}{(t - 1)^2}(x - t) + \\dfrac{2t - 1}{t - 1}.\\]\n\t\t\tVới $x = 1$: $y = \\dfrac{1}{t - 1} + \\dfrac{2t - 1}{t - 1} = \\dfrac{2t}{t - 1}$, nên $\\Delta$ cắt tiệm cận đứng tại $A\\left(1; \\dfrac{2t}{t - 1}\\right)$.\\\\\n\t\t\tVới $y = 2$: $\\dfrac{x - t}{(t - 1)^2} = \\dfrac{2t - 1}{t - 1} - 2 = \\dfrac{1}{t - 1} \\Leftrightarrow x = 2t - 1$, nên $\\Delta$ cắt tiệm cận ngang tại $B(2t - 1; 2)$.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[scale=0.72,>=stealth]\n\t\t\t\t\t\\fill[gray!25] (1,2) -- (1,4) -- (3,2) -- cycle;\n\t\t\t\t\t\\draw[->] (-2.2,0) -- (5.2,0) node[below] {$x$};\n\t\t\t\t\t\\draw[->] (0,-1.8) -- (0,6.2) node[left] {$y$};\n\t\t\t\t\t\\draw[dashed] (1,-1.6) -- (1,5.9);\n\t\t\t\t\t\\draw[dashed] (-2.0,2) -- (5.0,2);\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-2.0:0.72] plot (\\x,{(2*\\x-1)/(\\x-1)});\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=1.27:5.0] plot (\\x,{(2*\\x-1)/(\\x-1)});\n\t\t\t\t\t% Tiếp tuyến tại M(2,3): y = -x + 5\n\t\t\t\t\t\\draw[thick] (0.4,4.6) -- (3.8,1.2);\n\t\t\t\t\t\\fill (1,4) circle (1.5pt) node[below left,font=\\footnotesize] {$A$};\n\t\t\t\t\t\\fill (2,3) circle (1.5pt) node[above right,font=\\footnotesize] {$M$};\n\t\t\t\t\t\\fill (3,2) circle (1.5pt) node[below,font=\\footnotesize] {$B$};\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (1,2) {$I$};\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\t\\node[below right,font=\\footnotesize] at (1,0) {$1$};\n\t\t\t\t\t\\node[above left,font=\\footnotesize] at (0,2) {$2$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tTa có $IA = \\left|\\dfrac{2t}{t - 1} - 2\\right| = \\dfrac{2}{|t - 1|}$, $IB = |2t - 1 - 1| = 2|t - 1|$, và $IA \\perp IB$ (hai tiệm cận vuông góc).\n\t\t\t\\[S_{IAB} = \\dfrac{1}{2} IA \\cdot IB = \\dfrac{1}{2} \\cdot \\dfrac{2}{|t - 1|} \\cdot 2|t - 1| = 2\\]\n\t\t\t(không phụ thuộc vào $t$).\\\\\n\t\t\tVậy diện tích tam giác $IAB$ không đổi, bằng $2$.\n\t\t\\end{enumerate}",
+      "solution": "\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Tập xác định: $D = \\mathbb{R} \\setminus \\{1\\}$.\\\\\n\t\t\tSự biến thiên: $y' = \\dfrac{-1}{(x - 1)^2} < 0$ với mọi $x \\ne 1$.\\\\\n\t\t\tTiệm cận: $\\lim\\limits_{x \\to \\pm\\infty} y = 2$ nên $y = 2$ là tiệm cận ngang; $\\lim\\limits_{x \\to 1^-} y = -\\infty$, $\\lim\\limits_{x \\to 1^+} y = +\\infty$ nên $x = 1$ là tiệm cận đứng.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$1$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,-,d,-, }\n\t\t\t\t\t\\tkzTabVar{+/$2$,-D+/$-\\infty$/$+\\infty$,-/$2$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số nghịch biến trên mỗi khoảng $(-\\infty; 1)$ và $(1; +\\infty)$, không có cực trị.\\\\\n\t\t\tĐồ thị: cắt trục tung tại $(0; 1)$, cắt trục hoành tại $\\left(\\dfrac{1}{2}; 0\\right)$.\n\t\t\t\\begin{center}\n\t\t\t\t\n[[SOL_FIG:figures/fig_b416935f9cd0.svg]]\n\n\t\t\t\\end{center}\n\t\t\tĐồ thị nhận giao điểm $I(1; 2)$ của hai đường tiệm cận làm tâm đối xứng.\n\n\t\t\t\\item Phương trình hoành độ giao điểm:\n\t\t\t\\[\\dfrac{2x - 1}{x - 1} = -x + m \\Leftrightarrow x^2 + (1 - m)x + m - 1 = 0 \\quad (1) \\text{ với } x \\ne 1.\\]\n\t\t\t$d$ cắt $(H)$ tại hai điểm phân biệt khi và chỉ khi $(1)$ có hai nghiệm phân biệt khác $1$:\n\t\t\t\\[\\begin{cases}\n\t\t\t\t\\Delta = (1 - m)^2 - 4(m - 1) > 0 \\\\\n\t\t\t\t1^2 + (1 - m)\\cdot 1 + m - 1 \\ne 0\n\t\t\t\\end{cases}\n\t\t\t\\Leftrightarrow \\begin{cases}\n\t\t\t\tm^2 - 6m + 5 > 0 \\\\\n\t\t\t\t1 \\ne 0\n\t\t\t\\end{cases}\n\t\t\t\\Leftrightarrow m < 1 \\text{ hoặc } m > 5.\\]\n\t\t\tVậy $m \\in (-\\infty; 1) \\cup (5; +\\infty)$.\n\n\t\t\t\\item Lấy $M\\left(t; \\dfrac{2t - 1}{t - 1}\\right) \\in (H)$ với $t \\ne 1$.\\\\\n\t\t\tTiếp tuyến $\\Delta$ của $(H)$ tại $M$:\n\t\t\t\\[y = -\\dfrac{1}{(t - 1)^2}(x - t) + \\dfrac{2t - 1}{t - 1}.\\]\n\t\t\tVới $x = 1$: $y = \\dfrac{1}{t - 1} + \\dfrac{2t - 1}{t - 1} = \\dfrac{2t}{t - 1}$, nên $\\Delta$ cắt tiệm cận đứng tại $A\\left(1; \\dfrac{2t}{t - 1}\\right)$.\\\\\n\t\t\tVới $y = 2$: $\\dfrac{x - t}{(t - 1)^2} = \\dfrac{2t - 1}{t - 1} - 2 = \\dfrac{1}{t - 1} \\Leftrightarrow x = 2t - 1$, nên $\\Delta$ cắt tiệm cận ngang tại $B(2t - 1; 2)$.\n\t\t\t\\begin{center}\n\t\t\t\t\n[[SOL_FIG:figures/fig_ec21baa55c0c.svg]]\n\n\t\t\t\\end{center}\n\t\t\tTa có $IA = \\left|\\dfrac{2t}{t - 1} - 2\\right| = \\dfrac{2}{|t - 1|}$, $IB = |2t - 1 - 1| = 2|t - 1|$, và $IA \\perp IB$ (hai tiệm cận vuông góc).\n\t\t\t\\[S_{IAB} = \\dfrac{1}{2} IA \\cdot IB = \\dfrac{1}{2} \\cdot \\dfrac{2}{|t - 1|} \\cdot 2|t - 1| = 2\\]\n\t\t\t(không phụ thuộc vào $t$).\\\\\n\t\t\tVậy diện tích tam giác $IAB$ không đổi, bằng $2$.\n\t\t\\end{enumerate}",
       "rawLatex": "\\begin{ex}%[2D1V4-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]\n\tCho hàm số $y = \\dfrac{2x - 1}{x - 1}$ có đồ thị $(H)$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Khảo sát sự biến thiên và vẽ đồ thị $(H)$ của hàm số. Tìm tọa độ tâm đối xứng $I$ của đồ thị.\n\t\t\\item Tìm điều kiện của tham số $m$ để đường thẳng $d\\colon y = -x + m$ cắt đồ thị $(H)$ tại hai điểm phân biệt.\n\t\t\\item Chứng minh rằng tiếp tuyến của đồ thị $(H)$ tại mọi điểm $M$ thuộc $(H)$ luôn cắt hai tiệm cận của $(H)$ tại hai điểm $A$ và $B$ và diện tích tam giác $IAB$ không đổi.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Tập xác định: $D = \\mathbb{R} \\setminus \\{1\\}$.\\\\\n\t\t\tSự biến thiên: $y' = \\dfrac{-1}{(x - 1)^2} < 0$ với mọi $x \\ne 1$.\\\\\n\t\t\tTiệm cận: $\\lim\\limits_{x \\to \\pm\\infty} y = 2$ nên $y = 2$ là tiệm cận ngang; $\\lim\\limits_{x \\to 1^-} y = -\\infty$, $\\lim\\limits_{x \\to 1^+} y = +\\infty$ nên $x = 1$ là tiệm cận đứng.\\\\\n\t\t\tBảng biến thiên:\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}\n\t\t\t\t\t\\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.5]\n\t\t\t\t\t{$x$ /0.7,$y'$ /0.7,$y$ /2.0}\n\t\t\t\t\t{$-\\infty$,$1$,$+\\infty$}\n\t\t\t\t\t\\tkzTabLine{ ,-,d,-, }\n\t\t\t\t\t\\tkzTabVar{+/$2$,-D+/$-\\infty$/$+\\infty$,-/$2$}\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tHàm số nghịch biến trên mỗi khoảng $(-\\infty; 1)$ và $(1; +\\infty)$, không có cực trị.\\\\\n\t\t\tĐồ thị: cắt trục tung tại $(0; 1)$, cắt trục hoành tại $\\left(\\dfrac{1}{2}; 0\\right)$.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[scale=0.68,>=stealth]\n\t\t\t\t\t\\draw[->] (-3.2,0) -- (5.2,0) node[below] {$x$};\n\t\t\t\t\t\\draw[->] (0,-2.4) -- (0,6.2) node[left] {$y$};\n\t\t\t\t\t\\draw[dashed] (1,-2.2) -- (1,5.9);\n\t\t\t\t\t\\draw[dashed] (-3.0,2) -- (5.0,2);\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-3.0:0.76] plot (\\x,{(2*\\x-1)/(\\x-1)});\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=1.27:5.0] plot (\\x,{(2*\\x-1)/(\\x-1)});\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\t\\node[below right,font=\\footnotesize] at (1,0) {$1$};\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (0,1) {$1$};\n\t\t\t\t\t\\node[above left,font=\\footnotesize] at (0,2) {$2$};\n\t\t\t\t\t\\node[above right,font=\\footnotesize] at (1,2) {$I$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tĐồ thị nhận giao điểm $I(1; 2)$ của hai đường tiệm cận làm tâm đối xứng.\n\n\t\t\t\\item Phương trình hoành độ giao điểm:\n\t\t\t\\[\\dfrac{2x - 1}{x - 1} = -x + m \\Leftrightarrow x^2 + (1 - m)x + m - 1 = 0 \\quad (1) \\text{ với } x \\ne 1.\\]\n\t\t\t$d$ cắt $(H)$ tại hai điểm phân biệt khi và chỉ khi $(1)$ có hai nghiệm phân biệt khác $1$:\n\t\t\t\\[\\begin{cases}\n\t\t\t\t\\Delta = (1 - m)^2 - 4(m - 1) > 0 \\\\\n\t\t\t\t1^2 + (1 - m)\\cdot 1 + m - 1 \\ne 0\n\t\t\t\\end{cases}\n\t\t\t\\Leftrightarrow \\begin{cases}\n\t\t\t\tm^2 - 6m + 5 > 0 \\\\\n\t\t\t\t1 \\ne 0\n\t\t\t\\end{cases}\n\t\t\t\\Leftrightarrow m < 1 \\text{ hoặc } m > 5.\\]\n\t\t\tVậy $m \\in (-\\infty; 1) \\cup (5; +\\infty)$.\n\n\t\t\t\\item Lấy $M\\left(t; \\dfrac{2t - 1}{t - 1}\\right) \\in (H)$ với $t \\ne 1$.\\\\\n\t\t\tTiếp tuyến $\\Delta$ của $(H)$ tại $M$:\n\t\t\t\\[y = -\\dfrac{1}{(t - 1)^2}(x - t) + \\dfrac{2t - 1}{t - 1}.\\]\n\t\t\tVới $x = 1$: $y = \\dfrac{1}{t - 1} + \\dfrac{2t - 1}{t - 1} = \\dfrac{2t}{t - 1}$, nên $\\Delta$ cắt tiệm cận đứng tại $A\\left(1; \\dfrac{2t}{t - 1}\\right)$.\\\\\n\t\t\tVới $y = 2$: $\\dfrac{x - t}{(t - 1)^2} = \\dfrac{2t - 1}{t - 1} - 2 = \\dfrac{1}{t - 1} \\Leftrightarrow x = 2t - 1$, nên $\\Delta$ cắt tiệm cận ngang tại $B(2t - 1; 2)$.\n\t\t\t\\begin{center}\n\t\t\t\t\\begin{tikzpicture}[scale=0.72,>=stealth]\n\t\t\t\t\t\\fill[gray!25] (1,2) -- (1,4) -- (3,2) -- cycle;\n\t\t\t\t\t\\draw[->] (-2.2,0) -- (5.2,0) node[below] {$x$};\n\t\t\t\t\t\\draw[->] (0,-1.8) -- (0,6.2) node[left] {$y$};\n\t\t\t\t\t\\draw[dashed] (1,-1.6) -- (1,5.9);\n\t\t\t\t\t\\draw[dashed] (-2.0,2) -- (5.0,2);\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=-2.0:0.72] plot (\\x,{(2*\\x-1)/(\\x-1)});\n\t\t\t\t\t\\draw[thick,smooth,samples=100,domain=1.27:5.0] plot (\\x,{(2*\\x-1)/(\\x-1)});\n\t\t\t\t\t% Tiếp tuyến tại M(2,3): y = -x + 5\n\t\t\t\t\t\\draw[thick] (0.4,4.6) -- (3.8,1.2);\n\t\t\t\t\t\\fill (1,4) circle (1.5pt) node[below left,font=\\footnotesize] {$A$};\n\t\t\t\t\t\\fill (2,3) circle (1.5pt) node[above right,font=\\footnotesize] {$M$};\n\t\t\t\t\t\\fill (3,2) circle (1.5pt) node[below,font=\\footnotesize] {$B$};\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (1,2) {$I$};\n\t\t\t\t\t\\node[below left,font=\\footnotesize] at (0,0) {$O$};\n\t\t\t\t\t\\node[below right,font=\\footnotesize] at (1,0) {$1$};\n\t\t\t\t\t\\node[above left,font=\\footnotesize] at (0,2) {$2$};\n\t\t\t\t\\end{tikzpicture}\n\t\t\t\\end{center}\n\t\t\tTa có $IA = \\left|\\dfrac{2t}{t - 1} - 2\\right| = \\dfrac{2}{|t - 1|}$, $IB = |2t - 1 - 1| = 2|t - 1|$, và $IA \\perp IB$ (hai tiệm cận vuông góc).\n\t\t\t\\[S_{IAB} = \\dfrac{1}{2} IA \\cdot IB = \\dfrac{1}{2} \\cdot \\dfrac{2}{|t - 1|} \\cdot 2|t - 1| = 2\\]\n\t\t\t(không phụ thuộc vào $t$).\\\\\n\t\t\tVậy diện tích tam giác $IAB$ không đổi, bằng $2$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
     },
     {
@@ -3571,7 +3792,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [
+        "figures/fig_c24f8f80a80b.svg"
+      ],
       "stem": "Cho hình hộp $ABCD.A'B'C'D'$. Phát biểu nào sau đây là đúng?",
       "options": [
         {
@@ -3596,7 +3821,7 @@ window.BANK_DATA = {
         }
       ],
       "answer": "C",
-      "solution": "\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\t\\coordinate (C) at (2.8,0);\n\t\t\t\t\\coordinate (A) at (1.1,0.9);\n\t\t\t\t\\coordinate (D) at (3.9,0.9);\n\t\t\t\t\\coordinate (B') at (0,2.7);\n\t\t\t\t\\coordinate (C') at (2.8,2.7);\n\t\t\t\t\\coordinate (A') at (1.1,3.6);\n\t\t\t\t\\coordinate (D') at (3.9,3.6);\n\t\t\t\t\\draw (B)--(C)--(D)--(D')--(C')--(B')--cycle;\n\t\t\t\t\\draw (B')--(A')--(D') (C)--(C');\n\t\t\t\t\\draw[dashed] (B)--(A)--(D) (A)--(A') (B)--(D');\n\t\t\t\t\\foreach \\p/\\g in {B/225, C/-45, D/0, A/135, B'/180, C'/-35, D'/45, A'/135}\n\t\t\t\t\t\\fill (\\p) circle (1pt) node[shift={(\\g:2.8mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tTheo quy tắc hình hộp ta có: $\\overrightarrow{BA} + \\overrightarrow{BC} + \\overrightarrow{BB'} = \\overrightarrow{BD'}$.",
+      "solution": "\\begin{center}\n\t\t\t\n[[SOL_FIG:figures/fig_c24f8f80a80b.svg]]\n\n\t\t\\end{center}\n\t\tTheo quy tắc hình hộp ta có: $\\overrightarrow{BA} + \\overrightarrow{BC} + \\overrightarrow{BB'} = \\overrightarrow{BD'}$.",
       "rawLatex": "\\begin{ex}%[2H2N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]\n\tCho hình hộp $ABCD.A'B'C'D'$. Phát biểu nào sau đây là đúng?\n\t\\choice\n\t{$\\overrightarrow{BA} + \\overrightarrow{BC} + \\overrightarrow{BB'} = \\overrightarrow{BD}$.}\n\t{$\\overrightarrow{BA} + \\overrightarrow{BC} + \\overrightarrow{BB'} = \\overrightarrow{BA'}$.}\n\t{\\True $\\overrightarrow{BA} + \\overrightarrow{BC} + \\overrightarrow{BB'} = \\overrightarrow{BD'}$.}\n\t{$\\overrightarrow{BA} + \\overrightarrow{BC} + \\overrightarrow{BB'} = \\overrightarrow{BC'}$.}\n\t\\loigiai{\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\t\\coordinate (C) at (2.8,0);\n\t\t\t\t\\coordinate (A) at (1.1,0.9);\n\t\t\t\t\\coordinate (D) at (3.9,0.9);\n\t\t\t\t\\coordinate (B') at (0,2.7);\n\t\t\t\t\\coordinate (C') at (2.8,2.7);\n\t\t\t\t\\coordinate (A') at (1.1,3.6);\n\t\t\t\t\\coordinate (D') at (3.9,3.6);\n\t\t\t\t\\draw (B)--(C)--(D)--(D')--(C')--(B')--cycle;\n\t\t\t\t\\draw (B')--(A')--(D') (C)--(C');\n\t\t\t\t\\draw[dashed] (B)--(A)--(D) (A)--(A') (B)--(D');\n\t\t\t\t\\foreach \\p/\\g in {B/225, C/-45, D/0, A/135, B'/180, C'/-35, D'/45, A'/135}\n\t\t\t\t\t\\fill (\\p) circle (1pt) node[shift={(\\g:2.8mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tTheo quy tắc hình hộp ta có: $\\overrightarrow{BA} + \\overrightarrow{BC} + \\overrightarrow{BB'} = \\overrightarrow{BD'}$.\n\t}\n\\end{ex}"
     },
     {
@@ -3610,9 +3835,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [
         "figures/fig_360d9ea10e1e.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ (tham khảo hình vẽ dưới). Khẳng định nào dưới đây đúng?",
       "options": [
         {
@@ -3651,7 +3878,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho ba điểm phân biệt $A$, $C$, $E$. Biết $\\overrightarrow{a} = \\overrightarrow{AE} + \\overrightarrow{EC}$, tìm khẳng định đúng?",
       "options": [
         {
@@ -3690,7 +3919,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [
+        "figures/fig_eb7ad6ad92af.svg"
+      ],
       "stem": "Cho tứ diện $ABCD$. Gọi $M$, $N$ lần lượt là trung điểm của $AB$, $CD$ và $G$ là trung điểm của $MN$. Trong các khẳng định sau, khẳng định nào \\textbf{sai}?",
       "options": [
         {
@@ -3715,7 +3948,7 @@ window.BANK_DATA = {
         }
       ],
       "answer": "A",
-      "solution": "\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\t\\coordinate (C) at (1.8,-1.1);\n\t\t\t\t\\coordinate (D) at (4.0,0);\n\t\t\t\t\\coordinate (A) at (1.8,2.9);\n\t\t\t\t\\coordinate (M) at (0.9,1.45);\n\t\t\t\t\\coordinate (N) at (2.9,-0.55);\n\t\t\t\t\\coordinate (G) at (1.9,0.45);\n\t\t\t\t\\draw (A)--(B)--(C)--(D)--cycle (A)--(C);\n\t\t\t\t\\draw[dashed] (B)--(D) (M)--(N);\n\t\t\t\t\\foreach \\p/\\g in {A/90, B/180, C/-90, D/0, M/150, N/-45, G/25}\n\t\t\t\t\t\\fill (\\p) circle (1.2pt) node[shift={(\\g:2.8mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tVì $G$ là trung điểm của $MN$ nên $\\overrightarrow{GM} + \\overrightarrow{GN} = \\overrightarrow{0}$ đúng.\\\\\n\t\tTa có\n\t\t$$\\heva{&\\overrightarrow{GA} + \\overrightarrow{GB} = 2\\overrightarrow{GM} \\\\ &\\overrightarrow{GC} + \\overrightarrow{GD} = 2\\overrightarrow{GN}} \\Rightarrow \\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = 2\\left(\\overrightarrow{GM} + \\overrightarrow{GN}\\right) = 2 \\cdot \\overrightarrow{0} = \\overrightarrow{0}.$$\n\t\tDo đó khẳng định $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}$ đúng, suy ra khẳng định $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\overrightarrow{GD}$ sai.\\\\\n\t\tTa có $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MG} + \\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = 4\\overrightarrow{MG}$.\\\\\n\t\tSuy ra khẳng định $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MG}$ đúng.",
+      "solution": "\\begin{center}\n\t\t\t\n[[SOL_FIG:figures/fig_eb7ad6ad92af.svg]]\n\n\t\t\\end{center}\n\t\tVì $G$ là trung điểm của $MN$ nên $\\overrightarrow{GM} + \\overrightarrow{GN} = \\overrightarrow{0}$ đúng.\\\\\n\t\tTa có\n\t\t$$\\heva{&\\overrightarrow{GA} + \\overrightarrow{GB} = 2\\overrightarrow{GM} \\\\ &\\overrightarrow{GC} + \\overrightarrow{GD} = 2\\overrightarrow{GN}} \\Rightarrow \\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = 2\\left(\\overrightarrow{GM} + \\overrightarrow{GN}\\right) = 2 \\cdot \\overrightarrow{0} = \\overrightarrow{0}.$$\n\t\tDo đó khẳng định $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}$ đúng, suy ra khẳng định $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\overrightarrow{GD}$ sai.\\\\\n\t\tTa có $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MG} + \\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = 4\\overrightarrow{MG}$.\\\\\n\t\tSuy ra khẳng định $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MG}$ đúng.",
       "rawLatex": "\\begin{ex}%[2H2H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]\n\tCho tứ diện $ABCD$. Gọi $M$, $N$ lần lượt là trung điểm của $AB$, $CD$ và $G$ là trung điểm của $MN$. Trong các khẳng định sau, khẳng định nào \\textbf{sai}?\n\t\\choice\n\t{\\True $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\overrightarrow{GD}$.}\n\t{$\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}$.}\n\t{$\\overrightarrow{GM} + \\overrightarrow{GN} = \\overrightarrow{0}$.}\n\t{$\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MG}$.}\n\t\\loigiai{\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\t\\coordinate (C) at (1.8,-1.1);\n\t\t\t\t\\coordinate (D) at (4.0,0);\n\t\t\t\t\\coordinate (A) at (1.8,2.9);\n\t\t\t\t\\coordinate (M) at (0.9,1.45);\n\t\t\t\t\\coordinate (N) at (2.9,-0.55);\n\t\t\t\t\\coordinate (G) at (1.9,0.45);\n\t\t\t\t\\draw (A)--(B)--(C)--(D)--cycle (A)--(C);\n\t\t\t\t\\draw[dashed] (B)--(D) (M)--(N);\n\t\t\t\t\\foreach \\p/\\g in {A/90, B/180, C/-90, D/0, M/150, N/-45, G/25}\n\t\t\t\t\t\\fill (\\p) circle (1.2pt) node[shift={(\\g:2.8mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tVì $G$ là trung điểm của $MN$ nên $\\overrightarrow{GM} + \\overrightarrow{GN} = \\overrightarrow{0}$ đúng.\\\\\n\t\tTa có\n\t\t$$\\heva{&\\overrightarrow{GA} + \\overrightarrow{GB} = 2\\overrightarrow{GM} \\\\ &\\overrightarrow{GC} + \\overrightarrow{GD} = 2\\overrightarrow{GN}} \\Rightarrow \\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = 2\\left(\\overrightarrow{GM} + \\overrightarrow{GN}\\right) = 2 \\cdot \\overrightarrow{0} = \\overrightarrow{0}.$$\n\t\tDo đó khẳng định $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}$ đúng, suy ra khẳng định $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\overrightarrow{GD}$ sai.\\\\\n\t\tTa có $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MG} + \\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = 4\\overrightarrow{MG}$.\\\\\n\t\tSuy ra khẳng định $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} + \\overrightarrow{MD} = 4\\overrightarrow{MG}$ đúng.\n\t}\n\\end{ex}"
     },
     {
@@ -3729,9 +3962,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [
         "figures/fig_a5071e88c6ed.svg"
       ],
+      "solFigures": [],
       "stem": "Cho tứ diện $ABCD$. Gọi $E$, $F$ lần lượt là trung điểm của cạnh $AB$ và cạnh $CD$. Gọi $G$ là trung điểm của đoạn $EF$. Khẳng định nào dưới đây đúng?",
       "options": [
         {
@@ -3770,7 +4005,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [
+        "figures/fig_564f8530fd20.svg"
+      ],
       "stem": "Gọi $G$ là trọng tâm của tứ diện $ABCD$. Trong các khẳng định sau, khẳng định nào \\textbf{sai}?",
       "options": [
         {
@@ -3795,7 +4034,7 @@ window.BANK_DATA = {
         }
       ],
       "answer": "B",
-      "solution": "\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\t\\coordinate (C) at (1.5,-1.1);\n\t\t\t\t\\coordinate (D) at (3.7,0);\n\t\t\t\t\\coordinate (A) at (0.8,2.7);\n\t\t\t\t\\coordinate (G) at (1.5,0.4);\n\t\t\t\t\\draw (A)--(B)--(C)--(D)--cycle (A)--(C);\n\t\t\t\t\\draw[dashed] (B)--(D) (G)--(A) (G)--(B) (G)--(C) (G)--(D);\n\t\t\t\t\\foreach \\p/\\g in {A/90, B/180, C/-90, D/0, G/55}\n\t\t\t\t\t\\fill (\\p) circle (1.2pt) node[shift={(\\g:2.6mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tVì $G$ là trọng tâm của tứ diện $ABCD$ nên ta luôn có $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}$.\n\t\t\\begin{itemize}\n\t\t\t\\item Xét $\\overrightarrow{AG} = \\dfrac{1}{4}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$: ta có\n\t\t\t\\begin{align*}\n\t\t\t\t\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{AG} = \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD}\\\\\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{AG} = \\left(\\overrightarrow{AB} - \\overrightarrow{AG}\\right) + \\left(\\overrightarrow{AC} - \\overrightarrow{AG}\\right) + \\left(\\overrightarrow{AD} - \\overrightarrow{AG}\\right)\\\\\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{AG} = \\dfrac{1}{4}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right).\n\t\t\t\\end{align*}\n\t\t\tDo đó khẳng định $\\overrightarrow{AG} = \\dfrac{1}{4}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$ đúng và khẳng định $\\overrightarrow{AG} = \\dfrac{2}{3}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$ sai.\n\t\t\t\\item Với $O$ bất kì, ta có\n\t\t\t\\begin{align*}\n\t\t\t\t\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{OA} - \\overrightarrow{OG} + \\overrightarrow{OB} - \\overrightarrow{OG} + \\overrightarrow{OC} - \\overrightarrow{OG} + \\overrightarrow{OD} - \\overrightarrow{OG} = \\overrightarrow{0}\\\\\n\t\t\t\t&\\Leftrightarrow 4\\overrightarrow{OG} = \\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD}\\\\\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{OG} = \\dfrac{1}{4}\\left(\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD}\\right).\n\t\t\t\\end{align*}\n\t\t\\end{itemize}",
+      "solution": "\\begin{center}\n\t\t\t\n[[SOL_FIG:figures/fig_564f8530fd20.svg]]\n\n\t\t\\end{center}\n\t\tVì $G$ là trọng tâm của tứ diện $ABCD$ nên ta luôn có $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}$.\n\t\t\\begin{itemize}\n\t\t\t\\item Xét $\\overrightarrow{AG} = \\dfrac{1}{4}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$: ta có\n\t\t\t\\begin{align*}\n\t\t\t\t\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{AG} = \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD}\\\\\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{AG} = \\left(\\overrightarrow{AB} - \\overrightarrow{AG}\\right) + \\left(\\overrightarrow{AC} - \\overrightarrow{AG}\\right) + \\left(\\overrightarrow{AD} - \\overrightarrow{AG}\\right)\\\\\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{AG} = \\dfrac{1}{4}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right).\n\t\t\t\\end{align*}\n\t\t\tDo đó khẳng định $\\overrightarrow{AG} = \\dfrac{1}{4}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$ đúng và khẳng định $\\overrightarrow{AG} = \\dfrac{2}{3}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$ sai.\n\t\t\t\\item Với $O$ bất kì, ta có\n\t\t\t\\begin{align*}\n\t\t\t\t\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{OA} - \\overrightarrow{OG} + \\overrightarrow{OB} - \\overrightarrow{OG} + \\overrightarrow{OC} - \\overrightarrow{OG} + \\overrightarrow{OD} - \\overrightarrow{OG} = \\overrightarrow{0}\\\\\n\t\t\t\t&\\Leftrightarrow 4\\overrightarrow{OG} = \\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD}\\\\\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{OG} = \\dfrac{1}{4}\\left(\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD}\\right).\n\t\t\t\\end{align*}\n\t\t\\end{itemize}",
       "rawLatex": "\\begin{ex}%[2H2N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]\n\tGọi $G$ là trọng tâm của tứ diện $ABCD$. Trong các khẳng định sau, khẳng định nào \\textbf{sai}?\n\t\\choice\n\t{$\\overrightarrow{AG} = \\dfrac{1}{4}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$.}\n\t{\\True $\\overrightarrow{AG} = \\dfrac{2}{3}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$.}\n\t{$\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}$.}\n\t{$\\overrightarrow{OG} = \\dfrac{1}{4}\\left(\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD}\\right)$ với $O$ bất kì.}\n\t\\loigiai{\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\t\\coordinate (C) at (1.5,-1.1);\n\t\t\t\t\\coordinate (D) at (3.7,0);\n\t\t\t\t\\coordinate (A) at (0.8,2.7);\n\t\t\t\t\\coordinate (G) at (1.5,0.4);\n\t\t\t\t\\draw (A)--(B)--(C)--(D)--cycle (A)--(C);\n\t\t\t\t\\draw[dashed] (B)--(D) (G)--(A) (G)--(B) (G)--(C) (G)--(D);\n\t\t\t\t\\foreach \\p/\\g in {A/90, B/180, C/-90, D/0, G/55}\n\t\t\t\t\t\\fill (\\p) circle (1.2pt) node[shift={(\\g:2.6mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tVì $G$ là trọng tâm của tứ diện $ABCD$ nên ta luôn có $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}$.\n\t\t\\begin{itemize}\n\t\t\t\\item Xét $\\overrightarrow{AG} = \\dfrac{1}{4}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$: ta có\n\t\t\t\\begin{align*}\n\t\t\t\t\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{AG} = \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD}\\\\\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{AG} = \\left(\\overrightarrow{AB} - \\overrightarrow{AG}\\right) + \\left(\\overrightarrow{AC} - \\overrightarrow{AG}\\right) + \\left(\\overrightarrow{AD} - \\overrightarrow{AG}\\right)\\\\\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{AG} = \\dfrac{1}{4}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right).\n\t\t\t\\end{align*}\n\t\t\tDo đó khẳng định $\\overrightarrow{AG} = \\dfrac{1}{4}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$ đúng và khẳng định $\\overrightarrow{AG} = \\dfrac{2}{3}\\left(\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}\\right)$ sai.\n\t\t\t\\item Với $O$ bất kì, ta có\n\t\t\t\\begin{align*}\n\t\t\t\t\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{OA} - \\overrightarrow{OG} + \\overrightarrow{OB} - \\overrightarrow{OG} + \\overrightarrow{OC} - \\overrightarrow{OG} + \\overrightarrow{OD} - \\overrightarrow{OG} = \\overrightarrow{0}\\\\\n\t\t\t\t&\\Leftrightarrow 4\\overrightarrow{OG} = \\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD}\\\\\n\t\t\t\t&\\Leftrightarrow \\overrightarrow{OG} = \\dfrac{1}{4}\\left(\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD}\\right).\n\t\t\t\\end{align*}\n\t\t\\end{itemize}\n\t}\n\\end{ex}"
     },
     {
@@ -3809,7 +4048,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$, có đáy $ABCD$ là hình thoi, $SA = AB = 2$, $\\widehat{ABC} = 60^\\circ$, $SA$ vuông góc với mặt đáy. Gọi $H$ là trung điểm của $SA$. Tính $D = \\left|2\\overrightarrow{SH} + \\overrightarrow{AD} - 2\\overrightarrow{BH}\\right|$.",
       "options": [
         {
@@ -3848,7 +4089,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian cho hai vectơ $\\overrightarrow{a}$ và $\\overrightarrow{b}$ biết $\\left|\\overrightarrow{a}\\right| = 1$, $\\left|\\overrightarrow{b}\\right| = 2$ và $\\left(\\overrightarrow{a}, \\overrightarrow{b}\\right) = 60^\\circ$. Tích vô hướng của $\\overrightarrow{a}$ và $\\overrightarrow{b}$ bằng",
       "options": [
         {
@@ -3887,9 +4130,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [
         "figures/fig_e4e29b6c02f6.svg"
       ],
+      "solFigures": [],
       "stem": "Cho tứ diện đều $ABCD$ có tất cả các cạnh bằng $a$. Tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$ bằng",
       "options": [
         {
@@ -3928,7 +4173,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian, cho ba vectơ $\\overrightarrow{a}$, $\\overrightarrow{b}$, $\\overrightarrow{c}$ và số thực $k$. Khẳng định nào sau đây \\textbf{sai}?",
       "options": [
         {
@@ -3967,9 +4214,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [
         "figures/fig_9488a4edde67.svg"
       ],
+      "solFigures": [],
       "stem": "Lực cản của không khí tác dụng lên máy bay ngược hướng với lực đẩy của động cơ và có độ lớn tỉ lệ thuận với bình phương vận tốc máy bay. Một máy bay giữ nguyên hướng bay và tăng vận tốc từ $900\\text{ km/h}$ lên $920\\text{ km/h}$. Lực cản của không khí khi máy bay có vận tốc $900\\text{ km/h}$ và $920\\text{ km/h}$ lần lượt biểu diễn bởi $\\overrightarrow{F_1}$ và $\\overrightarrow{F_2}$, với $\\overrightarrow{F_1} = k\\overrightarrow{F_2}$. Giá trị của $k$ (làm tròn đến hàng phần trăm) là",
       "options": [
         {
@@ -4008,9 +4257,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [
         "figures/fig_2c70b3e29cf1.svg"
       ],
+      "solFigures": [],
       "stem": "Trong không gian, cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai vectơ $\\overrightarrow{BD}$, $\\overrightarrow{B'C}$ bằng",
       "options": [
         {
@@ -4049,8 +4300,12 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [
         "figures/fig_198a9a4628fe.svg"
+      ],
+      "solFigures": [
+        "figures/fig_2b542d506345.svg"
       ],
       "stem": "Cho hình lập phương $ABCD.A'B'C'D'$ (tham khảo hình vẽ bên).",
       "options": [
@@ -4076,7 +4331,7 @@ window.BANK_DATA = {
         }
       ],
       "answer": "SSĐS",
-      "solution": "\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.82, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\t\\coordinate (B) at (2.5,0);\n\t\t\t\t\\coordinate (D) at (1.0,0.85);\n\t\t\t\t\\coordinate (C) at (3.5,0.85);\n\t\t\t\t\\coordinate (A') at (0,2.5);\n\t\t\t\t\\coordinate (B') at (2.5,2.5);\n\t\t\t\t\\coordinate (D') at (1.0,3.35);\n\t\t\t\t\\coordinate (C') at (3.5,3.35);\n\t\t\t\t\\draw (A)--(B)--(C)--(C')--(B')--(A')--cycle;\n\t\t\t\t\\draw (A')--(D')--(C') (B)--(B') (A')--(B);\n\t\t\t\t\\draw[dashed] (A)--(D)--(C) (D)--(D') (B)--(D) (A')--(D) (C)--(D');\n\t\t\t\t\\foreach \\p/\\g in {A/225, B/-45, C/0, D/165, A'/160, B'/120, C'/45, D'/100}\n\t\t\t\t\t\\fill (\\p) circle (1pt) node[shift={(\\g:2.8mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Các vectơ đối với vectơ $\\overrightarrow{AB}$ (có điểm đầu và điểm cuối là đỉnh của hình lập phương) là $\\overrightarrow{BA}$, $\\overrightarrow{CD}$, $\\overrightarrow{C'D'}$ và $\\overrightarrow{B'A'}$ (có $4$ vectơ).\n\t\t\t\\itemch \\textbf{Sai.} Vì $G$ là trọng tâm tam giác $BA'D$ nên\n\t\t\t$$\\overrightarrow{GB} + \\overrightarrow{GA'} + \\overrightarrow{GD} = \\overrightarrow{0} \\Leftrightarrow \\overrightarrow{AB} + \\overrightarrow{AA'} + \\overrightarrow{AD} = 3\\overrightarrow{AG} \\Leftrightarrow \\overrightarrow{AC'} = 3\\overrightarrow{AG} \\quad \\text{(quy tắc hình hộp)}.$$\n\t\t\t\\itemch \\textbf{Đúng.} Ta có:\n\t\t\t\\begin{itemize}\n\t\t\t\t\\item $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$ (quy tắc hình bình hành).\n\t\t\t\t\\item $\\overrightarrow{B'C'} + \\overrightarrow{D'C'} = \\overrightarrow{B'C'} - \\overrightarrow{B'A'} = \\overrightarrow{A'C'}$.\n\t\t\t\t\\item $\\overrightarrow{AC} = \\overrightarrow{A'C'}$ (do $AA'C'C$ là hình chữ nhật).\n\t\t\t\\end{itemize}\n\t\t\tDo đó $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{B'C'} + \\overrightarrow{D'C'}$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $CD' \\parallel BA'$ và $CD' = BA'$ (cùng hướng) nên $\\overrightarrow{CD'} = \\overrightarrow{BA'}$. Suy ra\n\t\t\t$$\\left(\\overrightarrow{BD}, \\overrightarrow{CD'}\\right) = \\left(\\overrightarrow{BD}, \\overrightarrow{BA'}\\right) = 60^\\circ \\quad \\text{(do } \\triangle BDA' \\text{ đều)}.$$\n\t\t\\end{itemchoice}",
+      "solution": "\\begin{center}\n\t\t\t\n[[SOL_FIG:figures/fig_2b542d506345.svg]]\n\n\t\t\\end{center}\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Các vectơ đối với vectơ $\\overrightarrow{AB}$ (có điểm đầu và điểm cuối là đỉnh của hình lập phương) là $\\overrightarrow{BA}$, $\\overrightarrow{CD}$, $\\overrightarrow{C'D'}$ và $\\overrightarrow{B'A'}$ (có $4$ vectơ).\n\t\t\t\\itemch \\textbf{Sai.} Vì $G$ là trọng tâm tam giác $BA'D$ nên\n\t\t\t$$\\overrightarrow{GB} + \\overrightarrow{GA'} + \\overrightarrow{GD} = \\overrightarrow{0} \\Leftrightarrow \\overrightarrow{AB} + \\overrightarrow{AA'} + \\overrightarrow{AD} = 3\\overrightarrow{AG} \\Leftrightarrow \\overrightarrow{AC'} = 3\\overrightarrow{AG} \\quad \\text{(quy tắc hình hộp)}.$$\n\t\t\t\\itemch \\textbf{Đúng.} Ta có:\n\t\t\t\\begin{itemize}\n\t\t\t\t\\item $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$ (quy tắc hình bình hành).\n\t\t\t\t\\item $\\overrightarrow{B'C'} + \\overrightarrow{D'C'} = \\overrightarrow{B'C'} - \\overrightarrow{B'A'} = \\overrightarrow{A'C'}$.\n\t\t\t\t\\item $\\overrightarrow{AC} = \\overrightarrow{A'C'}$ (do $AA'C'C$ là hình chữ nhật).\n\t\t\t\\end{itemize}\n\t\t\tDo đó $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{B'C'} + \\overrightarrow{D'C'}$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $CD' \\parallel BA'$ và $CD' = BA'$ (cùng hướng) nên $\\overrightarrow{CD'} = \\overrightarrow{BA'}$. Suy ra\n\t\t\t$$\\left(\\overrightarrow{BD}, \\overrightarrow{CD'}\\right) = \\left(\\overrightarrow{BD}, \\overrightarrow{BA'}\\right) = 60^\\circ \\quad \\text{(do } \\triangle BDA' \\text{ đều)}.$$\n\t\t\\end{itemchoice}",
       "rawLatex": "\\begin{ex}%[2H2H1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]\n\tCho hình lập phương $ABCD.A'B'C'D'$ (tham khảo hình vẽ bên).\n\t\\begin{center}\n\t\t\\begin{tikzpicture}[scale=0.82, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\\coordinate (C) at (2.7,0);\n\t\t\t\\coordinate (A) at (0.95,0.95);\n\t\t\t\\coordinate (D) at (3.65,0.95);\n\t\t\t\\coordinate (B') at (0,2.7);\n\t\t\t\\coordinate (C') at (2.7,2.7);\n\t\t\t\\coordinate (A') at (0.95,3.65);\n\t\t\t\\coordinate (D') at (3.65,3.65);\n\t\t\t\\draw (B)--(C)--(D)--(D')--(C')--(B')--cycle;\n\t\t\t\\draw (B')--(A')--(D') (C)--(C');\n\t\t\t\\draw[dashed] (B)--(A)--(D) (A)--(A');\n\t\t\t\\foreach \\p/\\g in {B/210, C/-45, D/0, A/165, B'/180, C'/-35, D'/45, A'/135}\n\t\t\t\t\\fill (\\p) circle (1pt) node[shift={(\\g:2.8mm)}]{$\\p$};\n\t\t\\end{tikzpicture}\n\t\\end{center}\n\t\\choiceTF\n\t{Có $3$ vectơ đối với vectơ $\\overrightarrow{AB}$.}\n\t{Gọi $G$ là trọng tâm tam giác $BA'D$. Khi đó $\\overrightarrow{AC'} = 2\\overrightarrow{AG}$.}\n\t{\\True $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{B'C'} + \\overrightarrow{D'C'}$.}\n\t{Góc giữa hai vectơ $\\overrightarrow{BD}$ và $\\overrightarrow{CD'}$ bằng $120^\\circ$.}\n\t\\loigiai{\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.82, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\t\\coordinate (B) at (2.5,0);\n\t\t\t\t\\coordinate (D) at (1.0,0.85);\n\t\t\t\t\\coordinate (C) at (3.5,0.85);\n\t\t\t\t\\coordinate (A') at (0,2.5);\n\t\t\t\t\\coordinate (B') at (2.5,2.5);\n\t\t\t\t\\coordinate (D') at (1.0,3.35);\n\t\t\t\t\\coordinate (C') at (3.5,3.35);\n\t\t\t\t\\draw (A)--(B)--(C)--(C')--(B')--(A')--cycle;\n\t\t\t\t\\draw (A')--(D')--(C') (B)--(B') (A')--(B);\n\t\t\t\t\\draw[dashed] (A)--(D)--(C) (D)--(D') (B)--(D) (A')--(D) (C)--(D');\n\t\t\t\t\\foreach \\p/\\g in {A/225, B/-45, C/0, D/165, A'/160, B'/120, C'/45, D'/100}\n\t\t\t\t\t\\fill (\\p) circle (1pt) node[shift={(\\g:2.8mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Các vectơ đối với vectơ $\\overrightarrow{AB}$ (có điểm đầu và điểm cuối là đỉnh của hình lập phương) là $\\overrightarrow{BA}$, $\\overrightarrow{CD}$, $\\overrightarrow{C'D'}$ và $\\overrightarrow{B'A'}$ (có $4$ vectơ).\n\t\t\t\\itemch \\textbf{Sai.} Vì $G$ là trọng tâm tam giác $BA'D$ nên\n\t\t\t$$\\overrightarrow{GB} + \\overrightarrow{GA'} + \\overrightarrow{GD} = \\overrightarrow{0} \\Leftrightarrow \\overrightarrow{AB} + \\overrightarrow{AA'} + \\overrightarrow{AD} = 3\\overrightarrow{AG} \\Leftrightarrow \\overrightarrow{AC'} = 3\\overrightarrow{AG} \\quad \\text{(quy tắc hình hộp)}.$$\n\t\t\t\\itemch \\textbf{Đúng.} Ta có:\n\t\t\t\\begin{itemize}\n\t\t\t\t\\item $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$ (quy tắc hình bình hành).\n\t\t\t\t\\item $\\overrightarrow{B'C'} + \\overrightarrow{D'C'} = \\overrightarrow{B'C'} - \\overrightarrow{B'A'} = \\overrightarrow{A'C'}$.\n\t\t\t\t\\item $\\overrightarrow{AC} = \\overrightarrow{A'C'}$ (do $AA'C'C$ là hình chữ nhật).\n\t\t\t\\end{itemize}\n\t\t\tDo đó $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{B'C'} + \\overrightarrow{D'C'}$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $CD' \\parallel BA'$ và $CD' = BA'$ (cùng hướng) nên $\\overrightarrow{CD'} = \\overrightarrow{BA'}$. Suy ra\n\t\t\t$$\\left(\\overrightarrow{BD}, \\overrightarrow{CD'}\\right) = \\left(\\overrightarrow{BD}, \\overrightarrow{BA'}\\right) = 60^\\circ \\quad \\text{(do } \\triangle BDA' \\text{ đều)}.$$\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
@@ -4090,7 +4345,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [
+        "figures/fig_b4ab463c9e4e.svg"
+      ],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Biết $AB = a$, $AD = 2a$, cạnh bên $SA = 2a$ và vuông góc với mặt đáy. Gọi $M$, $N$ lần lượt là trung điểm của các cạnh $SB$, $SD$.",
       "options": [
         {
@@ -4115,7 +4374,7 @@ window.BANK_DATA = {
         }
       ],
       "answer": "SĐĐS",
-      "solution": "\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\t\\coordinate (C) at (2.8,0);\n\t\t\t\t\\coordinate (A) at (1.0,1.25);\n\t\t\t\t\\coordinate (D) at (3.8,1.25);\n\t\t\t\t\\coordinate (S) at (1.0,3.6);\n\t\t\t\t\\coordinate (M) at (0.5,1.8);\n\t\t\t\t\\coordinate (N) at (2.4,2.425);\n\t\t\t\t\\draw (S)--(B)--(C)--(D)--cycle (S)--(C);\n\t\t\t\t\\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(M) (A)--(N) (M)--(N);\n\t\t\t\t\\foreach \\p/\\g in {S/90, B/210, C/-45, D/0, A/170, M/155, N/45}\n\t\t\t\t\t\\fill (\\p) circle (1.1pt) node[shift={(\\g:2.6mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Ta thấy $ABCD$ là hình chữ nhật nên $AB \\parallel CD$, do đó hai vectơ $\\overrightarrow{AB}$, $\\overrightarrow{CD}$ ngược hướng.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $\\left(\\overrightarrow{CS}, \\overrightarrow{CA}\\right) = \\widehat{SCA}$.\\\\\n\t\t\tDo $ABCD$ là hình chữ nhật nên $AC = \\sqrt{AB^2 + AD^2} = a\\sqrt{5}$.\\\\\n\t\t\tHình chóp $S.ABCD$ có $SA$ vuông góc với mặt đáy nên tam giác $SAC$ vuông tại $A$.\\\\\n\t\t\tSuy ra $\\tan\\widehat{SCA} = \\dfrac{SA}{AC} = \\dfrac{2a}{a\\sqrt{5}} = \\dfrac{2\\sqrt{5}}{5}$. Do đó $\\tan\\left(\\overrightarrow{CS}, \\overrightarrow{CA}\\right) = \\dfrac{2\\sqrt{5}}{5}$.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có:\n\t\t\t$$\\overrightarrow{AM} \\cdot \\overrightarrow{AB} = \\left|\\overrightarrow{AM}\\right| \\cdot \\left|\\overrightarrow{AB}\\right| \\cdot \\cos\\left(\\overrightarrow{AM}, \\overrightarrow{AB}\\right) = \\left|\\overrightarrow{AM}\\right| \\cdot \\left|\\overrightarrow{AB}\\right| \\cdot \\cos\\widehat{MAB}.$$\n\t\t\tHình chóp $S.ABCD$ có $SA$ vuông góc với mặt đáy nên tam giác $SAB$ vuông tại $A$.\\\\\n\t\t\tSuy ra $SB = \\sqrt{SA^2 + AB^2} = a\\sqrt{5}$.\\\\\n\t\t\tTrong tam giác $SAB$ vuông tại $A$ có $AM$ là đường trung tuyến nên $AM = \\dfrac{1}{2}SB = \\dfrac{a\\sqrt{5}}{2}$. Lại có $M$ là trung điểm của $SB$ nên $MB = \\dfrac{1}{2}SB = \\dfrac{a\\sqrt{5}}{2}$, suy ra tam giác $MAB$ cân tại $M$.\\\\\n\t\t\tDo đó $\\cos\\widehat{MAB} = \\cos\\widehat{MBA} = \\dfrac{AB}{SB}$.\\\\\n\t\t\tSuy ra $\\overrightarrow{AM} \\cdot \\overrightarrow{AB} = AM \\cdot AB \\cdot \\dfrac{AB}{SB} = \\dfrac{AM}{SB} \\cdot AB^2 = \\dfrac{a^2}{2}$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $\\left|\\overrightarrow{AM} - \\overrightarrow{AN}\\right| = \\left|\\overrightarrow{NM}\\right| = MN$.\\\\\n\t\t\tVì $M$, $N$ lần lượt là trung điểm của các cạnh $SB$, $SD$ nên $MN$ là đường trung bình của tam giác $SBD$. Do đó\n\t\t\t$$MN = \\dfrac{1}{2}BD = \\dfrac{1}{2}\\sqrt{AB^2 + AD^2} = \\dfrac{a\\sqrt{5}}{2}.$$\n\t\t\tVậy $\\left|\\overrightarrow{AM} - \\overrightarrow{AN}\\right| = \\dfrac{a\\sqrt{5}}{2}$.\n\t\t\\end{itemchoice}",
+      "solution": "\\begin{center}\n\t\t\t\n[[SOL_FIG:figures/fig_b4ab463c9e4e.svg]]\n\n\t\t\\end{center}\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Ta thấy $ABCD$ là hình chữ nhật nên $AB \\parallel CD$, do đó hai vectơ $\\overrightarrow{AB}$, $\\overrightarrow{CD}$ ngược hướng.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $\\left(\\overrightarrow{CS}, \\overrightarrow{CA}\\right) = \\widehat{SCA}$.\\\\\n\t\t\tDo $ABCD$ là hình chữ nhật nên $AC = \\sqrt{AB^2 + AD^2} = a\\sqrt{5}$.\\\\\n\t\t\tHình chóp $S.ABCD$ có $SA$ vuông góc với mặt đáy nên tam giác $SAC$ vuông tại $A$.\\\\\n\t\t\tSuy ra $\\tan\\widehat{SCA} = \\dfrac{SA}{AC} = \\dfrac{2a}{a\\sqrt{5}} = \\dfrac{2\\sqrt{5}}{5}$. Do đó $\\tan\\left(\\overrightarrow{CS}, \\overrightarrow{CA}\\right) = \\dfrac{2\\sqrt{5}}{5}$.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có:\n\t\t\t$$\\overrightarrow{AM} \\cdot \\overrightarrow{AB} = \\left|\\overrightarrow{AM}\\right| \\cdot \\left|\\overrightarrow{AB}\\right| \\cdot \\cos\\left(\\overrightarrow{AM}, \\overrightarrow{AB}\\right) = \\left|\\overrightarrow{AM}\\right| \\cdot \\left|\\overrightarrow{AB}\\right| \\cdot \\cos\\widehat{MAB}.$$\n\t\t\tHình chóp $S.ABCD$ có $SA$ vuông góc với mặt đáy nên tam giác $SAB$ vuông tại $A$.\\\\\n\t\t\tSuy ra $SB = \\sqrt{SA^2 + AB^2} = a\\sqrt{5}$.\\\\\n\t\t\tTrong tam giác $SAB$ vuông tại $A$ có $AM$ là đường trung tuyến nên $AM = \\dfrac{1}{2}SB = \\dfrac{a\\sqrt{5}}{2}$. Lại có $M$ là trung điểm của $SB$ nên $MB = \\dfrac{1}{2}SB = \\dfrac{a\\sqrt{5}}{2}$, suy ra tam giác $MAB$ cân tại $M$.\\\\\n\t\t\tDo đó $\\cos\\widehat{MAB} = \\cos\\widehat{MBA} = \\dfrac{AB}{SB}$.\\\\\n\t\t\tSuy ra $\\overrightarrow{AM} \\cdot \\overrightarrow{AB} = AM \\cdot AB \\cdot \\dfrac{AB}{SB} = \\dfrac{AM}{SB} \\cdot AB^2 = \\dfrac{a^2}{2}$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $\\left|\\overrightarrow{AM} - \\overrightarrow{AN}\\right| = \\left|\\overrightarrow{NM}\\right| = MN$.\\\\\n\t\t\tVì $M$, $N$ lần lượt là trung điểm của các cạnh $SB$, $SD$ nên $MN$ là đường trung bình của tam giác $SBD$. Do đó\n\t\t\t$$MN = \\dfrac{1}{2}BD = \\dfrac{1}{2}\\sqrt{AB^2 + AD^2} = \\dfrac{a\\sqrt{5}}{2}.$$\n\t\t\tVậy $\\left|\\overrightarrow{AM} - \\overrightarrow{AN}\\right| = \\dfrac{a\\sqrt{5}}{2}$.\n\t\t\\end{itemchoice}",
       "rawLatex": "\\begin{ex}%[2H2V1-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Biết $AB = a$, $AD = 2a$, cạnh bên $SA = 2a$ và vuông góc với mặt đáy. Gọi $M$, $N$ lần lượt là trung điểm của các cạnh $SB$, $SD$.\n\t\\choiceTF\n\t{Hai vectơ $\\overrightarrow{AB}$, $\\overrightarrow{CD}$ cùng hướng.}\n\t{\\True Giá trị $\\tan$ của góc giữa hai vectơ $\\overrightarrow{CS}$ và $\\overrightarrow{CA}$ bằng $\\dfrac{2\\sqrt{5}}{5}$.}\n\t{\\True Tích vô hướng $\\overrightarrow{AM} \\cdot \\overrightarrow{AB} = \\dfrac{a^2}{2}$.}\n\t{Độ dài của vectơ $\\overrightarrow{AM} - \\overrightarrow{AN}$ là $\\dfrac{a\\sqrt{3}}{2}$.}\n\t\\loigiai{\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\t\\coordinate (C) at (2.8,0);\n\t\t\t\t\\coordinate (A) at (1.0,1.25);\n\t\t\t\t\\coordinate (D) at (3.8,1.25);\n\t\t\t\t\\coordinate (S) at (1.0,3.6);\n\t\t\t\t\\coordinate (M) at (0.5,1.8);\n\t\t\t\t\\coordinate (N) at (2.4,2.425);\n\t\t\t\t\\draw (S)--(B)--(C)--(D)--cycle (S)--(C);\n\t\t\t\t\\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(M) (A)--(N) (M)--(N);\n\t\t\t\t\\foreach \\p/\\g in {S/90, B/210, C/-45, D/0, A/170, M/155, N/45}\n\t\t\t\t\t\\fill (\\p) circle (1.1pt) node[shift={(\\g:2.6mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Ta thấy $ABCD$ là hình chữ nhật nên $AB \\parallel CD$, do đó hai vectơ $\\overrightarrow{AB}$, $\\overrightarrow{CD}$ ngược hướng.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $\\left(\\overrightarrow{CS}, \\overrightarrow{CA}\\right) = \\widehat{SCA}$.\\\\\n\t\t\tDo $ABCD$ là hình chữ nhật nên $AC = \\sqrt{AB^2 + AD^2} = a\\sqrt{5}$.\\\\\n\t\t\tHình chóp $S.ABCD$ có $SA$ vuông góc với mặt đáy nên tam giác $SAC$ vuông tại $A$.\\\\\n\t\t\tSuy ra $\\tan\\widehat{SCA} = \\dfrac{SA}{AC} = \\dfrac{2a}{a\\sqrt{5}} = \\dfrac{2\\sqrt{5}}{5}$. Do đó $\\tan\\left(\\overrightarrow{CS}, \\overrightarrow{CA}\\right) = \\dfrac{2\\sqrt{5}}{5}$.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có:\n\t\t\t$$\\overrightarrow{AM} \\cdot \\overrightarrow{AB} = \\left|\\overrightarrow{AM}\\right| \\cdot \\left|\\overrightarrow{AB}\\right| \\cdot \\cos\\left(\\overrightarrow{AM}, \\overrightarrow{AB}\\right) = \\left|\\overrightarrow{AM}\\right| \\cdot \\left|\\overrightarrow{AB}\\right| \\cdot \\cos\\widehat{MAB}.$$\n\t\t\tHình chóp $S.ABCD$ có $SA$ vuông góc với mặt đáy nên tam giác $SAB$ vuông tại $A$.\\\\\n\t\t\tSuy ra $SB = \\sqrt{SA^2 + AB^2} = a\\sqrt{5}$.\\\\\n\t\t\tTrong tam giác $SAB$ vuông tại $A$ có $AM$ là đường trung tuyến nên $AM = \\dfrac{1}{2}SB = \\dfrac{a\\sqrt{5}}{2}$. Lại có $M$ là trung điểm của $SB$ nên $MB = \\dfrac{1}{2}SB = \\dfrac{a\\sqrt{5}}{2}$, suy ra tam giác $MAB$ cân tại $M$.\\\\\n\t\t\tDo đó $\\cos\\widehat{MAB} = \\cos\\widehat{MBA} = \\dfrac{AB}{SB}$.\\\\\n\t\t\tSuy ra $\\overrightarrow{AM} \\cdot \\overrightarrow{AB} = AM \\cdot AB \\cdot \\dfrac{AB}{SB} = \\dfrac{AM}{SB} \\cdot AB^2 = \\dfrac{a^2}{2}$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $\\left|\\overrightarrow{AM} - \\overrightarrow{AN}\\right| = \\left|\\overrightarrow{NM}\\right| = MN$.\\\\\n\t\t\tVì $M$, $N$ lần lượt là trung điểm của các cạnh $SB$, $SD$ nên $MN$ là đường trung bình của tam giác $SBD$. Do đó\n\t\t\t$$MN = \\dfrac{1}{2}BD = \\dfrac{1}{2}\\sqrt{AB^2 + AD^2} = \\dfrac{a\\sqrt{5}}{2}.$$\n\t\t\tVậy $\\left|\\overrightarrow{AM} - \\overrightarrow{AN}\\right| = \\dfrac{a\\sqrt{5}}{2}$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
@@ -4129,11 +4388,15 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [
+        "figures/fig_0330f8001c4e.svg"
+      ],
       "stem": "Cho hình lăng trụ $ABC.A'B'C'$. Gọi $O$ là giao điểm của $AB'$ và $A'B$, $M$ là trung điểm của $AB$. Biết $\\overrightarrow{CC'} = k\\overrightarrow{OM}$. Giá trị $k$ bằng",
       "options": [],
       "answer": "-2",
-      "solution": "\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\t\\coordinate (B) at (1.0,-0.85);\n\t\t\t\t\\coordinate (C) at (2.8,0);\n\t\t\t\t\\coordinate (A') at (0.55,2.7);\n\t\t\t\t\\coordinate (B') at (1.55,1.85);\n\t\t\t\t\\coordinate (C') at (3.35,2.7);\n\t\t\t\t\\coordinate (O) at (0.775,0.925);\n\t\t\t\t\\coordinate (M) at (0.5,-0.425);\n\t\t\t\t\\draw (A)--(B)--(C)--(C')--(B')--(A')--cycle;\n\t\t\t\t\\draw (A')--(C') (B)--(B') (A)--(B') (A')--(B);\n\t\t\t\t\\draw[dashed] (A)--(C);\n\t\t\t\t\\draw[->, thick] (O)--(M);\n\t\t\t\t\\draw[->, thick] (C)--(C');\n\t\t\t\t\\foreach \\p/\\g in {A/180, B/-75, C/0, A'/150, B'/-30, C'/30, O/20, M/215}\n\t\t\t\t\t\\fill (\\p) circle (1.1pt) node[shift={(\\g:2.6mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tTa có tứ giác $ABB'A'$ là hình bình hành nên $O$ là trung điểm của $AB'$ và $M$ là trung điểm của $AB$.\\\\\n\t\tDo đó $OM$ là đường trung bình của tam giác $AB'B$. Suy ra $BB' \\parallel OM$ và $BB' = 2OM$.\\\\\n\t\tTứ giác $BCC'B'$ là hình bình hành nên $BB' \\parallel CC'$ và $BB' = CC'$. Do đó $CC' = 2OM$.\\\\\n\t\tMặt khác $\\overrightarrow{CC'}$ và $\\overrightarrow{OM}$ ngược hướng nên $\\overrightarrow{CC'} = (-2)\\overrightarrow{OM}$.\\\\\n\t\tVậy $k = -2$.",
+      "solution": "\\begin{center}\n\t\t\t\n[[SOL_FIG:figures/fig_0330f8001c4e.svg]]\n\n\t\t\\end{center}\n\t\tTa có tứ giác $ABB'A'$ là hình bình hành nên $O$ là trung điểm của $AB'$ và $M$ là trung điểm của $AB$.\\\\\n\t\tDo đó $OM$ là đường trung bình của tam giác $AB'B$. Suy ra $BB' \\parallel OM$ và $BB' = 2OM$.\\\\\n\t\tTứ giác $BCC'B'$ là hình bình hành nên $BB' \\parallel CC'$ và $BB' = CC'$. Do đó $CC' = 2OM$.\\\\\n\t\tMặt khác $\\overrightarrow{CC'}$ và $\\overrightarrow{OM}$ ngược hướng nên $\\overrightarrow{CC'} = (-2)\\overrightarrow{OM}$.\\\\\n\t\tVậy $k = -2$.",
       "rawLatex": "\\begin{ex}%[2H2H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]\n\tCho hình lăng trụ $ABC.A'B'C'$. Gọi $O$ là giao điểm của $AB'$ và $A'B$, $M$ là trung điểm của $AB$. Biết $\\overrightarrow{CC'} = k\\overrightarrow{OM}$. Giá trị $k$ bằng\n\t\\shortans{-2}\n\t\\loigiai{\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\t\\coordinate (B) at (1.0,-0.85);\n\t\t\t\t\\coordinate (C) at (2.8,0);\n\t\t\t\t\\coordinate (A') at (0.55,2.7);\n\t\t\t\t\\coordinate (B') at (1.55,1.85);\n\t\t\t\t\\coordinate (C') at (3.35,2.7);\n\t\t\t\t\\coordinate (O) at (0.775,0.925);\n\t\t\t\t\\coordinate (M) at (0.5,-0.425);\n\t\t\t\t\\draw (A)--(B)--(C)--(C')--(B')--(A')--cycle;\n\t\t\t\t\\draw (A')--(C') (B)--(B') (A)--(B') (A')--(B);\n\t\t\t\t\\draw[dashed] (A)--(C);\n\t\t\t\t\\draw[->, thick] (O)--(M);\n\t\t\t\t\\draw[->, thick] (C)--(C');\n\t\t\t\t\\foreach \\p/\\g in {A/180, B/-75, C/0, A'/150, B'/-30, C'/30, O/20, M/215}\n\t\t\t\t\t\\fill (\\p) circle (1.1pt) node[shift={(\\g:2.6mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tTa có tứ giác $ABB'A'$ là hình bình hành nên $O$ là trung điểm của $AB'$ và $M$ là trung điểm của $AB$.\\\\\n\t\tDo đó $OM$ là đường trung bình của tam giác $AB'B$. Suy ra $BB' \\parallel OM$ và $BB' = 2OM$.\\\\\n\t\tTứ giác $BCC'B'$ là hình bình hành nên $BB' \\parallel CC'$ và $BB' = CC'$. Do đó $CC' = 2OM$.\\\\\n\t\tMặt khác $\\overrightarrow{CC'}$ và $\\overrightarrow{OM}$ ngược hướng nên $\\overrightarrow{CC'} = (-2)\\overrightarrow{OM}$.\\\\\n\t\tVậy $k = -2$.\n\t}\n\\end{ex}"
     },
     {
@@ -4147,7 +4410,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho $2$ vectơ $\\overrightarrow{a}$, $\\overrightarrow{b}$ biết $\\left|\\overrightarrow{a}\\right| = \\left|\\overrightarrow{b}\\right| = 1$ và hai vectơ $\\overrightarrow{u} = \\dfrac{2}{5}\\overrightarrow{a} - 3\\overrightarrow{b}$ và $\\overrightarrow{v} = \\overrightarrow{a} + \\overrightarrow{b}$ vuông góc với nhau. Khi đó cosin góc giữa $2$ vectơ $\\overrightarrow{a}$ và $\\overrightarrow{b}$ bằng",
       "options": [],
       "answer": "-1",
@@ -4165,7 +4430,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một máy bay bay theo phương ngang với vận tốc so với không khí có độ lớn $300\\text{ km/h}$ theo hướng đông. Gió thổi theo phương ngang với vận tốc có độ lớn $50\\text{ km/h}$ theo hướng đông bắc (hợp với hướng đông góc $45^\\circ$). Tính độ lớn vận tốc (đơn vị: $\\text{km/h}$) của máy bay so với mặt đất (kết quả làm tròn đến hàng đơn vị).",
       "options": [],
       "answer": "337",
@@ -4183,7 +4450,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian, cho hai vectơ $\\overrightarrow{a}$ và $\\overrightarrow{b}$ có cùng độ dài bằng $6$. Biết độ dài của vectơ $\\overrightarrow{a} + 2\\overrightarrow{b}$ bằng $6\\sqrt{3}$. Biết số đo góc giữa hai vectơ $\\overrightarrow{a}$ và $\\overrightarrow{b}$ là $x$ độ. Giá trị của $x$ là bao nhiêu?",
       "options": [],
       "answer": "120",
@@ -4201,7 +4470,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Ba lực $\\overrightarrow{F_1}$, $\\overrightarrow{F_2}$, $\\overrightarrow{F_3}$ cùng tác động vào một vật. $\\overrightarrow{F_1}$, $\\overrightarrow{F_2}$ hợp với nhau góc $110^\\circ$ và có độ lớn lần lượt $24\\text{ N}$ và $16\\text{ N}$. $\\overrightarrow{F_3}$ vuông góc với mặt phẳng chứa $\\overrightarrow{F_1}$, $\\overrightarrow{F_2}$ và có độ lớn $4\\text{ N}$. Tính độ lớn hợp lực của ba lực đó (làm tròn đến hàng phần mười, đơn vị N).",
       "options": [],
       "answer": "24,2",
@@ -4219,11 +4490,15 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [
+        "figures/fig_89002f87e187.svg"
+      ],
       "stem": "Cho hình chóp tứ giác đều $S.ABCD$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Chỉ ra các vectơ có điểm đầu là $S$ và điểm cuối là các đỉnh của đáy.\n\t\t\\item Trong các vectơ ở ý a, những vectơ nào có độ dài bằng độ dài của vectơ $\\overrightarrow{SA}$? Vì sao?\n\t\t\\item Tìm các vectơ (có điểm đầu, điểm cuối là đỉnh của hình chóp) đối của vectơ $\\overrightarrow{CB}$.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
-      "solution": "\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\t\\coordinate (B) at (2.8,0);\n\t\t\t\t\\coordinate (D) at (1.1,0.95);\n\t\t\t\t\\coordinate (C) at (3.9,0.95);\n\t\t\t\t\\coordinate (O) at (1.95,0.475);\n\t\t\t\t\\coordinate (S) at (1.95,3.275);\n\t\t\t\t\\draw (S)--(A)--(B)--(C)--cycle (S)--(B);\n\t\t\t\t\\draw[dashed] (A)--(D)--(C) (A)--(C) (B)--(D) (S)--(D) (S)--(O);\n\t\t\t\t\\foreach \\p/\\g in {S/90, A/215, B/-45, C/0, D/165, O/-90}\n\t\t\t\t\t\\fill (\\p) circle (1.1pt) node[shift={(\\g:2.6mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Đó là các vectơ $\\overrightarrow{SA}$, $\\overrightarrow{SB}$, $\\overrightarrow{SC}$, $\\overrightarrow{SD}$.\n\t\t\t\\item Độ dài các vectơ $\\overrightarrow{SA}$, $\\overrightarrow{SB}$, $\\overrightarrow{SC}$, $\\overrightarrow{SD}$ lần lượt bằng $SA$, $SB$, $SC$, $SD$.\\\\\n\t\t\tHình chóp đều có các cạnh bên bằng nhau nên $SA = SB = SC = SD$.\\\\\n\t\t\tVậy $\\overrightarrow{SB}$, $\\overrightarrow{SC}$, $\\overrightarrow{SD}$ có độ dài bằng độ dài của $\\overrightarrow{SA}$.\n\t\t\t\\item Đáy $ABCD$ là hình vuông nên $\\overrightarrow{AD}$ cùng độ dài và ngược hướng với $\\overrightarrow{CB}$.\\\\\n\t\t\tVậy các vectơ đối của $\\overrightarrow{CB}$ là $\\overrightarrow{BC}$ và $\\overrightarrow{AD}$.\n\t\t\\end{enumerate}",
+      "solution": "\\begin{center}\n\t\t\t\n[[SOL_FIG:figures/fig_89002f87e187.svg]]\n\n\t\t\\end{center}\n\t\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Đó là các vectơ $\\overrightarrow{SA}$, $\\overrightarrow{SB}$, $\\overrightarrow{SC}$, $\\overrightarrow{SD}$.\n\t\t\t\\item Độ dài các vectơ $\\overrightarrow{SA}$, $\\overrightarrow{SB}$, $\\overrightarrow{SC}$, $\\overrightarrow{SD}$ lần lượt bằng $SA$, $SB$, $SC$, $SD$.\\\\\n\t\t\tHình chóp đều có các cạnh bên bằng nhau nên $SA = SB = SC = SD$.\\\\\n\t\t\tVậy $\\overrightarrow{SB}$, $\\overrightarrow{SC}$, $\\overrightarrow{SD}$ có độ dài bằng độ dài của $\\overrightarrow{SA}$.\n\t\t\t\\item Đáy $ABCD$ là hình vuông nên $\\overrightarrow{AD}$ cùng độ dài và ngược hướng với $\\overrightarrow{CB}$.\\\\\n\t\t\tVậy các vectơ đối của $\\overrightarrow{CB}$ là $\\overrightarrow{BC}$ và $\\overrightarrow{AD}$.\n\t\t\\end{enumerate}",
       "rawLatex": "\\begin{ex}%[2H2N1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]\n\tCho hình chóp tứ giác đều $S.ABCD$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Chỉ ra các vectơ có điểm đầu là $S$ và điểm cuối là các đỉnh của đáy.\n\t\t\\item Trong các vectơ ở ý a, những vectơ nào có độ dài bằng độ dài của vectơ $\\overrightarrow{SA}$? Vì sao?\n\t\t\\item Tìm các vectơ (có điểm đầu, điểm cuối là đỉnh của hình chóp) đối của vectơ $\\overrightarrow{CB}$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\t\\coordinate (B) at (2.8,0);\n\t\t\t\t\\coordinate (D) at (1.1,0.95);\n\t\t\t\t\\coordinate (C) at (3.9,0.95);\n\t\t\t\t\\coordinate (O) at (1.95,0.475);\n\t\t\t\t\\coordinate (S) at (1.95,3.275);\n\t\t\t\t\\draw (S)--(A)--(B)--(C)--cycle (S)--(B);\n\t\t\t\t\\draw[dashed] (A)--(D)--(C) (A)--(C) (B)--(D) (S)--(D) (S)--(O);\n\t\t\t\t\\foreach \\p/\\g in {S/90, A/215, B/-45, C/0, D/165, O/-90}\n\t\t\t\t\t\\fill (\\p) circle (1.1pt) node[shift={(\\g:2.6mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Đó là các vectơ $\\overrightarrow{SA}$, $\\overrightarrow{SB}$, $\\overrightarrow{SC}$, $\\overrightarrow{SD}$.\n\t\t\t\\item Độ dài các vectơ $\\overrightarrow{SA}$, $\\overrightarrow{SB}$, $\\overrightarrow{SC}$, $\\overrightarrow{SD}$ lần lượt bằng $SA$, $SB$, $SC$, $SD$.\\\\\n\t\t\tHình chóp đều có các cạnh bên bằng nhau nên $SA = SB = SC = SD$.\\\\\n\t\t\tVậy $\\overrightarrow{SB}$, $\\overrightarrow{SC}$, $\\overrightarrow{SD}$ có độ dài bằng độ dài của $\\overrightarrow{SA}$.\n\t\t\t\\item Đáy $ABCD$ là hình vuông nên $\\overrightarrow{AD}$ cùng độ dài và ngược hướng với $\\overrightarrow{CB}$.\\\\\n\t\t\tVậy các vectơ đối của $\\overrightarrow{CB}$ là $\\overrightarrow{BC}$ và $\\overrightarrow{AD}$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
     },
     {
@@ -4237,11 +4512,15 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD06.tex",
       "figures": [],
+      "solFigures": [
+        "figures/fig_aec586bf1be4.svg"
+      ],
       "stem": "Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh các đẳng thức vectơ sau.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item $\\overrightarrow{AB} + \\overrightarrow{B'C'} + \\overrightarrow{DD'} = \\overrightarrow{AC'}$.\n\t\t\\item $\\overrightarrow{DB'} + \\overrightarrow{D'D} + \\overrightarrow{BD'} = \\overrightarrow{BB'}$.\n\t\t\\item $\\overrightarrow{AC} + \\overrightarrow{BA'} + \\overrightarrow{DB} + \\overrightarrow{C'D} = \\overrightarrow{0}$.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
-      "solution": "\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\t\\coordinate (B) at (2.8,0);\n\t\t\t\t\\coordinate (D) at (1.1,0.75);\n\t\t\t\t\\coordinate (C) at (3.9,0.75);\n\t\t\t\t\\coordinate (A') at (0,2.3);\n\t\t\t\t\\coordinate (B') at (2.8,2.3);\n\t\t\t\t\\coordinate (D') at (1.1,3.05);\n\t\t\t\t\\coordinate (C') at (3.9,3.05);\n\t\t\t\t\\draw (A)--(B)--(C)--(C')--(B')--(A')--cycle;\n\t\t\t\t\\draw (A')--(D')--(C') (B)--(B') (A')--(B) (A)--(B');\n\t\t\t\t\\draw[dashed] (A)--(D)--(C) (D)--(D') (A)--(C) (A)--(C') (B)--(D) (B)--(D') (D)--(B') (C')--(D);\n\t\t\t\t\\foreach \\p/\\g in {A/225, B/-45, C/0, D/-110, A'/180, B'/100, C'/45, D'/100}\n\t\t\t\t\t\\fill (\\p) circle (1pt) node[shift={(\\g:2.7mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Vì $\\overrightarrow{DD'} = \\overrightarrow{BB'}$ nên\n\t\t\t$$\\overrightarrow{AB} + \\overrightarrow{B'C'} + \\overrightarrow{DD'} = \\left(\\overrightarrow{AB} + \\overrightarrow{BB'}\\right) + \\overrightarrow{B'C'} = \\overrightarrow{AB'} + \\overrightarrow{B'C'} = \\overrightarrow{AC'}.$$\n\t\t\t\\item Ta có\n\t\t\t$$\\overrightarrow{DB'} + \\overrightarrow{D'D} + \\overrightarrow{BD'} = \\left(\\overrightarrow{BD'} + \\overrightarrow{D'D}\\right) + \\overrightarrow{DB'} = \\overrightarrow{BD} + \\overrightarrow{DB'} = \\overrightarrow{BB'}.$$\n\t\t\t\\item Ta có $\\overrightarrow{DB} + \\overrightarrow{BA'} = \\overrightarrow{DA'}$ và $\\overrightarrow{C'D} + \\overrightarrow{DA'} = \\overrightarrow{C'A'}$.\\\\\n\t\t\tSuy ra vế trái bằng $\\overrightarrow{AC} + \\overrightarrow{C'A'}$.\\\\\n\t\t\tVì $ACC'A'$ là hình bình hành nên $\\overrightarrow{C'A'} = \\overrightarrow{CA}$.\\\\\n\t\t\tVậy vế trái bằng $\\overrightarrow{AC} + \\overrightarrow{CA} = \\overrightarrow{0}$.\n\t\t\\end{enumerate}",
+      "solution": "\\begin{center}\n\t\t\t\n[[SOL_FIG:figures/fig_aec586bf1be4.svg]]\n\n\t\t\\end{center}\n\t\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Vì $\\overrightarrow{DD'} = \\overrightarrow{BB'}$ nên\n\t\t\t$$\\overrightarrow{AB} + \\overrightarrow{B'C'} + \\overrightarrow{DD'} = \\left(\\overrightarrow{AB} + \\overrightarrow{BB'}\\right) + \\overrightarrow{B'C'} = \\overrightarrow{AB'} + \\overrightarrow{B'C'} = \\overrightarrow{AC'}.$$\n\t\t\t\\item Ta có\n\t\t\t$$\\overrightarrow{DB'} + \\overrightarrow{D'D} + \\overrightarrow{BD'} = \\left(\\overrightarrow{BD'} + \\overrightarrow{D'D}\\right) + \\overrightarrow{DB'} = \\overrightarrow{BD} + \\overrightarrow{DB'} = \\overrightarrow{BB'}.$$\n\t\t\t\\item Ta có $\\overrightarrow{DB} + \\overrightarrow{BA'} = \\overrightarrow{DA'}$ và $\\overrightarrow{C'D} + \\overrightarrow{DA'} = \\overrightarrow{C'A'}$.\\\\\n\t\t\tSuy ra vế trái bằng $\\overrightarrow{AC} + \\overrightarrow{C'A'}$.\\\\\n\t\t\tVì $ACC'A'$ là hình bình hành nên $\\overrightarrow{C'A'} = \\overrightarrow{CA}$.\\\\\n\t\t\tVậy vế trái bằng $\\overrightarrow{AC} + \\overrightarrow{CA} = \\overrightarrow{0}$.\n\t\t\\end{enumerate}",
       "rawLatex": "\\begin{ex}%[2H2H1-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]\n\tCho hình hộp $ABCD.A'B'C'D'$. Chứng minh các đẳng thức vectơ sau.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item $\\overrightarrow{AB} + \\overrightarrow{B'C'} + \\overrightarrow{DD'} = \\overrightarrow{AC'}$.\n\t\t\\item $\\overrightarrow{DB'} + \\overrightarrow{D'D} + \\overrightarrow{BD'} = \\overrightarrow{BB'}$.\n\t\t\\item $\\overrightarrow{AC} + \\overrightarrow{BA'} + \\overrightarrow{DB} + \\overrightarrow{C'D} = \\overrightarrow{0}$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\t\\coordinate (B) at (2.8,0);\n\t\t\t\t\\coordinate (D) at (1.1,0.75);\n\t\t\t\t\\coordinate (C) at (3.9,0.75);\n\t\t\t\t\\coordinate (A') at (0,2.3);\n\t\t\t\t\\coordinate (B') at (2.8,2.3);\n\t\t\t\t\\coordinate (D') at (1.1,3.05);\n\t\t\t\t\\coordinate (C') at (3.9,3.05);\n\t\t\t\t\\draw (A)--(B)--(C)--(C')--(B')--(A')--cycle;\n\t\t\t\t\\draw (A')--(D')--(C') (B)--(B') (A')--(B) (A)--(B');\n\t\t\t\t\\draw[dashed] (A)--(D)--(C) (D)--(D') (A)--(C) (A)--(C') (B)--(D) (B)--(D') (D)--(B') (C')--(D);\n\t\t\t\t\\foreach \\p/\\g in {A/225, B/-45, C/0, D/-110, A'/180, B'/100, C'/45, D'/100}\n\t\t\t\t\t\\fill (\\p) circle (1pt) node[shift={(\\g:2.7mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\t\\item Vì $\\overrightarrow{DD'} = \\overrightarrow{BB'}$ nên\n\t\t\t$$\\overrightarrow{AB} + \\overrightarrow{B'C'} + \\overrightarrow{DD'} = \\left(\\overrightarrow{AB} + \\overrightarrow{BB'}\\right) + \\overrightarrow{B'C'} = \\overrightarrow{AB'} + \\overrightarrow{B'C'} = \\overrightarrow{AC'}.$$\n\t\t\t\\item Ta có\n\t\t\t$$\\overrightarrow{DB'} + \\overrightarrow{D'D} + \\overrightarrow{BD'} = \\left(\\overrightarrow{BD'} + \\overrightarrow{D'D}\\right) + \\overrightarrow{DB'} = \\overrightarrow{BD} + \\overrightarrow{DB'} = \\overrightarrow{BB'}.$$\n\t\t\t\\item Ta có $\\overrightarrow{DB} + \\overrightarrow{BA'} = \\overrightarrow{DA'}$ và $\\overrightarrow{C'D} + \\overrightarrow{DA'} = \\overrightarrow{C'A'}$.\\\\\n\t\t\tSuy ra vế trái bằng $\\overrightarrow{AC} + \\overrightarrow{C'A'}$.\\\\\n\t\t\tVì $ACC'A'$ là hình bình hành nên $\\overrightarrow{C'A'} = \\overrightarrow{CA}$.\\\\\n\t\t\tVậy vế trái bằng $\\overrightarrow{AC} + \\overrightarrow{CA} = \\overrightarrow{0}$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
     },
     {
@@ -4255,7 +4534,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho điểm $M(0; -3; 2)$. Mệnh đề nào dưới đây đúng?",
       "options": [
         {
@@ -4294,9 +4575,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [
         "figures/fig_5be95d7d59e2.svg"
       ],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hình bình hành $OBCD$ có $B(2; 1; 2)$ và $D(1; -1; 1)$. Khi đó tọa độ của điểm $C$ là",
       "options": [
         {
@@ -4335,7 +4618,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho ba điểm $A(1; 2; -1)$, $B(2; -1; 3)$, $C(-3; 5; 1)$. Tìm tọa độ điểm $D$ sao cho tứ giác $ABCD$ là hình bình hành.",
       "options": [
         {
@@ -4374,7 +4659,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho $M(1; 2; 3)$. Tìm tọa độ hình chiếu của $M$ lên $Ox$.",
       "options": [
         {
@@ -4413,7 +4700,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho điểm $A(4; 1; -2)$. Tọa độ điểm $A'$ đối xứng với điểm $A$ qua mặt phẳng $(Oxz)$ là",
       "options": [
         {
@@ -4452,7 +4741,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai điểm $A(1; -3; 1)$, $B(3; 0; -2)$. Tính độ dài đoạn thẳng $AB$.",
       "options": [
         {
@@ -4491,7 +4782,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$ cho các vectơ $\\overrightarrow{a} = (2; 3; -1)$, $\\overrightarrow{b} = (2; 3; -7)$ và $\\overrightarrow{x} = \\overrightarrow{a} - \\overrightarrow{b}$. Vectơ $\\overrightarrow{x}$ có tọa độ bằng",
       "options": [
         {
@@ -4530,7 +4823,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, tam giác $ABC$ có $\\overrightarrow{AB} = (-2; -5; 0)$, $\\overrightarrow{AC} = (2; -2; 0)$. Độ dài đoạn thẳng $BC$ bằng",
       "options": [
         {
@@ -4569,7 +4864,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian với hệ tọa độ $Oxyz$, tích vô hướng của hai vectơ $\\overrightarrow{a} = (2; -1; 3)$ và $\\overrightarrow{b} = (4; -8; 3)$?",
       "options": [
         {
@@ -4608,7 +4905,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\overrightarrow{a} = (1; 0; 2)$ và $\\overrightarrow{b} = (-2; 1; 0)$. Tọa độ vectơ $\\overrightarrow{c}$ khác $\\overrightarrow{0}$ vuông góc với cả hai vectơ $\\overrightarrow{a}$ và $\\overrightarrow{b}$ là",
       "options": [
         {
@@ -4647,7 +4946,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian, chọn hệ trục tọa độ cho trước, đơn vị đo lấy kilômét, ra đa phát hiện một máy bay di chuyển với vận tốc và hướng không đổi từ điểm $A(100; 50; 5)$ đến điểm $B(200; 100; 10)$ trong $10$ phút. Nếu máy bay tiếp tục giữ nguyên vận tốc và hướng bay thì tọa độ của máy bay sau $10$ phút tiếp theo là điểm nào?",
       "options": [
         {
@@ -4686,7 +4987,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$ (đơn vị trên mỗi trục là kilômét), ba trạm phát sóng đặt tại $A(2; 4; 0)$, $B(8; -2; 0)$, $C(5; 7; 9)$. Người ta đặt một trạm điều khiển tại trọng tâm $G$ của tam giác $ABC$. Khoảng cách từ trạm điều khiển đến gốc tọa độ $O$ (làm tròn đến hàng phần trăm) là",
       "options": [
         {
@@ -4725,7 +5028,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian hệ tọa độ $Oxyz$ cho tam giác $ABC$ có $A(1; -2; 0)$, $B(2; 1; -2)$, $C(0; 3; 4)$.",
       "options": [
         {
@@ -4764,9 +5069,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [
         "figures/fig_621f4b3958ea.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có đáy $ABCD$ là hình chữ nhật với $AB = 5$, $AD = 6$, $AA' = 10$ và $G$ là trọng tâm của tam giác $BDA'$. Gắn một hệ tọa độ $Oxyz$ có gốc $O$ trùng với điểm $A$, tia $Ox$ trùng với tia $AB$, tia $Oy$ trùng với tia $AD$, tia $Oz$ trùng với tia $AA'$.",
       "options": [
         {
@@ -4805,7 +5112,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho điểm $A(0; -2; -3)$, $B(-4; -4; 1)$, $C(2; -3; 3)$. Giả sử điểm $M(a; 0; c)$ trong mặt phẳng $Oxz$ thỏa mãn $P = MA^2 + MB^2 + 2MC^2$ đạt giá trị nhỏ nhất. Tính $a^2 - c^2$.",
       "options": [],
       "answer": "-1",
@@ -4823,7 +5132,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$ cho ba điểm $A(3; 2; -1)$, $B(-1; x; 1)$, $C(7; -1; y)$. Khi $A$, $B$, $C$ thẳng hàng thì giá trị biểu thức $x + y$ bằng bao nhiêu?",
       "options": [],
       "answer": "2",
@@ -4841,9 +5152,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [
         "figures/fig_8df875bec691.svg"
       ],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hình chóp $S.ABCD$ có đáy là hình thang vuông tại $A$ và $D$. Điểm $A$ trùng với gốc tọa độ $O$, $S\\left(0; 0; 3\\sqrt{2}\\right)$, $B(0; 4; 0)$, $C(3; 2; 0)$ (như hình vẽ). Gọi $G$ là trọng tâm của tam giác $SBC$. Tính côsin của góc giữa hai vectơ $\\overrightarrow{AG}$ và $\\overrightarrow{BD}$ (kết quả làm tròn đến hàng phần chục).",
       "options": [],
       "answer": "-0,4",
@@ -4861,13 +5174,17 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [
         "figures/fig_61a1075febae.svg"
+      ],
+      "solFigures": [
+        "figures/fig_ed06de019641.svg"
       ],
       "stem": "Trong không gian $Oxyz$, mặt đất là mặt phẳng $(Oxy)$, có hai trạm phát sóng trên không: trạm $A$ đặt trên không tại vị trí $A(1; 1; 3)$, trạm $B$ đặt trên không tại vị trí $(10; 13; 6)$. Trên mặt đất người ta cần đặt hai trạm thu tín hiệu $M$ và $N$ sao cho khoảng cách giữa hai trạm thu là cố định: $MN = 5$ và tổng chiều dài dây nối từ trạm $A$ đến $M$ và từ trạm $B$ đến $N$ là ngắn nhất. Khi đó, tổng hoành độ hai điểm $M$ và $N$ bằng bao nhiêu?",
       "options": [],
       "answer": "9",
-      "solution": "\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.88, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (P1) at (0,0);\n\t\t\t\t\\coordinate (P2) at (4.8,0);\n\t\t\t\t\\coordinate (P3) at (6.1,1.8);\n\t\t\t\t\\coordinate (P4) at (1.3,1.8);\n\t\t\t\t\\coordinate (H) at (1.1,0.7);\n\t\t\t\t\\coordinate (K) at (4.7,1.35);\n\t\t\t\t\\coordinate (A) at (1.1,2.35);\n\t\t\t\t\\coordinate (A') at (1.1,-0.95);\n\t\t\t\t\\coordinate (B) at (4.7,3.65);\n\t\t\t\t\\coordinate (M) at (2.103,0.881);\n\t\t\t\t\\coordinate (N) at (3.303,1.098);\n\t\t\t\t\\coordinate (C) at (3.50,3.433);\n\t\t\t\t\\draw (P1)--(P2)--(P3)--(P4)--cycle;\n\t\t\t\t\\draw (A)--(M)--(N)--(B)--(C)--(M) (A)--(H) (B)--(K);\n\t\t\t\t\\draw[dashed] (H)--(A')--(M);\n\t\t\t\t\\draw (H) ++(0,0.22) -- ++(0.22,0.04) -- ++(0,-0.22);\n\t\t\t\t\\draw (K) ++(0,0.22) -- ++(-0.22,-0.04) -- ++(0,-0.22);\n\t\t\t\t\\draw (P1) ++(0.85,0) arc (0:54:0.85);\n\t\t\t\t\\node at (0.48,0.24) {\\scriptsize $Oxy$};\n\t\t\t\t\\foreach \\p/\\g in {A/145, A'/200, H/-35, M/-60, N/-75, K/-55, B/20, C/135}\n\t\t\t\t\t\\fill (\\p) circle (1.1pt) node[shift={(\\g:2.7mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tGọi $H$, $K$ lần lượt là hình chiếu vuông góc của $A$, $B$ lên mặt phẳng $(Oxy)$.\\\\\n\t\tKhi đó $H(1; 1; 0)$, $K(10; 13; 0) \\Rightarrow \\overrightarrow{HK} = (9; 12; 0) \\Rightarrow HK = 15$.\\\\\n\t\tTổng chiều dài dây nối từ trạm $A$ đến $M$ và từ trạm $B$ đến $N$ là $AM + BN$ ngắn nhất khi $\\overrightarrow{MN}$ và $\\overrightarrow{HK}$ cùng hướng.\\\\\n\t\tSuy ra\n\t\t$$\\overrightarrow{MN} = \\dfrac{5}{15}\\overrightarrow{HK} = \\dfrac{1}{3}\\overrightarrow{HK} = (3; 4; 0).$$\n\t\tGọi $C$ là điểm sao cho $MNBC$ là hình bình hành. Khi đó\n\t\t$$\\overrightarrow{BC} = \\overrightarrow{NM} = (-3; -4; 0) \\Rightarrow C(7; 9; 6).$$\n\t\tVì $AM + BN = AM + MC$ nên để $AM + BN$ ngắn nhất thì $AM + MC$ phải ngắn nhất.\\\\\n\t\tGọi $A'$ là điểm đối xứng của $A$ qua $(Oxy) \\Rightarrow A'(1; 1; -3)$.\\\\\n\t\tKhi đó $(Oxy)$ là mặt phẳng trung trực của $AA'$.\\\\\n\t\tGọi $M = A'C \\cap (Oxy)$. Với mọi điểm $M' \\in (Oxy)$ ta có\n\t\t$$AM' + M'C = A'M' + M'C \\ge A'C.$$\n\t\tDấu ``$=$'' xảy ra khi $M' \\equiv M$. Ta có $\\overrightarrow{A'C} = (6; 8; 9)$.\\\\\n\t\tSuy ra phương trình tham số của đường thẳng $A'C$ là $\\heva{&x = 1 + 6t\\\\ &y = 1 + 8t\\\\ &z = -3 + 9t} \\quad (t \\in \\mathbb{R})$.\\\\\n\t\tVì $M \\in A'C$ nên đặt $M(1 + 6t; 1 + 8t; -3 + 9t)$. Do $M \\in (Oxy)$ nên\n\t\t$$-3 + 9t = 0 \\Rightarrow t = \\dfrac{1}{3} \\Rightarrow M\\left(3; \\dfrac{11}{3}; 0\\right).$$\n\t\tVì $\\overrightarrow{NM} = (-3; -4; 0) \\Rightarrow N\\left(6; \\dfrac{23}{3}; 0\\right)$.\\\\\n\t\tDo đó tổng hoành độ của hai điểm $M$ và $N$ là $3 + 6 = 9$.",
+      "solution": "\\begin{center}\n\t\t\t\n[[SOL_FIG:figures/fig_ed06de019641.svg]]\n\n\t\t\\end{center}\n\t\tGọi $H$, $K$ lần lượt là hình chiếu vuông góc của $A$, $B$ lên mặt phẳng $(Oxy)$.\\\\\n\t\tKhi đó $H(1; 1; 0)$, $K(10; 13; 0) \\Rightarrow \\overrightarrow{HK} = (9; 12; 0) \\Rightarrow HK = 15$.\\\\\n\t\tTổng chiều dài dây nối từ trạm $A$ đến $M$ và từ trạm $B$ đến $N$ là $AM + BN$ ngắn nhất khi $\\overrightarrow{MN}$ và $\\overrightarrow{HK}$ cùng hướng.\\\\\n\t\tSuy ra\n\t\t$$\\overrightarrow{MN} = \\dfrac{5}{15}\\overrightarrow{HK} = \\dfrac{1}{3}\\overrightarrow{HK} = (3; 4; 0).$$\n\t\tGọi $C$ là điểm sao cho $MNBC$ là hình bình hành. Khi đó\n\t\t$$\\overrightarrow{BC} = \\overrightarrow{NM} = (-3; -4; 0) \\Rightarrow C(7; 9; 6).$$\n\t\tVì $AM + BN = AM + MC$ nên để $AM + BN$ ngắn nhất thì $AM + MC$ phải ngắn nhất.\\\\\n\t\tGọi $A'$ là điểm đối xứng của $A$ qua $(Oxy) \\Rightarrow A'(1; 1; -3)$.\\\\\n\t\tKhi đó $(Oxy)$ là mặt phẳng trung trực của $AA'$.\\\\\n\t\tGọi $M = A'C \\cap (Oxy)$. Với mọi điểm $M' \\in (Oxy)$ ta có\n\t\t$$AM' + M'C = A'M' + M'C \\ge A'C.$$\n\t\tDấu ``$=$'' xảy ra khi $M' \\equiv M$. Ta có $\\overrightarrow{A'C} = (6; 8; 9)$.\\\\\n\t\tSuy ra phương trình tham số của đường thẳng $A'C$ là $\\heva{&x = 1 + 6t\\\\ &y = 1 + 8t\\\\ &z = -3 + 9t} \\quad (t \\in \\mathbb{R})$.\\\\\n\t\tVì $M \\in A'C$ nên đặt $M(1 + 6t; 1 + 8t; -3 + 9t)$. Do $M \\in (Oxy)$ nên\n\t\t$$-3 + 9t = 0 \\Rightarrow t = \\dfrac{1}{3} \\Rightarrow M\\left(3; \\dfrac{11}{3}; 0\\right).$$\n\t\tVì $\\overrightarrow{NM} = (-3; -4; 0) \\Rightarrow N\\left(6; \\dfrac{23}{3}; 0\\right)$.\\\\\n\t\tDo đó tổng hoành độ của hai điểm $M$ và $N$ là $3 + 6 = 9$.",
       "rawLatex": "\\begin{ex}%[2H2C3-4][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]\n\tTrong không gian $Oxyz$, mặt đất là mặt phẳng $(Oxy)$, có hai trạm phát sóng trên không: trạm $A$ đặt trên không tại vị trí $A(1; 1; 3)$, trạm $B$ đặt trên không tại vị trí $(10; 13; 6)$. Trên mặt đất người ta cần đặt hai trạm thu tín hiệu $M$ và $N$ sao cho khoảng cách giữa hai trạm thu là cố định: $MN = 5$ và tổng chiều dài dây nối từ trạm $A$ đến $M$ và từ trạm $B$ đến $N$ là ngắn nhất. Khi đó, tổng hoành độ hai điểm $M$ và $N$ bằng bao nhiêu?\n\t\\begin{center}\n\t\t\\begin{tikzpicture}[scale=0.88, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\\coordinate (P1) at (0,0);\n\t\t\t\\coordinate (P2) at (4.4,0);\n\t\t\t\\coordinate (P3) at (5.7,1.8);\n\t\t\t\\coordinate (P4) at (1.3,1.8);\n\t\t\t\\coordinate (M) at (2.1,0.8);\n\t\t\t\\coordinate (N) at (3.6,0.8);\n\t\t\t\\coordinate (A) at (0.6,2.1);\n\t\t\t\\coordinate (B) at (5.2,3.2);\n\t\t\t\\draw (P1)--(P2)--(P3)--(P4)--cycle;\n\t\t\t\\draw (A)--(M)--(N)--(B);\n\t\t\t\\draw (P1) ++(0.95,0) arc (0:54:0.95);\n\t\t\t\\node at (0.55,0.28) {\\scriptsize $Oxy$};\n\t\t\t\\foreach \\p/\\g in {A/145, B/20, M/-90, N/-90}\n\t\t\t\t\\fill (\\p) circle (1.1pt) node[shift={(\\g:2.6mm)}]{$\\p$};\n\t\t\\end{tikzpicture}\n\t\\end{center}\n\t\\shortans{9}\n\t\\loigiai{\n\t\t\\begin{center}\n\t\t\t\\begin{tikzpicture}[scale=0.88, line join=round, line cap=round, >=stealth, font=\\footnotesize]\n\t\t\t\t\\coordinate (P1) at (0,0);\n\t\t\t\t\\coordinate (P2) at (4.8,0);\n\t\t\t\t\\coordinate (P3) at (6.1,1.8);\n\t\t\t\t\\coordinate (P4) at (1.3,1.8);\n\t\t\t\t\\coordinate (H) at (1.1,0.7);\n\t\t\t\t\\coordinate (K) at (4.7,1.35);\n\t\t\t\t\\coordinate (A) at (1.1,2.35);\n\t\t\t\t\\coordinate (A') at (1.1,-0.95);\n\t\t\t\t\\coordinate (B) at (4.7,3.65);\n\t\t\t\t\\coordinate (M) at (2.103,0.881);\n\t\t\t\t\\coordinate (N) at (3.303,1.098);\n\t\t\t\t\\coordinate (C) at (3.50,3.433);\n\t\t\t\t\\draw (P1)--(P2)--(P3)--(P4)--cycle;\n\t\t\t\t\\draw (A)--(M)--(N)--(B)--(C)--(M) (A)--(H) (B)--(K);\n\t\t\t\t\\draw[dashed] (H)--(A')--(M);\n\t\t\t\t\\draw (H) ++(0,0.22) -- ++(0.22,0.04) -- ++(0,-0.22);\n\t\t\t\t\\draw (K) ++(0,0.22) -- ++(-0.22,-0.04) -- ++(0,-0.22);\n\t\t\t\t\\draw (P1) ++(0.85,0) arc (0:54:0.85);\n\t\t\t\t\\node at (0.48,0.24) {\\scriptsize $Oxy$};\n\t\t\t\t\\foreach \\p/\\g in {A/145, A'/200, H/-35, M/-60, N/-75, K/-55, B/20, C/135}\n\t\t\t\t\t\\fill (\\p) circle (1.1pt) node[shift={(\\g:2.7mm)}]{$\\p$};\n\t\t\t\\end{tikzpicture}\n\t\t\\end{center}\n\t\tGọi $H$, $K$ lần lượt là hình chiếu vuông góc của $A$, $B$ lên mặt phẳng $(Oxy)$.\\\\\n\t\tKhi đó $H(1; 1; 0)$, $K(10; 13; 0) \\Rightarrow \\overrightarrow{HK} = (9; 12; 0) \\Rightarrow HK = 15$.\\\\\n\t\tTổng chiều dài dây nối từ trạm $A$ đến $M$ và từ trạm $B$ đến $N$ là $AM + BN$ ngắn nhất khi $\\overrightarrow{MN}$ và $\\overrightarrow{HK}$ cùng hướng.\\\\\n\t\tSuy ra\n\t\t$$\\overrightarrow{MN} = \\dfrac{5}{15}\\overrightarrow{HK} = \\dfrac{1}{3}\\overrightarrow{HK} = (3; 4; 0).$$\n\t\tGọi $C$ là điểm sao cho $MNBC$ là hình bình hành. Khi đó\n\t\t$$\\overrightarrow{BC} = \\overrightarrow{NM} = (-3; -4; 0) \\Rightarrow C(7; 9; 6).$$\n\t\tVì $AM + BN = AM + MC$ nên để $AM + BN$ ngắn nhất thì $AM + MC$ phải ngắn nhất.\\\\\n\t\tGọi $A'$ là điểm đối xứng của $A$ qua $(Oxy) \\Rightarrow A'(1; 1; -3)$.\\\\\n\t\tKhi đó $(Oxy)$ là mặt phẳng trung trực của $AA'$.\\\\\n\t\tGọi $M = A'C \\cap (Oxy)$. Với mọi điểm $M' \\in (Oxy)$ ta có\n\t\t$$AM' + M'C = A'M' + M'C \\ge A'C.$$\n\t\tDấu ``$=$'' xảy ra khi $M' \\equiv M$. Ta có $\\overrightarrow{A'C} = (6; 8; 9)$.\\\\\n\t\tSuy ra phương trình tham số của đường thẳng $A'C$ là $\\heva{&x = 1 + 6t\\\\ &y = 1 + 8t\\\\ &z = -3 + 9t} \\quad (t \\in \\mathbb{R})$.\\\\\n\t\tVì $M \\in A'C$ nên đặt $M(1 + 6t; 1 + 8t; -3 + 9t)$. Do $M \\in (Oxy)$ nên\n\t\t$$-3 + 9t = 0 \\Rightarrow t = \\dfrac{1}{3} \\Rightarrow M\\left(3; \\dfrac{11}{3}; 0\\right).$$\n\t\tVì $\\overrightarrow{NM} = (-3; -4; 0) \\Rightarrow N\\left(6; \\dfrac{23}{3}; 0\\right)$.\\\\\n\t\tDo đó tổng hoành độ của hai điểm $M$ và $N$ là $3 + 6 = 9$.\n\t}\n\\end{ex}"
     },
     {
@@ -4881,7 +5198,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(7; 3; 3)$, $B(1; 2; 4)$, $C(2; 3; 5)$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tìm tọa độ điểm $H$ là chân đường cao kẻ từ $A$ của tam giác $ABC$.\n\t\t\\item Tính độ dài các cạnh $AB$ và $AC$.\n\t\t\\item Tính góc $A$ của tam giác $ABC$ (làm tròn đến hàng phần trăm của độ).\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -4899,7 +5218,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$ với mặt phẳng $(Oxy)$ là mặt đất, trục $Oz$ hướng thẳng lên trên (đơn vị: mét), một viên đạn được bắn ra từ vị trí $A(7; 2; 5)$ và chuyển động thẳng với vectơ vận tốc không đổi $\\overrightarrow{v} = (1; 2; 6)$ (mét/giây). Tính quãng đường viên đạn đã bay tính từ lúc bắn đến khi đạt độ cao $47\\text{ m}$ so với mặt đất (làm tròn đến hàng phần mười, đơn vị mét).",
       "options": [],
       "answer": "44,8",
@@ -4917,7 +5238,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD07.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho ba vectơ $\\overrightarrow{a} = (3; 0; 4)$, $\\overrightarrow{b} = (2; 7; 7)$ và $\\overrightarrow{c} = (2; 7; 2)$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tìm tọa độ của các vectơ $\\overrightarrow{a} - \\overrightarrow{b} + \\overrightarrow{c}$ và $2\\overrightarrow{a} + 3\\overrightarrow{b} - 4\\overrightarrow{c}$.\n\t\t\\item Tính các tích vô hướng $(-\\overrightarrow{a}) \\cdot \\overrightarrow{b}$ và $(3\\overrightarrow{a}) \\cdot \\overrightarrow{c}$.\n\t\t\\item Tính côsin của các góc $\\left(\\overrightarrow{a}, \\overrightarrow{b}\\right)$ và $\\left(\\overrightarrow{a}, \\overrightarrow{c}\\right)$.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -4935,7 +5258,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Phát biểu nào sau đây là \\textbf{sai}?",
       "options": [
         {
@@ -4974,7 +5299,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khảo sát thời gian tập thể dục của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTìm khoảng biến thiên của mẫu số liệu ghép nhóm trên.",
       "options": [
         {
@@ -5013,7 +5340,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian hoàn thành bài kiểm tra môn Toán của các bạn trong lớp 12C được cho trong bảng sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ & $[40; 45)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $8$ & $16$ & $12$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTìm khoảng biến thiên của mẫu số liệu ghép nhóm trên.",
       "options": [
         {
@@ -5052,7 +5381,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho mẫu số liệu ghép nhóm có nhóm thứ nhất là $[a_1; a_2)$, nhóm cuối cùng là $[a_k; a_{k+1})$. Giá trị trung bình của mẫu số liệu trên là $\\overline{x}$. Khoảng biến thiên của mẫu số liệu đã cho là",
       "options": [
         {
@@ -5091,7 +5422,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khi thống kê điểm kiểm tra học kì 1 môn Toán khối 12 ở một trường phổ thông, người ta tổng hợp kết quả bằng một mẫu số liệu ghép nhóm. Mẫu số liệu ghép nhóm đó có tứ phân vị thứ nhất, tứ phân vị thứ hai, tứ phân vị thứ ba lần lượt là $4{,}0$; $5{,}5$ và $7{,}0$. Khoảng tứ phân vị của mẫu số liệu ghép nhóm đó bằng bao nhiêu?",
       "options": [
         {
@@ -5130,7 +5463,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một mẫu số liệu ghép nhóm có tứ phân vị là $Q_1 = 4$, $Q_2 = 6$, $Q_3 = 9$. Khoảng tứ phân vị của mẫu số liệu ghép nhóm đó bằng",
       "options": [
         {
@@ -5169,7 +5504,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian (phút) hoàn thành một bài tập của $40$ học sinh được cho trong bảng sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[8; 9)$ & $[9; 10)$ & $[10; 11)$ & $[11; 12)$ & $[12; 13)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $3$ & $7$ & $15$ & $11$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tGiá trị nào sau đây xấp xỉ mức thời gian mà khoảng $75\\%$ số học sinh hoàn thành bài tập trong thời gian không vượt quá mức đó?",
       "options": [
         {
@@ -5208,7 +5545,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cân nặng (kg) của $48$ học sinh khối 12 được ghi lại như sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tCân nặng (kg) & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ & $[60; 65)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $12$ & $16$ & $10$ & $5$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tGọi $R$ và $\\Delta_Q$ lần lượt là khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu ghép nhóm trên. Giá trị của $R - \\Delta_Q$ xấp xỉ bằng (làm tròn đến hàng phần trăm)",
       "options": [
         {
@@ -5247,7 +5586,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian (phút) mà nhân viên hai bộ phận A và B dùng để di chuyển đến công ty mỗi ngày được thống kê như sau:\\\\\n\tBộ phận A:\n\t\n\t\t\\small\n\t\t\\setlength{\\tabcolsep}{4.5pt}\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\\\\n\t\t\t\\hline\n\t\t\tSố nhân viên & $2$ & $6$ & $14$ & $13$ & $4$ & $1$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tBộ phận B:\n\t\n\t\t\\small\n\t\t\\setlength{\\tabcolsep}{5pt}\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ \\\\\n\t\t\t\\hline\n\t\t\tSố nhân viên & $8$ & $12$ & $12$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhẳng định nào sau đây đúng?",
       "options": [
         {
@@ -5286,7 +5627,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian (giây) chạy $200\\text{ m}$ của $40$ học sinh nam được ghi lại như sau:\n\t\n\t\t\\small\n\t\t\\setlength{\\tabcolsep}{4pt}\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\t\\begin{tabular}{@{}c@{}}Thời gian\\\\(giây)\\end{tabular} & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ \\\\\n\t\t\t\\hline\n\t\t\t\\begin{tabular}{@{}c@{}}Số học\\\\sinh\\end{tabular} & $2$ & $6$ & $12$ & $10$ & $6$ & $3$ & $1$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhẳng định nào sau đây đúng?",
       "options": [
         {
@@ -5325,7 +5668,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Số tiền điện (nghìn đồng) trong một tháng của $40$ hộ gia đình được thống kê như sau:\n\t\n\t\t\\small\n\t\t\\setlength{\\tabcolsep}{4pt}\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\t\\begin{tabular}{@{}c@{}}Tiền điện (nghìn\\\\đồng)\\end{tabular} & $[100; 150)$ & $[150; 200)$ & $[200; 250)$ & $[250; 300)$ & $[300; 350)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ & $5$ & $9$ & $13$ & $9$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tMột hộ được xem là có mức tiền điện bất thường cao nếu số tiền vượt quá $Q_3 + 1{,}5\\Delta_Q$. Ngưỡng $Q_3 + 1{,}5\\Delta_Q$ bằng",
       "options": [
         {
@@ -5364,7 +5709,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Điểm thi (thang điểm $100$) của $40$ học sinh lớp 12A và của $80$ học sinh khối 12 một trường được thống kê như sau (nhóm cuối là $[90; 100]$):\n\t\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐiểm & $[60; 70)$ & $[70; 80)$ & $[80; 90)$ & $[90; 100]$ \\\\\n\t\t\t\\hline\n\t\t\tLớp 12A & $6$ & $14$ & $16$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\tKhối 12 & $12$ & $28$ & $32$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tGọi $\\Delta_1$, $\\Delta_2$ lần lượt là khoảng tứ phân vị của mẫu số liệu lớp 12A và khối 12. Khẳng định nào sau đây đúng?",
       "options": [
         {
@@ -5403,7 +5750,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian tập luyện trong một ngày (tính theo giờ) của $39$ vận động viên được ghi lại ở bảng sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian luyện tập (giờ) & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ \\\\\n\t\t\t\\hline\n\t\t\tSố vận động viên & $3$ & $8$ & $12$ & $12$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [
         {
@@ -5442,7 +5791,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho mẫu số liệu ghép nhóm có tứ phân vị thứ nhất, thứ hai, thứ ba lần lượt là $Q_1$, $Q_2$, $Q_3$.",
       "options": [
         {
@@ -5481,7 +5832,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khảo sát thời gian tự học buổi tối của học sinh lớp 12A thu được mẫu số liệu ghép nhóm sau:\n\t\n\t\t\\small\n\t\t\\setlength{\\tabcolsep}{4pt}\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\t\\begin{tabular}{@{}c@{}}\\textbf{Thời gian}\\\\\\textbf{(phút)}\\end{tabular} & $[0; 30)$ & $[30; 60)$ & $[60; 90)$ & $[90; 120)$ & $[120; 150)$ & $[150; 180)$ \\\\\n\t\t\t\\hline\n\t\t\t\\textbf{Số học sinh} & $5$ & $9$ & $12$ & $8$ & $5$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTìm giá trị đại diện của nhóm $[60; 90)$.",
       "options": [],
       "answer": "75",
@@ -5499,7 +5852,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho bảng thống kê thời gian sử dụng điện thoại vào buổi sáng mỗi ngày trong tháng 4 năm 2024 của Tuấn và An ở bảng như sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[15; 20)$ & $[20; 25)$ & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ \\\\\n\t\t\t\\hline\n\t\t\tTuấn & $5$ & $12$ & $8$ & $3$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\tAn & $0$ & $25$ & $5$ & $0$ & $0$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tGọi $R_1$ và $R_2$ lần lượt là khoảng biến thiên của mẫu số liệu ghép nhóm về thời gian sử dụng điện thoại vào buổi sáng mỗi ngày của Tuấn và An. Tính $R_1 + R_2$.",
       "options": [],
       "answer": "35",
@@ -5517,7 +5872,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tốc độ của $20$ xe hơi khi đi qua một trạm kiểm tra tốc độ (đơn vị $\\text{km/h}$) được thống kê lại như sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tTốc độ (km/h) & $[42; 46)$ & $[46; 50)$ & $[50; 54)$ & $[54; 58)$ & $[58; 62)$ \\\\\n\t\t\t\\hline\n\t\t\tSố xe & $3$ & $7$ & $4$ & $3$ & $3$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTìm khoảng tứ phân vị của mẫu số liệu trên (kết quả làm tròn đến hàng phần mười).",
       "options": [],
       "answer": "8,2",
@@ -5535,7 +5892,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một siêu thị thống kê số tiền (đơn vị: chục nghìn đồng) mà $44$ khách hàng mua hàng ở siêu thị đó trong một ngày. Số liệu được ghi lại trong bảng sau:\n\t\n\t\t\\small\n\t\t\\setlength{\\tabcolsep}{4.5pt}\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\t\\textbf{Nhóm} & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ & $[60; 65)$ & $[65; 70)$ \\\\\n\t\t\t\\hline\n\t\t\t\\textbf{Tần số} & $4$ & $14$ & $8$ & $10$ & $6$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tHiệu giữa khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu trên bằng bao nhiêu?",
       "options": [],
       "answer": "19",
@@ -5553,7 +5912,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Kết quả khảo sát độ tuổi kết hôn của một số phụ nữ vừa lập gia đình ở hai khu vực A, B cho ở bảng sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tTuổi kết hôn & $[19; 22)$ & $[22; 25)$ & $[25; 28)$ & $[28; 31)$ & $[31; 34)$ \\\\\n\t\t\t\\hline\n\t\t\tKhu vực A & $10$ & $27$ & $31$ & $25$ & $7$ \\\\\n\t\t\t\\hline\n\t\t\tKhu vực B & $47$ & $40$ & $11$ & $2$ & $0$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tìm khoảng biến thiên của mỗi mẫu số liệu.\n\t\t\\item Tìm khoảng tứ phân vị của mỗi mẫu số liệu (làm tròn đến hàng phần trăm).\n\t\t\\item Theo khoảng biến thiên và theo khoảng tứ phân vị, độ tuổi kết hôn ở khu vực nào đồng đều hơn?\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -5571,7 +5932,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Hằng ngày ông Minh đi xe buýt từ nhà đến cơ quan. Thời gian (phút) ông đi xe buýt trong $100$ lần được thống kê như sau:\n\t\n\t\t\\small\n\t\t\\setlength{\\tabcolsep}{4.5pt}\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[15; 18)$ & $[18; 21)$ & $[21; 24)$ & $[24; 27)$ & $[27; 30)$ & $[30; 33)$ \\\\\n\t\t\t\\hline\n\t\t\tSố lần & $22$ & $38$ & $27$ & $8$ & $4$ & $1$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tìm khoảng biến thiên của mẫu số liệu ghép nhóm và cho biết thời gian hai lần đi bất kì chênh nhau tối đa bao nhiêu phút.\n\t\t\\item Tính tứ phân vị thứ nhất, tứ phân vị thứ ba và khoảng tứ phân vị của mẫu số liệu (làm tròn đến hàng phần trăm).\n\t\t\\item Ông Minh phải có mặt ở cơ quan lúc $7$ giờ $30$ phút. Dựa vào tứ phân vị thứ ba, ông nên lên xe buýt muộn nhất lúc mấy giờ để khoảng $75\\%$ số ngày ông đến đúng giờ (làm tròn đến phút)?\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -5589,7 +5952,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 8",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD08.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khảo sát chiều cao (cm) của $20$ học sinh nam lớp 12A được kết quả như bảng sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.25}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (cm) & $[160; 165)$ & $[165; 170)$ & $[170; 175)$ & $[175; 180)$ & $[180; 185)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $3$ & $5$ & $7$ & $4$ & $1$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tìm khoảng biến thiên của mẫu số liệu ghép nhóm. Gọi $x_1 \\le x_2 \\le \\dots \\le x_{20}$ là chiều cao các học sinh; $x_3$ và $x_9$ thuộc nhóm nào?\n\t\t\\item Tính tứ phân vị thứ nhất, tứ phân vị thứ ba và khoảng tứ phân vị của mẫu số liệu (làm tròn đến hàng phần trăm).\n\t\t\\item Chọn ngẫu nhiên một học sinh trong nhóm. Tính xác suất chọn được học sinh cao từ $175\\text{ cm}$ trở lên và so sánh với ý nghĩa của $Q_3$.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -5607,7 +5972,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho mẫu số liệu ghép nhóm\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhóm & $[u_1; u_2)$ & $[u_2; u_3)$ & $\\dots$ & $[u_k; u_{k+1})$ \\\\\n\t\t\t\\hline\n\t\t\tGiá trị đại diện & $c_1$ & $c_2$ & & $c_k$ \\\\\n\t\t\t\\hline\n\t\t\tTần số & $n_1$ & $n_2$ & $\\dots$ & $n_k$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tGọi $\\overline{x}$ là số trung bình. Phương sai của mẫu số liệu ghép nhóm được tính theo công thức",
       "options": [
         {
@@ -5646,7 +6013,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho mẫu số liệu ghép nhóm có phương sai bằng $16$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đó bằng",
       "options": [
         {
@@ -5685,7 +6054,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Qua thống kê thời gian chơi Pickleball mỗi ngày trong một tuần (đơn vị: giờ) của một người, tính được phương sai của mẫu số liệu ghép nhóm là $0{,}1314$. Độ lệch chuẩn của mẫu số liệu trên là (làm tròn đến hàng phần trăm)",
       "options": [
         {
@@ -5724,7 +6095,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thống kê độ tuổi tập thể dục thể thao hàng ngày trong một cụm dân cư có bảng số liệu sau\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐộ tuổi & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ \\\\\n\t\t\t\\hline\n\t\t\tSố người & $10$ & $6$ & $15$ & $19$ & $25$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính phương sai của mẫu số liệu trên (kết quả làm tròn đến hàng phần trăm).",
       "options": [
         {
@@ -5763,7 +6136,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho mẫu số liệu ghép nhóm có phương sai bằng $32$. Độ lệch chuẩn của mẫu số liệu trên là",
       "options": [
         {
@@ -5802,7 +6177,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Chiều cao (đơn vị: mét) của $40$ học sinh nam khối $12$ của một trường được thống kê trong bảng sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\setlength{\\tabcolsep}{5pt}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (m) & $[1{,}50; 1{,}55)$ & $[1{,}55; 1{,}60)$ & $[1{,}60; 1{,}65)$ & $[1{,}65; 1{,}70)$ & $[1{,}70; 1{,}75]$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $9$ & $13$ & $10$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tĐộ lệch chuẩn của mẫu số liệu ghép nhóm trên, tính theo đơn vị xăng-ti-mét (làm tròn đến hàng phần mười), là",
       "options": [
         {
@@ -5841,7 +6218,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thống kê tổng số giờ nắng trong tháng $9$ tại một trạm quan trắc đặt ở Cà Mau trong các năm từ $2001$ đến $2021$ được thống kê như sau\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố giờ nắng & $[80; 98)$ & $[98; 116)$ & $[116; 134)$ & $[134; 152)$ & $[152; 170)$ \\\\\n\t\t\t\\hline\n\t\t\tSố năm & $3$ & $6$ & $3$ & $5$ & $3$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần chục).",
       "options": [
         {
@@ -5880,7 +6259,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một mẫu số liệu ghép nhóm có phương sai bằng $2{,}25$. Khi đó độ lệch chuẩn của mẫu số liệu bằng",
       "options": [
         {
@@ -5919,7 +6300,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tuổi của $40$ khách hàng đến mua sắm tại một cửa hàng nội thất trong một buổi sáng được thống kê như sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tTuổi & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\\\\n\t\t\t\\hline\n\t\t\tSố khách hàng & $4$ & $10$ & $14$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tGọi $\\Delta_Q$ là khoảng tứ phân vị và $s$ là độ lệch chuẩn của mẫu số liệu ghép nhóm trên. Giá trị của $\\Delta_Q - s$ (làm tròn đến hàng phần mười) là",
       "options": [
         {
@@ -5958,7 +6341,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Lớp trưởng lớp 12B thống kê quãng đường từ nhà đến trường (đơn vị: km) của $40$ học sinh trong lớp và lập được bảng sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tQuãng đường (km) & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10]$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $8$ & $14$ & $10$ & $5$ & $3$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tSau đó, lớp trưởng phát hiện đã ghi nhầm $2$ học sinh có quãng đường thuộc nhóm $[2; 4)$ vào nhóm $[6; 8)$. Phương sai của mẫu số liệu ghép nhóm sau khi đã sửa lại cho đúng (làm tròn đến hàng phần trăm) là",
       "options": [
         {
@@ -5997,7 +6382,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Số sản phẩm bán được mỗi ngày của một cửa hàng trong $40$ ngày được thống kê như sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố sản phẩm & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\\\\n\t\t\t\\hline\n\t\t\tSố ngày & $5$ & $8$ & $12$ & $9$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tGọi $\\overline{x}$ và $s$ lần lượt là số trung bình và độ lệch chuẩn của mẫu số liệu ghép nhóm trên. Giá trị của $\\overline{x} - s$ (làm tròn đến hàng phần trăm) là",
       "options": [
         {
@@ -6036,7 +6423,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một mẫu số liệu ghép nhóm có cỡ mẫu $n = 50$, các giá trị đại diện của các nhóm là $c_1, c_2, \\dots, c_k$ với tần số tương ứng $n_1, n_2, \\dots, n_k$. Biết số trung bình của mẫu là $\\overline{x} = 12$ và độ lệch chuẩn là $s = 3$. Giá trị của tổng $T = n_1 c_1^2 + n_2 c_2^2 + \\dots + n_k c_k^2$ là",
       "options": [
         {
@@ -6075,7 +6464,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thành tích môn nhảy cao của các vận động viên tại một giải điền kinh dành cho học sinh trung học phổ thông như sau\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tMức xà & $[170; 172)$ & $[172; 174)$ & $[174; 176)$ & $[176; 178)$ \\\\\n\t\t\t\\hline\n\t\t\tSố vận động viên & $3$ & $10$ & $6$ & $1$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [
         {
@@ -6114,7 +6505,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian hoàn thành một bài viết chính tả của một số học sinh lớp $4$ hai trường X và Y được ghi lại ở bảng sau\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[6; 7)$ & $[7; 8)$ & $[8; 9)$ & $[9; 10)$ & $[10; 11)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh trường X & $8$ & $10$ & $13$ & $10$ & $9$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh trường Y & $4$ & $12$ & $17$ & $14$ & $3$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [
         {
@@ -6153,7 +6546,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một mẫu số liệu ghép nhóm có độ lệch chuẩn bằng $1{,}2$. Tính phương sai của mẫu số liệu đó.",
       "options": [],
       "answer": "1,44",
@@ -6171,7 +6566,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Bác Hải đo chiều cao của $50$ cây giống được lựa chọn ngẫu nhiên. Kết quả được ghi lại trong bảng số liệu ghép nhóm dưới đây.\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhóm & $[15; 16)$ & $[16; 17)$ & $[17; 18)$ & $[18; 19)$ & $[19; 20)$ \\\\\n\t\t\t\\hline\n\t\t\tTần số & $6$ & $12$ & $18$ & $10$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính tỉ số giữa độ lệch chuẩn và số trung bình của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm).",
       "options": [],
       "answer": "0,06",
@@ -6189,7 +6586,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Bảng dưới đây thống kê cự li ném tạ của một vận động viên.\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\setlength{\\tabcolsep}{5pt}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tCự li (m) & $[19; 19{,}5)$ & $[19{,}5; 20)$ & $[20; 20{,}5)$ & $[20{,}5; 21)$ & $[21; 21{,}5)$ \\\\\n\t\t\t\\hline\n\t\t\tTần số & $13$ & $45$ & $24$ & $12$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tPhương sai của mẫu số liệu ghép nhóm trên bằng bao nhiêu? (Kết quả làm tròn đến hàng phần trăm)",
       "options": [],
       "answer": "0,28",
@@ -6207,7 +6606,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Số tiền (đơn vị: nghìn đồng) mà $60$ khách hàng mua sách ở mỗi cửa hàng A, B trong một ngày được cho trong bảng sau:\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\t\\textbf{Số tiền (nghìn đồng)} & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ & $[70; 80)$ & $[80; 90)$ \\\\\n\t\t\t\\hline\n\t\t\tSố khách hàng cửa hàng A & $3$ & $6$ & $19$ & $23$ & $9$ \\\\\n\t\t\t\\hline\n\t\t\tSố khách hàng cửa hàng B & $5$ & $9$ & $15$ & $20$ & $11$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tGọi $s_A^2$, $s_B^2$ lần lượt là phương sai của mẫu số liệu ghép nhóm của cửa hàng A, B. Tính $s_B^2 - s_A^2$ (làm tròn kết quả đến hàng phần mười).",
       "options": [],
       "answer": "35,3",
@@ -6225,7 +6626,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Số cuộc điện thoại một người thực hiện mỗi ngày trong $30$ ngày được chọn ngẫu nhiên được thống kê như sau.\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\setlength{\\tabcolsep}{5pt}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố cuộc gọi & $[2{,}5; 5{,}5)$ & $[5{,}5; 8{,}5)$ & $[8{,}5; 11{,}5)$ & $[11{,}5; 14{,}5)$ & $[14{,}5; 17{,}5)$ \\\\\n\t\t\t\\hline\n\t\t\tSố ngày & $5$ & $13$ & $7$ & $3$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tính số trung bình của mẫu số liệu.\n\t\t\\item Tính phương sai và độ lệch chuẩn (làm tròn đến hàng phần trăm).\n\t\t\\item Một ngày người đó thực hiện $17$ cuộc gọi. Số $17$ có phải là giá trị ngoại lệ của mẫu số liệu không?\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -6243,7 +6646,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Kết quả nhảy xa (m) của hai vận động viên nữ trong $30$ lần nhảy được cho trong bảng sau.\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\setlength{\\tabcolsep}{4pt}\n\t\t\\begin{tabular}{|c|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tKết quả (m) & $[3; 3{,}5)$ & $[3{,}5; 4)$ & $[4; 4{,}5)$ & $[4{,}5; 5)$ & $[5; 5{,}5)$ & $[5{,}5; 6)$ \\\\\n\t\t\t\\hline\n\t\t\tVận động viên 1 & $2$ & $3$ & $5$ & $8$ & $7$ & $5$ \\\\\n\t\t\t\\hline\n\t\t\tVận động viên 2 & $1$ & $2$ & $6$ & $7$ & $10$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tính số trung bình của mỗi mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm).\n\t\t\\item Tính độ lệch chuẩn của mỗi mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm).\n\t\t\\item Vận động viên nào có thành tích trung bình tốt hơn? Vận động viên nào có thành tích đồng đều hơn?\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -6261,7 +6666,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 9",
+      "sourceFile": "2026-2027_IrisMath_HK1_Toan12_CD09.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian hoàn thành bài kiểm tra môn Toán (phút) của học sinh hai lớp 12A và 12B được ghi lại ở bảng sau.\n\t\n\t\t\\renewcommand{\\arraystretch}{1.2}\n\t\t\\begin{tabular}{|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ & $[40; 45)$ \\\\\n\t\t\t\\hline\n\t\t\tLớp 12A & $7$ & $16$ & $15$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\tLớp 12B & $5$ & $14$ & $17$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tính số trung bình của mỗi mẫu số liệu ghép nhóm (làm tròn đến hàng phần nghìn).\n\t\t\\item Tính độ lệch chuẩn của mỗi mẫu số liệu ghép nhóm (làm tròn đến hàng phần nghìn).\n\t\t\\item Học sinh lớp nào làm bài nhanh hơn (theo số trung bình)? Học sinh lớp nào có tốc độ làm bài đồng đều hơn (theo độ lệch chuẩn)?\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -6279,9 +6686,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [
         "figures/fig_3839e603d98b.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?",
       "options": [
         {
@@ -6320,7 +6729,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khảo sát thời gian (đơn vị: phút) truy cập internet trong một ngày của $100$ học sinh lớp 12, người ta thu được mẫu số liệu ghép nhóm như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[30;40)$ & $[40;50)$ & $[50;60)$ & $[60;70)$ & $[70;80)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $6$ & $22$ & $25$ & $34$ & $13$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
       "options": [
         {
@@ -6359,9 +6770,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [
         "figures/fig_9d3c19471abd.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Trên đoạn $[-1;2]$, hàm số đã cho đạt giá trị nhỏ nhất tại",
       "options": [
         {
@@ -6400,9 +6813,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [
         "figures/fig_adc25a207c94.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có bảng biến thiên như hình dưới đây:\n\t\n\t\t\n\t\n\tGiá trị cực tiểu của hàm số đã cho bằng",
       "options": [
         {
@@ -6441,9 +6856,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [
         "figures/fig_e794954d1e23.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hình lăng trụ $ABC.A'B'C'$ (tham khảo hình vẽ). Vectơ nào sau đây bằng vectơ $\\overrightarrow{BC}$?",
       "options": [
         {
@@ -6482,7 +6899,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho một mẫu số liệu ghép nhóm có phương sai bằng $0{,}25$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đã cho bằng",
       "options": [
         {
@@ -6521,7 +6940,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho mẫu số liệu ghép nhóm có các tứ phân vị thứ nhất, thứ hai, thứ ba lần lượt là $Q_1, Q_2, Q_3$. Khoảng tứ phân vị của mẫu số liệu ghép nhóm đã cho bằng",
       "options": [
         {
@@ -6560,7 +6981,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho vectơ $\\overrightarrow{OM} = 2\\vec{i} + 3\\vec{j} - \\vec{k}$. Tọa độ của điểm $M$ là",
       "options": [
         {
@@ -6599,7 +7022,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a}(2;3;1)$ và $\\vec{b}(1;1;0)$. Tọa độ của vectơ $\\vec{a}-\\vec{b}$ là",
       "options": [
         {
@@ -6638,7 +7063,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Đường tiệm cận xiên của đồ thị hàm số $y = x + 1 - \\dfrac{1}{x}$ có phương trình là",
       "options": [
         {
@@ -6677,7 +7104,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai điểm $M(1;-2;2)$ và $N(1;0;4)$. Gọi $I$ là trung điểm của đoạn thẳng $MN$, tọa độ của điểm $I$ là",
       "options": [
         {
@@ -6716,9 +7145,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [
         "figures/fig_39038313c12f.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\dfrac{ax+b}{cx+d}$ ($c \\neq 0$, $ad - bc \\neq 0$) có đồ thị như hình vẽ. Đường tiệm cận đứng của đồ thị hàm số đã cho có phương trình là",
       "options": [
         {
@@ -6757,7 +7188,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một cơ sở X chuyên lắp ráp một loại sản phẩm và bán ra thị trường với giá $40$ triệu đồng cho mỗi sản phẩm. Chi phí mỗi tháng của cơ sở X là $C(x) = 0{,}0005x^3 + 0{,}015x^2 + 22x + 600$ (triệu đồng), với $x$ là số sản phẩm lắp ráp được trong tháng đó. Biết rằng, mỗi tháng cơ sở X lắp ráp được không quá $150$ sản phẩm và số sản phẩm lắp ráp đều được bán hết trong tháng đó. Gọi $P(x)$ là lợi nhuận trong một tháng của cơ sở X (đơn vị: triệu đồng).",
       "options": [
         {
@@ -6796,7 +7229,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Kiểm tra khối lượng $50$ gói cà phê của một dây chuyền đóng gói, người ta thu được mẫu số liệu ghép nhóm như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tKhối lượng (gam) & $[496;498)$ & $[498;500)$ & $[500;502)$ & $[502;504)$ & $[504;506)$ & $[506;508)$ \\\\\n\t\t\t\\hline\n\t\t\tSố gói & $2$ & $5$ & $17$ & $15$ & $8$ & $3$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [
         {
@@ -6835,9 +7270,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [
         "figures/fig_e6a9364b79dd.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $A$. Biết $AB = 6$, $AC = 3$ và $AA' = 3$. Xét hệ tọa độ $Oxyz$ với gốc tọa độ $O$ trùng với điểm $A$ và các tia $Ox, Oy, Oz$ lần lượt trùng với các tia $AB, AC, AA'$ (tham khảo hình vẽ). Gọi $G$ là trọng tâm của tam giác $A'BC$.",
       "options": [
         {
@@ -6876,7 +7313,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = \\dfrac{x+1}{x-5}$.",
       "options": [
         {
@@ -6915,7 +7354,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian với một hệ trục tọa độ $Oxyz$ cho trước có một đơn vị dài trên mỗi trục tương ứng với $1\\text{ km}$ trên thực tế. Một chiếc máy bay di chuyển theo hướng và tốc độ không đổi từ điểm $B(240;250;8)$ đến điểm $C(170;225;8)$ trong $5$ phút. Máy bay tiếp tục giữ nguyên hướng và tốc độ bay trong $2$ phút tiếp theo thì đến điểm $D(x;y;z)$. Khi đó, máy bay (ở vị trí $D$) cách đài kiểm soát không lưu đặt tại điểm $A\\left(0;0;\\dfrac{3}{100}\\right)$ bao nhiêu ki-lô-mét (làm tròn kết quả đến hàng đơn vị)?",
       "options": [],
       "answer": "258",
@@ -6933,7 +7374,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x(x^2 - 25)$, $\\forall x \\in \\mathbb{R}$. Hàm số $y = f(x)$ có tất cả bao nhiêu điểm cực trị?",
       "options": [],
       "answer": "3",
@@ -6951,9 +7394,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [
         "figures/fig_898c36493d99.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = \\dfrac{x^2 - x + m}{x - n}$ (với $m, n$ là hằng số) có đồ thị như hình vẽ. Giá trị của $m+n$ bằng bao nhiêu?",
       "options": [],
       "answer": "2",
@@ -6971,7 +7416,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho tứ diện $OABC$ có các cạnh $OA, OB, OC$ đôi một vuông góc và $OA = OB = OC = 6$. Gọi $M$ là trung điểm của cạnh $AC$. Tích vô hướng $\\overrightarrow{OA}\\cdot\\overrightarrow{BM}$ bằng bao nhiêu?",
       "options": [],
       "answer": "18",
@@ -6989,9 +7436,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [
         "figures/fig_57c14495561f.svg"
       ],
+      "solFigures": [],
       "stem": "Từ đoạn dây thép thẳng dài $280\\text{ cm}$, bạn Khuê dự định làm khung của một mô hình có dạng khối chóp cụt tứ giác đều với độ dài cạnh của đáy lớn gấp ba lần độ dài cạnh của đáy nhỏ. Đoạn dây thép này được sử dụng vừa đủ để làm tất cả $12$ cạnh của khung gồm: $4$ cạnh đáy lớn, $4$ cạnh đáy nhỏ và $4$ cạnh bên (tham khảo hình vẽ). Bạn Khuê cần chọn độ dài cạnh của đáy nhỏ bằng bao nhiêu xăng-ti-mét để thể tích mô hình khối chóp cụt đều lớn nhất (phần hao hụt ở các mối cắt và mối nối coi là không đáng kể)?",
       "options": [],
       "answer": "10",
@@ -7009,7 +7458,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205",
+      "sourceFile": "2026-2027_SoGDDT-HaNoi_HK1_Toan12_Ma1205.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{u}(1;1;2)$ và $\\vec{v}(2;y;z)$. Biết rằng, vectơ $\\vec{u}$ cùng phương với vectơ $\\vec{v}$. Giá trị của $y^2 + z^2$ bằng bao nhiêu?",
       "options": [],
       "answer": "20",
@@ -7027,9 +7478,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [
         "figures/fig_572b035e4945.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có đồ thị là đường cong như hình bên. Giá trị cực tiểu của hàm số đã cho bằng",
       "options": [
         {
@@ -7068,7 +7521,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giá trị nhỏ nhất của hàm số $y = x^4 - 2x^2 + 3$ trên đoạn $[0;2]$ bằng",
       "options": [
         {
@@ -7107,7 +7562,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tiệm cận ngang của đồ thị hàm số $y = \\dfrac{4x-1}{2x+6}$ là đường thẳng có phương trình",
       "options": [
         {
@@ -7146,9 +7603,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [
         "figures/fig_9c2e43ce0102.svg"
       ],
+      "solFigures": [],
       "stem": "Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?",
       "options": [
         {
@@ -7187,7 +7646,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Vectơ nào dưới đây ngược hướng với vectơ $\\overrightarrow{AB}$?",
       "options": [
         {
@@ -7226,7 +7687,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình lăng trụ tam giác $ABC.A'B'C'$. Vectơ $\\overrightarrow{AB} + \\overrightarrow{B'C'}$ bằng",
       "options": [
         {
@@ -7265,7 +7728,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $2$. Tích vô hướng $\\overrightarrow{AB'}\\cdot\\overrightarrow{AD'}$ bằng",
       "options": [
         {
@@ -7304,7 +7769,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(3;-1;2)$ trên mặt phẳng $(Oxz)$ là điểm có tọa độ",
       "options": [
         {
@@ -7343,7 +7810,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai điểm $A(1;2;-3)$ và $B(3;-2;1)$. Trung điểm của đoạn thẳng $AB$ có tọa độ là",
       "options": [
         {
@@ -7382,7 +7851,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (3;-1;2)$ và $\\vec{b} = (1;2;-4)$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng",
       "options": [
         {
@@ -7421,7 +7892,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian ngủ mỗi đêm của $40$ học sinh lớp 12 được thống kê trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (giờ) & $[4;5)$ & $[5;6)$ & $[6;7)$ & $[7;8)$ & $[8;9)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $3$ & $8$ & $15$ & $10$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
       "options": [
         {
@@ -7460,7 +7933,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho mẫu số liệu ghép nhóm gồm $k$ nhóm, nhóm thứ $i$ có giá trị đại diện $x_i$ và tần số $m_i$ ($i = 1,2,\\dots,k$); cỡ mẫu $n = m_1 + \\dots + m_k$ và số trung bình là $\\bar{x}$. Phương sai của mẫu số liệu được tính theo công thức nào dưới đây?",
       "options": [
         {
@@ -7499,7 +7974,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = \\dfrac{x^2 - x - 1}{x - 2}$.",
       "options": [
         {
@@ -7538,9 +8015,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [
         "figures/fig_bc2223d411ba.svg"
       ],
+      "solFigures": [],
       "stem": "Một phòng học có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với chiều dài $AB = 8\\text{ m}$, chiều rộng $AD = 6\\text{ m}$ và chiều cao $AA' = 3{,}6\\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ như hình bên: gốc $O$ trùng với $A$, các điểm $B, D, A'$ lần lượt thuộc các tia $Ox, Oy, Oz$ (đơn vị trên mỗi trục là mét). Một bóng đèn được treo bằng một sợi dây thẳng đứng dài $0{,}6\\text{ m}$, đầu trên của dây gắn tại tâm $H$ của hình chữ nhật $A'B'C'D'$ (trần nhà). Coi bóng đèn là điểm $I$ ở đầu dưới của sợi dây.",
       "options": [
         {
@@ -7579,7 +8058,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho ba điểm $A(2;1;-1)$, $B(0;3;2)$ và $C(4;-1;5)$.",
       "options": [
         {
@@ -7618,7 +8099,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Lượng điện tiêu thụ trong một tháng của $40$ hộ gia đình tại một khu dân cư được thống kê trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tLượng điện (kWh) & $[100;150)$ & $[150;200)$ & $[200;250)$ & $[250;300)$ & $[300;350)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ & $4$ & $10$ & $14$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [
         {
@@ -7657,7 +8140,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho ba điểm $A(1;-2;3)$, $B(4;2;3)$ và $C(1;2;6)$. Tính chu vi của tam giác $ABC$ (kết quả làm tròn đến hàng phần mười).",
       "options": [],
       "answer": "14,2",
@@ -7675,7 +8160,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khối lượng của $40$ con cá song (cá mú) nuôi lồng bè trên vịnh Bái Tử Long khi thu hoạch được thống kê trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tKhối lượng (kg) & $[1{,}0;1{,}5)$ & $[1{,}5;2{,}0)$ & $[2{,}0;2{,}5)$ & $[2{,}5;3{,}0)$ & $[3{,}0;3{,}5)$ \\\\\n\t\t\t\\hline\n\t\t\tSố con & $5$ & $9$ & $14$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến hàng phần trăm).",
       "options": [],
       "answer": "0,57",
@@ -7693,7 +8180,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = x^3 - 3x^2 + 4$ có đồ thị $(C)$. Gọi $A, B$ là hai điểm cực trị của $(C)$. Tính độ dài đoạn thẳng $AB$ (kết quả làm tròn đến hàng phần trăm).",
       "options": [],
       "answer": "4,47",
@@ -7711,7 +8200,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tại một cảng biển, trong khoảng thời gian từ $0$ giờ đến $12$ giờ của một ngày, độ cao mực nước (tính bằng mét) so với mực nước chuẩn được mô hình hóa bởi hàm số\n\t$$h(t) = -\\dfrac{t^3}{432} + \\dfrac{t^2}{24} + \\dfrac{1}{2}, \\quad 0 \\le t \\le 12,$$\n\ttrong đó $t$ là thời gian tính bằng giờ. Đạo hàm $h'(t)$ biểu thị tốc độ dâng của mực nước tại thời điểm $t$ (tính bằng m/giờ). Trong khoảng thời gian trên, tốc độ dâng lớn nhất của mực nước là bao nhiêu cm/giờ?",
       "options": [],
       "answer": "25",
@@ -7729,7 +8220,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một khung kim loại có dạng tứ diện $ABCD$ với $AB = CD = 40\\text{ cm}$, $AC = BD = 50\\text{ cm}$ và $AD = BC = 60\\text{ cm}$. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $MA, MB, MC, MD$ để gia cố khung. Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?",
       "options": [],
       "answer": "124",
@@ -7747,7 +8240,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0101",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0101.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian với hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), mặt phẳng $(Oxy)$ là mặt nước biển, trục $Oz$ hướng thẳng đứng lên trên. Một tuyến phao quan trắc môi trường là đường thẳng $\\Delta$ nằm trên mặt nước, đi qua gốc tọa độ $O$ và điểm $Q(60;80;0)$. Một thiết bị bay không người lái (drone) xuất phát từ trạm $A(78;4;25)$ trên một hòn đảo, bay thẳng xuống lấy mẫu nước biển tại một điểm $M$ trên tuyến phao $\\Delta$, rồi bay thẳng đến điểm $B(58;144;9)$ trên boong một tàu nghiên cứu đang neo đậu để giao mẫu. Coi drone và các vị trí trên như các điểm. Quãng đường bay $AM + MB$ ngắn nhất của drone là bao nhiêu mét (kết quả làm tròn đến hàng đơn vị)?",
       "options": [],
       "answer": "146",
@@ -7765,9 +8260,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [
         "figures/fig_7288b9efa8f0.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có đồ thị là đường cong như hình bên. Giá trị cực tiểu của hàm số đã cho bằng",
       "options": [
         {
@@ -7806,7 +8303,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giá trị nhỏ nhất của hàm số $y = x^4 - 8x^2 + 1$ trên đoạn $[0;3]$ bằng",
       "options": [
         {
@@ -7845,7 +8344,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tiệm cận ngang của đồ thị hàm số $y = \\dfrac{6x-5}{2x+4}$ là đường thẳng có phương trình",
       "options": [
         {
@@ -7884,9 +8385,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [
         "figures/fig_21a28fab99b2.svg"
       ],
+      "solFigures": [],
       "stem": "Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?",
       "options": [
         {
@@ -7925,7 +8428,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Vectơ nào dưới đây ngược hướng với vectơ $\\overrightarrow{BC}$?",
       "options": [
         {
@@ -7964,7 +8469,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình lăng trụ tam giác $ABC.A'B'C'$. Vectơ $\\overrightarrow{AC} + \\overrightarrow{C'B'}$ bằng",
       "options": [
         {
@@ -8003,7 +8510,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $3$. Tích vô hướng $\\overrightarrow{A'B}\\cdot\\overrightarrow{A'D}$ bằng",
       "options": [
         {
@@ -8042,7 +8551,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(-2;4;5)$ trên mặt phẳng $(Oyz)$ là điểm có tọa độ",
       "options": [
         {
@@ -8081,7 +8592,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai điểm $A(-1;3;2)$ và $B(5;1;-4)$. Trung điểm của đoạn thẳng $AB$ có tọa độ là",
       "options": [
         {
@@ -8120,7 +8633,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (2;-3;1)$ và $\\vec{b} = (4;1;-2)$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng",
       "options": [
         {
@@ -8159,7 +8674,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian tự học ở nhà mỗi ngày của $40$ học sinh lớp 12 được thống kê trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ & $[100;120)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $9$ & $14$ & $9$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
       "options": [
         {
@@ -8198,7 +8715,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho mẫu số liệu ghép nhóm gồm $k$ nhóm, nhóm thứ $i$ có giá trị đại diện $x_i$ và tần số $m_i$ ($i=1,2,\\dots,k$); cỡ mẫu $n = m_1 + \\dots + m_k$ và số trung bình là $\\bar{x}$. Độ lệch chuẩn của mẫu số liệu được tính theo công thức nào dưới đây?",
       "options": [
         {
@@ -8237,7 +8756,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = \\dfrac{x^2 + x - 1}{x + 2}$.",
       "options": [
         {
@@ -8276,7 +8797,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một phòng học có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với chiều dài $AB = 9\\text{ m}$, chiều rộng $AD = 6\\text{ m}$ và chiều cao $AA' = 3{,}8\\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ có gốc $O$ trùng với $A$, các điểm $B, D, A'$ lần lượt thuộc các tia $Ox, Oy, Oz$ (đơn vị trên mỗi trục là mét). Một bóng đèn được treo bằng một sợi dây thẳng đứng dài $0{,}8\\text{ m}$, đầu trên của dây gắn tại tâm $H$ của hình chữ nhật $A'B'C'D'$ (trần nhà). Coi bóng đèn là điểm $I$ ở đầu dưới của sợi dây.",
       "options": [
         {
@@ -8315,7 +8838,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho ba điểm $A(3;-1;2)$, $B(1;1;-1)$ và $C(2;3;5)$.",
       "options": [
         {
@@ -8354,7 +8879,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian sử dụng điện thoại di động mỗi ngày của $40$ học sinh một lớp được thống kê trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $6$ & $8$ & $14$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [
         {
@@ -8393,7 +8920,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho ba điểm $A(2;1;-1)$, $B(2;5;2)$ và $C(5;1;3)$. Tính chu vi của tam giác $ABC$ (kết quả làm tròn đến hàng phần mười).",
       "options": [],
       "answer": "15,1",
@@ -8411,7 +8940,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Chiều dài của $40$ con cá chim vây vàng nuôi lồng bè trên vịnh Hạ Long khi thu hoạch được thống kê trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều dài (cm) & $[20;24)$ & $[24;28)$ & $[28;32)$ & $[32;36)$ & $[36;40)$ \\\\\n\t\t\t\\hline\n\t\t\tSố con & $4$ & $10$ & $13$ & $9$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến hàng phần trăm).",
       "options": [],
       "answer": "4,52",
@@ -8429,7 +8960,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = 2x^3 - 6x + 1$ có đồ thị $(C)$. Gọi $A, B$ là hai điểm cực trị của $(C)$. Tính độ dài đoạn thẳng $AB$ (kết quả làm tròn đến hàng phần trăm).",
       "options": [],
       "answer": "8,25",
@@ -8447,7 +8980,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tại một cảng biển, trong khoảng thời gian từ $0$ giờ đến $10$ giờ của một ngày, độ cao mực nước (tính bằng mét) so với mực nước chuẩn được mô hình hóa bởi hàm số\n\t$$h(t) = -\\dfrac{t^3}{250} + \\dfrac{3t^2}{50} + \\dfrac{1}{2}, \\quad 0 \\le t \\le 10,$$\n\ttrong đó $t$ là thời gian tính bằng giờ. Đạo hàm $h'(t)$ biểu thị tốc độ dâng của mực nước tại thời điểm $t$ (tính bằng m/giờ). Trong khoảng thời gian trên, tốc độ dâng lớn nhất của mực nước là bao nhiêu cm/giờ?",
       "options": [],
       "answer": "30",
@@ -8465,7 +9000,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một khung kim loại có dạng tứ diện $ABCD$ với $AB = CD = 50\\text{ cm}$, $AC = BD = 60\\text{ cm}$ và $AD = BC = 70\\text{ cm}$. Người ta chọn một điểm $M$ nằm bên trong khối tứ diện rồi hàn bốn thanh kim loại thẳng $MA, MB, MC, MD$ để gia cố khung. Tổng độ dài nhỏ nhất của bốn thanh kim loại đó là bao nhiêu xentimét (kết quả làm tròn đến hàng đơn vị)?",
       "options": [],
       "answer": "148",
@@ -8483,7 +9020,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Quảng Ninh - Mã 0102",
+      "sourceFile": "2026-2027_SoGDDT-QuangNinh_HK1_Toan12_Ma0102.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian với hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), mặt phẳng $(Oxy)$ là mặt nước biển, trục $Oz$ hướng thẳng đứng lên trên. Một tuyến phao quan trắc môi trường là đường thẳng $\\Delta$ nằm trên mặt nước, đi qua gốc tọa độ $O$ và điểm $Q(45;60;0)$. Một thiết bị bay không người lái (drone) xuất phát từ trạm $A(62;16;30)$ trên một hòn đảo, bay thẳng xuống lấy mẫu nước biển tại một điểm $M$ trên tuyến phao $\\Delta$, rồi bay thẳng đến điểm $B(65;145;12)$ trên boong một tàu nghiên cứu đang neo đậu để giao mẫu. Coi drone và các vị trí trên như các điểm. Quãng đường bay $AM + MB$ ngắn nhất của drone là bao nhiêu mét (kết quả làm tròn đến hàng đơn vị)?",
       "options": [],
       "answer": "136",
@@ -8501,7 +9040,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(2;-3;5)$ trên mặt phẳng $(Ozx)$ có tọa độ là",
       "options": [
         {
@@ -8540,9 +9081,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [
         "figures/fig_883041a40bca.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\dfrac{ax+b}{cx+d}$ ($c \\neq 0$, $ad-bc \\neq 0$) có bảng biến thiên như hình dưới đây:\n\t\n\t\t\n\t\n\tĐường tiệm cận ngang của đồ thị hàm số đã cho có phương trình là",
       "options": [
         {
@@ -8581,7 +9124,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình hộp $ABCD.A'B'C'D'$. Khẳng định nào dưới đây là đúng?",
       "options": [
         {
@@ -8620,7 +9165,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khối lượng (đơn vị: gam) của $50$ quả cam thu hoạch tại một nông trại được thống kê trong bảng tần số ghép nhóm sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tKhối lượng (gam) & $[150;170)$ & $[170;190)$ & $[190;210)$ & $[210;230)$ & $[230;250)$ \\\\\n\t\t\t\\hline\n\t\t\tSố quả cam & $5$ & $9$ & $13$ & $17$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tNhóm chứa tứ phân vị thứ nhất của mẫu số liệu ghép nhóm trên là",
       "options": [
         {
@@ -8659,7 +9206,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho ba điểm $A(1;2;-1)$, $B(3;1;1)$ và $C(-2;6;-1)$. Côsin của góc giữa hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ bằng",
       "options": [
         {
@@ -8698,9 +9247,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [
         "figures/fig_8e5ea296ab13.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ liên tục trên đoạn $[-2;3]$ và có đồ thị như hình vẽ bên. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số đã cho trên đoạn $[-2;3]$ lần lượt là",
       "options": [
         {
@@ -8739,7 +9290,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giá trị lớn nhất của hàm số $y = x^3 - 12x + 7$ trên đoạn $[0;3]$ bằng",
       "options": [
         {
@@ -8778,7 +9331,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian tự học môn Toán trong một tuần (đơn vị: giờ) của $40$ học sinh lớp $12\\text{A}$ được thống kê trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (giờ) & $[2;4)$ & $[4;6)$ & $[6;8)$ & $[8;10)$ & $[10;12)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $11$ & $14$ & $7$ & $3$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
       "options": [
         {
@@ -8817,7 +9372,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(2;-5;5)$, $B(4;1;-2)$ và $C(-3;-2;6)$. Tọa độ trọng tâm $G$ của tam giác $ABC$ là",
       "options": [
         {
@@ -8856,9 +9413,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [
         "figures/fig_6456fcd1a722.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = \\dfrac{ax+b}{cx+d}$ ($c \\neq 0$, $ad-bc \\neq 0$) có đồ thị như hình vẽ bên. Đường tiệm cận đứng và đường tiệm cận ngang của đồ thị hàm số đã cho lần lượt có phương trình là",
       "options": [
         {
@@ -8897,7 +9456,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho vectơ $\\vec{u} = 3\\vec{i} - 5\\vec{k}$. Tọa độ của vectơ $\\vec{u}$ là",
       "options": [
         {
@@ -8936,9 +9497,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [
         "figures/fig_f7ca693db76f.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ liên tục trên $\\mathbb{R}$ và có bảng biến thiên như sau:\n\t\n\t\t\n\t\n\tKhẳng định nào dưới đây là đúng?",
       "options": [
         {
@@ -8977,7 +9540,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một sân khấu biểu diễn trong nhà có dạng hình hộp chữ nhật với chiều rộng $12\\text{ m}$, chiều sâu $16\\text{ m}$ và chiều cao $10\\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét) sao cho gốc $O$ trùng với một góc dưới của sân khấu, mặt sàn sân khấu nằm trên mặt phẳng $(Oxy)$, hai cạnh đáy ứng với chiều rộng $12\\text{ m}$ và chiều sâu $16\\text{ m}$ lần lượt nằm trên các tia $Ox, Oy$, tia $Oz$ hướng thẳng đứng lên trên và trần sân khấu cách mặt sàn $10\\text{ m}$. Một khung đèn chiếu sáng có trọng tâm tại điểm $S(6;8;6)$ được treo cố định bởi hệ thống dây cáp, trong đó có hai đoạn dây cáp căng nối từ $S$ tới các điểm neo $A(8;12;10)$ và $B(2;1;10)$ trên trần sân khấu.",
       "options": [
         {
@@ -9016,9 +9581,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [
         "figures/fig_cb431a889e9a.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = \\dfrac{x^2+2x+4}{x}$ có đồ thị $(C)$ như hình vẽ bên. Trong một mô hình kinh tế, khi cơ sở sản xuất $x$ trăm sản phẩm mỗi tháng ($x > 0$) thì tổng chi phí sản xuất là $C(x) = x^2 + 2x + 4$ (triệu đồng); khi đó $f(x) = \\dfrac{C(x)}{x}$ là chi phí trung bình (đơn vị: triệu đồng/trăm sản phẩm) để sản xuất mỗi trăm sản phẩm.",
       "options": [
         {
@@ -9057,9 +9624,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [
         "figures/fig_3da7e2ec1dde.svg"
       ],
+      "solFigures": [],
       "stem": "Một phòng học có thiết kế dạng hình hộp chữ nhật với chiều dài là $12\\text{ m}$, chiều rộng là $9\\text{ m}$ và chiều cao là $4\\text{ m}$. Một chiếc đèn được treo tại chính giữa trần nhà của phòng học. Xét hệ trục tọa độ $Oxyz$ có gốc $O$ trùng với một góc phòng và mặt phẳng $(Oxy)$ trùng với mặt sàn, đơn vị đo được lấy theo mét như hình vẽ bên. Tính khoảng cách từ gốc tọa độ $O$ đến điểm treo đèn (đơn vị: mét).",
       "options": [],
       "answer": "8,5",
@@ -9077,7 +9646,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong một thí nghiệm y học, người ta cấy $1\\,500$ vi khuẩn vào môi trường dinh dưỡng. Bằng thực nghiệm, người ta xác định được số lượng vi khuẩn thay đổi theo thời gian bởi công thức\n\t\\[N(t) = 1\\,500 + \\dfrac{3\\,600t}{64 + t^2} \\text{ (con)},\\]\n\ttrong đó $t$ là thời gian tính bằng phút ($t \\ge 0$) kể từ lúc bắt đầu cấy. Tính số lượng vi khuẩn lớn nhất kể từ khi thực hiện cấy vi khuẩn vào môi trường dinh dưỡng (đơn vị: con).",
       "options": [],
       "answer": "1725",
@@ -9095,7 +9666,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một xưởng kiểm định chất lượng đo thời gian hoạt động liên tục sau một lần sạc đầy (đơn vị: giờ) của $40$ thiết bị cảm biến cùng loại và thu được mẫu số liệu ghép nhóm như bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (giờ) & $[8;10)$ & $[10;12)$ & $[12;14)$ & $[14;16)$ & $[16;18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố thiết bị & $3$ & $11$ & $14$ & $7$ & $5$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm).",
       "options": [],
       "answer": "2,24",
@@ -9113,7 +9686,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tìm giá trị cực đại của hàm số $y = x^3 - 6x^2 + 9x - 78$.",
       "options": [],
       "answer": "-74",
@@ -9131,7 +9706,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "\\textbf{(0,75 điểm)} Tìm các khoảng đơn điệu của hàm số $y = x^3 - 3x^2 + 6x - 5$.",
       "options": [],
       "answer": "",
@@ -9149,7 +9726,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "\\textbf{(0,75 điểm)} Trong không gian $Oxyz$, cho các điểm $A(1;2;-1)$, $B(3;-1;2)$ và $C(3;0;4)$.\n\t\\begin{enumerate}[label=\\textbf{\\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]\n\t\t\\item Tìm tọa độ điểm $D$ sao cho tứ giác $ABCD$ là hình bình hành.\n\t\t\\item Tìm tọa độ điểm $M$ thuộc trục $Oy$ sao cho đường thẳng $CM$ vuông góc với đường thẳng $AB$.\n\t\\end{enumerate}",
       "options": [],
       "answer": "",
@@ -9167,9 +9746,11 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [
         "figures/fig_45bba1cc58ef.svg"
       ],
+      "solFigures": [],
       "stem": "Trong không gian với hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là kilômét), mặt phẳng $(Oxy)$ trùng với mặt đất (coi như phẳng) và tia $Oz$ hướng thẳng đứng lên trên. Một trạm ra đa kiểm soát không lưu đặt tại gốc tọa độ $O(0;0;0)$ có phạm vi theo dõi trong vùng không gian cách $O$ không quá $450\\text{ km}$. Ra đa phát hiện một chiếc máy bay di chuyển với vận tốc và hướng không đổi từ điểm $A(120;20;7)$ đến điểm $B(230;60;9)$ trong $8$ phút (minh họa như hình vẽ bên). Giả sử máy bay tiếp tục giữ nguyên vận tốc và hướng bay cho đến khi đạt độ cao $12\\text{ km}$ so với mặt đất. Khi đạt độ cao $12\\text{ km}$, khoảng cách từ máy bay đến trạm ra đa bằng bao nhiêu kilômét?",
       "options": [],
       "answer": "413",
@@ -9187,9 +9768,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Đề HK1 Toán 12 2026-2027 - THPT Chuyên Lê Quý Đôn Đà Nẵng - Mã 124",
+      "sourceFile": "2026-2027_THPT-ChuyenLeQuyDon-DaNang_HK1_Toan12_Ma124.tex",
       "figures": [
         "figures/fig_f26295675c66.svg"
       ],
+      "solFigures": [],
       "stem": "Một dự án hạ tầng năng lượng cần lắp đặt một tuyến đường ống dẫn khí nối từ giàn khai thác ngoài khơi $C$ về nhà máy xử lí khí $B$ nằm sâu trong đất liền. Trên bản đồ mặt bằng phẳng như hình vẽ bên, đường bờ biển được xem là một đường thẳng; khoảng cách từ giàn khai thác $C$ đến bờ biển là $CH = 8\\text{ km}$, khoảng cách từ nhà máy $B$ đến bờ biển là $BK = 6\\text{ km}$ (với $H, K$ lần lượt là hình chiếu vuông góc của $C, B$ lên đường bờ biển, hai vị trí $C$ và $B$ nằm ở hai phía khác nhau của đường bờ biển) và khoảng cách $HK = 14\\text{ km}$.\\\\\n\t\tĐể thuận tiện thi công và kiểm soát áp suất, đơn vị thi công đặt một trạm đấu nối $M$ trên đoạn thẳng $HK$, sau đó lắp đặt đường ống ngầm dưới biển theo đoạn thẳng $CM$ với đơn giá $8\\text{ tỉ đồng/km}$ và đường ống trên đất liền theo đoạn thẳng $MB$ với đơn giá $6\\text{ tỉ đồng/km}$. Tổng chi phí lắp đặt tuyến đường ống nhỏ nhất bằng bao nhiêu tỉ đồng?",
       "options": [],
       "answer": "140",
@@ -9207,9 +9790,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [
         "figures/fig_5e66527506ed.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số bậc ba $y=f(x)$ có đồ thị là đường cong trong hình bên. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?",
       "options": [
         {
@@ -9248,9 +9833,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [
         "figures/fig_2b137a0af216.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có bảng biến thiên như hình bên. Hàm số đã cho đạt cực đại tại điểm",
       "options": [
         {
@@ -9289,9 +9876,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [
         "figures/fig_1f3ea6177008.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có đồ thị như hình bên. Giá trị nhỏ nhất của hàm số trên đoạn $[-3;1]$ bằng",
       "options": [
         {
@@ -9330,7 +9919,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tiệm cận đứng của đồ thị hàm số $y = \\dfrac{x-5}{2x+4}$ là đường thẳng",
       "options": [
         {
@@ -9369,9 +9960,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [
         "figures/fig_c48b3ff101b1.svg"
       ],
+      "solFigures": [],
       "stem": "Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?",
       "options": [
         {
@@ -9410,7 +10003,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình lăng trụ $ABC.A'B'C'$. Vectơ $\\overrightarrow{AB} + \\overrightarrow{B'C'}$ bằng vectơ nào dưới đây?",
       "options": [
         {
@@ -9449,7 +10044,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai điểm $A(1;2;-3)$ và $B(3;-1;0)$. Tọa độ của vectơ $\\overrightarrow{AB}$ là",
       "options": [
         {
@@ -9488,7 +10085,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Số tiền (đơn vị: nghìn đồng) mà $50$ học sinh chi cho bữa sáng trong một tuần được thống kê như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[0;50)$ & $[50;100)$ & $[100;150)$ & $[150;200)$ & $[200;250)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $3$ & $9$ & $18$ & $12$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhoảng biến thiên của mẫu số liệu ghép nhóm trên là",
       "options": [
         {
@@ -9527,7 +10126,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Số tiền (đơn vị: nghìn đồng) mà $50$ học sinh chi cho bữa sáng trong một tuần được thống kê như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[0;50)$ & $[50;100)$ & $[100;150)$ & $[150;200)$ & $[200;250)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $3$ & $9$ & $18$ & $12$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTứ phân vị thứ nhất của mẫu số liệu trên thuộc nhóm nào?",
       "options": [
         {
@@ -9566,7 +10167,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một mẫu số liệu ghép nhóm có cỡ mẫu $n$, số trung bình $\\bar{x} = 10$ và $\\dfrac{1}{n}\\sum\\limits_{i=1}^{k} n_i x_i^2 = 109$. Phương sai của mẫu số liệu đó bằng",
       "options": [
         {
@@ -9605,7 +10208,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Gọi $y_{\\text{CĐ}}$, $y_{\\text{CT}}$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số $y = x^3 - 3x^2 - 9x + 5$. Giá trị của $y_{\\text{CĐ}} - y_{\\text{CT}}$ bằng",
       "options": [
         {
@@ -9644,7 +10249,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho ba điểm $A(1;1;1)$, $B(2;1;1)$ và $C(1;2;2)$. Số đo của góc $\\widehat{BAC}$ bằng",
       "options": [
         {
@@ -9683,7 +10290,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = -x^3 + 3x^2 + 9x - 2$.",
       "options": [
         {
@@ -9722,7 +10331,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một xe robot đồ chơi chuyển động trên một đường ray thẳng với phương trình $s(t) = t^3 - 9t^2 + 24t$, trong đó $s$ (mét) là tọa độ của xe trên đường ray và $t$ (giây) là thời gian, $t \\ge 0$.",
       "options": [
         {
@@ -9761,7 +10372,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong một nhà kho, chọn hệ trục $Oxyz$ (đơn vị: mét) có mặt sàn là mặt phẳng $(Oxy)$. Một camera an ninh được lắp tại điểm $C(0;0;5)$ để quan sát hai điểm $P(6;8;0)$ và $Q(8;0;0)$ trên sàn.",
       "options": [
         {
@@ -9800,7 +10413,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Nhiệt độ trung bình (đơn vị: $^\\circ\\text{C}$) của $40$ ngày tại một trạm khí tượng được thống kê như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhiệt độ ($^\\circ\\text{C}$) & $[14;16)$ & $[16;18)$ & $[18;20)$ & $[20;22)$ \\\\\n\t\t\t\\hline\n\t\t\tSố ngày & $4$ & $16$ & $12$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [
         {
@@ -9839,7 +10454,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tìm giá trị của tham số $m$ ($m \\neq 1$) để giá trị nhỏ nhất của hàm số $y = \\dfrac{x+m}{x+1}$ trên đoạn $[1;2]$ bằng $3$.",
       "options": [],
       "answer": "7",
@@ -9857,7 +10474,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một nghệ nhân cắt một sợi dây đồng dài $60\\text{ cm}$ thành hai đoạn: đoạn thứ nhất uốn thành một hình vuông, đoạn thứ hai uốn thành một đường tròn để làm đồ trang trí. Để tổng diện tích của hình vuông và hình tròn nhỏ nhất thì đoạn uốn thành hình vuông dài bao nhiêu centimét (làm tròn đến hàng phần mười)?",
       "options": [],
       "answer": "33,6",
@@ -9875,7 +10494,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Từ một tấm tôn rộng $30\\text{ cm}$, người ta gấp hai mép (mỗi mép rộng $10\\text{ cm}$) lên tạo thành một máng thoát nước có tiết diện là hình thang cân với đáy nhỏ $10\\text{ cm}$, hai cạnh bên $10\\text{ cm}$ hợp với mặt phẳng nằm ngang của đáy một góc $\\theta$ ($0 < \\theta < 90^\\circ$). Diện tích tiết diện lớn nhất của máng là bao nhiêu centimét vuông (làm tròn đến hàng đơn vị)?",
       "options": [],
       "answer": "130",
@@ -9893,7 +10514,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai điểm $A(2;3;1)$ và $B(-1;2;0)$. Điểm $C(a;b;0)$ thuộc mặt phẳng $(Oxy)$ sao cho trọng tâm của tam giác $ABC$ thuộc trục $Oz$. Tính $a\\cdot b$.",
       "options": [],
       "answer": "5",
@@ -9911,7 +10534,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong một phòng thí nghiệm quang học, chọn hệ trục $Oxyz$ (đơn vị: dm) có mặt bàn là mặt phẳng $(Oxy)$. Một nguồn sáng đặt tại $A(0;0;6)$; một tấm gương phẳng nằm trên mặt bàn. Tia sáng từ $A$ phản xạ trên gương tại điểm $M$ rồi đi đến cảm biến đặt tại $B(8;6;2)$. Tính độ dài đoạn $OM$ (dm).",
       "options": [],
       "answer": "7,5",
@@ -9929,7 +10554,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Số cuốn sách mỗi học sinh đọc trong một năm của $40$ học sinh được ghép nhóm như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố cuốn sách & $[1;3)$ & $[3;5)$ & $[5;7)$ & $[7;9)$ & $[9;11)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $6$ & $10$ & $14$ & $6$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính phương sai của mẫu số liệu ghép nhóm trên.",
       "options": [],
       "answer": "5,44",
@@ -9947,9 +10574,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [
         "figures/fig_3d6216ad9499.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có đồ thị là đường cong trong hình bên. Hàm số đã cho đồng biến trên khoảng nào dưới đây?",
       "options": [
         {
@@ -9988,9 +10617,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [
         "figures/fig_e8f556e8d010.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có đồ thị như hình bên. Giá trị cực tiểu của hàm số đã cho bằng",
       "options": [
         {
@@ -10029,9 +10660,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [
         "figures/fig_d6490147c9e3.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ liên tục trên đoạn $[-1;3]$ và có bảng biến thiên như bên. Giá trị lớn nhất của hàm số trên đoạn $[-1;3]$ bằng",
       "options": [
         {
@@ -10070,7 +10703,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tiệm cận ngang của đồ thị hàm số $y = \\dfrac{4x+1}{2x-6}$ là đường thẳng",
       "options": [
         {
@@ -10109,9 +10744,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [
         "figures/fig_40c4b8bf16bb.svg"
       ],
+      "solFigures": [],
       "stem": "Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?",
       "options": [
         {
@@ -10150,7 +10787,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình hộp $ABCD.A'B'C'D'$. Vectơ $\\overrightarrow{AB} - \\overrightarrow{AD}$ bằng vectơ nào dưới đây?",
       "options": [
         {
@@ -10189,7 +10828,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho điểm $A(2;-1;3)$ và vectơ $\\overrightarrow{AB} = (1;2;-4)$. Tọa độ của điểm $B$ là",
       "options": [
         {
@@ -10228,7 +10869,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian ngủ mỗi đêm (đơn vị: giờ) của $40$ học sinh lớp 12D được khảo sát như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (giờ) & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10)$ & $[10;11)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $8$ & $16$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
       "options": [
         {
@@ -10267,7 +10910,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian ngủ mỗi đêm (đơn vị: giờ) của $40$ học sinh lớp 12D được khảo sát như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (giờ) & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10)$ & $[10;11)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $8$ & $16$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tNhóm chứa tứ phân vị thứ nhất của mẫu số liệu trên là",
       "options": [
         {
@@ -10306,7 +10951,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khẳng định nào sau đây đúng về độ lệch chuẩn của một mẫu số liệu ghép nhóm?",
       "options": [
         {
@@ -10345,7 +10992,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Điểm cực đại của đồ thị hàm số $y = -x^3 + 6x^2 - 9x + 4$ là",
       "options": [
         {
@@ -10384,7 +11033,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho ba điểm $A(1;0;1)$, $B(2;1;3)$ và $C(0;2;1)$. Côsin của góc giữa hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ bằng",
       "options": [
         {
@@ -10423,7 +11074,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $f(x) = x^4 - 8x^2 + 2$.",
       "options": [
         {
@@ -10462,7 +11115,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một tàu chở hàng chạy ngược dòng trên đoạn sông dài $100\\text{ km}$ với vận tốc (so với bờ) không đổi là $v$ (km/h), $v > 0$. Chi phí nhiên liệu mỗi giờ là $0{,}6v^2$ (nghìn đồng), các chi phí khác là $540$ nghìn đồng mỗi giờ. Gọi $C(v)$ (nghìn đồng) là tổng chi phí cho cả quãng đường.",
       "options": [
         {
@@ -10501,7 +11156,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một cột ăng-ten thẳng đứng cao $12\\text{ m}$ được giữ bởi các dây néo căng thẳng. Chọn hệ trục $Oxyz$ (đơn vị: mét) có gốc $O$ là chân cột, mặt đất là mặt phẳng $(Oxy)$, đỉnh cột là $T(0;0;12)$. Hai dây néo nối $T$ với các điểm neo $A(9;0;0)$ và $B(0;-16;0)$ trên mặt đất.",
       "options": [
         {
@@ -10540,7 +11197,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Năng suất lúa (đơn vị: tạ/ha) của $40$ thửa ruộng được thống kê như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNăng suất (tạ/ha) & $[30;35)$ & $[35;40)$ & $[40;45)$ & $[45;50)$ & $[50;55)$ \\\\\n\t\t\t\\hline\n\t\t\tSố thửa ruộng & $4$ & $12$ & $14$ & $6$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [
         {
@@ -10579,7 +11238,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tìm giá trị lớn nhất của hàm số $y = x + \\sqrt{4 - x^2}$ (làm tròn đến hàng phần trăm).",
       "options": [],
       "answer": "2,83",
@@ -10597,7 +11258,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Bác Năm có một mảnh đất hình tam giác vuông với hai cạnh góc vuông dài $30\\text{ m}$ và $40\\text{ m}$. Bác muốn xây một ngôi nhà có nền hình chữ nhật, hai cạnh của nền nằm trên hai cạnh góc vuông và một đỉnh của nền nằm trên cạnh huyền của mảnh đất. Diện tích lớn nhất của nền nhà là bao nhiêu mét vuông?",
       "options": [],
       "answer": "300",
@@ -10615,7 +11278,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một chiếc phễu có dạng hình nón với chiều cao $12\\text{ cm}$ và bán kính đáy $6\\text{ cm}$. Người ta đặt vào trong phễu một khối trụ có trục trùng với trục của phễu, một đáy của khối trụ nằm trên mặt đáy của hình nón và đường tròn đáy kia nằm trên mặt xung quanh của hình nón. Thể tích lớn nhất của khối trụ là bao nhiêu centimét khối (làm tròn đến hàng đơn vị)?",
       "options": [],
       "answer": "201",
@@ -10633,7 +11298,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai điểm $A(1;2;3)$ và $B(-1;0;4)$. Điểm $C(0;0;c)$ thuộc trục $Oz$ sao cho tam giác $ABC$ vuông tại $A$. Tìm $c$.",
       "options": [],
       "answer": "-3",
@@ -10651,7 +11318,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai điểm $A(1;2;3)$ và $B(2;1;-1)$. Điểm $M$ thay đổi trên mặt phẳng $(Oxy)$. Tìm giá trị lớn nhất của biểu thức $T = MA^2 - 2MB^2$.",
       "options": [],
       "answer": "11",
@@ -10669,7 +11338,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 02",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma02.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thời gian sử dụng điện thoại sau $22$ giờ mỗi tối (đơn vị: phút) của $40$ học sinh được ghi lại như sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $10$ & $14$ & $12$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính khoảng tứ phân vị của mẫu số liệu.",
       "options": [],
       "answer": "45",
@@ -10687,9 +11358,11 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [
         "figures/fig_dd6012ffbb02.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có bảng biến thiên như hình vẽ bên. Hàm số đã cho đồng biến trên khoảng nào dưới đây?",
       "options": [
         {
@@ -10728,9 +11401,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [
         "figures/fig_401f90c022a4.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ có đồ thị như hình vẽ bên. Điểm cực tiểu của hàm số đã cho là",
       "options": [
         {
@@ -10769,9 +11444,11 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [
         "figures/fig_10125be82469.svg"
       ],
+      "solFigures": [],
       "stem": "Cho hàm số $y=f(x)$ liên tục trên đoạn $[-1;5]$ và có bảng biến thiên như hình vẽ bên. Giá trị nhỏ nhất của hàm số đã cho trên đoạn $[-1;5]$ bằng",
       "options": [
         {
@@ -10810,7 +11487,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Đồ thị hàm số $y = \\dfrac{3x-1}{x-2}$ có đường tiệm cận đứng và đường tiệm cận ngang lần lượt là",
       "options": [
         {
@@ -10849,9 +11528,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [
         "figures/fig_e2ec31d65c60.svg"
       ],
+      "solFigures": [],
       "stem": "Đường cong trong hình vẽ bên là đồ thị của hàm số nào trong bốn hàm số sau đây?",
       "options": [
         {
@@ -10890,7 +11571,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình lập phương $ABCD.A'B'C'D'$. Đẳng thức vectơ nào sau đây là đúng?",
       "options": [
         {
@@ -10929,7 +11612,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $P(4;-3;7)$ trên mặt phẳng $(Oyz)$ có tọa độ là",
       "options": [
         {
@@ -10968,7 +11653,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thống kê thời gian tự học môn Toán mỗi tuần (đơn vị: giờ) của $45$ học sinh lớp 12 được cho trong bảng sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (giờ) & $[2;4)$ & $[4;6)$ & $[6;8)$ & $[8;10)$ & $[10;12)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $11$ & $15$ & $9$ & $5$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tKhoảng biến thiên $R$ của mẫu số liệu ghép nhóm trên là",
       "options": [
         {
@@ -11007,7 +11694,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khảo sát chiều cao (đơn vị: cm) của $52$ cây giống tại một vườn ươm ở TP.HCM cho kết quả như bảng dưới đây:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (cm) & $[50;60)$ & $[60;70)$ & $[70;80)$ & $[80;90)$ & $[90;100)$ \\\\\n\t\t\t\\hline\n\t\t\tSố cây & $6$ & $12$ & $18$ & $10$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm trên thuộc nhóm nào?",
       "options": [
         {
@@ -11046,7 +11735,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khi so sánh hai mẫu số liệu ghép nhóm $A$ và $B$ có cùng số trung bình cộng, biết độ lệch chuẩn của mẫu $A$ là $s_A = 4{,}2$ và của mẫu $B$ là $s_B = 6{,}5$. Khẳng định nào sau đây là đúng?",
       "options": [
         {
@@ -11085,7 +11776,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = x^3 - 6x^2 + 9x + 1$. Gọi $y_{\\text{CĐ}}$ và $y_{\\text{CT}}$ lần lượt là giá trị cực đại và giá trị cực tiểu của hàm số đã cho. Giá trị của biểu thức $T = 3y_{\\text{CĐ}} - 2y_{\\text{CT}}$ bằng",
       "options": [
         {
@@ -11124,7 +11817,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{u} = (2;-1;2)$ và $\\vec{v} = (1;2;2)$. Giá trị của $\\cos(\\vec{u},\\vec{v})$ bằng",
       "options": [
         {
@@ -11163,7 +11858,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = \\dfrac{x^2 + x + 2}{x - 1}$ có đồ thị $(C)$.",
       "options": [
         {
@@ -11202,7 +11899,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Lượng nước dự trữ (đơn vị: $\\text{m}^3$) trong một hồ điều tiết thông minh trong khoảng thời gian $10$ giờ ($0 \\le t \\le 10$, $t$ tính bằng giờ kể từ $6\\text{h}00$) được mô hình hóa bởi hàm số $L(t) = -0{,}5t^3 + 6t^2 - 18t + 80$.",
       "options": [
         {
@@ -11241,7 +11940,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian chọn hệ trục tọa độ $Oxyz$ (đơn vị: mét, mặt phẳng $(Oxy)$ trùng với mặt đất), một ca-bin cáp treo xuất phát từ ga đi $A(20;10;10)$ chuyển động thẳng đều đến ga đến $B(50;50;130)$ trong thời gian $20$ giây.",
       "options": [
         {
@@ -11280,7 +11981,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thống kê thời gian hoàn thành bài tập về nhà mỗi ngày (đơn vị: phút) của $40$ học sinh lớp 12A thu được bảng ghép nhóm sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[10;20)$ & $[20;30)$ & $[30;40)$ & $[40;50)$ & $[50;60)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $8$ & $16$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [
         {
@@ -11319,7 +12022,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tìm giá trị của tham số $m$ để đường tiệm cận xiên của đồ thị hàm số $y = \\dfrac{mx^2 + 2x - 5}{x - 2}$ đi qua điểm $A(1;11)$.",
       "options": [],
       "answer": "3",
@@ -11337,7 +12042,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một xưởng sản xuất $x$ sản phẩm thủ công mỗi ngày ($1 \\le x \\le 20$). Tổng chi phí sản xuất $x$ sản phẩm được cho bởi hàm $C(x) = x^3 - 9x^2 + 30x + 40$ (đơn vị: nghìn đồng). Biết toàn bộ sản phẩm đều được bán hết với giá $78$ nghìn đồng/sản phẩm. Hỏi lợi nhuận lớn nhất mỗi ngày mà xưởng thu được là bao nhiêu nghìn đồng?",
       "options": [],
       "answer": "408",
@@ -11355,7 +12062,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một bồn chứa hình trụ được thiết kế đặt nội tiếp bên trong một vòm cầu có bán kính $R = 3\\sqrt{3}\\text{ m}$ sao cho hai đường tròn đáy của hình trụ nằm trên mặt cầu. Hỏi thể tích lớn nhất của bồn chứa hình trụ đó bằng bao nhiêu $\\text{m}^3$ (kết quả làm tròn đến hàng đơn vị)?",
       "options": [],
       "answer": "339",
@@ -11373,7 +12082,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho ba điểm $A(2;-1;3)$, $B(4;1;0)$ và $C(1;5;2)$. Biết điểm $D(a;b;c)$ là đỉnh thứ tư của hình bình hành $ABCD$. Tính $T = a + b + c$.",
       "options": [],
       "answer": "7",
@@ -11391,7 +12102,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian chọn hệ trục tọa độ $Oxyz$ (đơn vị: mét), mặt phẳng $(Oxy)$ trùng với mặt sàn nhà xưởng. Ba bộ phát tín hiệu đặt tại $A(1;2;5)$, $B(3;-2;3)$ và $C(3;6;3)$. Kỹ sư cần chọn điểm $M(a;b;0)$ trên mặt sàn sao cho độ dài vectơ $P = \\left|2\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC}\\right|$ đạt giá trị nhỏ nhất là $P_{\\min}$. Tính $T = a + b + P_{\\min}$.",
       "options": [],
       "answer": "20",
@@ -11409,7 +12122,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 03",
+      "sourceFile": "2026-2027_THPT-GiaDinh_HK1_Toan12_Ma03.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thống kê thời gian di chuyển đến trường (đơn vị: phút) của $40$ học sinh lớp 12 được cho trong bảng ghép nhóm sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[20;30)$ & $[30;40)$ & $[40;50)$ & $[50;60)$ & $[60;70)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $8$ & $14$ & $10$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu ghép nhóm trên.",
       "options": [],
       "answer": "16,5",
@@ -11427,7 +12142,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = x^3 - 3x + 2$. Hàm số đồng biến trên khoảng nào dưới đây?",
       "options": [
         {
@@ -11466,7 +12183,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giá trị cực tiểu của hàm số $y = \\dfrac{x^2 - x + 1}{x - 1}$ bằng",
       "options": [
         {
@@ -11505,7 +12224,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Giá trị lớn nhất của hàm số $f(x) = x^4 - 2x^2 + 3$ trên đoạn $[0;2]$ bằng",
       "options": [
         {
@@ -11544,7 +12265,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tiệm cận đứng của đồ thị hàm số $y = \\dfrac{2x-1}{x+1}$ là đường thẳng",
       "options": [
         {
@@ -11583,9 +12306,11 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [
         "figures/fig_aedd283870c4.svg"
       ],
+      "solFigures": [],
       "stem": "Đường cong trong hình vẽ sau là đồ thị của hàm số nào dưới đây?",
       "options": [
         {
@@ -11624,7 +12349,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hình hộp $ABCD.A'B'C'D'$. Tổng $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'}$ bằng vectơ nào sau đây?",
       "options": [
         {
@@ -11663,7 +12390,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho vectơ $\\vec{a} = 2\\vec{i} - 3\\vec{j} + \\vec{k}$. Tọa độ của vectơ $\\vec{a}$ là",
       "options": [
         {
@@ -11702,7 +12431,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (1;2;-1)$ và $\\vec{b} = (2;0;3)$. Tọa độ của vectơ $\\vec{u} = \\vec{a} + 2\\vec{b}$ là",
       "options": [
         {
@@ -11741,7 +12472,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (1;0;2)$ và $\\vec{b} = (0;1;-1)$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng",
       "options": [
         {
@@ -11780,7 +12513,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khoảng biến thiên $R$ của mẫu số liệu ghép nhóm là hiệu số giữa",
       "options": [
         {
@@ -11819,7 +12554,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho mẫu số liệu ghép nhóm về thời gian tự học (giờ/tuần) của $40$ học sinh có phương sai $s^2 = 4{,}84$. Độ lệch chuẩn $s$ của mẫu số liệu bằng",
       "options": [
         {
@@ -11858,7 +12595,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Khi so sánh mức độ rủi ro của hai danh mục đầu tư $A$ và $B$ có cùng lợi nhuận trung bình, danh mục nào có độ lệch chuẩn nhỏ hơn thì",
       "options": [
         {
@@ -11897,7 +12636,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = \\dfrac{x^2 + 2x - 2}{x - 1}$.",
       "options": [
         {
@@ -11936,7 +12677,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian $Oxyz$, cho các điểm $A(1;0;0)$, $B(0;2;0)$, $C(0;0;3)$ và $D(1;2;3)$.",
       "options": [
         {
@@ -11975,7 +12718,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Thống kê điểm thi môn Toán của $50$ học sinh lớp 12A được ghi lại trong bảng số liệu ghép nhóm sau:\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐiểm số & $[5;6)$ & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10]$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $6$ & $14$ & $18$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [
         {
@@ -12014,7 +12759,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một người nông dân muốn rào một khu đất hình chữ nhật giáp một bờ sông thẳng để trồng rau. Bờ sông không cần rào. Người đó có sẵn $40\\text{ m}$ lưới thép để rào ba cạnh còn lại. Gọi $x$ (m) là độ dài mỗi cạnh vuông góc với bờ sông.",
       "options": [
         {
@@ -12053,7 +12800,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Tìm giá trị của tham số $m$ để hàm số $y = \\dfrac{1}{3}x^3 - mx^2 + (m^2 - 4)x + 1$ đạt cực tiểu tại $x = 3$.",
       "options": [],
       "answer": "1",
@@ -12071,7 +12820,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một vật chuyển động thẳng theo quy luật $s(t) = -t^3 + 9t^2 + 12t$, trong đó $t$ (giây) là thời gian và $s(t)$ (mét) là quãng đường vật đi được sau thời gian $t$. Trong $6$ giây đầu tiên ($0 \\le t \\le 6$), vận tốc lớn nhất của vật bằng bao nhiêu m/s?",
       "options": [],
       "answer": "39",
@@ -12089,7 +12840,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một công ty muốn sản xuất thùng hình hộp chữ nhật không nắp, đáy là hình vuông, thể tích bằng $108\\text{ dm}^3$. Tìm diện tích toàn phần nhỏ nhất của chiếc thùng (đơn vị $\\text{dm}^2$).",
       "options": [],
       "answer": "108",
@@ -12107,7 +12860,9 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong hệ tọa độ $Oxyz$ (đơn vị km), ra đa phát hiện một chiếc máy bay di chuyển với vận tốc và hướng không đổi từ điểm $A(800;500;7)$ đến điểm $B(940;550;9)$ trong $10$ phút. Nếu máy bay tiếp tục giữ nguyên vận tốc và hướng bay thì tọa độ của máy bay sau $5$ phút tiếp theo là $C(x;y;z)$. Tính $x + y\\cdot z$.",
       "options": [],
       "answer": "6760",
@@ -12125,7 +12880,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Trong không gian với hệ trục tọa độ $Oxyz$, cho tứ diện $ABCD$ có $A(1;3;-2)$, $B(-1;-1;0)$, $C(3;1;-1)$, $D(0;2;-2)$. Xét điểm $M$ thay đổi trên mặt phẳng $(Oxy)$. Khi $f = \\left|\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}\\right| + 3\\left|\\overrightarrow{MD}\\right|$ đạt giá trị nhỏ nhất thì điểm $M$ có tọa độ là $(a;b;c)$. Giá trị của biểu thức $T = a^2 + b^2 + c^2$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?",
       "options": [],
       "answer": "2,22",
@@ -12143,7 +12900,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "SA",
       "source": "Ôn tập HK1 Toán 12 2026-2027 - THPT Nguyễn Du BRVT - Đề 01",
+      "sourceFile": "2026-2027_THPT-NguyenDu_HK1_Toan12_De01.tex",
       "figures": [],
+      "solFigures": [],
       "stem": "Một nông trường đo chiều cao (đơn vị mét) của $100$ cây bạch đàn và thu được mẫu số liệu ghép nhóm như bảng sau. Tính độ lệch chuẩn của mẫu số liệu (làm tròn đến hàng phần mười).\n\t\n\t\t\\begin{tabular}{|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (m) & $[8;10)$ & $[10;12)$ & $[12;14)$ & $[14;16)$ & $[16;18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố cây & $10$ & $25$ & $35$ & $20$ & $10$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
       "options": [],
       "answer": "2,2",

@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-  <script src="./bank_data.js"></script>
+  <script src="./bank_data.js?v=1797835123"></script>
   <style>
     :root {
       --bg: #f4f7fb;
@@ -267,13 +267,20 @@
     /* Options */
     .mc-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 8px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
       margin: 10px 0;
+    }
+    .mc-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .mc-grid.cols-1 { grid-template-columns: 1fr; }
+    @media (max-width: 820px) {
+      .mc-grid, .mc-grid.cols-4 { grid-template-columns: 1fr; }
     }
     .opt-item {
       border: 1px solid var(--border);
       border-radius: 8px;
+      min-width: 0;
+      overflow-x: auto;
       padding: 8px 11px;
       font-size: 14.5px;
       cursor: pointer;
@@ -496,10 +503,13 @@
       </div>
       <div class="row">
         <button id="toggleAnsBtn" class="btn">Hiện tất cả Đáp án & Lời giải</button>
+        <a href="./thi.html" class="btn btn-primary" style="text-decoration:none">📝 Vào trang Thi Thử Học Sinh</a>
         <button id="matrixBtn" class="btn btn-primary">Bốc đề 22 câu chuẩn Ma trận</button>
         <button class="btn btn-teal" onclick="compileOverleaf(false)">🚀 PDF LaTeX (Đề thi)</button>
         <button class="btn btn-teal" onclick="compileOverleaf(true)">🚀 PDF LaTeX (Lời giải)</button>
         <button id="cartBtn" class="btn">📄 Tải .tex All-in-One (<span id="cartCount">0</span>)</button>
+        <button id="ghAuthBtn" class="btn" onclick="openGhAuthModal()">🔐 Sửa đề (Giáo viên)</button>
+        <button id="publishBtn" class="btn" style="display:none;background:#fef3c7;border-color:#f59e0b;color:#92400e;font-weight:600;" onclick="publishToGitHub()">☁️ Đẩy chỉnh sửa lên Web</button>
         <button id="resetViewBtn" class="btn" style="display:none">Quay lại toàn kho</button>
       </div>
     </div>
@@ -521,8 +531,50 @@
     </div>
   </div>
 
+  <div class="modal-bg" id="ghAuthModal">
+    <div class="modal" style="max-width:560px;">
+      <div class="row" style="justify-content: space-between;">
+        <strong style="color: var(--primary); font-size: 16px;">🔐 Đăng nhập quyền Giáo viên (Sửa trực tiếp trên GitHub)</strong>
+        <button class="btn" onclick="closeGhAuthModal()">Đóng</button>
+      </div>
+      <div style="font-size:13.5px;color:var(--text);line-height:1.6;">
+        Chỉ tài khoản có quyền ghi vào repo <code>Canhdangranh/ngan-hang-de-toan-12</code> mới sửa được. Token chỉ lưu cục bộ trên trình duyệt máy bạn.
+        <ol style="margin:8px 0 10px 18px;padding:0;">
+          <li>Mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" style="color:var(--primary);font-weight:600;">GitHub → Fine-grained Token</a> (chỉ cần tạo 1 lần duy nhất).</li>
+          <li>Ở mục <strong>Repository access</strong> chọn <em>Only select repositories</em> → chọn <code>ngan-hang-de-toan-12</code>.</li>
+          <li>Ở mục <strong>Permissions → Repository permissions</strong> bật <strong>Contents: Read and write</strong> rồi bấm <em>Generate token</em> và dán vào ô dưới đây:</li>
+        </ol>
+      </div>
+      <input id="ghTokenInput" type="password" placeholder="Dán GitHub Token (github_pat_... hoặc ghp_...)" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;" />
+      <div id="ghAuthStatus" style="font-size:13px;min-height:18px;"></div>
+      <div class="row" style="justify-content: flex-end;">
+        <button id="ghLogoutBtn" class="btn" style="display:none;color:#dc2626;" onclick="logoutGhTeacher()">Đăng xuất</button>
+        <button class="btn" onclick="closeGhAuthModal()">Hủy</button>
+        <button id="ghVerifyBtn" class="btn btn-primary" onclick="verifyAndSaveGhToken()">🔓 Mở khóa quyền sửa</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-bg" id="editModal">
+    <div class="modal">
+      <div class="row" style="justify-content: space-between;">
+        <strong id="editModalTitle" style="color: var(--primary); font-size: 16px;">✏️ Sửa trực tiếp mã LaTeX câu hỏi</strong>
+        <button class="btn" onclick="closeEditModal()">Đóng</button>
+      </div>
+      <div style="font-size:12.5px;color:var(--muted);">
+        Chỉnh sửa trực tiếp đoạn <code>\begin{ex} ... \end{ex}</code> (kể cả mã <code>tikzpicture</code>). Bấm <strong>Lưu &amp; Đồng bộ</strong> để hệ thống tự ghi vào file <code>.tex</code> và vẽ lại hình SVG.
+      </div>
+      <textarea id="editTextarea" spellcheck="false" style="min-height:360px;"></textarea>
+      <div id="editStatus" style="font-size:13px;min-height:18px;"></div>
+      <div class="row" style="justify-content: flex-end;">
+        <button class="btn" onclick="closeEditModal()">Hủy</button>
+        <button id="saveEditBtn" class="btn btn-primary" onclick="saveEditedQuestion()">💾 Lưu &amp; Đồng bộ (Render TikZ)</button>
+      </div>
+    </div>
+  </div>
+
   <script>
-    const DATA = window.BANK_DATA || { total: 0, lessons: [], questions: [], matrix: {} };
+    let DATA = window.BANK_DATA || { total: 0, lessons: [], questions: [], matrix: {} };
     let state = {
       chapter: "",
       lesson: "",
@@ -536,44 +588,186 @@
       openLatexUids: new Set(),
     };
 
+    function extractBraceArgIdx(str, pos) {
+      let i = pos;
+      while (i < str.length && /\s/.test(str[i])) i++;
+      if (str[i] !== "{") return null;
+      let depth = 0, start = i + 1;
+      for (; i < str.length; i++) {
+        if (str[i] === "\\" && i + 1 < str.length) { i++; continue; }
+        if (str[i] === "{") depth++;
+        else if (str[i] === "}") {
+          depth--;
+          if (depth === 0) return { content: str.slice(start, i), next: i + 1 };
+        }
+      }
+      return null;
+    }
+
+    function convertTabularsIdx(input) {
+      let s = input;
+      const BEGIN = "\\begin{tabular}";
+      const END = "\\end{tabular}";
+      let guard = 0;
+      while (s.includes(BEGIN) && guard++ < 50) {
+        const endIdx = s.indexOf(END);
+        if (endIdx === -1) break;
+        const startIdx = s.lastIndexOf(BEGIN, endIdx);
+        if (startIdx === -1) break;
+
+        let pos = startIdx + BEGIN.length;
+        while (pos < endIdx && /\s/.test(s[pos])) pos++;
+        if (s[pos] === "[") {
+          const closeBr = s.indexOf("]", pos);
+          if (closeBr !== -1 && closeBr < endIdx) pos = closeBr + 1;
+        }
+        while (pos < endIdx && /\s/.test(s[pos])) pos++;
+        if (s[pos] === "{") {
+          let depth = 0;
+          while (pos < endIdx) {
+            if (s[pos] === "{") depth++;
+            else if (s[pos] === "}") {
+              depth--;
+              if (depth === 0) { pos++; break; }
+            }
+            pos++;
+          }
+        }
+
+        const body = s.slice(pos, endIdx);
+        const before = s.slice(0, startIdx);
+        const after = s.slice(endIdx + END.length);
+        const openBefore = (before.match(/\\begin\{tabular\}/g) || []).length;
+        const closeBefore = (before.match(/\\end\{tabular\}/g) || []).length;
+        const isNested = openBefore > closeBefore;
+
+        let replacement = "";
+        if (isNested) {
+          replacement = body.replace(/\\hline/g, "").trim().replace(/\\\\/g, "<br/>");
+        } else {
+          const rows = body.replace(/\\hline/g, "").trim().split(/\\\\/).map(r => r.trim()).filter(Boolean);
+          let html = '<table class="math-table">';
+          rows.forEach((r, idx) => {
+            const cells = r.split("&").map(c => c.trim());
+            const tag = idx === 0 ? "th" : "td";
+            html += "<tr>" + cells.map(c => `<${tag}>${c}</${tag}>`).join("") + "</tr>";
+          });
+          html += "</table>";
+          replacement = html;
+        }
+        s = before + replacement + after;
+      }
+      return s;
+    }
+
     function latexToHtml(raw) {
       if (!raw) return "";
-      let s = raw;
-      // Convert \hoac{...} and \heva{...} for KaTeX
-      s = s.replace(/\\hoac\{([\s\S]*?)\}/g, "\\left[\\begin{aligned}$1\\end{aligned}\\right.");
-      s = s.replace(/\\heva\{([\s\S]*?)\}/g, "\\left\\{\\begin{aligned}$1\\end{aligned}\\right.");
-      s = s.replace(/\\text\{([^}]*)\}/g, "\\text{$1}");
-
-      // Convert tabular to HTML table
-      s = s.replace(/\\begin\{tabular\}\{[^}]*\}([\s\S]*?)\\end\{tabular\}/g, (_, body) => {
-        const rows = body.replace(/\\hline/g, "").trim().split(/\\\\/).map(r => r.trim()).filter(Boolean);
-        let html = '<table class="math-table">';
-        rows.forEach((r, idx) => {
-          const cells = r.split("&").map(c => c.trim());
-          const tag = idx === 0 ? "th" : "td";
-          html += "<tr>" + cells.map(c => `<${tag}>${c}</${tag}>`).join("") + "</tr>";
-        });
-        html += "</table>";
-        return html;
+      let s = String(raw);
+      s = s.replace(/\\renewcommand\{\\arraystretch\}\{[^}]*\}/g, "");
+      s = s.replace(/\\setlength\{[^}]*\}\{[^}]*\}/g, "");
+      s = s.replace(/\\begin\{minipage\}(?:\[[^\]]*\])?\{[^}]*\}/g, "");
+      s = s.replace(/\\end\{minipage\}/g, "");
+      s = s.replace(/\\lq\\lq/g, "“").replace(/\\rq\\rq/g, "”").replace(/\\lq\b/g, "‘").replace(/\\rq\b/g, "’");
+      let imGuard = 0;
+      while (s.includes("\\immini") && imGuard++ < 20) {
+        const idx = s.indexOf("\\immini");
+        const a1 = extractBraceArgIdx(s, idx + 7);
+        if (!a1) break;
+        const a2 = extractBraceArgIdx(s, a1.next);
+        if (!a2) break;
+        s = s.slice(0, idx) + a1.content + "\n" + a2.content + s.slice(a2.next);
+      }
+      s = s.replace(/\\(centering|noindent|medskip|smallskip|bigskip|hfill|small|footnotesize|scriptsize|tiny|normalsize|large|Large|LARGE)\b/g, "");
+      s = s.replace(/\\vspace\*?\{[^}]*\}/g, "");
+      s = s.replace(/\\hspace\*?\{[^}]*\}/g, " ");
+      s = s.replace(/\\begin\{center\}([\s\S]*?)\\end\{center\}/g, '<div style="text-align:center;margin:6px 0;">$1</div>');
+      s = s.replace(/\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\}/g,
+        '<div class="fig-note">📐 Hình minh họa / bảng biến thiên (xem trong mã LaTeX hoặc bản PDF)</div>');
+      s = s.replace(/\[\[SOL_FIG:([^\]]+)\]\]/g, (_, src) =>
+        `<div class="q-figures"><img src="./${src}" alt="Hình lời giải" loading="lazy" /></div>`
+      );
+      s = s.replace(/\\begin\{(align\*?|gather\*?)\}([\s\S]*?)\\end\{\1\}/g, (_, env, body) => {
+        const inner = env.startsWith("gather") ? "gathered" : "aligned";
+        return `$$\\begin{${inner}}${body}\\end{${inner}}$$`;
       });
 
-      // Convert itemchoice & itemize
+      const mathBlocks = [];
+      const stash = (m) => {
+        const idx = mathBlocks.length;
+        mathBlocks.push(m);
+        return `@@MATHBLOCK_${idx}@@`;
+      };
+
+      const expandMacro = (str, macro, openTpl, closeTpl) => {
+        let out = str, g = 0;
+        while (out.includes(macro) && g++ < 50) {
+          const idx = out.indexOf(macro);
+          const arg = extractBraceArgIdx(out, idx + macro.length);
+          if (!arg) break;
+          out = out.slice(0, idx) + openTpl + arg.content + closeTpl + out.slice(arg.next);
+        }
+        return out;
+      };
+      s = expandMacro(s, "\\hoac", "\\left[\\begin{aligned}", "\\end{aligned}\\right.");
+      s = expandMacro(s, "\\heva", "\\left\\{\\begin{aligned}", "\\end{aligned}\\right.");
+
+      // Stash math blocks BEFORE text/table/newline transforms
+      s = s.replace(/\$\$[\s\S]*?\$\$/g, stash);
+      s = s.replace(/\\\[[\s\S]*?\\\]/g, stash);
+      s = s.replace(/\$(?!\$)([\s\S]+?)\$/g, stash);
+      s = s.replace(/\\begin\{(aligned|gathered|cases|pmatrix|bmatrix|vmatrix|matrix|array)\}[\s\S]*?\\end\{\1\}/g, (m) => stash(`$$${m}$$`));
+
+      // Text formatting macros outside math
+      s = s.replace(/\\textbf\{([^{}]*)\}/g, "<strong>$1</strong>");
+      s = s.replace(/\\textit\{([^{}]*)\}/g, "<em>$1</em>");
+      s = s.replace(/\\emph\{([^{}]*)\}/g, "<em>$1</em>");
+      s = s.replace(/\\underline\{([^{}]*)\}/g, "<u>$1</u>");
+      s = s.replace(/\\qquad\b/g, "&emsp;&emsp;");
+      s = s.replace(/\\quad\b/g, "&emsp;");
+      s = s.replace(/---/g, "—").replace(/--/g, "–");
+      s = s.replace(/``/g, "“").replace(/''/g, "”");
+
+      // Convert nested & outer tabular
+      s = convertTabularsIdx(s);
+
+      // Convert itemchoice, itemize, enumerate (including \item[a)] custom labels)
       s = s.replace(/\\begin\{itemchoice\}([\s\S]*?)\\end\{itemchoice\}/g, (_, body) => {
         const items = body.split(/\\itemch\b/).map(x => x.trim()).filter(Boolean);
         const lbls = ["a)", "b)", "c)", "d)"];
-        return '<div style="margin-top:6px">' + items.map((it, i) => `<div><strong>${lbls[i] || ""}</strong> ${it}</div>`).join("") + "</div>";
+        return '<div style="margin-top:6px;display:flex;flex-direction:column;gap:4px;">' +
+          items.map((it, i) => `<div><strong>${lbls[i] || ""}</strong> ${it}</div>`).join("") + "</div>";
       });
       s = s.replace(/\\begin\{itemize\}([\s\S]*?)\\end\{itemize\}/g, (_, body) => {
-        const items = body.split(/\\item\b/).map(x => x.trim()).filter(Boolean);
-        return '<ul style="margin:6px 0 6px 18px">' + items.map(it => `<li>${it}</li>`).join("") + "</ul>";
+        const items = body.split(/\\item(?=\s|\[)/).map(x => x.trim()).filter(Boolean);
+        return '<ul style="margin:6px 0 6px 20px">' + items.map(it => {
+          const m = it.match(/^\[([^\]]+)\]\s*([\s\S]*)$/);
+          return m ? `<li><strong>${m[1]}</strong> ${m[2]}</li>` : `<li>${it}</li>`;
+        }).join("") + "</ul>";
+      });
+      s = s.replace(/\\begin\{enumerate\}(?:\[[^\]]*\])?([\s\S]*?)\\end\{enumerate\}/g, (_, body) => {
+        const items = body.split(/\\item(?=\s|\[)/).map(x => x.trim()).filter(Boolean);
+        if (items.some(it => /^\[[^\]]+\]/.test(it))) {
+          return '<div style="margin:6px 0 6px 8px;display:flex;flex-direction:column;gap:4px;">' +
+            items.map(it => {
+              const m = it.match(/^\[([^\]]+)\]\s*([\s\S]*)$/);
+              return m ? `<div><strong>${m[1]}</strong> ${m[2]}</div>` : `<div>${it}</div>`;
+            }).join("") + "</div>";
+        }
+        return '<ol style="margin:6px 0 6px 20px">' + items.map(it => `<li>${it}</li>`).join("") + "</ol>";
       });
 
-      // Placeholder for TikZ
       s = s.replace(/\[HÌNH VẼ \/ BẢNG BIẾN THIÊN TRONG MÃ LATEX\]/g,
         '<div class="fig-note">📐 Có hình vẽ / bảng biến thiên TikZ (xem trong mã LaTeX hoặc bản PDF)</div>');
 
-      // Line breaks outside display math
+      // Line breaks outside stashed math blocks
       s = s.replace(/\\\\/g, "<br/>");
+      s = s.replace(/\\par\b/g, "<br/>");
+
+      // Restore math blocks (loop for nested stashes)
+      let restoreGuard = 0;
+      while (/@@MATHBLOCK_\d+@@/.test(s) && restoreGuard++ < 10) {
+        s = s.replace(/@@MATHBLOCK_(\d+)@@/g, (_, idx) => mathBlocks[Number(idx)]);
+      }
       return s;
     }
 
@@ -667,10 +861,14 @@
 
         let bodyHtml = "";
         if (q.qtype === "MC") {
-          bodyHtml = '<div class="mc-grid">' + q.options.map(op => `
+          const maxLen = Math.max(...q.options.map(o => (o.text || "").length));
+          const hasComplex = q.options.some(o => /\\frac|\\dfrac|\\left|\\begin|SOL_FIG/.test(o.text || ""));
+          const hasHuge = q.options.some(o => (o.text || "").length > 110 || /\\begin\{aligned\}|\\begin\{cases\}/.test(o.text || ""));
+          const gridCls = hasHuge ? "mc-grid cols-1" : (!hasComplex && maxLen <= 16 ? "mc-grid cols-4" : "mc-grid");
+          bodyHtml = `<div class="${gridCls}">` + q.options.map(op => `
             <div class="opt-item ${showSol && op.isTrue ? "correct" : ""}" onclick="checkMC(this, ${op.isTrue})">
               <span class="opt-label">${op.label}.</span>
-              <span>${latexToHtml(op.text)}</span>
+              <div style="min-width:0;flex:1;">${latexToHtml(op.text)}</div>
             </div>
           `).join("") + "</div>";
         } else if (q.qtype === "TF") {
@@ -711,6 +909,7 @@
               <div class="q-actions">
                 <button onclick="toggleSol('${q.uid}')">${showSol ? "Ẩn lời giải" : "Xem lời giải"}</button>
                 <button onclick="toggleLatex('${q.uid}')">${showTex ? "Ẩn LaTeX" : "LaTeX"}</button>
+                ${TEACHER_MODE ? `<button onclick="openEditModal('${q.uid}')" style="background:#fef3c7;border-color:#f59e0b;color:#92400e;font-weight:600;">✏️ Sửa</button>` : ""}
                 <button onclick="toggleSelect('${q.uid}')" style="${isSel ? "background:var(--teal);color:#fff;border-color:var(--teal)" : ""}">${isSel ? "✓ Đã chọn" : "+ Chọn"}</button>
               </div>
             </div>
@@ -876,10 +1075,242 @@ ${body}
       return DATA.questions.filter(q => state.selectedUids.has(q.uid));
     }
 
+    const GH_REPO = "Canhdangranh/ngan-hang-de-toan-12";
+    const GH_TOKEN_KEY = "toan12_gh_pat";
     let HAS_LOCAL_LATEX = false;
+    let TEACHER_MODE = false;
+    let GH_TOKEN = "";
+    let editingQuestion = null;
+
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = "";
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin);
+    }
+    function base64ToUtf8(b64) {
+      const bin = atob(b64.replace(/\s/g, ""));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder("utf-8").decode(bytes);
+    }
+
+    function updateTeacherUi() {
+      const authBtn = document.getElementById("ghAuthBtn");
+      const pubBtn = document.getElementById("publishBtn");
+      if (HAS_LOCAL_LATEX) {
+        if (authBtn) authBtn.style.display = "none";
+        if (pubBtn) pubBtn.style.display = "inline-flex";
+      } else if (authBtn) {
+        if (TEACHER_MODE) {
+          authBtn.textContent = "🔓 Giáo viên (Đang mở quyền sửa)";
+          authBtn.style.background = "#dcfce7";
+          authBtn.style.borderColor = "#16a34a";
+          authBtn.style.color = "#15803d";
+          authBtn.style.fontWeight = "600";
+        } else {
+          authBtn.textContent = "🔐 Sửa đề (Giáo viên)";
+          authBtn.style.background = "";
+          authBtn.style.borderColor = "";
+          authBtn.style.color = "";
+          authBtn.style.fontWeight = "";
+        }
+      }
+      renderQuestions();
+    }
+
+    try {
+      const savedPat = localStorage.getItem(GH_TOKEN_KEY);
+      if (savedPat) {
+        GH_TOKEN = savedPat;
+        TEACHER_MODE = true;
+      }
+    } catch {}
+
     fetch("/api/health").then(r => r.ok ? r.json() : null).then(d => {
       if (d && d.localLatex) HAS_LOCAL_LATEX = true;
+      if (d && d.teacherMode) {
+        TEACHER_MODE = true;
+        updateTeacherUi();
+      }
     }).catch(() => {});
+
+    function openGhAuthModal() {
+      document.getElementById("ghTokenInput").value = GH_TOKEN || "";
+      document.getElementById("ghAuthStatus").innerHTML = TEACHER_MODE
+        ? '<span style="color:var(--green);font-weight:600;">✓ Đang mở quyền Giáo viên trên trình duyệt này.</span>'
+        : "";
+      document.getElementById("ghLogoutBtn").style.display = TEACHER_MODE ? "inline-flex" : "none";
+      document.getElementById("ghAuthModal").classList.add("open");
+    }
+    function closeGhAuthModal() {
+      document.getElementById("ghAuthModal").classList.remove("open");
+    }
+    function logoutGhTeacher() {
+      GH_TOKEN = "";
+      TEACHER_MODE = HAS_LOCAL_LATEX;
+      try { localStorage.removeItem(GH_TOKEN_KEY); } catch {}
+      closeGhAuthModal();
+      updateTeacherUi();
+    }
+    async function verifyAndSaveGhToken() {
+      const tok = document.getElementById("ghTokenInput").value.trim();
+      const st = document.getElementById("ghAuthStatus");
+      const btn = document.getElementById("ghVerifyBtn");
+      if (!tok) {
+        st.innerHTML = '<span style="color:#dc2626;">Vui lòng dán GitHub Token trước.</span>';
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "⏳ Đang kiểm tra quyền...";
+      try {
+        const resp = await fetch(`https://api.github.com/repos/${GH_REPO}`, {
+          headers: { Authorization: `Bearer ${tok}`, Accept: "application/vnd.github+json" }
+        });
+        if (!resp.ok) throw new Error("Token không hợp lệ hoặc không có quyền truy cập repo.");
+        const info = await resp.json();
+        if (!info.permissions || !info.permissions.push) {
+          throw new Error("Token này chỉ có quyền đọc, chưa bật quyền ghi (Contents: Read and write).");
+        }
+        GH_TOKEN = tok;
+        TEACHER_MODE = true;
+        try { localStorage.setItem(GH_TOKEN_KEY, tok); } catch {}
+        st.innerHTML = '<span style="color:var(--green);font-weight:600;">✓ Xác thực thành công! Đã mở nút ✏️ Sửa trên mọi câu hỏi.</span>';
+        updateTeacherUi();
+        setTimeout(() => closeGhAuthModal(), 700);
+      } catch (err) {
+        st.innerHTML = `<span style="color:#dc2626;font-weight:600;">❌ ${err.message}</span>`;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "🔓 Mở khóa quyền sửa";
+      }
+    }
+
+    function openEditModal(uid) {
+      const q = DATA.questions.find(x => x.uid === uid);
+      if (!q) return;
+      editingQuestion = q;
+      document.getElementById("editModalTitle").textContent = `✏️ Sửa câu hỏi ${q.id6} (${q.source})`;
+      document.getElementById("editTextarea").value = q.rawLatex || "";
+      document.getElementById("editStatus").innerHTML = "";
+      document.getElementById("saveEditBtn").textContent = HAS_LOCAL_LATEX
+        ? "💾 Lưu & Đồng bộ (Render TikZ)"
+        : "💾 Lưu trực tiếp lên GitHub";
+      document.getElementById("editModal").classList.add("open");
+    }
+    function closeEditModal() {
+      document.getElementById("editModal").classList.remove("open");
+      editingQuestion = null;
+    }
+
+    function reloadBankData() {
+      return new Promise((resolve, reject) => {
+        const sc = document.createElement("script");
+        sc.src = `./bank_data.js?t=${Date.now()}`;
+        sc.onload = () => {
+          DATA = window.BANK_DATA || DATA;
+          sc.remove();
+          resolve();
+        };
+        sc.onerror = () => { sc.remove(); reject(new Error("Không tải lại được bank_data.js")); };
+        document.head.appendChild(sc);
+      });
+    }
+
+    async function saveEditedQuestion() {
+      if (!editingQuestion) return;
+      const newLatex = document.getElementById("editTextarea").value.trim();
+      const statusEl = document.getElementById("editStatus");
+      const btn = document.getElementById("saveEditBtn");
+      if (!newLatex.startsWith("\\begin{ex}") || !newLatex.endsWith("\\end{ex}")) {
+        statusEl.innerHTML = '<span style="color:#dc2626;font-weight:600;">❌ Mã LaTeX phải bắt đầu bằng \\begin{ex} và kết thúc bằng \\end{ex}.</span>';
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "⏳ Đang lưu...";
+      try {
+        if (HAS_LOCAL_LATEX) {
+          statusEl.innerHTML = '<span style="color:var(--primary)">Đang cập nhật file .tex cục bộ và vẽ lại hình TikZ...</span>';
+          const resp = await fetch("/api/edit-question", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              uid: editingQuestion.uid,
+              oldLatex: editingQuestion.rawLatex,
+              newLatex
+            })
+          });
+          const res = await resp.json();
+          if (!resp.ok || !res.ok) throw new Error(res.error || "Lưu thất bại");
+          await reloadBankData();
+          renderSidebar();
+          renderQuestions();
+          statusEl.innerHTML = `<span style="color:var(--green);font-weight:600;">✓ Đã lưu vào ${res.file} & cập nhật giao diện!</span>`;
+          setTimeout(() => closeEditModal(), 700);
+        } else if (GH_TOKEN) {
+          const srcFile = editingQuestion.sourceFile;
+          if (!srcFile) throw new Error("Thiếu thông tin file nguồn (sourceFile). Hãy tải lại trang (Cmd+Shift+R).");
+          statusEl.innerHTML = `<span style="color:var(--primary)">Đang đọc file ${srcFile} từ GitHub...</span>`;
+          const apiUrl = `https://api.github.com/repos/${GH_REPO}/contents/raw_exams/tex/${encodeURIComponent(srcFile)}`;
+          const getResp = await fetch(apiUrl, {
+            headers: { Authorization: `Bearer ${GH_TOKEN}`, Accept: "application/vnd.github+json" }
+          });
+          if (!getResp.ok) throw new Error("Không đọc được file trên GitHub (kiểm tra lại Token).");
+          const fileData = await getResp.json();
+          const currentText = base64ToUtf8(fileData.content);
+          const oldBlock = (editingQuestion.rawLatex || "").trim();
+          if (!oldBlock || !currentText.includes(oldBlock)) {
+            throw new Error("Không khớp đoạn câu hỏi cũ trong file (có thể câu này vừa được sửa trước đó — hãy đợi 1 phút rồi tải lại trang).");
+          }
+          const updatedText = currentText.replace(oldBlock, newLatex);
+          statusEl.innerHTML = `<span style="color:var(--primary)">Đang ghi bản sửa lên GitHub...</span>`;
+          const putResp = await fetch(apiUrl, {
+            method: "PUT",
+            headers: {
+              Authorization: `Bearer ${GH_TOKEN}`,
+              Accept: "application/vnd.github+json",
+              "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+              message: `edit: update question ${editingQuestion.id6} via web editor`,
+              content: utf8ToBase64(updatedText),
+              sha: fileData.sha
+            })
+          });
+          if (!putResp.ok) {
+            const errObj = await putResp.json().catch(() => ({}));
+            throw new Error(errObj.message || "Lỗi khi ghi lên GitHub.");
+          }
+          editingQuestion.rawLatex = newLatex;
+          statusEl.innerHTML = `<span style="color:var(--green);font-weight:600;">✓ Đã lưu trực tiếp lên GitHub (${srcFile})! GitHub Actions đang tự động đồng bộ & vẽ lại hình TikZ (~1–2 phút sau tải lại trang là thấy ngay).</span>`;
+        } else {
+          throw new Error("Bạn chưa đăng nhập quyền Giáo viên.");
+        }
+      } catch (err) {
+        statusEl.innerHTML = `<span style="color:#dc2626;font-weight:600;">❌ ${err.message}</span>`;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = HAS_LOCAL_LATEX ? "💾 Lưu & Đồng bộ (Render TikZ)" : "💾 Lưu trực tiếp lên GitHub";
+      }
+    }
+
+    async function publishToGitHub() {
+      const btn = document.getElementById("publishBtn");
+      if (!confirm("Đẩy toàn bộ câu hỏi & hình vẽ vừa chỉnh sửa lên GitHub Pages cho học sinh?")) return;
+      btn.disabled = true;
+      btn.textContent = "⏳ Đang đẩy lên Web...";
+      try {
+        const resp = await fetch("/api/publish", { method: "POST" });
+        const res = await resp.json();
+        if (!resp.ok || !res.ok) throw new Error(res.error || "Đẩy thất bại");
+        alert("✓ " + res.message);
+      } catch (err) {
+        alert("❌ " + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "☁️ Đẩy chỉnh sửa lên Web";
+      }
+    }
 
     async function compileOverleaf(withSolutions) {
       const picked = getTargetQuestionsForExport();
@@ -972,7 +1403,7 @@ ${body}
 
     window.addEventListener("DOMContentLoaded", () => {
       renderSidebar();
-      renderQuestions();
+      updateTeacherUi();
     });
   </script>
 </body>

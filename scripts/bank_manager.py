@@ -19,8 +19,10 @@ import hashlib
 import json
 import random
 import re
+import shutil
 import subprocess
 import tempfile
+import time
 from collections import defaultdict
 from pathlib import Path
 
@@ -28,6 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW_TEX_DIR = ROOT / "raw_exams" / "tex"
 BANK_DIR = ROOT / "bank"
 WEB_DIR = ROOT / "web"
+DOCS_DIR = ROOT / "docs"
 FIGURES_DIR = WEB_DIR / "figures"
 MATRIX_FILE = ROOT / "matrix_KNTT_HK1.json"
 
@@ -178,6 +181,20 @@ def parse_question_for_web(q: dict) -> dict:
             figures.append(svg_rel)
     body = TIKZ_PATTERN.sub("", body)
 
+    # Cũng render TikZ trong lời giải nếu là hình vẽ (không phải tkz-tab vì web tự render tkz-tab)
+    sol_figures = []
+    if solution:
+        def _replace_sol_tikz(m):
+            code = m.group(0)
+            if r"\tkzTabInit" in code:
+                return code
+            svg_rel = render_tikz_to_svg(code)
+            if svg_rel:
+                sol_figures.append(svg_rel)
+                return f"\n[[SOL_FIG:{svg_rel}]]\n"
+            return code
+        solution = TIKZ_PATTERN.sub(_replace_sol_tikz, solution)
+
     # Tách \choice / \choiceTF / \shortans
     options = []
     answer = ""
@@ -224,7 +241,9 @@ def parse_question_for_web(q: dict) -> dict:
         "form": q["form"],
         "qtype": q["qtype"],
         "source": q["source"],
+        "sourceFile": q["source_file"],
         "figures": figures,
+        "solFigures": sol_figures,
         "stem": body.strip(),
         "options": options,
         "answer": answer,
@@ -318,6 +337,19 @@ def export_web_data(questions):
     )
 
 
+def sync_web_to_docs():
+    DOCS_DIR.mkdir(parents=True, exist_ok=True)
+    (DOCS_DIR / ".nojekyll").touch()
+    for item in WEB_DIR.iterdir():
+        target = DOCS_DIR / item.name
+        if item.is_dir():
+            if target.exists():
+                shutil.rmtree(target)
+            shutil.copytree(item, target)
+        else:
+            shutil.copy2(item, target)
+
+
 def cmd_sync():
     questions = parse_all_raw_questions()
     grouped = defaultdict(list)
@@ -356,7 +388,20 @@ def cmd_sync():
         out_path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
 
     export_web_data(questions)
-    print(f"Đã đồng bộ {len(questions)} câu hỏi duy nhất vào bank/ và web/bank_data.js ({len(unclassified)} câu chưa gắn ID6).")
+    # Tự động cập nhật tham số phá cache ?v=... trên thẻ <script src="./bank_data.js...">
+    ver = str(int(time.time()))
+    for html_name in ("index.html", "thi.html"):
+        hp = WEB_DIR / html_name
+        if hp.exists():
+            htxt = hp.read_text(encoding="utf-8")
+            htxt = re.sub(
+                r'src="\./bank_data\.js(?:\?v=[^"]*)?"',
+                f'src="./bank_data.js?v={ver}"',
+                htxt,
+            )
+            hp.write_text(htxt, encoding="utf-8")
+    sync_web_to_docs()
+    print(f"Đã đồng bộ {len(questions)} câu hỏi duy nhất vào bank/, web/bank_data.js và docs/ ({len(unclassified)} câu chưa gắn ID6).")
     cmd_stats(questions)
 
 
