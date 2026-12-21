@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 8. Biểu thức tọa độ của các phép toán vectơ
-% Tổng số câu: 53 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 54 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (27 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (26 câu) ----------
 \begin{ex}%[2H2N3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
 	Trong không gian $Oxyz$ cho các vectơ $\overrightarrow{a} = (2; 3; -1)$, $\overrightarrow{b} = (2; 3; -7)$ và $\overrightarrow{x} = \overrightarrow{a} - \overrightarrow{b}$. Vectơ $\overrightarrow{x}$ có tọa độ bằng
 	\choice
@@ -378,25 +378,6 @@
 	}
 \end{ex}
 
-\begin{ex}%[2H2H3-4][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
-	Trong không gian $Oxyz$ với mặt phẳng $(Oxy)$ là mặt đất, trục $Oz$ hướng thẳng lên trên (đơn vị: mét), một viên đạn được bắn ra từ vị trí $A(7; 2; 5)$ và chuyển động thẳng với vectơ vận tốc không đổi $\overrightarrow{v} = (1; 2; 6)$ (mét/giây).
-	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
-		\item Tìm tọa độ vị trí của viên đạn sau $1$ giây.
-		\item Giả sử sau $3$ giây viên đạn ở vị trí $B(x; y; z)$. Tính $x + y + z$.
-		\item Sau bao nhiêu giây thì viên đạn ở độ cao $47\text{ m}$ so với mặt đất? Tính quãng đường viên đạn đã bay đến lúc đó (làm tròn đến hàng phần trăm).
-	\end{enumerate}
-	\loigiai{
-		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
-			\item Sau $1$ giây viên đạn ở vị trí $A_1$ với $\overrightarrow{AA_1} = \overrightarrow{v}$, suy ra $A_1(8; 4; 11)$.
-			\item Ta có $\overrightarrow{AB} = 3\overrightarrow{v} = (3; 6; 18)$ nên $x = 10$, $y = 8$, $z = 23$, tức $B(10; 8; 23)$.\\
-			Vậy $x + y + z = 41$.
-			\item Sau $t$ giây viên đạn ở vị trí $(7 + t; 2 + 2t; 5 + 6t)$; độ cao so với mặt đất là $5 + 6t$.\\
-			$5 + 6t = 47 \Leftrightarrow t = 7$; khi đó viên đạn ở $(14; 16; 47)$.\\
-			Quãng đường đã bay là $7\left|\overrightarrow{v}\right| = 7\sqrt{1 + 4 + 36} = 7\sqrt{41} \approx 44{,}82\text{ (m)}$.
-		\end{enumerate}
-	}
-\end{ex}
-
 %---------- PHẦN II. Câu trắc nghiệm đúng sai. (8 câu) ----------
 \begin{ex}%[2H2H3-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
 	Trong không gian hệ tọa độ $Oxyz$ cho tam giác $ABC$ có $A(1; -2; 0)$, $B(2; 1; -2)$, $C(0; 3; 4)$.
@@ -550,7 +531,7 @@
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (18 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (20 câu) ----------
 \begin{ex}%[2H2H3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
 	Trong không gian $Oxyz$ cho ba điểm $A(3; 2; -1)$, $B(-1; x; 1)$, $C(7; -1; y)$. Khi $A$, $B$, $C$ thẳng hàng thì giá trị biểu thức $x + y$ bằng bao nhiêu?
 	\shortans{2}
@@ -586,17 +567,6 @@
 	\loigiai{
 		$ABCD$ là hình bình hành $\Leftrightarrow D = A + C - B = (2+1-4; -1+5-1; 3+2-0) = (-1;3;5)$.\\
 		Vậy $T = a + b + c = -1 + 3 + 5 = 7$.
-	}
-\end{ex}
-
-\begin{ex}%[2H2V3-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
-	Trong không gian $Oxyz$, cho điểm $A(0; -2; -3)$, $B(-4; -4; 1)$, $C(2; -3; 3)$. Giả sử điểm $M(a; 0; c)$ trong mặt phẳng $Oxz$ thỏa mãn $P = MA^2 + MB^2 + 2MC^2$ đạt giá trị nhỏ nhất. Tính $a^2 - c^2$.
-	\shortans{-1}
-	\loigiai{
-		Giả sử $I$ thỏa mãn $\overrightarrow{IA} + \overrightarrow{IB} + 2\overrightarrow{IC} = \overrightarrow{0}$.\\
-		Khi đó tọa độ điểm $I$ là $(0; -3; 1)$ và $P = 4MI^2 + IA^2 + IB^2 + 2IC^2$.\\
-		Vì $I$ cố định nên $P$ đạt giá trị nhỏ nhất khi $MI$ nhỏ nhất, hay $M$ là hình chiếu của $I$ trên $(Oxz)$.\\
-		Vậy $M(0; 0; 1)$ và $a^2 - c^2 = 0^2 - 1^2 = -1$.
 	}
 \end{ex}
 
@@ -661,7 +631,53 @@
 	}
 \end{ex}
 
-\begin{ex}%[2H2V3-4][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
+\begin{ex}%[2H2V3-4][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
+	Trong không gian với một hệ trục tọa độ $Oxyz$ cho trước có một đơn vị dài trên mỗi trục tương ứng với $1\text{ km}$ trên thực tế. Một chiếc máy bay di chuyển theo hướng và tốc độ không đổi từ điểm $B(240;250;8)$ đến điểm $C(170;225;8)$ trong $5$ phút. Máy bay tiếp tục giữ nguyên hướng và tốc độ bay trong $2$ phút tiếp theo thì đến điểm $D(x;y;z)$. Khi đó, máy bay (ở vị trí $D$) cách đài kiểm soát không lưu đặt tại điểm $A\left(0;0;\dfrac{3}{100}\right)$ bao nhiêu ki-lô-mét (làm tròn kết quả đến hàng đơn vị)?
+	\shortans{258}
+	\loigiai{
+		Ta có $\overrightarrow{BC} = (-70;-25;0)$.\\
+		Máy bay giữ nguyên hướng và tốc độ, trong $5$ phút đi được quãng đường $BC$ nên trong $2$ phút tiếp theo đi được quãng đường $CD = \dfrac{2}{5}BC$ và $\overrightarrow{CD}$ cùng hướng với $\overrightarrow{BC}$.\\
+		Do đó $\overrightarrow{CD} = \dfrac{2}{5}\overrightarrow{BC} = (-28;-10;0)$, suy ra $D(142;215;8)$.\\
+		Khoảng cách từ máy bay đến đài kiểm soát là
+		$$AD = \sqrt{142^2 + 215^2 + \left(8 - \dfrac{3}{100}\right)^2} = \sqrt{66452{,}5209} \approx 257{,}78 \text{ (km)}.$$
+		Làm tròn đến hàng đơn vị ta được kết quả là $258$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2V3-4][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
+	Trong một phòng thí nghiệm quang học, chọn hệ trục $Oxyz$ (đơn vị: dm) có mặt bàn là mặt phẳng $(Oxy)$. Một nguồn sáng đặt tại $A(0;0;6)$; một tấm gương phẳng nằm trên mặt bàn. Tia sáng từ $A$ phản xạ trên gương tại điểm $M$ rồi đi đến cảm biến đặt tại $B(8;6;2)$. Tính độ dài đoạn $OM$ (dm).
+	\shortans{7,5}
+	\loigiai{
+		Lấy $A'(0;0;-6)$ đối xứng với $A$ qua mặt phẳng $(Oxy)$. Theo định luật phản xạ ánh sáng, $M$ là giao điểm của đoạn $A'B$ với $(Oxy)$.\\
+		Ta có $\overrightarrow{A'B} = (8;6;8)$, điểm $M \in A'B$ có tọa độ $(8t; 6t; -6+8t)$.\\
+		Vì $M \in (Oxy)$ nên $-6 + 8t = 0 \Leftrightarrow t = \dfrac{3}{4} \Rightarrow M(6; 4{,}5; 0)$.\\
+		Do đó $OM = \sqrt{6^2 + 4{,}5^2} = 7{,}5\text{ dm}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 6]
+	Ba lực $\overrightarrow{F_1}$, $\overrightarrow{F_2}$, $\overrightarrow{F_3}$ cùng tác động vào một vật. $\overrightarrow{F_1}$, $\overrightarrow{F_2}$ hợp với nhau góc $110^\circ$ và có độ lớn lần lượt $24\text{ N}$ và $16\text{ N}$. $\overrightarrow{F_3}$ vuông góc với mặt phẳng chứa $\overrightarrow{F_1}$, $\overrightarrow{F_2}$ và có độ lớn $4\text{ N}$. Tính độ lớn hợp lực của ba lực đó (làm tròn đến hàng phần mười, đơn vị N).
+	\shortans{24,2}
+	\loigiai{
+		Ta có $\overrightarrow{F_1} \cdot \overrightarrow{F_2} = 24 \cdot 16 \cdot \cos 110^\circ = 384\cos 110^\circ$; $\overrightarrow{F_1} \cdot \overrightarrow{F_3} = \overrightarrow{F_2} \cdot \overrightarrow{F_3} = 0$ vì $\overrightarrow{F_3}$ vuông góc với mặt phẳng chứa hai lực kia.\\
+		Đặt $\overrightarrow{F} = \overrightarrow{F_1} + \overrightarrow{F_2} + \overrightarrow{F_3}$, ta có:
+		\[\left|\overrightarrow{F}\right|^2 = F_1^2 + F_2^2 + F_3^2 + 2\overrightarrow{F_1} \cdot \overrightarrow{F_2} = 24^2 + 16^2 + 4^2 + 2 \cdot 384\cos 110^\circ = 848 + 768\cos 110^\circ \approx 585{,}3.\]
+		Suy ra $\left|\overrightarrow{F}\right| \approx 24{,}2\text{ N}$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
+	Trong không gian $Oxyz$, cho điểm $A(0; -2; -3)$, $B(-4; -4; 1)$, $C(2; -3; 3)$. Giả sử điểm $M(a; 0; c)$ trong mặt phẳng $Oxz$ thỏa mãn $P = MA^2 + MB^2 + 2MC^2$ đạt giá trị nhỏ nhất. Tính $a^2 - c^2$.
+	\shortans{-1}
+	\loigiai{
+		Giả sử $I$ thỏa mãn $\overrightarrow{IA} + \overrightarrow{IB} + 2\overrightarrow{IC} = \overrightarrow{0}$.\\
+		Khi đó tọa độ điểm $I$ là $(0; -3; 1)$ và $P = 4MI^2 + IA^2 + IB^2 + 2IC^2$.\\
+		Vì $I$ cố định nên $P$ đạt giá trị nhỏ nhất khi $MI$ nhỏ nhất, hay $M$ là hình chiếu của $I$ trên $(Oxz)$.\\
+		Vậy $M(0; 0; 1)$ và $a^2 - c^2 = 0^2 - 1^2 = -1$.
+	}
+\end{ex}
+
+\begin{ex}%[2H2C3-4][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
 	Trong không gian $Oxyz$, mặt đất là mặt phẳng $(Oxy)$, có hai trạm phát sóng trên không: trạm $A$ đặt trên không tại vị trí $A(1; 1; 3)$, trạm $B$ đặt trên không tại vị trí $(10; 13; 6)$. Trên mặt đất người ta cần đặt hai trạm thu tín hiệu $M$ và $N$ sao cho khoảng cách giữa hai trạm thu là cố định: $MN = 5$ và tổng chiều dài dây nối từ trạm $A$ đến $M$ và từ trạm $B$ đến $N$ là ngắn nhất. Khi đó, tổng hoành độ hai điểm $M$ và $N$ bằng bao nhiêu?
 	\begin{center}
 		\begin{tikzpicture}[scale=0.88, line join=round, line cap=round, >=stealth, font=\footnotesize]
@@ -729,27 +745,13 @@
 	}
 \end{ex}
 
-\begin{ex}%[2H2V3-4][Nguồn: Đề HK1 Toán 12 2026-2027 - Sở GD&ĐT Hà Nội - Mã 1205]
-	Trong không gian với một hệ trục tọa độ $Oxyz$ cho trước có một đơn vị dài trên mỗi trục tương ứng với $1\text{ km}$ trên thực tế. Một chiếc máy bay di chuyển theo hướng và tốc độ không đổi từ điểm $B(240;250;8)$ đến điểm $C(170;225;8)$ trong $5$ phút. Máy bay tiếp tục giữ nguyên hướng và tốc độ bay trong $2$ phút tiếp theo thì đến điểm $D(x;y;z)$. Khi đó, máy bay (ở vị trí $D$) cách đài kiểm soát không lưu đặt tại điểm $A\left(0;0;\dfrac{3}{100}\right)$ bao nhiêu ki-lô-mét (làm tròn kết quả đến hàng đơn vị)?
-	\shortans{258}
+\begin{ex}%[2H2C3-4][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 7]
+	Trong không gian $Oxyz$ với mặt phẳng $(Oxy)$ là mặt đất, trục $Oz$ hướng thẳng lên trên (đơn vị: mét), một viên đạn được bắn ra từ vị trí $A(7; 2; 5)$ và chuyển động thẳng với vectơ vận tốc không đổi $\overrightarrow{v} = (1; 2; 6)$ (mét/giây). Tính quãng đường viên đạn đã bay tính từ lúc bắn đến khi đạt độ cao $47\text{ m}$ so với mặt đất (làm tròn đến hàng phần mười, đơn vị mét).
+	\shortans{44,8}
 	\loigiai{
-		Ta có $\overrightarrow{BC} = (-70;-25;0)$.\\
-		Máy bay giữ nguyên hướng và tốc độ, trong $5$ phút đi được quãng đường $BC$ nên trong $2$ phút tiếp theo đi được quãng đường $CD = \dfrac{2}{5}BC$ và $\overrightarrow{CD}$ cùng hướng với $\overrightarrow{BC}$.\\
-		Do đó $\overrightarrow{CD} = \dfrac{2}{5}\overrightarrow{BC} = (-28;-10;0)$, suy ra $D(142;215;8)$.\\
-		Khoảng cách từ máy bay đến đài kiểm soát là
-		$$AD = \sqrt{142^2 + 215^2 + \left(8 - \dfrac{3}{100}\right)^2} = \sqrt{66452{,}5209} \approx 257{,}78 \text{ (km)}.$$
-		Làm tròn đến hàng đơn vị ta được kết quả là $258$.
-	}
-\end{ex}
-
-\begin{ex}%[2H2V3-4][Nguồn: Ôn tập HK1 Toán 12 2026-2027 - THPT Gia Định - Mã 01]
-	Trong một phòng thí nghiệm quang học, chọn hệ trục $Oxyz$ (đơn vị: dm) có mặt bàn là mặt phẳng $(Oxy)$. Một nguồn sáng đặt tại $A(0;0;6)$; một tấm gương phẳng nằm trên mặt bàn. Tia sáng từ $A$ phản xạ trên gương tại điểm $M$ rồi đi đến cảm biến đặt tại $B(8;6;2)$. Tính độ dài đoạn $OM$ (dm).
-	\shortans{7,5}
-	\loigiai{
-		Lấy $A'(0;0;-6)$ đối xứng với $A$ qua mặt phẳng $(Oxy)$. Theo định luật phản xạ ánh sáng, $M$ là giao điểm của đoạn $A'B$ với $(Oxy)$.\\
-		Ta có $\overrightarrow{A'B} = (8;6;8)$, điểm $M \in A'B$ có tọa độ $(8t; 6t; -6+8t)$.\\
-		Vì $M \in (Oxy)$ nên $-6 + 8t = 0 \Leftrightarrow t = \dfrac{3}{4} \Rightarrow M(6; 4{,}5; 0)$.\\
-		Do đó $OM = \sqrt{6^2 + 4{,}5^2} = 7{,}5\text{ dm}$.
+		Sau $t$ giây viên đạn ở vị trí $(7 + t; 2 + 2t; 5 + 6t)$; độ cao so với mặt đất là $5 + 6t$.\\
+		Viên đạn đạt độ cao $47\text{ m}$ khi $5 + 6t = 47 \Leftrightarrow t = 7$ (giây).\\
+		Quãng đường viên đạn đã bay là $7\left|\overrightarrow{v}\right| = 7\sqrt{1 + 4 + 36} = 7\sqrt{41} \approx 44{,}82 \approx 44{,}8\text{ m}$.
 	}
 \end{ex}
 

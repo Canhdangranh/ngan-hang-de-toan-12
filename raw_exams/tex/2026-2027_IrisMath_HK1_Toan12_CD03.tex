@@ -528,47 +528,28 @@
 	}
 \end{ex}
 
-% ===== Câu 2 Tự luận =====
-\begin{ex}%[2D1V5-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
-	Một villa nghỉ dưỡng thống kê: với giá $3$ triệu đồng/người/ngày, mỗi tháng có $160$ khách, mỗi khách ở $10$ ngày. Cứ tăng giá $500$ nghìn đồng/người/ngày thì mỗi tháng giảm $4$ khách và thời gian lưu trú mỗi khách giảm $2$ ngày; cứ giảm giá $500$ nghìn đồng thì tăng $4$ khách và tăng $2$ ngày. Chi phí cho một ngày lưu trú của mỗi khách là $2$ triệu đồng.
-	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
-		\item Gọi $x$ là số lần tăng giá $500$ nghìn đồng ($x < 0$ ứng với giảm giá). Biểu diễn số khách mỗi tháng, số ngày lưu trú mỗi khách và lợi nhuận mỗi người mỗi ngày theo $x$.
-		\item Lập hàm lợi nhuận hằng tháng $f(x)$ và tính $f'(x)$.
-		\item Villa nên áp dụng mức giá bao nhiêu để lợi nhuận hằng tháng lớn nhất (làm tròn đến hàng phần trăm, đơn vị triệu đồng)?
-	\end{enumerate}
+% ===== Câu 2 Tự luận (đã chuẩn hóa Trả lời ngắn VDC) =====
+\begin{ex}%[2D1C5-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Một villa nghỉ dưỡng thống kê: với giá $3$ triệu đồng/người/ngày, mỗi tháng có $160$ khách, mỗi khách ở $10$ ngày. Cứ tăng giá $500$ nghìn đồng/người/ngày thì mỗi tháng giảm $4$ khách và thời gian lưu trú mỗi khách giảm $2$ ngày; cứ giảm giá $500$ nghìn đồng thì tăng $4$ khách và tăng $2$ ngày. Chi phí cho một ngày lưu trú của mỗi khách là $2$ triệu đồng. Villa nên áp dụng mức giá bao nhiêu để lợi nhuận hằng tháng lớn nhất (làm tròn đến hàng phần trăm, đơn vị triệu đồng)?
+	\shortans{3,67}
 	\loigiai{
-		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]
-			\item Số khách mỗi tháng là $160 - 4x$; số ngày lưu trú mỗi khách là $10 - 2x$; giá phòng là $3 + 0{,}5x$ (triệu đồng/người/ngày) nên lợi nhuận mỗi người mỗi ngày là $3 + 0{,}5x - 2 = 1 + 0{,}5x$ (triệu đồng).\\
-			Điều kiện để các đại lượng dương: $\begin{cases} 160 - 4x > 0 \\ 10 - 2x > 0 \\ 1 + 0{,}5x > 0 \end{cases} \Leftrightarrow -2 < x < 5$.
-			\item Hàm lợi nhuận hằng tháng là
-			\[f(x) = (160 - 4x)(10 - 2x)(1 + 0{,}5x) = 4x^3 - 172x^2 + 440x + 1\,600 \text{ (triệu đồng)}.\]
-			Đạo hàm $f'(x) = 12x^2 - 344x + 440$.
-			\item Ta có $f'(x) = 0 \Leftrightarrow 3x^2 - 86x + 110 = 0 \Leftrightarrow x = \dfrac{43 \pm \sqrt{1\,519}}{3}$.\\
-			Trên $(-2;5)$ chỉ nhận nghiệm $x_0 = \dfrac{43 - \sqrt{1\,519}}{3} \approx 1{,}342$.\\
-			Bảng biến thiên:
-			\begin{center}
-				\begin{tikzpicture}
-					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]
-					{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
-					{$-2$, $x_0$, $5$}
-					\tkzTabLine{,+,0,-,}
-					\tkzTabVar{-/$0$, +/$f(x_0)$, -/$0$}
-				\end{tikzpicture}
-			\end{center}
-			Vì $f'(x) > 0$ trên $(-2;x_0)$ và $f'(x) < 0$ trên $(x_0;5)$ nên lợi nhuận đạt lớn nhất tại $x_0$.\\
-			Mức giá cần áp dụng là $3 + 0{,}5x_0 \approx 3{,}67$ (triệu đồng/người/ngày).
-		\end{enumerate}
+		Gọi $x$ là số lần tăng giá $500$ nghìn đồng ($x < 0$ ứng với giảm giá).\\
+		Số khách mỗi tháng là $160 - 4x$; số ngày lưu trú mỗi khách là $10 - 2x$; giá phòng là $3 + 0{,}5x$ (triệu đồng/người/ngày) nên lợi nhuận mỗi người mỗi ngày là $3 + 0{,}5x - 2 = 1 + 0{,}5x$ (triệu đồng).\\
+		Điều kiện để các đại lượng dương: $-2 < x < 5$.\\
+		Hàm lợi nhuận hằng tháng là
+		\[f(x) = (160 - 4x)(10 - 2x)(1 + 0{,}5x) = 4x^3 - 172x^2 + 440x + 1\,600 \text{ (triệu đồng)}.\]
+		Đạo hàm $f'(x) = 12x^2 - 344x + 440 = 0 \Leftrightarrow 3x^2 - 86x + 110 = 0 \Leftrightarrow x = \dfrac{43 \pm \sqrt{1\,519}}{3}$.\\
+		Trên $(-2;5)$ chỉ nhận nghiệm $x_0 = \dfrac{43 - \sqrt{1\,519}}{3} \approx 1{,}342$.\\
+		Vì $f'(x) > 0$ trên $(-2;x_0)$ và $f'(x) < 0$ trên $(x_0;5)$ nên lợi nhuận đạt lớn nhất tại $x_0$.\\
+		Mức giá cần áp dụng là $3 + 0{,}5x_0 \approx 3{,}67$ (triệu đồng/người/ngày).
 	}
 \end{ex}
 
-% ===== Câu 3 Tự luận =====
-\begin{ex}%[2D1V5-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+% ===== Câu 3 Tự luận (đã chuẩn hóa Trả lời ngắn VDC) =====
+\begin{ex}%[2D1C5-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
 	\immini{
-		Một hành lang giữa hai nhà có hình dạng của một lăng trụ đứng $ABC.A'B'C'$ (xem hình). Hai mặt bên $ABB'A'$ và $ACC'A'$ là hai tấm kính hình chữ nhật dài $20\text{ m}$ (theo cạnh bên $AA'$), rộng $5\text{ m}$ (theo cạnh $AB, AC$). Gọi $x\text{ (m)}$ là độ dài của cạnh $BC$.
-		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
-			\item Tính thể tích $V$ của hình lăng trụ theo $x$.
-			\item Tìm $x$ sao cho hình lăng trụ có thể tích lớn nhất và tính giá trị lớn nhất đó.
-		\end{enumerate}
+		Một hành lang giữa hai nhà có hình dạng của một lăng trụ đứng $ABC.A'B'C'$ (xem hình). Hai mặt bên $ABB'A'$ và $ACC'A'$ là hai tấm kính hình chữ nhật dài $20\text{ m}$ (theo cạnh bên $AA'$), rộng $5\text{ m}$ (theo cạnh $AB, AC$). Thể tích lớn nhất của hành lang hình lăng trụ bằng bao nhiêu mét khối?
+		\shortans{250}
 	}{
 		\begin{tikzpicture}[scale=0.72, font=\footnotesize]
 			\coordinate (C) at (0,0);

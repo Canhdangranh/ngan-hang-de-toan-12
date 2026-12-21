@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 3. Đường tiệm cận của đồ thị hàm số
-% Tổng số câu: 29 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 28 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (23 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (22 câu) ----------
 \begin{ex}%[2D1N3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
 	Đồ thị hàm số $y = \dfrac{1 - 3x}{x + 2}$ có các đường tiệm cận đứng và tiệm cận ngang lần lượt là
 	\choice
@@ -235,39 +235,6 @@
 			Chia tử cho mẫu: $y = 3x - 1 + \dfrac{1}{x + 3}$.\\
 			$\lim\limits_{x \to \pm\infty} \left[y - (3x - 1)\right] = \lim\limits_{x \to \pm\infty} \dfrac{1}{x + 3} = 0$ nên $y = 3x - 1$ là tiệm cận xiên.\\
 			$\lim\limits_{x \to -3^+} y = +\infty$ nên $x = -3$ là tiệm cận đứng.
-		\end{enumerate}
-	}
-\end{ex}
-
-\begin{ex}%[2D1V3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
-	Cho hàm số $f(x) = \dfrac{x^2 - x - 1}{x + 1}$ có đồ thị $(C)$ và điểm $A(-1; -3)$.
-	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
-		\item Tính $f'(x)$ và tìm số điểm cực trị của hàm số.
-		\item Tìm các đường tiệm cận của $(C)$. Chứng tỏ $A$ là giao điểm của hai đường tiệm cận.
-		\item Xét điểm $M$ thuộc $(C)$. Tìm giá trị nhỏ nhất của độ dài đoạn $AM$ (làm tròn đến hàng phần nghìn). Có phải $AM$ luôn lớn hơn $2{,}2$ không?
-	\end{enumerate}
-	\loigiai{
-		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]
-			\item $f'(x) = \dfrac{(2x - 1)(x + 1) - (x^2 - x - 1)}{(x + 1)^2} = \dfrac{x^2 + 2x}{(x + 1)^2}$;\\
-			$f'(x) = 0 \Leftrightarrow x = 0$ hoặc $x = -2$, đều là nghiệm đơn.\\
-			Hàm số có $2$ điểm cực trị.\\
-			Bảng biến thiên:
-			\begin{center}
-				\begin{tikzpicture}
-					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2, deltacl=0.5]
-					{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
-					{$-\infty$, $-2$, $-1$, $0$, $+\infty$}
-					\tkzTabLine{,+,0,-,d,-,0,+,}
-					\tkzTabVar{-/$-\infty$, +/$-5$, -D+/$-\infty$/$+\infty$, -/$-1$, +/$+\infty$}
-				\end{tikzpicture}
-			\end{center}
-			\item $f(x) = x - 2 + \dfrac{1}{x + 1}$.\\
-			Tiệm cận đứng $x = -1$, tiệm cận xiên $y = x - 2$.\\
-			Hai đường này cắt nhau tại điểm có hoành độ $-1$, tung độ $-1 - 2 = -3$, chính là $A(-1; -3)$.
-			\item Đặt $t = x + 1 \ne 0$.\\
-			Khi đó $M\left(t - 1; t - 3 + \dfrac{1}{t}\right)$ nên $AM^2 = t^2 + \left(t + \dfrac{1}{t}\right)^2 = 2t^2 + \dfrac{1}{t^2} + 2$.\\
-			Đặt $u = t^2 > 0$, xét $g(u) = 2u + \dfrac{1}{u} + 2$: $g'(u) = 2 - \dfrac{1}{u^2} = 0 \Leftrightarrow u = \dfrac{1}{\sqrt{2}}$; $g' < 0$ trên $\left(0; \dfrac{1}{\sqrt{2}}\right)$, $g' > 0$ trên $\left(\dfrac{1}{\sqrt{2}}; +\infty\right)$ nên $\min g = g\left(\dfrac{1}{\sqrt{2}}\right) = 2 + 2\sqrt{2}$.\\
-			Vậy $AM$ nhỏ nhất bằng $\sqrt{2 + 2\sqrt{2}} \approx 2{,}197 < 2{,}2$; do đó $AM$ không phải luôn lớn hơn $2{,}2$.
 		\end{enumerate}
 	}
 \end{ex}

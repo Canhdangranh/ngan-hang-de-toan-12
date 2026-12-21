@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 12 HK1 (KNTT) - Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn
-% Tổng số câu: 41 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 42 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (13 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (11 câu) ----------
 \begin{ex}%[2D1H5-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
 	Một mảnh vườn hình chữ nhật có diện tích bằng $150\text{ m}^2$. Biết độ dài một cạnh của mảnh vườn là $(x - 2)\text{ m}$. Biểu thức tính chu vi của mảnh vườn là $P(x)\text{ m}$. Phương trình đường tiệm cận xiên của đồ thị hàm số $P(x)$ là
 	\choice
@@ -19,38 +19,6 @@
 			\Rightarrow P(x) &= 2x - 4 + \dfrac{300}{x - 2}, \text{ với } x > 2.
 		\end{align*}
 		Ta có $\lim\limits_{x \to +\infty} \left(P(x) - (2x - 4)\right) = \lim\limits_{x \to +\infty} \dfrac{300}{x - 2} = 0$. Vậy đồ thị hàm số $P(x)$ có tiệm cận xiên là đường thẳng $y = 2x - 4$.
-	}
-\end{ex}
-
-\begin{ex}%[2D1V5-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
-	Một villa nghỉ dưỡng thống kê: với giá $3$ triệu đồng/người/ngày, mỗi tháng có $160$ khách, mỗi khách ở $10$ ngày. Cứ tăng giá $500$ nghìn đồng/người/ngày thì mỗi tháng giảm $4$ khách và thời gian lưu trú mỗi khách giảm $2$ ngày; cứ giảm giá $500$ nghìn đồng thì tăng $4$ khách và tăng $2$ ngày. Chi phí cho một ngày lưu trú của mỗi khách là $2$ triệu đồng.
-	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
-		\item Gọi $x$ là số lần tăng giá $500$ nghìn đồng ($x < 0$ ứng với giảm giá). Biểu diễn số khách mỗi tháng, số ngày lưu trú mỗi khách và lợi nhuận mỗi người mỗi ngày theo $x$.
-		\item Lập hàm lợi nhuận hằng tháng $f(x)$ và tính $f'(x)$.
-		\item Villa nên áp dụng mức giá bao nhiêu để lợi nhuận hằng tháng lớn nhất (làm tròn đến hàng phần trăm, đơn vị triệu đồng)?
-	\end{enumerate}
-	\loigiai{
-		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]
-			\item Số khách mỗi tháng là $160 - 4x$; số ngày lưu trú mỗi khách là $10 - 2x$; giá phòng là $3 + 0{,}5x$ (triệu đồng/người/ngày) nên lợi nhuận mỗi người mỗi ngày là $3 + 0{,}5x - 2 = 1 + 0{,}5x$ (triệu đồng).\\
-			Điều kiện để các đại lượng dương: $\begin{cases} 160 - 4x > 0 \\ 10 - 2x > 0 \\ 1 + 0{,}5x > 0 \end{cases} \Leftrightarrow -2 < x < 5$.
-			\item Hàm lợi nhuận hằng tháng là
-			\[f(x) = (160 - 4x)(10 - 2x)(1 + 0{,}5x) = 4x^3 - 172x^2 + 440x + 1\,600 \text{ (triệu đồng)}.\]
-			Đạo hàm $f'(x) = 12x^2 - 344x + 440$.
-			\item Ta có $f'(x) = 0 \Leftrightarrow 3x^2 - 86x + 110 = 0 \Leftrightarrow x = \dfrac{43 \pm \sqrt{1\,519}}{3}$.\\
-			Trên $(-2;5)$ chỉ nhận nghiệm $x_0 = \dfrac{43 - \sqrt{1\,519}}{3} \approx 1{,}342$.\\
-			Bảng biến thiên:
-			\begin{center}
-				\begin{tikzpicture}
-					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]
-					{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
-					{$-2$, $x_0$, $5$}
-					\tkzTabLine{,+,0,-,}
-					\tkzTabVar{-/$0$, +/$f(x_0)$, -/$0$}
-				\end{tikzpicture}
-			\end{center}
-			Vì $f'(x) > 0$ trên $(-2;x_0)$ và $f'(x) < 0$ trên $(x_0;5)$ nên lợi nhuận đạt lớn nhất tại $x_0$.\\
-			Mức giá cần áp dụng là $3 + 0{,}5x_0 \approx 3{,}67$ (triệu đồng/người/ngày).
-		\end{enumerate}
 	}
 \end{ex}
 
@@ -77,76 +45,6 @@
 			\end{center}
 			\item $\lim\limits_{x \to +\infty} T(x) = 4$ nên $y = 4$ là tiệm cận ngang: khi sản xuất rất nhiều, chi phí trung bình mỗi kg tiến dần về $4$ USD nhưng luôn lớn hơn $4$ USD.\\
 			Không thể nói chi phí nhỏ nhất là $4{,}1$ USD vì chẳng hạn $T\left(10^5\right) = 4{,}05 < 4{,}1$; thực tế $T$ không có giá trị nhỏ nhất trên $(0; +\infty)$.
-		\end{enumerate}
-	}
-\end{ex}
-
-\begin{ex}%[2D1V5-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
-	\immini{
-		Một hành lang giữa hai nhà có hình dạng của một lăng trụ đứng $ABC.A'B'C'$ (xem hình). Hai mặt bên $ABB'A'$ và $ACC'A'$ là hai tấm kính hình chữ nhật dài $20\text{ m}$ (theo cạnh bên $AA'$), rộng $5\text{ m}$ (theo cạnh $AB, AC$). Gọi $x\text{ (m)}$ là độ dài của cạnh $BC$.
-		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
-			\item Tính thể tích $V$ của hình lăng trụ theo $x$.
-			\item Tìm $x$ sao cho hình lăng trụ có thể tích lớn nhất và tính giá trị lớn nhất đó.
-		\end{enumerate}
-	}{
-		\begin{tikzpicture}[scale=0.72, font=\footnotesize]
-			\coordinate (C) at (0,0);
-			\coordinate (B) at (2.8,0);
-			\coordinate (A) at (1.4,1.9);
-			\coordinate (C1) at (2.6,1.5);
-			\coordinate (B1) at (5.4,1.5);
-			\coordinate (A1) at (4.0,3.4);
-			\draw[dashed] (C) -- (C1) -- (A1) (C1) -- (B1);
-			\draw[thick] (C) -- (B) -- (A) -- cycle;
-			\draw[thick] (A) -- (A1) -- (B1) -- (B);
-			\node[below left] at (C) {$C$};
-			\node[below] at (B) {$B$};
-			\node[above left] at (A) {$A$};
-			\node[below right] at (C1) {$C'$};
-			\node[right] at (B1) {$B'$};
-			\node[above right] at (A1) {$A'$};
-		\end{tikzpicture}
-	}
-	\loigiai{
-		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]
-			\item Ta có $AB = AC = 5\text{ m}$, $AA' = 20\text{ m}$, $BC = x\text{ m}$ với $0 < x < 10$.\\
-			Gọi $H$ là trung điểm $BC$; tam giác $ABC$ cân tại $A$ nên $AH \perp BC$.
-			\begin{center}
-				\begin{tikzpicture}[scale=0.85, font=\footnotesize]
-					\coordinate (C) at (-1.8,0);
-					\coordinate (B) at (1.8,0);
-					\coordinate (H) at (0,0);
-					\coordinate (A) at (0,2.3);
-					\draw[thick] (C) -- (B) -- (A) -- cycle;
-					\draw (A) -- (H);
-					\draw (0,0.28) -| (0.28,0);
-					\node[above] at (A) {$A$};
-					\node[below left] at (C) {$C$};
-					\node[below right] at (B) {$B$};
-					\node[below] at (H) {$H$};
-					\node[above left] at (-0.9,1.15) {$5$};
-					\node[above right] at (0.9,1.15) {$5$};
-					\node[below] at (-0.9,-0.05) {$\dfrac{x}{2}$};
-				\end{tikzpicture}
-			\end{center}
-			Ta có $AH = \sqrt{25 - \left(\dfrac{x}{2}\right)^2} = \dfrac{1}{2}\sqrt{100 - x^2}$.\\
-			Diện tích đáy là $S_{ABC} = \dfrac{1}{2}BC \cdot AH = \dfrac{1}{4}x\sqrt{100 - x^2}$.\\
-			Thể tích hình lăng trụ là $V = S_{ABC} \cdot AA' = 5x\sqrt{100 - x^2}\text{ (m}^3\text{)}$, với $0 < x < 10$.
-			\item Xét hàm số $f(x) = 5x\sqrt{100 - x^2}$ trên khoảng $(0;10)$.\\
-			Ta có $f'(x) = 5\sqrt{100 - x^2} - \dfrac{5x^2}{\sqrt{100 - x^2}} = \dfrac{500 - 10x^2}{\sqrt{100 - x^2}}$.\\
-			$f'(x) = 0 \Leftrightarrow 500 - 10x^2 = 0 \Leftrightarrow x = 5\sqrt{2}$ (vì $x > 0$).\\
-			Ta có $f\left(5\sqrt{2}\right) = 5 \cdot 5\sqrt{2} \cdot 5\sqrt{2} = 250$ và $\lim\limits_{x \to 0^+} f(x) = \lim\limits_{x \to 10^-} f(x) = 0$.\\
-			Bảng biến thiên:
-			\begin{center}
-				\begin{tikzpicture}
-					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]
-					{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
-					{$0$, $5\sqrt{2}$, $10$}
-					\tkzTabLine{,+,0,-,}
-					\tkzTabVar{-/$0$, +/$250$, -/$0$}
-				\end{tikzpicture}
-			\end{center}
-			Vậy hình lăng trụ có thể tích lớn nhất bằng $250\text{ m}^3$ khi $x = 5\sqrt{2}\text{ m}$.
 		\end{enumerate}
 	}
 \end{ex}
@@ -551,7 +449,7 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (20 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (23 câu) ----------
 \begin{ex}%[2D1H5-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
 	Một hộ làm nghề dệt vải lụa tơ tằm sản xuất mỗi ngày được $x$ mét vải lụa ($1 \le x \le 20$). Tổng chi phí sản xuất $x$ mét vải lụa cho bởi hàm chi phí $C(x) = \dfrac{23}{36}x^3 + x^2 + 200$ (tính bằng nghìn đồng). Giá của vải lụa tơ tằm là $300$ nghìn đồng/mét và giả sử hộ luôn bán hết số sản phẩm làm ra trong một ngày. Để đạt lợi nhuận tối đa thì mỗi ngày hộ cần sản xuất bao nhiêu mét vải lụa?
 	\shortans{12}
@@ -581,6 +479,22 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 		Hàm lợi nhuận $L(x) = 78x - C(x) = -x^3 + 9x^2 + 48x - 40$.\\
 		$L'(x) = -3x^2 + 18x + 48 = 0 \Leftrightarrow x = 8 \in [1;20]$ (loại $x = -2$).\\
 		Lợi nhuận lớn nhất là $L(8) = -512 + 576 + 384 - 40 = 408$ nghìn đồng.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	Một villa nghỉ dưỡng thống kê: với giá $3$ triệu đồng/người/ngày, mỗi tháng có $160$ khách, mỗi khách ở $10$ ngày. Cứ tăng giá $500$ nghìn đồng/người/ngày thì mỗi tháng giảm $4$ khách và thời gian lưu trú mỗi khách giảm $2$ ngày; cứ giảm giá $500$ nghìn đồng thì tăng $4$ khách và tăng $2$ ngày. Chi phí cho một ngày lưu trú của mỗi khách là $2$ triệu đồng. Villa nên áp dụng mức giá bao nhiêu để lợi nhuận hằng tháng lớn nhất (làm tròn đến hàng phần trăm, đơn vị triệu đồng)?
+	\shortans{3,67}
+	\loigiai{
+		Gọi $x$ là số lần tăng giá $500$ nghìn đồng ($x < 0$ ứng với giảm giá).\\
+		Số khách mỗi tháng là $160 - 4x$; số ngày lưu trú mỗi khách là $10 - 2x$; giá phòng là $3 + 0{,}5x$ (triệu đồng/người/ngày) nên lợi nhuận mỗi người mỗi ngày là $3 + 0{,}5x - 2 = 1 + 0{,}5x$ (triệu đồng).\\
+		Điều kiện để các đại lượng dương: $-2 < x < 5$.\\
+		Hàm lợi nhuận hằng tháng là
+		\[f(x) = (160 - 4x)(10 - 2x)(1 + 0{,}5x) = 4x^3 - 172x^2 + 440x + 1\,600 \text{ (triệu đồng)}.\]
+		Đạo hàm $f'(x) = 12x^2 - 344x + 440 = 0 \Leftrightarrow 3x^2 - 86x + 110 = 0 \Leftrightarrow x = \dfrac{43 \pm \sqrt{1\,519}}{3}$.\\
+		Trên $(-2;5)$ chỉ nhận nghiệm $x_0 = \dfrac{43 - \sqrt{1\,519}}{3} \approx 1{,}342$.\\
+		Vì $f'(x) > 0$ trên $(-2;x_0)$ và $f'(x) < 0$ trên $(x_0;5)$ nên lợi nhuận đạt lớn nhất tại $x_0$.\\
+		Mức giá cần áp dụng là $3 + 0{,}5x_0 \approx 3{,}67$ (triệu đồng/người/ngày).
 	}
 \end{ex}
 
@@ -669,6 +583,129 @@ Một chất điểm chuyển động thẳng có quãng đường $s(t) = -t^3 
 		Diện tích toàn phần $S(x) = x^2 + 4xh = x^2 + \dfrac{432}{x}$.\\
 		Ta có $S'(x) = 2x - \dfrac{432}{x^2} = 0 \Leftrightarrow x^3 = 216 \Leftrightarrow x = 6$.\\
 		Suy ra $S_{\min} = S(6) = 36 + 72 = 108\text{ dm}^2$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 3]
+	\immini{
+		Một hành lang giữa hai nhà có hình dạng của một lăng trụ đứng $ABC.A'B'C'$ (xem hình). Hai mặt bên $ABB'A'$ và $ACC'A'$ là hai tấm kính hình chữ nhật dài $20\text{ m}$ (theo cạnh bên $AA'$), rộng $5\text{ m}$ (theo cạnh $AB, AC$). Thể tích lớn nhất của hành lang hình lăng trụ bằng bao nhiêu mét khối?
+		\shortans{250}
+	}{
+		\begin{tikzpicture}[scale=0.72, font=\footnotesize]
+			\coordinate (C) at (0,0);
+			\coordinate (B) at (2.8,0);
+			\coordinate (A) at (1.4,1.9);
+			\coordinate (C1) at (2.6,1.5);
+			\coordinate (B1) at (5.4,1.5);
+			\coordinate (A1) at (4.0,3.4);
+			\draw[dashed] (C) -- (C1) -- (A1) (C1) -- (B1);
+			\draw[thick] (C) -- (B) -- (A) -- cycle;
+			\draw[thick] (A) -- (A1) -- (B1) -- (B);
+			\node[below left] at (C) {$C$};
+			\node[below] at (B) {$B$};
+			\node[above left] at (A) {$A$};
+			\node[below right] at (C1) {$C'$};
+			\node[right] at (B1) {$B'$};
+			\node[above right] at (A1) {$A'$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]
+			\item Ta có $AB = AC = 5\text{ m}$, $AA' = 20\text{ m}$, $BC = x\text{ m}$ với $0 < x < 10$.\\
+			Gọi $H$ là trung điểm $BC$; tam giác $ABC$ cân tại $A$ nên $AH \perp BC$.
+			\begin{center}
+				\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+					\coordinate (C) at (-1.8,0);
+					\coordinate (B) at (1.8,0);
+					\coordinate (H) at (0,0);
+					\coordinate (A) at (0,2.3);
+					\draw[thick] (C) -- (B) -- (A) -- cycle;
+					\draw (A) -- (H);
+					\draw (0,0.28) -| (0.28,0);
+					\node[above] at (A) {$A$};
+					\node[below left] at (C) {$C$};
+					\node[below right] at (B) {$B$};
+					\node[below] at (H) {$H$};
+					\node[above left] at (-0.9,1.15) {$5$};
+					\node[above right] at (0.9,1.15) {$5$};
+					\node[below] at (-0.9,-0.05) {$\dfrac{x}{2}$};
+				\end{tikzpicture}
+			\end{center}
+			Ta có $AH = \sqrt{25 - \left(\dfrac{x}{2}\right)^2} = \dfrac{1}{2}\sqrt{100 - x^2}$.\\
+			Diện tích đáy là $S_{ABC} = \dfrac{1}{2}BC \cdot AH = \dfrac{1}{4}x\sqrt{100 - x^2}$.\\
+			Thể tích hình lăng trụ là $V = S_{ABC} \cdot AA' = 5x\sqrt{100 - x^2}\text{ (m}^3\text{)}$, với $0 < x < 10$.
+			\item Xét hàm số $f(x) = 5x\sqrt{100 - x^2}$ trên khoảng $(0;10)$.\\
+			Ta có $f'(x) = 5\sqrt{100 - x^2} - \dfrac{5x^2}{\sqrt{100 - x^2}} = \dfrac{500 - 10x^2}{\sqrt{100 - x^2}}$.\\
+			$f'(x) = 0 \Leftrightarrow 500 - 10x^2 = 0 \Leftrightarrow x = 5\sqrt{2}$ (vì $x > 0$).\\
+			Ta có $f\left(5\sqrt{2}\right) = 5 \cdot 5\sqrt{2} \cdot 5\sqrt{2} = 250$ và $\lim\limits_{x \to 0^+} f(x) = \lim\limits_{x \to 10^-} f(x) = 0$.\\
+			Bảng biến thiên:
+			\begin{center}
+				\begin{tikzpicture}
+					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2.5, deltacl=0.5]
+					{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
+					{$0$, $5\sqrt{2}$, $10$}
+					\tkzTabLine{,+,0,-,}
+					\tkzTabVar{-/$0$, +/$250$, -/$0$}
+				\end{tikzpicture}
+			\end{center}
+			Vậy hình lăng trụ có thể tích lớn nhất bằng $250\text{ m}^3$ khi $x = 5\sqrt{2}\text{ m}$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Cho hàm số $f(x) = \dfrac{x^2 - x - 1}{x + 1}$ có đồ thị $(C)$ và gọi $A(-1; -3)$ là giao điểm của hai đường tiệm cận của $(C)$. Xét điểm $M$ thuộc $(C)$, giá trị nhỏ nhất của độ dài đoạn $AM$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?
+	\shortans{2,20}
+	\loigiai{
+		Ta có $f(x) = x - 2 + \dfrac{1}{x + 1}$, tiệm cận đứng $x = -1$, tiệm cận xiên $y = x - 2$ cắt nhau tại $A(-1; -3)$.\\
+		Đặt $t = x + 1 \ne 0$. Khi đó $M\left(t - 1; t - 3 + \dfrac{1}{t}\right)$ nên $AM^2 = t^2 + \left(t + \dfrac{1}{t}\right)^2 = 2t^2 + \dfrac{1}{t^2} + 2$.\\
+		Đặt $u = t^2 > 0$, xét $g(u) = 2u + \dfrac{1}{u} + 2$: $g'(u) = 2 - \dfrac{1}{u^2} = 0 \Leftrightarrow u = \dfrac{1}{\sqrt{2}}$; suy ra $\min g = g\left(\dfrac{1}{\sqrt{2}}\right) = 2 + 2\sqrt{2}$.\\
+		Vậy $AM$ nhỏ nhất bằng $\sqrt{2 + 2\sqrt{2}} \approx 2{,}197 \approx 2{,}20$.
+	}
+\end{ex}
+
+\begin{ex}%[2D1C5-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
+	Trong hệ trục tọa độ $Oxy$, đơn vị mỗi trục là mét, một đường trượt mới sẽ được xây dựng theo bản thiết kế đã trình bày như hình vẽ. Thanh trượt bắt đầu từ $A$ và kết thúc tại $C$, đường cong của thanh trượt là một phần của đồ thị hàm số $f(x) = \dfrac{ax^2 + bx + c}{x + d}$, biết đồ thị hàm số $f(x)$ tiếp xúc với trục $Ox$ tại điểm $B$. Bạn Nam bắt đầu trượt từ điểm $A$, hỏi khi Nam cách vị trí ban đầu theo phương ngang một khoảng $5\text{ mét}$ thì Nam cách mặt đất bao nhiêu mét, biết trục $Ox$ nằm trên mặt đất (\textit{kết quả làm tròn đến hàng phần trăm}).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.35,>=stealth]
+			% Bệ đỡ bên trái trục Oy
+			\fill[gray!35] (-2.6,0) rectangle (0,10);
+			\draw (-2.6,0) rectangle (0,10);
+			\draw (-3.3,10) -- (-2.6,10) -- (-2.6,0) -- (-3.9,0) -- cycle;
+			\foreach \y in {1,2,...,9}{\draw[thin] (-3.25,\y) -- (-2.6,\y-0.5);}
+			\fill[black!85] (-4.1,-1.4) rectangle (0,0);
+			% Hệ trục tọa độ
+			\draw[->] (-4.2,0) -- (17.5,0) node[below] {$x$};
+			\draw[->] (0,-1.5) -- (0,12.2) node[left] {$y$};
+			% Đường trượt f(x) = (x-10)^2 / (x+10)
+			\draw[thick,smooth,samples=100,domain=0:15] plot (\x,{((\x-10)^2)/(\x+10)});
+			% Đường gióng và kích thước
+			\draw[thin] (10,0) -- (10,-1.4);
+			\draw[thin] (15,0) -- (15,-1.4);
+			\draw[<->] (-1.3,0) -- (-1.3,10) node[midway,fill=gray!35,inner sep=1pt,font=\scriptsize] {$10\text{ m}$};
+			\draw[<->] (0,-1.0) -- (10,-1.0) node[midway,fill=white,inner sep=1pt,font=\scriptsize] {$10\text{ m}$};
+			\draw[<->] (10,-1.0) -- (15,-1.0) node[midway,fill=white,inner sep=1pt,font=\scriptsize] {$5\text{ m}$};
+			\draw[<->] (15,0) -- (15,1) node[midway,right,font=\scriptsize] {$1\text{ m}$};
+			% Nhãn điểm
+			\node[above right,font=\footnotesize] at (0,0) {$O$};
+			\node[right,font=\footnotesize] at (0.2,10) {$A$};
+			\node[above,font=\footnotesize] at (10,0.4) {$B$};
+			\node[above,font=\footnotesize] at (15,1.15) {$C$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{1,67}
+	\loigiai{
+		Ta có đồ thị hàm số $f(x)$ tiếp xúc với trục $Ox$ tại điểm $B(10; 0)$ nên $f(x) = \dfrac{a(x - 10)^2}{x + d}$.\\
+		Đồ thị đi qua $A(0; 10) \Rightarrow 10 = \dfrac{a \cdot 100}{d} \Rightarrow d = 10a$.\\
+		Đồ thị đi qua $C(15; 1)$:
+		\[\begin{aligned}
+			1 = \dfrac{a \cdot 25}{15 + d} &\Rightarrow 15 + d = 25a \\
+			&\Rightarrow 15 + 10a = 25a \\
+			&\Rightarrow a = 1 \Rightarrow d = 10.
+		\end{aligned}\]
+		Do đó $f(x) = \dfrac{(x - 10)^2}{x + 10}$.\\
+		Với $x = 5 \Rightarrow y = \dfrac{25}{15} \approx 1{,}67$.\\
+		Vậy Nam cách vị trí ban đầu theo phương ngang $5\text{ mét}$ thì Nam cách mặt đất $1{,}67\text{ (m)}$.
 	}
 \end{ex}
 
@@ -801,51 +838,6 @@ Khi loại thuốc $A$ được tiêm vào bệnh nhân, nồng độ $\text{mg/
 		Khi đó $\dfrac{5S}{S + 2} = \dfrac{15}{4} \Leftrightarrow S = 6$.\\
 		Suy ra
 		\[S = 6 \Leftrightarrow \dfrac{10t + 5}{t + 1} = 6 \Leftrightarrow 10t + 5 = 6t + 6 \Leftrightarrow t = \dfrac{1}{4} = 0{,}25\text{ h} = 15\text{ phút}.\]
-	}
-\end{ex}
-
-\begin{ex}%[2D1V5-3][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 5]
-	Trong hệ trục tọa độ $Oxy$, đơn vị mỗi trục là mét, một đường trượt mới sẽ được xây dựng theo bản thiết kế đã trình bày như hình vẽ. Thanh trượt bắt đầu từ $A$ và kết thúc tại $C$, đường cong của thanh trượt là một phần của đồ thị hàm số $f(x) = \dfrac{ax^2 + bx + c}{x + d}$, biết đồ thị hàm số $f(x)$ tiếp xúc với trục $Ox$ tại điểm $B$. Bạn Nam bắt đầu trượt từ điểm $A$, hỏi khi Nam cách vị trí ban đầu theo phương ngang một khoảng $5\text{ mét}$ thì Nam cách mặt đất bao nhiêu mét, biết trục $Ox$ nằm trên mặt đất (\textit{kết quả làm tròn đến hàng phần trăm}).
-	\begin{center}
-		\begin{tikzpicture}[scale=0.35,>=stealth]
-			% Bệ đỡ bên trái trục Oy
-			\fill[gray!35] (-2.6,0) rectangle (0,10);
-			\draw (-2.6,0) rectangle (0,10);
-			\draw (-3.3,10) -- (-2.6,10) -- (-2.6,0) -- (-3.9,0) -- cycle;
-			\foreach \y in {1,2,...,9}{\draw[thin] (-3.25,\y) -- (-2.6,\y-0.5);}
-			\fill[black!85] (-4.1,-1.4) rectangle (0,0);
-			% Hệ trục tọa độ
-			\draw[->] (-4.2,0) -- (17.5,0) node[below] {$x$};
-			\draw[->] (0,-1.5) -- (0,12.2) node[left] {$y$};
-			% Đường trượt f(x) = (x-10)^2 / (x+10)
-			\draw[thick,smooth,samples=100,domain=0:15] plot (\x,{((\x-10)^2)/(\x+10)});
-			% Đường gióng và kích thước
-			\draw[thin] (10,0) -- (10,-1.4);
-			\draw[thin] (15,0) -- (15,-1.4);
-			\draw[<->] (-1.3,0) -- (-1.3,10) node[midway,fill=gray!35,inner sep=1pt,font=\scriptsize] {$10\text{ m}$};
-			\draw[<->] (0,-1.0) -- (10,-1.0) node[midway,fill=white,inner sep=1pt,font=\scriptsize] {$10\text{ m}$};
-			\draw[<->] (10,-1.0) -- (15,-1.0) node[midway,fill=white,inner sep=1pt,font=\scriptsize] {$5\text{ m}$};
-			\draw[<->] (15,0) -- (15,1) node[midway,right,font=\scriptsize] {$1\text{ m}$};
-			% Nhãn điểm
-			\node[above right,font=\footnotesize] at (0,0) {$O$};
-			\node[right,font=\footnotesize] at (0.2,10) {$A$};
-			\node[above,font=\footnotesize] at (10,0.4) {$B$};
-			\node[above,font=\footnotesize] at (15,1.15) {$C$};
-		\end{tikzpicture}
-	\end{center}
-	\shortans{1,67}
-	\loigiai{
-		Ta có đồ thị hàm số $f(x)$ tiếp xúc với trục $Ox$ tại điểm $B(10; 0)$ nên $f(x) = \dfrac{a(x - 10)^2}{x + d}$.\\
-		Đồ thị đi qua $A(0; 10) \Rightarrow 10 = \dfrac{a \cdot 100}{d} \Rightarrow d = 10a$.\\
-		Đồ thị đi qua $C(15; 1)$:
-		\[\begin{aligned}
-			1 = \dfrac{a \cdot 25}{15 + d} &\Rightarrow 15 + d = 25a \\
-			&\Rightarrow 15 + 10a = 25a \\
-			&\Rightarrow a = 1 \Rightarrow d = 10.
-		\end{aligned}\]
-		Do đó $f(x) = \dfrac{(x - 10)^2}{x + 10}$.\\
-		Với $x = 5 \Rightarrow y = \dfrac{25}{15} \approx 1{,}67$.\\
-		Vậy Nam cách vị trí ban đầu theo phương ngang $5\text{ mét}$ thì Nam cách mặt đất $1{,}67\text{ (m)}$.
 	}
 \end{ex}
 

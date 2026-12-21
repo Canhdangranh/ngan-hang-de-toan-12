@@ -400,37 +400,15 @@
 	}
 \end{ex}
 
-% ===== Câu 2 Tự luận =====
-\begin{ex}%[2D1V3-1][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
-	Cho hàm số $f(x) = \dfrac{x^2 - x - 1}{x + 1}$ có đồ thị $(C)$ và điểm $A(-1; -3)$.
-	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
-		\item Tính $f'(x)$ và tìm số điểm cực trị của hàm số.
-		\item Tìm các đường tiệm cận của $(C)$. Chứng tỏ $A$ là giao điểm của hai đường tiệm cận.
-		\item Xét điểm $M$ thuộc $(C)$. Tìm giá trị nhỏ nhất của độ dài đoạn $AM$ (làm tròn đến hàng phần nghìn). Có phải $AM$ luôn lớn hơn $2{,}2$ không?
-	\end{enumerate}
+% ===== Câu 2 Tự luận (đã chuẩn hóa Trả lời ngắn VDC) =====
+\begin{ex}%[2D1C5-2][Nguồn: Đề cương HK1 Toán 12 2026-2027 - Iris Math - Chủ đề 4]
+	Cho hàm số $f(x) = \dfrac{x^2 - x - 1}{x + 1}$ có đồ thị $(C)$ và gọi $A(-1; -3)$ là giao điểm của hai đường tiệm cận của $(C)$. Xét điểm $M$ thuộc $(C)$, giá trị nhỏ nhất của độ dài đoạn $AM$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?
+	\shortans{2,20}
 	\loigiai{
-		\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=2pt]
-			\item $f'(x) = \dfrac{(2x - 1)(x + 1) - (x^2 - x - 1)}{(x + 1)^2} = \dfrac{x^2 + 2x}{(x + 1)^2}$;\\
-			$f'(x) = 0 \Leftrightarrow x = 0$ hoặc $x = -2$, đều là nghiệm đơn.\\
-			Hàm số có $2$ điểm cực trị.\\
-			Bảng biến thiên:
-			\begin{center}
-				\begin{tikzpicture}
-					\tkzTabInit[nocadre=false, lgt=1.2, espcl=2, deltacl=0.5]
-					{$x$/0.7, $f'(x)$/0.7, $f(x)$/2}
-					{$-\infty$, $-2$, $-1$, $0$, $+\infty$}
-					\tkzTabLine{,+,0,-,d,-,0,+,}
-					\tkzTabVar{-/$-\infty$, +/$-5$, -D+/$-\infty$/$+\infty$, -/$-1$, +/$+\infty$}
-				\end{tikzpicture}
-			\end{center}
-			\item $f(x) = x - 2 + \dfrac{1}{x + 1}$.\\
-			Tiệm cận đứng $x = -1$, tiệm cận xiên $y = x - 2$.\\
-			Hai đường này cắt nhau tại điểm có hoành độ $-1$, tung độ $-1 - 2 = -3$, chính là $A(-1; -3)$.
-			\item Đặt $t = x + 1 \ne 0$.\\
-			Khi đó $M\left(t - 1; t - 3 + \dfrac{1}{t}\right)$ nên $AM^2 = t^2 + \left(t + \dfrac{1}{t}\right)^2 = 2t^2 + \dfrac{1}{t^2} + 2$.\\
-			Đặt $u = t^2 > 0$, xét $g(u) = 2u + \dfrac{1}{u} + 2$: $g'(u) = 2 - \dfrac{1}{u^2} = 0 \Leftrightarrow u = \dfrac{1}{\sqrt{2}}$; $g' < 0$ trên $\left(0; \dfrac{1}{\sqrt{2}}\right)$, $g' > 0$ trên $\left(\dfrac{1}{\sqrt{2}}; +\infty\right)$ nên $\min g = g\left(\dfrac{1}{\sqrt{2}}\right) = 2 + 2\sqrt{2}$.\\
-			Vậy $AM$ nhỏ nhất bằng $\sqrt{2 + 2\sqrt{2}} \approx 2{,}197 < 2{,}2$; do đó $AM$ không phải luôn lớn hơn $2{,}2$.
-		\end{enumerate}
+		Ta có $f(x) = x - 2 + \dfrac{1}{x + 1}$, tiệm cận đứng $x = -1$, tiệm cận xiên $y = x - 2$ cắt nhau tại $A(-1; -3)$.\\
+		Đặt $t = x + 1 \ne 0$. Khi đó $M\left(t - 1; t - 3 + \dfrac{1}{t}\right)$ nên $AM^2 = t^2 + \left(t + \dfrac{1}{t}\right)^2 = 2t^2 + \dfrac{1}{t^2} + 2$.\\
+		Đặt $u = t^2 > 0$, xét $g(u) = 2u + \dfrac{1}{u} + 2$: $g'(u) = 2 - \dfrac{1}{u^2} = 0 \Leftrightarrow u = \dfrac{1}{\sqrt{2}}$; suy ra $\min g = g\left(\dfrac{1}{\sqrt{2}}\right) = 2 + 2\sqrt{2}$.\\
+		Vậy $AM$ nhỏ nhất bằng $\sqrt{2 + 2\sqrt{2}} \approx 2{,}197 \approx 2{,}20$.
 	}
 \end{ex}
 
